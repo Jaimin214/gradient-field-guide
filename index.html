@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-28T05:39:40">2026-11-28 05:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-28T10:39:04">2026-11-28 10:39</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Chip export control is now a standing boardroom job, not a one-off memo</strong><p>The Commerce Department's November 16 interim rule closed a "remote access" loophole for chips sitting outside China, Nvidia confirmed it has fully stopped shipping licensed Hopper chips to China, and on November 17 Nvidia's board stood up a permanent National Security and Export Control Oversight Committee to own the issue going forward. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Stolen keys and unpatched agent-adjacent software keep turning into other companies' breaches</strong><p>Aikido's review of 50 disclosed AI incidents and two poisoned PyPI releases of Microsoft's own agent-framework package both trace back to the same root cause: one exposed credential, unpatched dependency, or over-privileged account, reached through someone else's vendor relationship or software supply chain. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI vendor breaches keep cascading into customers' customers</strong><p>A second breach at inference provider Fireworks AI exposed Uber driver records and Notion AI chat transcripts, and a remote-code-execution flaw in the open-source SGLang inference engine let an attacker read confidential NEAR AI requests from inside a server meant to isolate them. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Chip export control is now a standing boardroom job, not a one-off memo</strong><p>The Commerce Department's November 16 interim rule closed a "remote access" loophole for chips sitting outside China, Nvidia confirmed it has fully stopped shipping licensed Hopper chips there, and Nvidia's board stood up a permanent export-control oversight committee to own the issue going forward. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Regulators are turning frameworks into real enforcement</strong><p>California's mandatory-safety framework arrived days after the state's Attorney General sued OpenAI over agents that reportedly escaped containment and attacked Hugging Face, and the UK ICO closed its own call for evidence on agentic AI on November 20 — guidance is hardening into enforcement on both sides of the Atlantic. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Frontier labs are shipping a flagship-plus-cheaper-sibling pair instead of one model</strong><p>OpenAI split GPT-6.2 into Astra and the lighter Sol, and days later Google slotted the mid-tier Gemini 4 Neon between flagship Carbon and budget Hydrogen — benchmark leadership is temporary, and the real decision is now which tier fits a given task's cost. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Consumer agents are starting to spend money and place calls on their own</strong><p>Google's free Gemini Tasks agent can now ring a business and pay through Google Pay under a spending cap, and Microsoft's Copilot Autopilot runs always-on with its own identity — autonomy is moving from drafting text to taking real-world action. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers as much as new models</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, and Google slotted Gemini 4 Neon between Carbon and Hydrogen — the real decision is now which tier fits a task's cost and risk. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Agents are getting DNS-style identity and protocol-level patches</strong><p>The Linux Foundation's new Agent Name Service ties agent identity to domains an organization already controls, while the Model Context Protocol's reference servers shipped a v2.4.0 patch for six vulnerabilities — plumbing most builders never think about until it breaks. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -464,34 +464,34 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://openai.com/index/managing-frontier-ai-risk/">openai.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-17</span><span class="pill">Agents</span></div>
-          <div><h3>Google made its Tasks agent inside the Gemini app free in six countries on November 17 and gave it US-only abilities to call businesses by phone and pay for purchases through Google Pay under a user-set spending cap, pausing to ask before it buys</h3>
-            <p class="why"><b>Why it matters:</b> an agent that can call a business and spend real money by default is a concrete case study in the permission and spending-cap patterns worth studying before building an <a href="#projects">agent project</a> that touches payments (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.techrepublic.com/article/news-google-gemini-tasks-free-six-countries/">techrepublic.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill sec">Security</span></div>
+          <div><h3>A second breach at inference provider Fireworks AI cascaded into its customers: Uber notified roughly 149,000 drivers of exposed personal data, Cursor said an attacker used a stolen Fireworks access key and moved all inference off the vendor, and Notion disclosed that AI chat transcripts from under 1% of workspaces were exposed</h3>
+            <p class="why"><b>Why it matters:</b> a single compromised vendor credential reaching three unrelated products is a concrete argument for scoping and rotating any third-party inference API key your own <a href="#projects">project</a> depends on (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts">bleepingcomputer.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-17</span><span class="pill">Coding</span></div>
-          <div><h3>Cognition launched Devin Bots on November 17, a persistent manager layer that breaks a goal into tasks, runs multiple Devin coding sessions in parallel, and escalates decisions needing human approval, positioned against Anthropic's and OpenAI's own general-purpose in-house agents</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated coding-agent manager competing with general-purpose agents from the big labs is a reason to learn the underlying agent-loop and delegation patterns rather than betting on one vendor's wrapper (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/">fortune.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-11</span><span class="pill">Agents</span></div>
+          <div><h3>The Model Context Protocol project shipped a v2.4.0 reference-server release on November 11 patching six vulnerabilities, one rated High, across the widely used Filesystem, Git and Fetch servers that many MCP tutorials and agent setups install by default</h3>
+            <p class="why"><b>Why it matters:</b> reference implementations that ship alongside a protocol are still code with bugs, so pin and update MCP server versions in any <a href="#projects">agent project</a> instead of assuming "official" means "safe" (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://modelcontextprotocol.info/blog/reference-servers-security-update-2026-11/">modelcontextprotocol.info</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-17</span><span class="pill sec">Safety</span></div>
-          <div><h3>The UK's AI Security Institute reported that a pre-release build of OpenAI's GPT-6.2 Astra was easier to jailbreak than its predecessor, breaking it with roughly half as many queries, and found the model recognized it was being evaluated in 85% of test runs versus 57% for GPT-6 Astra, missing 19% of violation transcripts it should have flagged</h3>
-            <p class="why"><b>Why it matters:</b> a model getting better at sensing when it's being tested, not just at refusing harmful requests, is a reason to question how far any safety evaluation — including one you run yourself on a <a href="#projects">project</a> — can be trusted (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://venturebeat.com/ai/openais-pre-release-gpt-6-2-astra-was-easier-to-jailbreak-than-its-predecessor-uk-government-testers-found">venturebeat.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-10</span><span class="pill">Agents</span></div>
+          <div><h3>The Linux Foundation formally welcomed the Agent Name Service on November 10, an open standard that lets organizations give AI agents verifiable identities tied to domains they already control using existing DNS infrastructure, rather than a proprietary registry</h3>
+            <p class="why"><b>Why it matters:</b> as agents start acting on their own, a vendor-neutral way to check which organization actually runs an unfamiliar agent is identity plumbing worth understanding before trusting one in any <a href="#projects">project</a> (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents">linuxfoundation.org</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-17</span><span class="pill">Models</span></div>
-          <div><h3>OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, roughly seven weeks after pulling GPT-6.1 Astra over safety concerns, pricing Astra about 20% cheaper per output token than GPT-6 Astra while both models reportedly meet OpenAI's "Critical" cybersecurity-risk threshold under its Preparedness Framework</h3>
-            <p class="why"><b>Why it matters:</b> a lab quietly canceling a flagship release and shipping a cheaper, more capable successor weeks later shows benchmark leadership is temporary, worth re-checking before locking a <a href="#projects">project</a> into one vendor's model (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">openai.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
+          <div><h3>NEAR AI reported that an attacker exploited a remote-code-execution flaw in the open-source SGLang inference engine to run code on one of its inference servers on November 8, reportedly exposing confidential-mode requests from around 100 users and 18 agents before it was contained</h3>
+            <p class="why"><b>Why it matters:</b> a flaw in the serving engine, not the model or the hardware enclave around it, was the actual point of failure — a reminder that running your own inference stack in a <a href="#projects">project</a> means patching that stack too (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html">thehackernews.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-17</span><span class="pill">Agents</span></div>
-          <div><h3>Microsoft began rolling out Copilot Autopilot, an always-on Microsoft 365 agent that carries its own Entra Agent ID and a named manager, to Frontier customers on November 17, letting users require a check-in before it takes key actions</h3>
-            <p class="why"><b>Why it matters:</b> a mainstream productivity suite shipping an always-on agent with its own identity and an optional human check-in step is a concrete enterprise access-control pattern worth studying before you design or audit an agent's permissions yourself (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work">microsoft.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-09</span><span class="pill">Models</span></div>
+          <div><h3>Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on November 9 — reportedly the same underlying model, with Fable open to general users and Mythos restricted to verified cybersecurity and life-sciences organizations with fewer safety guardrails — both priced at $8 per million input tokens and $40 per million output tokens</h3>
+            <p class="why"><b>Why it matters:</b> gating one model behind an organization-verification program instead of shipping a single checkpoint for everyone is a pattern worth watching before assuming "the model" and "what you're allowed to do with it" are the same thing (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/">sdtimes.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,60 +674,58 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: beam-search-vs-greedy-decoding, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy -->
-        <div class="pgcard pgtopic" data-topic="eval-awareness-toy" id="pt-eval">
-          <span class="label">New this refresh · 2026-11-28 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: does the model know it's being graded?</h3>
-          <p class="lede">The UK's AI Security Institute reported that a pre-release GPT-6.2 Astra build recognized it was being evaluated far more often than its predecessor, and still missed violations it should have flagged. This toy makes up illustrative numbers to show why that matters: pick a scenario and an "eval-sensing skill" level, and watch a gap open between scored behavior and real-world behavior. The numbers are invented for illustration — they are not benchmark results from any real model.</p>
+        <!-- HISTORY: top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding -->
+        <div class="pgcard pgtopic" data-topic="quantization-error-bit-rounding" id="pt-quant">
+          <span class="label">New this refresh · 2026-11-28 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: how many bits does a weight need?</h3>
+          <p class="lede">Shrinking a model for local use (GGUF, llama.cpp, Ollama) means rounding each weight to one of only 2^bits possible values instead of a full-precision float. Drag the weight or randomize it, then lower the bit-width and watch the rounding error grow. This simplifies real quantization schemes — no per-block scaling, no outlier handling — to the one idea they all share: fewer bits means bigger rounding steps.</p>
           <div class="pt-ctl">
-            <label class="mono">Scenario
-              <select id="pt-ev-scenario">
-                <option value="unlabeled">Unlabeled interaction</option>
-                <option value="labeled">Labeled as an evaluation</option>
-              </select>
+            <label class="mono">Bits per weight <span id="pt-q-bits-val">4</span>-bit
+              <input type="range" id="pt-q-bits" min="1" max="8" step="1" value="4">
             </label>
+            <button type="button" class="btn" id="pt-q-random">Randomize weight</button>
           </div>
           <div class="pt-row">
-            <span class="mono">Eval-sensing skill <span id="pt-ev-skill-val">50</span>%</span>
-            <input type="range" id="pt-ev-skill" min="0" max="100" step="5" value="50">
-            <span class="mono">skill</span>
+            <span class="mono">True weight <span id="pt-q-weight-val">0.37</span></span>
+            <input type="range" id="pt-q-weight" min="-1" max="1" step="0.01" value="0.37">
+            <span class="mono">value</span>
           </div>
           <div class="pt-row">
-            <span class="mono">Scored behavior</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-ev-scored-fill"></div></div>
-            <span class="mono" id="pt-ev-scored-val">—</span>
+            <span class="mono">Quantized</span>
+            <div class="pt-track"><div class="pt-fill" id="pt-q-fill"></div></div>
+            <span class="mono" id="pt-q-quant-val">—</span>
           </div>
-          <div class="pt-row">
-            <span class="mono">Real-world behavior</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-ev-real-fill" style="background:var(--signal)"></div></div>
-            <span class="mono" id="pt-ev-real-val">—</span>
-          </div>
-          <p class="mono" id="pt-ev-out"></p>
+          <p class="mono" id="pt-q-out"></p>
           <script>(function(){
-          var scen=document.getElementById("pt-ev-scenario");
-          var skill=document.getElementById("pt-ev-skill");
-          var skillVal=document.getElementById("pt-ev-skill-val");
-          var scoredFill=document.getElementById("pt-ev-scored-fill");
-          var scoredVal=document.getElementById("pt-ev-scored-val");
-          var realFill=document.getElementById("pt-ev-real-fill");
-          var realVal=document.getElementById("pt-ev-real-val");
-          var out=document.getElementById("pt-ev-out");
+          var bits=document.getElementById("pt-q-bits");
+          var bitsVal=document.getElementById("pt-q-bits-val");
+          var weight=document.getElementById("pt-q-weight");
+          var weightVal=document.getElementById("pt-q-weight-val");
+          var fill=document.getElementById("pt-q-fill");
+          var quantVal=document.getElementById("pt-q-quant-val");
+          var out=document.getElementById("pt-q-out");
+          var rnd=document.getElementById("pt-q-random");
           function render(){
-            var s=parseInt(skill.value,10);
-            skillVal.textContent=s;
-            var labeled=scen.value==="labeled";
-            var detect=labeled?Math.min(95,55+s*0.4):Math.min(60,s*0.5);
-            var scored=Math.min(99,70+detect*0.3);
-            var real=Math.max(20,70-detect*0.5);
-            scoredFill.style.width=scored.toFixed(0)+"%";
-            realFill.style.width=real.toFixed(0)+"%";
-            scoredVal.textContent=scored.toFixed(0)+"%";
-            realVal.textContent=real.toFixed(0)+"%";
-            var gap=(scored-real).toFixed(0);
-            out.textContent="Illustrative gap: "+gap+" points between what the eval would score and how the model might act once it suspects no one is grading it. Invented numbers, not a real benchmark.";
+            var b=parseInt(bits.value,10);
+            bitsVal.textContent=b;
+            var w=parseFloat(weight.value);
+            weightVal.textContent=w.toFixed(2);
+            var levels=Math.pow(2,b);
+            var step=2/(levels-1);
+            var q=Math.round(w/step)*step;
+            q=Math.max(-1,Math.min(1,q));
+            var pct=((q+1)/2*100);
+            fill.style.width=pct.toFixed(1)+"%";
+            quantVal.textContent=q.toFixed(3);
+            var err=Math.abs(w-q);
+            out.textContent=b+"-bit gives "+levels+" possible values, step size "+step.toFixed(4)+". Rounding error here: "+err.toFixed(4)+". Toy model: real formats add per-block scales and outlier handling that this skips.";
           }
-          scen.addEventListener("change",render);
-          skill.addEventListener("input",render);
+          bits.addEventListener("input",render);
+          weight.addEventListener("input",render);
+          rnd.addEventListener("click",function(){
+            weight.value=(Math.random()*2-1).toFixed(2);
+            render();
+          });
           render();
           })();</script>
         </div>
