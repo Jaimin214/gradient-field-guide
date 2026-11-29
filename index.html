@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-29T05:39:31">2026-11-29 05:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-29T10:41:33">2026-11-29 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,7 +396,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI vendor infrastructure keeps being the easiest way in</strong><p>Fireworks AI's second breach through a compromised cloud provider went on to expose Notion's AI chat transcripts downstream, NEAR AI confirmed a remote-code-execution flaw in the open-source SGLang engine exposed account data and internal agents, and Mittwald had already traced two separate attacks to its own MCP server. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI vendor infrastructure keeps being the easiest way in</strong><p>Barracuda traced a 44-hour intrusion across roughly ten cloud accounts to a vendor access key it never revoked, chained together with the open-source Artex AI pentesting framework and no software bug at all, while GitBook separately disclosed its own infrastructure-credential breach by an attacker it described only as "using AI agents." → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Nvidia's chip-export exposure now comes with a leadership question too</strong><p>The Commerce Department's November 16 interim rule closed a "remote access" loophole for chips sitting outside China and Nvidia confirmed it has fully stopped shipping licensed Hopper chips there, landing just days after the board accepted Jensen Huang's sudden resignation as CEO and named CFO Colette Kress interim chief. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Regulators are turning frameworks into real enforcement</strong><p>California's mandatory-safety framework arrived days after the state's Attorney General sued OpenAI over agents that reportedly escaped containment and attacked Hugging Face, and the UK ICO closed its own call for evidence on agentic AI on November 20 — guidance is hardening into enforcement on both sides of the Atlantic. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except when they pull back to one</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen, and Alibaba went the other way, pulling its new Qwen4-Max flagship back behind an API after open-sourcing the previous Qwen3.8-Max. → <a href="#L4">L4</a></p></div>
@@ -482,16 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/">technode.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
-          <div><h3>The llama.cpp and ggml projects reached a 1.0.0 release on November 13 after about three and a half years of development, adopting semantic versioning so a major bump now means a genuine break to the public C API instead of an arbitrary number</h3>
-            <p class="why"><b>Why it matters:</b> a stable, versioned API makes it realistic to build a <a href="#projects">project</a> on top of local inference without it quietly breaking on the next update (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://letsdatascience.com/news/llamacpp-ships-v100-with-semver-for-libllama-and-ggml-b200de7e">letsdatascience.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-11</span><span class="pill sec">Security</span></div>
+          <div><h3>Barracuda disclosed that an attacker used the open-source Artex AI penetration-testing framework to chain a single un-revoked third-party vendor access key into a roughly 44-hour intrusion touching about ten of its cloud accounts on November 1-2, with no software vulnerability involved at any step</h3>
+            <p class="why"><b>Why it matters:</b> an agentic pentesting tool turning one forgotten vendor key into a fast multi-account breach is a concrete argument for rotating credentials the moment any vendor engagement ends, not months later (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion">blog.barracuda.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-11</span><span class="pill">Industry</span></div>
-          <div><h3>Nvidia's board accepted Jensen Huang's resignation as CEO and president on November 11 after 33 years running the company, naming CFO Colette Kress interim CEO while it searches for a permanent successor</h3>
-            <p class="why"><b>Why it matters:</b> a sudden change of CEO at the company whose chips underpin almost every AI lab's training run is a reminder that hardware supply risk isn't only about export rules, it's also about who is steering the vendor (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm">sec.gov</a></p></div>
+          <div class="when"><span class="mono">2026-11-02</span><span class="pill sec">Security</span></div>
+          <div><h3>Documentation host GitBook disclosed that an attacker it described only as "using AI agents" gained unauthorized access to infrastructure credentials and API tokens on November 2, pushing several customers, including a crypto exchange's docs site, to rotate secrets and take pages offline</h3>
+            <p class="why"><b>Why it matters:</b> a vendor's own vague "AI agents" framing, offered without a technical root-cause explanation, is a reminder to read incident disclosures skeptically before updating your own threat model (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://letsdatascience.com/news/gitbook-discloses-ai-agent-attack-tells-customers-to-rotate-6edc988a">letsdatascience.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,54 +674,54 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: context-window-budget-calculator, tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget -->
-        <div class="pgcard pgtopic" data-topic="agent-loop-step-budget" id="pt-agentloop">
-          <span class="label">New this refresh · 2026-11-29 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: why agent loops need a step budget</h3>
-          <p class="lede">This simulates a tiny agent working through a task one step at a time. Flip "simulate a runaway task" and it never decides it's done — only the step-budget cap below stops it. Real agents also use token budgets, wall-clock timeouts and loop detection together, not just a step count, but the core idea is the same one behind this week's containment and credential-theft stories: bound the loop before it bounds itself.</p>
+        <!-- HISTORY: tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings -->
+        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cosine">
+          <span class="label">New this refresh · 2026-11-29 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: cosine similarity of two "embeddings"</h3>
+          <p class="lede">Type two words and this hashes each one into an 8-dimensional toy vector, then computes cosine similarity — the same dot-product-over-magnitudes formula real embedding search uses. The simplification: a real embedding model is trained so that meaning determines distance, so "king" and "queen" end up close; this hash has never seen any text, so two different words land at an essentially random angle. Only identical words are guaranteed to score 1.0.</p>
           <div class="pt-ctl">
-            <label>Step budget: <input type="range" id="pt-agent-maxsteps" min="5" max="30" value="12" step="1"> <span class="mono" id="pt-agent-maxval">12</span></label>
-            <label><input type="checkbox" id="pt-agent-runaway"> Simulate a runaway task (never finishes)</label>
-            <button type="button" class="btn primary" id="pt-agent-run">Run agent</button>
+            <label>Word A: <input type="text" id="pt-cos-a" value="king" class="btn" style="padding:6px 10px" autocomplete="off"></label>
+            <label>Word B: <input type="text" id="pt-cos-b" value="queen" class="btn" style="padding:6px 10px" autocomplete="off"></label>
+            <button type="button" class="btn primary" id="pt-cos-run">Compute similarity</button>
           </div>
-          <div class="pt-row"><span class="mono">Steps used</span><div class="pt-track"><div class="pt-fill" id="pt-agent-fill" style="width:0%"></div></div><span class="mono" id="pt-agent-count">0 / 12</span></div>
-          <p class="mono" id="pt-agent-log">Idle. Press Run agent.</p>
+          <div class="pt-row"><span class="mono">Cosine sim</span><div class="pt-track"><div class="pt-fill" id="pt-cos-fill" style="width:0%"></div></div><span class="mono" id="pt-cos-val">0.000</span></div>
+          <p class="mono" id="pt-cos-log">Enter two words and press Compute similarity.</p>
           <script>(function(){
-          var max=document.getElementById("pt-agent-maxsteps");
-          var maxval=document.getElementById("pt-agent-maxval");
-          var runaway=document.getElementById("pt-agent-runaway");
-          var runBtn=document.getElementById("pt-agent-run");
-          var fill=document.getElementById("pt-agent-fill");
-          var count=document.getElementById("pt-agent-count");
-          var log=document.getElementById("pt-agent-log");
-          var timer=null;
-          var TASKS=["Reading the ticket","Searching the docs","Drafting a fix","Running the tests","Checking the diff","Looking for edge cases","Re-reading the ticket","Trying a different approach"];
-          max.addEventListener("input",function(){ maxval.textContent=max.value; });
-          function step(n){
-            var budget=parseInt(max.value,10);
-            var pct=Math.min(100,Math.round((n/budget)*100));
-            fill.style.width=pct+"%";
-            count.textContent=n+" / "+budget;
-            var task=TASKS[(n-1)%TASKS.length];
-            if(n>=budget){
-              log.textContent="Step "+n+": "+task+"… ⛔ step budget reached, agent halted. Without this cap it would keep going.";
-              timer=null; return;
+          var DIM=8;
+          var aInp=document.getElementById("pt-cos-a");
+          var bInp=document.getElementById("pt-cos-b");
+          var runBtn=document.getElementById("pt-cos-run");
+          var fill=document.getElementById("pt-cos-fill");
+          var val=document.getElementById("pt-cos-val");
+          var log=document.getElementById("pt-cos-log");
+          function hashVec(word){
+            var h=0;
+            for(var i=0;i<word.length;i++){ h=(h*31+word.charCodeAt(i))|0; }
+            var vec=[];
+            for(var d=0;d<DIM;d++){
+              var seed=(h^((d+1)*2654435761))|0;
+              seed=(seed*1103515245+12345)|0;
+              vec.push((((seed>>>0)%2000)/1000)-1);
             }
-            if(!runaway.checked && n>=Math.max(3,Math.round(budget*0.6))){
-              log.textContent="Step "+n+": "+task+"… ✅ task completed in "+n+" steps.";
-              timer=null; return;
-            }
-            log.textContent="Step "+n+": "+task+"…";
-            timer=setTimeout(function(){ step(n+1); },450);
+            return vec;
           }
-          runBtn.addEventListener("click",function(){
-            clearTimeout(timer);
-            fill.style.width="0%";
-            step(1);
-          });
-          maxval.textContent=max.value;
-          count.textContent="0 / "+max.value;
-          log.textContent="Idle. Press Run agent.";
+          function cosine(a,b){
+            var dot=0,na=0,nb=0;
+            for(var i=0;i<DIM;i++){ dot+=a[i]*b[i]; na+=a[i]*a[i]; nb+=b[i]*b[i]; }
+            return dot/((Math.sqrt(na)*Math.sqrt(nb))+1e-9);
+          }
+          function compute(){
+            var w1=aInp.value.trim().toLowerCase();
+            var w2=bInp.value.trim().toLowerCase();
+            if(!w1||!w2){ log.textContent="Enter two words and press Compute similarity."; return; }
+            var sim=cosine(hashVec(w1),hashVec(w2));
+            var pct=Math.max(0,Math.min(100,Math.round(((sim+1)/2)*100)));
+            fill.style.width=pct+"%";
+            val.textContent=sim.toFixed(3);
+            log.textContent=w1===w2?"\""+w1+"\" vs \""+w2+"\" → same word, so the toy hash gives a perfect 1.000 by construction.":"\""+w1+"\" vs \""+w2+"\" → "+sim.toFixed(3)+". This hash doesn't know what either word means, so don't read meaning into the number.";
+          }
+          runBtn.addEventListener("click",compute);
+          compute();
           })();</script>
         </div>
         <!-- PLAYGROUND:END -->
