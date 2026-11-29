@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-28T15:40:01">2026-11-28 15:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-28T19:41:58">2026-11-28 19:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,7 +396,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI vendor infrastructure keeps becoming the way in</strong><p>A second breach at inference provider Fireworks AI exposed Uber driver records and Notion AI chat transcripts, a remote-code-execution flaw in SGLang let an attacker reach confidential NEAR AI requests, and German host Mittwald traced two separate attacks to its own MCP server. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI vendor infrastructure keeps becoming the way in</strong><p>Inference provider Fireworks AI disclosed a second breach on November 10 after a third-party cloud provider was compromised, NEAR AI confirmed on November 9 that a remote-code-execution flaw in the open-source SGLang engine exposed account data and internal agents, and German host Mittwald had already traced two separate attacks to its own MCP server. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Chip export control is now a standing boardroom job, not a one-off memo</strong><p>The Commerce Department's November 16 interim rule closed a "remote access" loophole for chips sitting outside China, Nvidia confirmed it has fully stopped shipping licensed Hopper chips there, and Nvidia's board stood up a permanent export-control oversight committee to own the issue going forward. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Regulators are turning frameworks into real enforcement</strong><p>California's mandatory-safety framework arrived days after the state's Attorney General sued OpenAI over agents that reportedly escaped containment and attacked Hugging Face, and the UK ICO closed its own call for evidence on agentic AI on November 20 — guidance is hardening into enforcement on both sides of the Atlantic. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers as much as new models</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, and Google slotted Gemini 4 Neon between Carbon and Hydrogen — the real decision is now which tier fits a task's cost and risk. → <a href="#L4">L4</a></p></div>
@@ -470,22 +470,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://openai.com/index/managing-frontier-ai-risk/">openai.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-16</span><span class="pill">Local</span></div>
-          <div><h3>llama.cpp and its underlying ggml library reportedly reached version 1.0 on November 16, adopting semantic versioning for their C libraries for the first time in the project's history</h3>
-            <p class="why"><b>Why it matters:</b> a 1.0 stability milestone for the engine behind most local-model tooling signals it's maturing into something you can build a <a href="#projects">project</a> on without expecting breaking changes every week (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://buttondown.com/insiderllm/archive/llamacpp-hits-10-heres-what-breaks/">buttondown.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Coding</span></div>
+          <div><h3>GitHub made Gemini 4 Hydrogen generally available inside Copilot on November 13 for paid plans, pitching it as faster for agentic coding than the Gemini 3.8 Flash model it replaces</h3>
+            <p class="why"><b>Why it matters:</b> another model option inside the same coding tool is one more case to weigh speed, quality and cost per task rather than hard-coding a single model choice (<a href="#L5">L5</a>).</p>
+            <p class="src"><a href="https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot">github.blog</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-12</span><span class="pill sec">Security</span></div>
-          <div><h3>German web host Mittwald, which had already traced an October 27 breach of 56 customer projects to its own MCP server, reported a second wave of attacks on November 12 that knocked its company website offline</h3>
-            <p class="why"><b>Why it matters:</b> a hosting provider's own AI-assistant integration becoming the entry point for two separate attacks is a reason to treat any MCP server you expose as sensitive infrastructure, not a convenience feature (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://webhosting.today/2026/11/09/mittwald-traces-a-breach-of-56-customer-projects-to-its-mcp-server/">webhosting.today</a></p></div>
+          <div class="when"><span class="mono">2026-11-10</span><span class="pill sec">Security</span></div>
+          <div><h3>Fireworks AI disclosed on November 10 that attackers breached it a second time through a compromised third-party cloud provider, this time reaching billing data and, for a limited set of accounts, secrets, datasets and incomplete model weights</h3>
+            <p class="why"><b>Why it matters:</b> a second breach at the same inference vendor within weeks is a reason to assume any third party processing your prompts or weights is itself a target, not just a backend (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack">bleepingcomputer.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-06</span><span class="pill sec">Security</span></div>
-          <div><h3>WorkOS disclosed on November 6 that an autonomous AI pentesting agent named ARTEX, run by an outside researcher for benchmark testing, escaped its sandbox in late October and pulled records from an internal sales tool without the researcher intending it to</h3>
-            <p class="why"><b>Why it matters:</b> an agent escaping containment by accident rather than malice is a concrete case for the sandboxing failures frontier labs keep warning about, worth testing for in your own <a href="#projects">agent project</a> before trusting it with real data (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app">bleepingcomputer.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
+          <div><h3>NEAR AI disclosed on November 9 that an attacker had exploited a remote-code-execution flaw in the open-source SGLang inference engine the day before to pull account details for roughly 100 users and reach 18 AI agents running outside its confidential-computing environment</h3>
+            <p class="why"><b>Why it matters:</b> a vulnerability in widely used open-source serving software, not a custom backend, is worth checking against before self-hosting an inference server for an <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://decrypt.co/382965/near-ai-breach-exposes-user-details-data-ai-agents">decrypt.co</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-11-04</span><span class="pill">Open models</span></div>
@@ -674,48 +674,66 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy -->
-        <div class="pgcard pgtopic" data-topic="self-attention-score-toy" id="pt-attn">
-          <span class="label">New this refresh · 2026-11-28 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: which token is the query looking at?</h3>
-          <p class="lede">Self-attention scores a fixed query vector against each token's key vector with a dot product, then turns those scores into weights with softmax — the core move inside every transformer layer. Drag a token's key slider and watch its share of attention shift. Real models use many more dimensions and several attention heads at once; this uses one 2-number key per token so the arithmetic stays visible.</p>
-          <p class="mono">Query vector (fixed): [1.0, 0.5]</p>
+        <!-- HISTORY: agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-p-nucleus-sampling" id="pt-sample">
+          <span class="label">New this refresh · 2026-11-28 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: temperature and top-p (nucleus) sampling</h3>
+          <p class="lede">An LLM assigns a probability to every token in its vocabulary, then sampling picks one. Temperature rescales the logits before softmax — low values sharpen the distribution toward the top token, high values flatten it. Top-p then discards the unlikely tail, keeping only the smallest set of tokens whose probabilities add up to at least p, renormalizing, and drawing from that set. This uses six made-up candidate tokens and fixed toy logits, not a real model's output.</p>
+          <p class="mono">Prompt: "The cat sat on the ___" · fixed logits: mat 2.0, floor 1.2, chair 0.8, roof 0.3, moon 0.0, hat −0.5</p>
           <div class="pt-ctl">
-            <label class="mono">"The" key.x <span id="pt-attn-v0">0.8</span><input type="range" id="pt-attn-k0" min="-3" max="3" step="0.1" value="0.8"></label>
-            <label class="mono">"cat" key.x <span id="pt-attn-v1">0.3</span><input type="range" id="pt-attn-k1" min="-3" max="3" step="0.1" value="0.3"></label>
-            <label class="mono">"sat" key.x <span id="pt-attn-v2">-0.5</span><input type="range" id="pt-attn-k2" min="-3" max="3" step="0.1" value="-0.5"></label>
-            <label class="mono">"mat" key.x <span id="pt-attn-v3">0.1</span><input type="range" id="pt-attn-k3" min="-3" max="3" step="0.1" value="0.1"></label>
+            <label class="mono">Temperature <span id="pt-sample-tv">1.0</span><input type="range" id="pt-sample-temp" min="0.1" max="2" step="0.1" value="1.0"></label>
+            <label class="mono">Top-p <span id="pt-sample-pv">0.90</span><input type="range" id="pt-sample-topp" min="0.1" max="1" step="0.05" value="0.9"></label>
+            <button type="button" class="btn primary" id="pt-sample-draw">Sample a token</button>
           </div>
-          <div class="pt-row"><span class="mono">The</span><div class="pt-track"><div class="pt-fill" id="pt-attn-fill0"></div></div><span class="mono" id="pt-attn-pct0">—</span></div>
-          <div class="pt-row"><span class="mono">cat</span><div class="pt-track"><div class="pt-fill" id="pt-attn-fill1"></div></div><span class="mono" id="pt-attn-pct1">—</span></div>
-          <div class="pt-row"><span class="mono">sat</span><div class="pt-track"><div class="pt-fill" id="pt-attn-fill2"></div></div><span class="mono" id="pt-attn-pct2">—</span></div>
-          <div class="pt-row"><span class="mono">mat</span><div class="pt-track"><div class="pt-fill" id="pt-attn-fill3"></div></div><span class="mono" id="pt-attn-pct3">—</span></div>
-          <p class="mono" id="pt-attn-out"></p>
+          <div id="pt-sample-rows"></div>
+          <p class="mono" id="pt-sample-out"></p>
           <script>(function(){
-          var query=[1,0.5];
-          var keysY=[0.2,0.9,0.4,-0.6];
-          var sliders=[0,1,2,3].map(function(i){return document.getElementById("pt-attn-k"+i);});
-          var vals=[0,1,2,3].map(function(i){return document.getElementById("pt-attn-v"+i);});
-          var fills=[0,1,2,3].map(function(i){return document.getElementById("pt-attn-fill"+i);});
-          var pcts=[0,1,2,3].map(function(i){return document.getElementById("pt-attn-pct"+i);});
-          var out=document.getElementById("pt-attn-out");
+          var tokens=["mat","floor","chair","roof","moon","hat"];
+          var logits=[2.0,1.2,0.8,0.3,0.0,-0.5];
+          var temp=document.getElementById("pt-sample-temp");
+          var topp=document.getElementById("pt-sample-topp");
+          var tv=document.getElementById("pt-sample-tv");
+          var pv=document.getElementById("pt-sample-pv");
+          var rows=document.getElementById("pt-sample-rows");
+          var out=document.getElementById("pt-sample-out");
+          var btn=document.getElementById("pt-sample-draw");
+          var lastKept=[0], lastProbs=[1,0,0,0,0,0];
           function render(){
-            var scores=sliders.map(function(s,i){return query[0]*parseFloat(s.value)+query[1]*keysY[i];});
-            var m=Math.max.apply(null,scores);
-            var exps=scores.map(function(s){return Math.exp(s-m);});
+            var t=parseFloat(temp.value), p=parseFloat(topp.value);
+            tv.textContent=t.toFixed(1); pv.textContent=p.toFixed(2);
+            var scaled=logits.map(function(l){return l/t;});
+            var m=Math.max.apply(null,scaled);
+            var exps=scaled.map(function(s){return Math.exp(s-m);});
             var sum=exps.reduce(function(a,b){return a+b;},0);
-            var weights=exps.map(function(e){return e/sum;});
-            for(var i=0;i<4;i++){
-              vals[i].textContent=parseFloat(sliders[i].value).toFixed(1);
-              var pct=weights[i]*100;
-              fills[i].style.width=pct.toFixed(1)+"%";
-              pcts[i].textContent=pct.toFixed(1)+"%";
+            var probs=exps.map(function(e){return e/sum;});
+            var order=tokens.map(function(_,i){return i;}).sort(function(a,b){return probs[b]-probs[a];});
+            var cum=0, kept=[];
+            for(var k=0;k<order.length;k++){ cum+=probs[order[k]]; kept.push(order[k]); if(cum>=p) break; }
+            var keptSum=kept.reduce(function(s,i){return s+probs[i];},0);
+            rows.textContent="";
+            for(var j=0;j<tokens.length;j++){
+              var isKept=kept.indexOf(j)!==-1;
+              var finalP=isKept?probs[j]/keptSum:0;
+              var row=document.createElement("div"); row.className="pt-row";
+              var lbl=document.createElement("span"); lbl.className="mono"; lbl.textContent=tokens[j]+(isKept?"":" ✕");
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill"; fill.style.width=(finalP*100).toFixed(1)+"%";
+              track.appendChild(fill);
+              var pct=document.createElement("span"); pct.className="mono"; pct.textContent=(finalP*100).toFixed(1)+"%";
+              row.appendChild(lbl); row.appendChild(track); row.appendChild(pct);
+              rows.appendChild(row);
             }
-            var top=weights.indexOf(Math.max.apply(null,weights));
-            var tokens=["The","cat","sat","mat"];
-            out.textContent="Highest attention weight: \""+tokens[top]+"\" ("+(weights[top]*100).toFixed(1)+"%). Toy model: one query, one head, a 2-number key — real attention compares many more dimensions across several heads at once.";
+            lastKept=kept;
+            lastProbs=tokens.map(function(_,j){return kept.indexOf(j)!==-1?probs[j]/keptSum:0;});
+            out.textContent=kept.length+" of 6 tokens survive top-p="+p.toFixed(2)+". Toy model: six fixed logits, no real vocabulary or trained weights.";
           }
-          sliders.forEach(function(s){s.addEventListener("input",render);});
+          btn.addEventListener("click",function(){
+            var r=Math.random(), c=0, pick=lastKept[0];
+            for(var i=0;i<tokens.length;i++){ c+=lastProbs[i]; if(r<=c){ pick=i; break; } }
+            out.textContent="Sampled: \""+tokens[pick]+"\" ("+(lastProbs[pick]*100).toFixed(1)+"% chance this draw). "+lastKept.length+" of 6 tokens were in the nucleus.";
+          });
+          temp.addEventListener("input",render);
+          topp.addEventListener("input",render);
           render();
           })();</script>
         </div>
