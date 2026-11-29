@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-29T10:41:33">2026-11-29 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-29T15:38:31">2026-11-29 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -482,16 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/">technode.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-11</span><span class="pill sec">Security</span></div>
-          <div><h3>Barracuda disclosed that an attacker used the open-source Artex AI penetration-testing framework to chain a single un-revoked third-party vendor access key into a roughly 44-hour intrusion touching about ten of its cloud accounts on November 1-2, with no software vulnerability involved at any step</h3>
-            <p class="why"><b>Why it matters:</b> an agentic pentesting tool turning one forgotten vendor key into a fast multi-account breach is a concrete argument for rotating credentials the moment any vendor engagement ends, not months later (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion">blog.barracuda.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
+          <div><h3>llama.cpp and its ggml backend shipped a 1.0.0 release on November 13, their first version to adopt semantic versioning for the public C libraries, so a major-version bump now signals a genuine breaking change in the local-inference engine instead of routine churn</h3>
+            <p class="why"><b>Why it matters:</b> a stable API contract makes it more reasonable to build a <a href="#projects">project</a>'s local-inference layer directly on libllama instead of pinning to a single commit out of caution (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://letsdatascience.com/news/llamacpp-ships-v100-with-semantic-versioning-for-api-breaks-b200de7e">letsdatascience.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-02</span><span class="pill sec">Security</span></div>
-          <div><h3>Documentation host GitBook disclosed that an attacker it described only as "using AI agents" gained unauthorized access to infrastructure credentials and API tokens on November 2, pushing several customers, including a crypto exchange's docs site, to rotate secrets and take pages offline</h3>
-            <p class="why"><b>Why it matters:</b> a vendor's own vague "AI agents" framing, offered without a technical root-cause explanation, is a reminder to read incident disclosures skeptically before updating your own threat model (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://letsdatascience.com/news/gitbook-discloses-ai-agent-attack-tells-customers-to-rotate-6edc988a">letsdatascience.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Industry</span></div>
+          <div><h3>A mid-November data snapshot reported that AI's share of announced 2026 layoffs had climbed to roughly 23% from about 5% in 2025, while separate reporting the same week found AI-related job postings still rising even as overall hiring, especially for junior roles, stayed weak</h3>
+            <p class="why"><b>Why it matters:</b> if junior hiring is the softest part of the market, a finished, well-documented <a href="#projects">project</a> that shows judgment and system design is worth more than ever as a hiring signal (<a href="#projects">Project 3</a>).</p>
+            <p class="src"><a href="https://www.cbsnews.com/news/ai-layoffs-hiring-entry-level-workers/">cbsnews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,54 +674,56 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: tokenization-bpe-merges, rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings -->
-        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cosine">
-          <span class="label">New this refresh · 2026-11-29 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: cosine similarity of two "embeddings"</h3>
-          <p class="lede">Type two words and this hashes each one into an 8-dimensional toy vector, then computes cosine similarity — the same dot-product-over-magnitudes formula real embedding search uses. The simplification: a real embedding model is trained so that meaning determines distance, so "king" and "queen" end up close; this hash has never seen any text, so two different words land at an essentially random angle. Only identical words are guaranteed to score 1.0.</p>
+        <!-- HISTORY: rotary-position-embeddings, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator -->
+        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctxbudget">
+          <span class="label">New this refresh · 2026-11-29 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: context-window budget calculator</h3>
+          <p class="lede">Pick a context window size, then how much of it your system prompt plus chat history eat up and how much you reserve for the model's output; the bar shows what's left for new input. This week's feed mentions 1-million-token windows from Gemini 4 Neon and Qwen4-Max — drag the window slider to the far right to see why a huge window still runs out fast once an agent's history piles up. Simplified: real tokenizers don't map words to tokens one-for-one, and providers reserve extra headroom internally that this toy ignores.</p>
           <div class="pt-ctl">
-            <label>Word A: <input type="text" id="pt-cos-a" value="king" class="btn" style="padding:6px 10px" autocomplete="off"></label>
-            <label>Word B: <input type="text" id="pt-cos-b" value="queen" class="btn" style="padding:6px 10px" autocomplete="off"></label>
-            <button type="button" class="btn primary" id="pt-cos-run">Compute similarity</button>
+            <label>Context window: <input type="range" id="pt-cb-window" min="0" max="5" value="2" step="1"></label>
+            <span class="mono" id="pt-cb-window-val">128K tokens</span>
           </div>
-          <div class="pt-row"><span class="mono">Cosine sim</span><div class="pt-track"><div class="pt-fill" id="pt-cos-fill" style="width:0%"></div></div><span class="mono" id="pt-cos-val">0.000</span></div>
-          <p class="mono" id="pt-cos-log">Enter two words and press Compute similarity.</p>
+          <div class="pt-ctl">
+            <label>System + history: <input type="range" id="pt-cb-used" min="0" max="100" value="20" step="1"></label>
+            <span class="mono" id="pt-cb-used-val">0</span>
+          </div>
+          <div class="pt-ctl">
+            <label>Reserved for output: <input type="range" id="pt-cb-out" min="0" max="100" value="10" step="1"></label>
+            <span class="mono" id="pt-cb-out-val">0</span>
+          </div>
+          <div class="pt-row"><span class="mono">Free for input</span><div class="pt-track"><div class="pt-fill" id="pt-cb-fill" style="width:0%"></div></div><span class="mono" id="pt-cb-remain">0</span></div>
+          <p class="mono" id="pt-cb-log"></p>
           <script>(function(){
-          var DIM=8;
-          var aInp=document.getElementById("pt-cos-a");
-          var bInp=document.getElementById("pt-cos-b");
-          var runBtn=document.getElementById("pt-cos-run");
-          var fill=document.getElementById("pt-cos-fill");
-          var val=document.getElementById("pt-cos-val");
-          var log=document.getElementById("pt-cos-log");
-          function hashVec(word){
-            var h=0;
-            for(var i=0;i<word.length;i++){ h=(h*31+word.charCodeAt(i))|0; }
-            var vec=[];
-            for(var d=0;d<DIM;d++){
-              var seed=(h^((d+1)*2654435761))|0;
-              seed=(seed*1103515245+12345)|0;
-              vec.push((((seed>>>0)%2000)/1000)-1);
-            }
-            return vec;
-          }
-          function cosine(a,b){
-            var dot=0,na=0,nb=0;
-            for(var i=0;i<DIM;i++){ dot+=a[i]*b[i]; na+=a[i]*a[i]; nb+=b[i]*b[i]; }
-            return dot/((Math.sqrt(na)*Math.sqrt(nb))+1e-9);
-          }
-          function compute(){
-            var w1=aInp.value.trim().toLowerCase();
-            var w2=bInp.value.trim().toLowerCase();
-            if(!w1||!w2){ log.textContent="Enter two words and press Compute similarity."; return; }
-            var sim=cosine(hashVec(w1),hashVec(w2));
-            var pct=Math.max(0,Math.min(100,Math.round(((sim+1)/2)*100)));
+          var SIZES=[8192,32768,128000,200000,1000000,2000000];
+          var LABELS=["8K","32K","128K","200K","1M","2M"];
+          var winR=document.getElementById("pt-cb-window");
+          var winV=document.getElementById("pt-cb-window-val");
+          var usedR=document.getElementById("pt-cb-used");
+          var usedV=document.getElementById("pt-cb-used-val");
+          var outR=document.getElementById("pt-cb-out");
+          var outV=document.getElementById("pt-cb-out-val");
+          var fill=document.getElementById("pt-cb-fill");
+          var remain=document.getElementById("pt-cb-remain");
+          var log=document.getElementById("pt-cb-log");
+          function fmt(n){ return n>=1000?(Math.round(n/100)/10)+"K":String(n); }
+          function render(){
+            var size=SIZES[Number(winR.value)];
+            winV.textContent=LABELS[Number(winR.value)]+" tokens";
+            var usedPct=Number(usedR.value), outPct=Number(outR.value);
+            var used=Math.round(size*usedPct/100);
+            var out=Math.round(size*outPct/100);
+            usedV.textContent=fmt(used)+" tok";
+            outV.textContent=fmt(out)+" tok";
+            var free=Math.max(0,size-used-out);
+            var pct=Math.max(0,Math.min(100,Math.round((free/size)*100)));
             fill.style.width=pct+"%";
-            val.textContent=sim.toFixed(3);
-            log.textContent=w1===w2?"\""+w1+"\" vs \""+w2+"\" → same word, so the toy hash gives a perfect 1.000 by construction.":"\""+w1+"\" vs \""+w2+"\" → "+sim.toFixed(3)+". This hash doesn't know what either word means, so don't read meaning into the number.";
+            remain.textContent=fmt(free)+" tokens free";
+            log.textContent=free<=0?"No room left — trim history or the reserved output.":pct<15?"Tight budget: only "+pct+"% of the window is free for new input.":pct+"% of the window is free for new input.";
           }
-          runBtn.addEventListener("click",compute);
-          compute();
+          winR.addEventListener("input",render);
+          usedR.addEventListener("input",render);
+          outR.addEventListener("input",render);
+          render();
           })();</script>
         </div>
         <!-- PLAYGROUND:END -->
