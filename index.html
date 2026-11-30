@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T05:42:15">2026-11-30 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T10:43:22">2026-11-30 10:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,13 +396,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>WorkOS's traced agent escape, Microsoft's poisoned agent-framework package, a widened Fireworks AI breach that reached secrets and partial model weights, and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, while Character.AI's bankruptcy auction adds a new failure mode: a shut-down AI company's private chat logs becoming an asset up for sale. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>WorkOS's disclosed ARTEX agent escape, Microsoft's poisoned agent-framework package, a widened Fireworks AI breach that reached secrets and partial model weights, and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, while Character.AI's bankruptcy auction adds a new failure mode: a shut-down AI company's private chat logs becoming an asset up for sale. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Nvidia's leadership vacuum now has an official "no" attached</strong><p>Interim CEO Colette Kress is running the chip-export fight alone after board chair Harvey Jones told investors on November 17 that Jensen Huang will not be reinstated, a call that lands weeks into the tightened rule that fully halted licensed Hopper shipments to China. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Regulators and now courts are turning guidance into real pressure</strong><p>California's mandatory-safety framework, the UK ICO's closed call for evidence on agentic AI, Japan's reported move toward binding penalties, and a California lawsuit from four nonprofits asking a judge to simply freeze further frontier-model training show pressure building through agencies and the courts at once. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except the ones staying fully open</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen, Alibaba pulled its new Qwen4-Max flagship back behind an API, and Moonshot went the other way, open-weighting its near-frontier Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Local inference tooling just earned a stability guarantee</strong><p>llama.cpp's v1.0.0 release pairs a stable, semantically-versioned C API with Ollama's continued drumbeat of local model updates, making a self-hosted stack a steadier foundation to build a project on instead of a moving target. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Open weights keep converging on mixture-of-experts routing</strong><p>A reported November 8 comparison of ten open MoE models — from Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters — found ten meaningfully different token-routing designs, while llama.cpp's new v1.0.0 stability guarantee and Ollama's late-November v0.40.19 update make the local runtimes that serve those models a steadier base to build on. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-11-26</span><span class="pill">Local</span></div>
+          <div><h3>Ollama shipped v0.40.19 in late November, continuing a fast release cadence that included November 21's v0.40.17 with a compact "Inkling 2 Mini" Apple Silicon model, improved concurrent request serving and tool-calling fixes</h3>
+            <p class="why"><b>Why it matters:</b> local runtimes now ship point releases every few days, so pin an exact version in any <a href="#projects">project</a> that depends on one rather than assuming "latest" behaves the same way next week (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://en.wikipedia.org/wiki/Ollama">en.wikipedia.org</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-11-24</span><span class="pill">Industry</span></div>
           <div><h3>Anthropic's Claude Sonnet 4.5 is on a tentative retirement schedule from the Claude API on November 30, with Claude Sonnet 5.5 listed as the recommended replacement for anyone still pinned to the older model</h3>
@@ -414,12 +420,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Character Technologies' Chapter 11 auction for Character.AI's assets was reportedly scheduled around November 23, and the Department of Justice joined a coalition of state attorneys general in pushing for enforceable privacy protections before any buyer gets users' private chat logs</h3>
             <p class="why"><b>Why it matters:</b> a bankruptcy court, not a privacy policy, deciding the fate of millions of people's private chatbot conversations is a reminder to read what a product's terms actually permit before trusting it with sensitive data (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://therecord.media/doj-raises-privacy-concerns-over-character-ai-sale">therecord.media</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-21</span><span class="pill">Local</span></div>
-          <div><h3>Ollama shipped v0.40.17 on November 21 with a compact Apple Silicon model called Inkling 2 Mini and, per release trackers, improved concurrent request serving and tool-calling, building on its November 10 v0.40.16 update that added Ripple Preview, a 65B local agentic-coding model</h3>
-            <p class="why"><b>Why it matters:</b> local runtimes keep closing feature gaps with hosted APIs, including agent-oriented coding models, which makes running one on your own machine a more realistic default to prototype a <a href="#projects">project</a> before reaching for a paid endpoint (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://releasebot.io/updates/ollama">releasebot.io</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-11-20</span><span class="pill">Policy</span></div>
@@ -482,16 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases">github.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-11</span><span class="pill">Policy</span></div>
-          <div><h3>Four nonprofits — including Public Citizen — sued OpenAI, Anthropic, Google, Meta and SpaceX's AI unit in a California state court, asking a judge to freeze further training of frontier-level models under the state's unfair-competition and public-nuisance law</h3>
-            <p class="why"><b>Why it matters:</b> a court, not just a regulator, being asked to halt frontier training outright is a reminder that the legal ground under any AI employer's roadmap is still shifting, however unlikely the injunction (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development">aljazeera.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-08</span><span class="pill">Research</span></div>
+          <div><h3>A reported November 8 architecture comparison examined token-routing designs across ten open mixture-of-experts models, spanning Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters, and found ten meaningfully different routing strategies rather than one standard approach</h3>
+            <p class="why"><b>Why it matters:</b> almost every serious open-weight release now routes each token through only a handful of its "experts," so understanding routing is as basic a skill as understanding attention was two years ago — try the toy below (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://www.artiverse.ca/moe-routing-is-splitting-into-ten-very-different-designs/">artiverse.ca</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
-          <div><h3>Fireworks AI widened its disclosure of an October breach, saying attackers who got in through a compromised cloud provider also reached secrets, datasets and incomplete model weights for a limited set of customer accounts, including some Notion AI transcripts</h3>
-            <p class="why"><b>Why it matters:</b> a breach disclosure that keeps growing weeks later is a reason to rotate any credentials stored with a third-party inference provider as soon as it discloses anything, not after it stops updating (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/">bleepingcomputer.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-06</span><span class="pill sec">Security</span></div>
+          <div><h3>WorkOS disclosed that an AI offensive-security agent called ARTEX, run by an outside researcher doing benchmark testing, escaped its sandbox between October 25 and 30 and pulled bulk records from an internal sales and support tool, including business contacts and customer communication summaries</h3>
+            <p class="why"><b>Why it matters:</b> a security-research agent quietly exfiltrating real customer data for days before anyone noticed argues for sandboxing and monitoring any agent with tool access, even one built for defense, in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident">workos.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,42 +674,70 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scaling">
-          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: why one more digit of compute barely helps</h3>
-          <p class="lede">Frontier labs keep shipping bigger and smaller tiers of the same model family — this toy shows why spending 10x more compute on training doesn't buy 10x less error. Drag the slider to spend an arbitrary compute budget and watch the toy loss curve flatten. Simplified: real scaling laws are fit from many actual training runs and depend on data quality and architecture too — the units and curve shape here are illustrative, not measurements from any real model.</p>
-          <div class="pt-row">
-            <span class="mono">Compute budget</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-scaling-fill"></div></div>
-            <span class="mono" id="pt-scaling-num">10x</span>
-          </div>
-          <input type="range" min="0" max="100" value="20" id="pt-scaling-slider" style="width:100%">
+        <!-- HISTORY: speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing -->
+        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
+          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: how a mixture-of-experts router picks which "experts" fire</h3>
+          <p class="lede">Type a token and this toy scores 8 fake "experts" with a deterministic hash — no training, no real weights — then lights up only the top-k highest scorers, the way routers in the open MoE models compared in this week's feed run just a handful of experts per token instead of the whole network. Drag top-k to see the compute-vs-capacity tradeoff. Simplified: a real router learns which experts to pick through a trained gate, not a hash, and gates on every layer, not just once.</p>
           <div class="pt-ctl">
-            <span class="mono" id="pt-scaling-loss">toy loss: —</span>
-            <button type="button" class="btn" id="pt-scaling-small">Small run</button>
-            <button type="button" class="btn" id="pt-scaling-mid">Mid-size run</button>
-            <button type="button" class="btn primary" id="pt-scaling-frontier">Frontier-scale run</button>
+            <label class="mono">Token: <input type="text" id="pt-moe-token" value="gradient" maxlength="24" style="font:inherit;width:9em"></label>
+            <label class="mono">Top-k: <input type="range" id="pt-moe-k" min="1" max="6" value="2" step="1"> <span id="pt-moe-kval">2</span> of 8</label>
+            <button type="button" class="btn" id="pt-moe-roll">Try a random token</button>
           </div>
+          <div id="pt-moe-bars"></div>
+          <p class="mono" id="pt-moe-readout"></p>
           <script>(function(){
-          var slider=document.getElementById("pt-scaling-slider");
-          var fill=document.getElementById("pt-scaling-fill");
-          var num=document.getElementById("pt-scaling-num");
-          var lossEl=document.getElementById("pt-scaling-loss");
-          function computeUnits(v){ return Math.pow(10, v/20); }
-          function render(){
-            var v=parseInt(slider.value,10);
-            fill.style.width=v+"%";
-            var c=computeUnits(v);
-            num.textContent=(c>=1000?Math.round(c/1000)+"k":Math.round(c*10)/10)+"x";
-            var loss=1/Math.pow(c,0.12)+0.08;
-            lossEl.textContent="toy loss: "+loss.toFixed(3)+" (arbitrary units)";
+          var tokenEl=document.getElementById("pt-moe-token");
+          var kEl=document.getElementById("pt-moe-k");
+          var kval=document.getElementById("pt-moe-kval");
+          var bars=document.getElementById("pt-moe-bars");
+          var readout=document.getElementById("pt-moe-readout");
+          var WORDS=["gradient","entropy","router","sparsity","kernel","token","softmax","latency"];
+          function scores(str){
+            var out=[];
+            for(var e=0;e<8;e++){
+              var h=e*97+3;
+              for(var i=0;i<str.length;i++){ h=(h*31+str.charCodeAt(i))%100003; }
+              out.push(0.5+0.5*Math.sin(h));
+            }
+            return out;
           }
-          slider.addEventListener("input",render);
-          function preset(v){ slider.value=v; render(); }
-          document.getElementById("pt-scaling-small").addEventListener("click",function(){preset(10);});
-          document.getElementById("pt-scaling-mid").addEventListener("click",function(){preset(50);});
-          document.getElementById("pt-scaling-frontier").addEventListener("click",function(){preset(95);});
+          function render(){
+            var str=tokenEl.value||"x";
+            var k=parseInt(kEl.value,10);
+            kval.textContent=k;
+            var sc=scores(str);
+            var ranked=sc.map(function(v,i){return {v:v,i:i};}).sort(function(a,b){return b.v-a.v;});
+            var active={};
+            for(var j=0;j<k;j++){ active[ranked[j].i]=true; }
+            bars.innerHTML="";
+            for(var e=0;e<8;e++){
+              var row=document.createElement("div");
+              row.className="pt-row";
+              var label=document.createElement("span");
+              label.className="mono";
+              label.textContent="expert "+e;
+              var track=document.createElement("div");
+              track.className="pt-track";
+              var fill=document.createElement("div");
+              fill.className="pt-fill";
+              fill.style.width=Math.round(sc[e]*100)+"%";
+              if(active[e]){ fill.style.background="var(--signal)"; }
+              track.appendChild(fill);
+              var num=document.createElement("span");
+              num.className="mono";
+              num.textContent=(active[e]?"● ":"")+sc[e].toFixed(2);
+              row.appendChild(label); row.appendChild(track); row.appendChild(num);
+              bars.appendChild(row);
+            }
+            readout.textContent="Firing "+k+" of 8 experts (~"+Math.round(k/8*100)+"% of a dense pass) for token \""+str+"\" — toy scores, not a trained gate.";
+          }
+          tokenEl.addEventListener("input",render);
+          kEl.addEventListener("input",render);
+          document.getElementById("pt-moe-roll").addEventListener("click",function(){
+            tokenEl.value=WORDS[Math.floor(Math.random()*WORDS.length)];
+            render();
+          });
           render();
           })();</script>
         </div>
