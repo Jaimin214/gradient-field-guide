@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T00:42:56">2026-11-30 00:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T05:42:15">2026-11-30 05:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent sandbox failures now include bankruptcy-sale data risk</strong><p>WorkOS's traced agent escape, Microsoft's poisoned agent-framework package and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, and Character.AI's bankruptcy auction adds a new failure mode: a shut-down AI company's private chat logs becoming an asset up for sale. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>WorkOS's traced agent escape, Microsoft's poisoned agent-framework package, a widened Fireworks AI breach that reached secrets and partial model weights, and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, while Character.AI's bankruptcy auction adds a new failure mode: a shut-down AI company's private chat logs becoming an asset up for sale. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Nvidia's leadership vacuum now has an official "no" attached</strong><p>Interim CEO Colette Kress is running the chip-export fight alone after board chair Harvey Jones told investors on November 17 that Jensen Huang will not be reinstated, a call that lands weeks into the tightened rule that fully halted licensed Hopper shipments to China. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Regulators are moving from frameworks toward binding enforcement</strong><p>California's mandatory-safety framework, the UK ICO's closed call for evidence on agentic AI, and Japan's reported move toward binding orders and penalties for advanced AI developers (thresholds and amounts still undecided) show guidance hardening into real compliance pressure across three jurisdictions at once. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Regulators and now courts are turning guidance into real pressure</strong><p>California's mandatory-safety framework, the UK ICO's closed call for evidence on agentic AI, Japan's reported move toward binding penalties, and a California lawsuit from four nonprofits asking a judge to simply freeze further frontier-model training show pressure building through agencies and the courts at once. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except the ones staying fully open</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen, Alibaba pulled its new Qwen4-Max flagship back behind an API, and Moonshot went the other way, open-weighting its near-frontier Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Agentic coding tooling is maturing past demo stage</strong><p>Anthropic's multi-agent Code Review for Claude Code reportedly reached general availability with human sign-off scaled to a change's risk, Ollama shipped a 65B agentic-coding model, and llama.cpp's 1.0 release finally gives the local-inference engine a stable, semantically versioned API to build on. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local inference tooling just earned a stability guarantee</strong><p>llama.cpp's v1.0.0 release pairs a stable, semantically-versioned C API with Ollama's continued drumbeat of local model updates, making a self-hosted stack a steadier foundation to build a project on instead of a moving target. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -476,22 +476,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://openai.com/index/managing-frontier-ai-risk/">openai.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Nov 2026</span><span class="pill">Coding</span></div>
-          <div><h3>Anthropic's multi-agent Code Review for Claude Code — where several Claude-powered reviewers investigate a change before a separate agent checks their findings — reportedly reached general availability, with human sign-off scaled to risk: none for low-risk edits, one reviewer for medium, two for high</h3>
-            <p class="why"><b>Why it matters:</b> a production pipeline that still routes high-risk changes to two humans is a concrete model for how much autonomy to grant an agent in your own <a href="#projects">coding project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://infoq.com/news/2026/11/claude-code-review">infoq.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
+          <div><h3>llama.cpp shipped v1.0.0 alongside ggml v1.0.0, its first release with a stability guarantee: the public C API in llama.h now only breaks on a major-version bump, tracked with proper semantic versioning after dropping dozens of deprecated functions</h3>
+            <p class="why"><b>Why it matters:</b> a local-inference engine finally promising not to silently break your code on every update makes it a safer long-term base for a self-hosted <a href="#projects">project</a> instead of a moving target (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases">github.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-17</span><span class="pill">Industry</span></div>
-          <div><h3>Nvidia board chair Harvey Jones told investors on the November 17 earnings call that the board unanimously accepted Jensen Huang's resignation and does not intend to reinstate him as CEO, leaving CFO Colette Kress as interim chief while a search firm hunts for a permanent replacement</h3>
-            <p class="why"><b>Why it matters:</b> a frontier AI hardware company running a public leadership search in the middle of an export-control fight is worth tracking before judging any Nvidia-dependent roadmap by its CEO's name alone (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo">scmp.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-11</span><span class="pill">Policy</span></div>
+          <div><h3>Four nonprofits — including Public Citizen — sued OpenAI, Anthropic, Google, Meta and SpaceX's AI unit in a California state court, asking a judge to freeze further training of frontier-level models under the state's unfair-competition and public-nuisance law</h3>
+            <p class="why"><b>Why it matters:</b> a court, not just a regulator, being asked to halt frontier training outright is a reminder that the legal ground under any AI employer's roadmap is still shifting, however unlikely the injunction (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development">aljazeera.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-14</span><span class="pill">Policy</span></div>
-          <div><h3>Japan's AI law working group is reportedly weighing binding orders and financial penalties for advanced AI developers, a shift beyond the voluntary, name-and-shame approach of the country's 2025 AI Promotion Act, though the capability thresholds and penalty amounts remain undecided</h3>
-            <p class="why"><b>Why it matters:</b> a country moving from soft guidance toward real penalties for frontier AI developers previews the kind of compliance landscape a global AI career may need to navigate (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://casrai.org/news/japan-binding-orders-advanced-ai-developers-2026">casrai.org</a></p></div>
+          <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
+          <div><h3>Fireworks AI widened its disclosure of an October breach, saying attackers who got in through a compromised cloud provider also reached secrets, datasets and incomplete model weights for a limited set of customer accounts, including some Notion AI transcripts</h3>
+            <p class="why"><b>Why it matters:</b> a breach disclosure that keeps growing weeks later is a reason to rotate any credentials stored with a third-party inference provider as soon as it discloses anything, not after it stops updating (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/">bleepingcomputer.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,43 +674,42 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: mixture-of-experts-routing, precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval -->
-        <div class="pgcard pgtopic" data-topic="agent-risk-tier-approval" id="pt-risk">
-          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: how much risk needs a human?</h3>
-          <p class="lede">Anthropic's Claude Code review pipeline reportedly scales human sign-off to a change's risk: none for low-risk edits, one reviewer for medium, two for high. Drag the slider or click a preset to see where a change might land. Simplified: real risk scoring weighs blast radius, test coverage and file sensitivity together — this toy flattens all of that into one number.</p>
+        <!-- HISTORY: precision-recall-threshold-slider, speculative-decoding-acceptance-rate, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve -->
+        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scaling">
+          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: why one more digit of compute barely helps</h3>
+          <p class="lede">Frontier labs keep shipping bigger and smaller tiers of the same model family — this toy shows why spending 10x more compute on training doesn't buy 10x less error. Drag the slider to spend an arbitrary compute budget and watch the toy loss curve flatten. Simplified: real scaling laws are fit from many actual training runs and depend on data quality and architecture too — the units and curve shape here are illustrative, not measurements from any real model.</p>
           <div class="pt-row">
-            <span class="mono">Risk score</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-risk-fill"></div></div>
-            <span class="mono" id="pt-risk-num">0</span>
+            <span class="mono">Compute budget</span>
+            <div class="pt-track"><div class="pt-fill" id="pt-scaling-fill"></div></div>
+            <span class="mono" id="pt-scaling-num">10x</span>
           </div>
-          <input type="range" min="0" max="100" value="0" id="pt-risk-slider" style="width:100%">
+          <input type="range" min="0" max="100" value="20" id="pt-scaling-slider" style="width:100%">
           <div class="pt-ctl">
-            <button type="button" class="btn" id="pt-risk-docs">Docs typo</button>
-            <button type="button" class="btn" id="pt-risk-feature">New feature</button>
-            <button type="button" class="btn primary" id="pt-risk-migration">Schema migration</button>
+            <span class="mono" id="pt-scaling-loss">toy loss: —</span>
+            <button type="button" class="btn" id="pt-scaling-small">Small run</button>
+            <button type="button" class="btn" id="pt-scaling-mid">Mid-size run</button>
+            <button type="button" class="btn primary" id="pt-scaling-frontier">Frontier-scale run</button>
           </div>
-          <p class="mono" id="pt-risk-verdict"></p>
           <script>(function(){
-          var slider=document.getElementById("pt-risk-slider");
-          var fill=document.getElementById("pt-risk-fill");
-          var num=document.getElementById("pt-risk-num");
-          var verdict=document.getElementById("pt-risk-verdict");
+          var slider=document.getElementById("pt-scaling-slider");
+          var fill=document.getElementById("pt-scaling-fill");
+          var num=document.getElementById("pt-scaling-num");
+          var lossEl=document.getElementById("pt-scaling-loss");
+          function computeUnits(v){ return Math.pow(10, v/20); }
           function render(){
             var v=parseInt(slider.value,10);
             fill.style.width=v+"%";
-            num.textContent=v;
-            var text;
-            if(v<30){ text="0 human reviewers needed — low risk, auto-approved."; }
-            else if(v<70){ text="1 human reviewer needed — medium risk."; }
-            else { text="2 human reviewers needed — high risk."; }
-            verdict.textContent=text;
+            var c=computeUnits(v);
+            num.textContent=(c>=1000?Math.round(c/1000)+"k":Math.round(c*10)/10)+"x";
+            var loss=1/Math.pow(c,0.12)+0.08;
+            lossEl.textContent="toy loss: "+loss.toFixed(3)+" (arbitrary units)";
           }
           slider.addEventListener("input",render);
           function preset(v){ slider.value=v; render(); }
-          document.getElementById("pt-risk-docs").addEventListener("click",function(){preset(10);});
-          document.getElementById("pt-risk-feature").addEventListener("click",function(){preset(50);});
-          document.getElementById("pt-risk-migration").addEventListener("click",function(){preset(85);});
+          document.getElementById("pt-scaling-small").addEventListener("click",function(){preset(10);});
+          document.getElementById("pt-scaling-mid").addEventListener("click",function(){preset(50);});
+          document.getElementById("pt-scaling-frontier").addEventListener("click",function(){preset(95);});
           render();
           })();</script>
         </div>
