@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-01T00:43:12">2026-12-01 00:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-01T05:43:19">2026-12-01 05:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,13 +396,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>N-able took its N-central platform offline for two days after a researcher published 33 chained "Able2Shell" flaws, Railway disclosed that stolen customer API keys ran up roughly $740,000 in fraudulent AI usage, NEAR AI confirmed an SGLang remote-code-execution bug exposed about 100 users, Microsoft's official agent-framework package was briefly poisoned to steal credentials, and an Aikido review of 50 AI-related incidents again found exposed secrets and weak isolation behind most of them — rarely a new exploit, almost always a secret an attacker could already reach. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>N-able took its N-central platform offline for two days after a researcher published 33 chained "Able2Shell" flaws, Railway disclosed that stolen customer API keys ran up roughly $740,000 in fraudulent AI usage, Fireworks AI widened an October breach to cover customer datasets and partial model weights with chat-transcript fallout reaching Notion, NEAR AI confirmed an SGLang remote-code-execution bug exposed about 100 users, Microsoft's official agent-framework package was briefly poisoned to steal credentials, and an Aikido review of 50 AI-related incidents again found exposed secrets and weak isolation behind most of them — rarely a new exploit, almost always a secret an attacker could already reach. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Nvidia's leadership vacuum now has an official "no" attached</strong><p>Interim CEO Colette Kress is running the chip-export fight alone after board chair Harvey Jones told investors on November 17 that Jensen Huang will not be reinstated, a call that lands weeks into the tightened rule that fully halted licensed Hopper shipments to China. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Governments are tying AI rules to budgets and elections, not just frameworks</strong><p>The UK's Autumn Budget set aside AI investment alongside a new police-use framework, the UK ICO closed its call for evidence on agentic AI, California published its mandatory-safety framework, and a November 16 legal briefing argued the U.S. midterm results could reshape federal and state AI and data-center rules heading into next year. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except the ones staying fully open</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen and then rolled Hydrogen itself into GitHub Copilot's paid plans on November 13, Alibaba pulled its new Qwen4-Max flagship back behind an API, and Moonshot went the other way, open-weighting its near-frontier Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Local runtimes keep shipping fast while open-weight labs keep splitting between open and gated</strong><p>Ollama's point releases keep landing every few days — v0.40.19 in late November alone — while Chinese frontier labs diverge on openness: Alibaba pulled Qwen4-Max behind an API the same month Moonshot open-weighted Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local runtimes keep shipping fast, and llama.cpp just promised to stop breaking things</strong><p>Ollama's point releases keep landing every few days — v0.40.19 in late November alone — and the llama.cpp and ggml projects shipped a first stable v1.0.0 on November 13 after 3.5 years, adopting semantic versioning so a major-version bump now means a real API break, while Chinese frontier labs keep diverging on openness: Alibaba pulled Qwen4-Max behind an API the same month Moonshot open-weighted Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
+          <div><h3>Character Technologies' Chapter 11 auction for Character.AI's assets was reportedly held December 1, pitting Disney's $20 million stalking-horse bid for a non-exclusive IP license against a rival $10 million offer from Smirks and Pangs Acquisition LLC, a shell company formed a day earlier, to buy the whole app, its AI models and its users' chat data, with a sale hearing set for December 3-4</h3>
+            <p class="why"><b>Why it matters:</b> a day-old shell company being allowed to bid on millions of people's private chat logs is a reminder that bankruptcy law, not a product's privacy policy, decides what happens to your data once a company fails (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://ppc.land/character-ai-users-chats-face-a-10m-sale-to-smirks-and-pangs/">ppc.land</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-11-26</span><span class="pill">Local</span></div>
           <div><h3>Ollama shipped v0.40.19 in late November, continuing a fast release cadence that included November 21's v0.40.17 with a compact "Inkling 2 Mini" Apple Silicon model, improved concurrent request serving and tool-calling fixes</h3>
@@ -414,12 +420,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Anthropic's Claude Sonnet 4.5 is on a tentative retirement schedule from the Claude API on November 30, with Claude Sonnet 5.5 listed as the recommended replacement for anyone still pinned to the older model</h3>
             <p class="why"><b>Why it matters:</b> a hard model cutoff is a concrete reminder to check which model string your own API calls or <a href="#projects">project</a> code are pinned to before a deadline breaks them (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://platform.claude.com/docs/en/resources/model-deprecations">platform.claude.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-23</span><span class="pill sec">Security</span></div>
-          <div><h3>Character Technologies' Chapter 11 auction for Character.AI's assets was reportedly scheduled around November 23, and the Department of Justice joined a coalition of state attorneys general in pushing for enforceable privacy protections before any buyer gets users' private chat logs</h3>
-            <p class="why"><b>Why it matters:</b> a bankruptcy court, not a privacy policy, deciding the fate of millions of people's private chatbot conversations is a reminder to read what a product's terms actually permit before trusting it with sensitive data (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://therecord.media/doj-raises-privacy-concerns-over-character-ai-sale">therecord.media</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-11-20</span><span class="pill">Policy</span></div>
@@ -476,6 +476,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.faegredrinker.com/zh/insights/publications/2026/11/how-the-midterm-results-could-reshape-ai-and-data-center-regulations-and-more-developments">faegredrinker.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
+          <div><h3>The llama.cpp and ggml projects shipped a first stable v1.0.0 release on November 13 after roughly 3.5 years of development, adopting semantic versioning so a major-version bump in libllama or libggml now signals a real API or ABI break</h3>
+            <p class="why"><b>Why it matters:</b> a popular local-inference engine finally committing to stable versioning is a good reason to pin an exact v1.x release in any local-model <a href="#projects">project</a> rather than tracking its main branch (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://neurohive.io/en/news/llama-cpp-v1-stable-release-semver/">neurohive.io</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-11-10</span><span class="pill sec">Security</span></div>
           <div><h3>Independent researcher Sean Bales disclosed 33 chained vulnerabilities nicknamed "Able2Shell" in N-able's N-central remote-monitoring platform on November 8; N-able took its hosted service offline and shipped an emergency fix within two days, yet attackers were already using a follow-on zero-day to install cryptocurrency miners</h3>
             <p class="why"><b>Why it matters:</b> a management platform IT teams trust getting popped by chained flaws, exploited within hours of disclosure, is a reminder that any agent you give infrastructure access to inherits the security of every tool in its path (<a href="#L6">L6</a>).</p>
@@ -486,12 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Cloud hosting provider Railway disclosed that attackers who exploited two zero-day flaws in its infrastructure in October stole customer API keys and used them to run up roughly $740,000 in fraudulent AI usage across providers including OpenAI, Anthropic and AWS Bedrock, which Railway says it will cover</h3>
             <p class="why"><b>Why it matters:</b> a platform breach turning directly into a six-figure API bill is a concrete argument for scoping and rotating every credential an agent or pipeline can reach, not just the agent's own identity (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
-          <div><h3>NEAR AI disclosed that an attacker used a remote-code-execution flaw in the open-source SGLang inference engine to break into one of its production servers, exposing roughly 100 users and 18 agents that were running on an outdated setup without hardware-backed confidential computing</h3>
-            <p class="why"><b>Why it matters:</b> the flaw sat in a popular open-source serving engine, not in NEAR AI's own code, which is a reason to track CVEs for every inference framework in a project's stack, not just the model itself (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html">thehackernews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,61 +674,57 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval -->
-        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-crv">
-          <span class="label">New this refresh · 2026-12-01 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: how chunk size can split a fact across a RAG boundary</h3>
-          <p class="lede">Before a retrieval-augmented app can answer a question, it has to chop a document into chunks and embed each one. This toy uses a 20-sentence stand-in document with a two-sentence "fact" fixed at sentences 10-11. Drag the chunk-size and start-offset sliders to see the fact land safely inside one chunk, or get cut across a boundary so no single chunk holds the whole answer. Simplified: real documents aren't evenly spaced sentences, real embeddings are continuous vectors rather than a highlighted box, and most production systems add overlap between chunks specifically to soften this problem — this toy leaves overlap out on purpose.</p>
+        <!-- HISTORY: credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule -->
+        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lrs">
+          <span class="label">New this refresh · 2026-12-01 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: warmup + cosine decay vs. holding the rate flat</h3>
+          <p class="lede">Training runs almost never use one fixed learning rate throughout: most ramp up for a short "warmup" period, then either decay it smoothly or hold it flat. This toy runs a 60-step pretend training loop and tracks a made-up "loss" number, not a real benchmark. Drag the peak-rate and warmup sliders, then click the button to switch between decaying the rate on a cosine curve after warmup or leaving it flat. Simplified: a real run's stability also depends on batch size, data and architecture, none of which this toy models — it only shows the shape of the warmup/decay tradeoff.</p>
           <div class="pt-ctl">
-            <label class="mono">Chunk size (sentences): <input type="range" id="pt-crv-size" min="2" max="10" value="4" step="1"> <span id="pt-crv-sizeval">4</span></label>
-            <label class="mono">Chunk start offset: <input type="range" id="pt-crv-off" min="0" max="9" value="0" step="1"> <span id="pt-crv-offval">0</span></label>
+            <label class="mono">Peak learning rate: <input type="range" id="pt-lrs-peak" min="1" max="10" value="6" step="1"> <span id="pt-lrs-peakval">0.6</span></label>
+            <label class="mono">Warmup steps: <input type="range" id="pt-lrs-warm" min="0" max="20" value="6" step="1"> <span id="pt-lrs-warmval">6</span></label>
+            <button type="button" class="btn" id="pt-lrs-mode">Schedule: cosine decay after warmup (click to hold flat)</button>
           </div>
-          <div id="pt-crv-doc" style="display:flex;flex-wrap:wrap;gap:3px"></div>
-          <p class="mono" id="pt-crv-readout"></p>
+          <div id="pt-lrs-bars" style="display:flex;align-items:flex-end;gap:1px;height:60px"></div>
+          <p class="mono" id="pt-lrs-readout"></p>
           <script>(function(){
-          var N=20, A1=9, A2=10;
-          var sizeEl=document.getElementById("pt-crv-size");
-          var sizeVal=document.getElementById("pt-crv-sizeval");
-          var offEl=document.getElementById("pt-crv-off");
-          var offVal=document.getElementById("pt-crv-offval");
-          var doc=document.getElementById("pt-crv-doc");
-          var readout=document.getElementById("pt-crv-readout");
-          function chunkId(i,size,off){
-            return Math.floor((i+size-off)/size);
+          var N=60, cosine=true;
+          var peakEl=document.getElementById("pt-lrs-peak");
+          var peakVal=document.getElementById("pt-lrs-peakval");
+          var warmEl=document.getElementById("pt-lrs-warm");
+          var warmVal=document.getElementById("pt-lrs-warmval");
+          var modeBtn=document.getElementById("pt-lrs-mode");
+          var bars=document.getElementById("pt-lrs-bars");
+          var readout=document.getElementById("pt-lrs-readout");
+          function lrAt(i,peak,warm){
+            if(i<warm) return peak*(i+1)/Math.max(warm,1);
+            if(!cosine) return peak;
+            var t=(i-warm)/Math.max(N-warm-1,1);
+            return peak*0.5*(1+Math.cos(Math.PI*t));
           }
           function render(){
-            var size=parseInt(sizeEl.value,10);
-            var off=parseInt(offEl.value,10)%size;
-            sizeVal.textContent=size;
-            offVal.textContent=off;
-            doc.innerHTML="";
+            var peak=parseInt(peakEl.value,10)/10;
+            var warm=parseInt(warmEl.value,10);
+            peakVal.textContent=peak.toFixed(1);
+            warmVal.textContent=warm;
+            modeBtn.textContent="Schedule: "+(cosine?"cosine decay after warmup (click to hold flat)":"held flat after warmup (click for cosine decay)");
+            bars.innerHTML="";
+            var loss=4.0, spiked=false;
             for(var i=0;i<N;i++){
-              var id=chunkId(i,size,off);
-              var b=document.createElement("span");
-              b.textContent=String(i+1);
-              var isAnswer=(i===A1||i===A2);
-              b.style.display="inline-flex";
-              b.style.alignItems="center";
-              b.style.justifyContent="center";
-              b.style.width="24px";
-              b.style.height="24px";
-              b.style.borderRadius="4px";
-              b.style.font="11px var(--mono)";
-              b.style.background=isAnswer?"var(--signal)":"var(--hm1)";
-              b.style.color=isAnswer?"#fff":"var(--ink)";
-              b.style.border=(id%2===0)?"2px solid var(--accent)":"2px solid var(--line)";
-              doc.appendChild(b);
+              var lr=lrAt(i,peak,warm);
+              var step=lr*(loss>0.3?0.12:0.02);
+              if(lr>0.85 && i>warm+2){ step*=-0.6; spiked=true; }
+              loss=Math.max(0.05,loss-step);
+              var b=document.createElement("div");
+              b.style.width="3px";
+              b.style.height=Math.max(2,lr*50)+"px";
+              b.style.background=(spiked && lr>0.85)?"var(--signal)":"var(--accent)";
+              bars.appendChild(b);
             }
-            var idA1=chunkId(A1,size,off), idA2=chunkId(A2,size,off);
-            if(idA1===idA2){
-              var score=(2/size).toFixed(2);
-              readout.textContent="Both fact sentences land in the same chunk (size "+size+"): toy relevance score "+score+" — retrievable.";
-            } else {
-              readout.textContent="The boundary splits the fact across two chunks (size "+size+", offset "+off+") — neither chunk alone contains the whole fact, so similarity search over whole chunks likely misses it.";
-            }
+            readout.textContent="Toy ending loss after "+N+" steps: "+loss.toFixed(2)+(spiked?" — the rate spent too long above 0.85 and the loss curve shows an instability bump before recovering.":" — the schedule stayed low enough to decay smoothly.");
           }
-          sizeEl.addEventListener("input",render);
-          offEl.addEventListener("input",render);
+          peakEl.addEventListener("input",render);
+          warmEl.addEventListener("input",render);
+          modeBtn.addEventListener("click",function(){cosine=!cosine;render();});
           render();
           })();</script>
         </div>
