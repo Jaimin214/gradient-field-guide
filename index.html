@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-01T10:41:14">2026-12-01 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-01T15:39:26">2026-12-01 15:39</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -674,46 +674,46 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity -->
-        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-complexity" id="pt-ovm">
-          <span class="label">New this refresh · 2026-12-01 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: overfitting as model complexity grows</h3>
-          <p class="lede">The classic bias–variance tradeoff: a model that's too simple can't fit the pattern (underfitting), one that's too complex memorizes training noise instead of the pattern (overfitting). Drag the complexity slider and watch the train-error and test-error meters move. Simplified: both error numbers come from a fixed illustrative formula, not from fitting a real model to real data — an actual overfitting curve depends on dataset size, regularization and architecture too.</p>
+        <!-- HISTORY: agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator -->
+        <div class="pgcard pgtopic" data-topic="token-cost-calculator" id="pt-tcc">
+          <span class="label">New this refresh · 2026-12-01 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: what a prompt actually costs</h3>
+          <p class="lede">APIs bill input and output tokens separately, and output is almost always priced higher per token. Set rough token counts and a price per million tokens for each side and watch the cost split. Simplified: this week's tiered releases (Gemini 4 Neon, GPT-6.2 Astra/Sol) show real providers now split pricing by model tier too — this toy uses illustrative prices you set yourself, not a live price feed.</p>
           <div class="pt-ctl">
-            <label class="mono">Model complexity: <input type="range" id="pt-ovm-c" min="1" max="15" value="1" step="1"> <span id="pt-ovm-cval">1</span></label>
+            <label class="mono">Input tokens (k): <input type="range" id="pt-tcc-in" min="1" max="500" value="50" step="1"> <span id="pt-tcc-inval">50</span>k</label>
+            <label class="mono">Output tokens (k): <input type="range" id="pt-tcc-out" min="1" max="200" value="10" step="1"> <span id="pt-tcc-outval">10</span>k</label>
+            <label class="mono">$/M tokens in: <input type="range" id="pt-tcc-pin" min="0" max="20" value="3" step="0.5"> <span id="pt-tcc-pinval">3</span></label>
+            <label class="mono">$/M tokens out: <input type="range" id="pt-tcc-pout" min="0" max="60" value="15" step="0.5"> <span id="pt-tcc-poutval">15</span></label>
           </div>
-          <div class="pt-row"><span>Train error</span><div class="pt-track"><div class="pt-fill" id="pt-ovm-trainfill"></div></div><span class="mono" id="pt-ovm-trainval"></span></div>
-          <div class="pt-row"><span>Test error</span><div class="pt-track"><div class="pt-fill" id="pt-ovm-testfill" style="background:var(--signal)"></div></div><span class="mono" id="pt-ovm-testval"></span></div>
-          <p class="mono" id="pt-ovm-readout"></p>
+          <div class="pt-row"><span>Input cost</span><div class="pt-track"><div class="pt-fill" id="pt-tcc-infill"></div></div><span class="mono" id="pt-tcc-inval2"></span></div>
+          <div class="pt-row"><span>Output cost</span><div class="pt-track"><div class="pt-fill" id="pt-tcc-outfill" style="background:var(--signal)"></div></div><span class="mono" id="pt-tcc-outval2"></span></div>
+          <p class="mono" id="pt-tcc-readout"></p>
           <script>(function(){
-          var cEl=document.getElementById("pt-ovm-c");
-          var cVal=document.getElementById("pt-ovm-cval");
-          var trainFill=document.getElementById("pt-ovm-trainfill");
-          var testFill=document.getElementById("pt-ovm-testfill");
-          var trainVal=document.getElementById("pt-ovm-trainval");
-          var testVal=document.getElementById("pt-ovm-testval");
-          var readout=document.getElementById("pt-ovm-readout");
-          function bias(c){ return 1/(c+2); }
-          function variance(c){ return 0.004*c*c; }
+          var inEl=document.getElementById("pt-tcc-in"), outEl=document.getElementById("pt-tcc-out");
+          var pinEl=document.getElementById("pt-tcc-pin"), poutEl=document.getElementById("pt-tcc-pout");
+          var inVal=document.getElementById("pt-tcc-inval"), outVal=document.getElementById("pt-tcc-outval");
+          var pinVal=document.getElementById("pt-tcc-pinval"), poutVal=document.getElementById("pt-tcc-poutval");
+          var inFill=document.getElementById("pt-tcc-infill"), outFill=document.getElementById("pt-tcc-outfill");
+          var inVal2=document.getElementById("pt-tcc-inval2"), outVal2=document.getElementById("pt-tcc-outval2");
+          var readout=document.getElementById("pt-tcc-readout");
           function render(){
-            var c=parseInt(cEl.value,10);
-            cVal.textContent=c;
-            var train=bias(c)*0.5+0.03;
-            var test=bias(c)+variance(c)+0.05;
-            trainFill.style.width=Math.min(100,train*100)+"%";
-            testFill.style.width=Math.min(100,test*100)+"%";
-            trainVal.textContent=train.toFixed(2);
-            testVal.textContent=test.toFixed(2);
-            var gap=test-train;
-            if(gap>0.25){
-              readout.textContent="Toy readout: the gap between train and test error ("+gap.toFixed(2)+") is wide — a classic sign of overfitting at this complexity.";
-            } else if(c<4){
-              readout.textContent="Toy readout: both errors are still high — this complexity is too simple to fit the pattern (underfitting).";
-            } else {
-              readout.textContent="Toy readout: train and test error are close ("+gap.toFixed(2)+" apart) — a reasonable fit for this complexity.";
-            }
+            var inK=parseInt(inEl.value,10), outK=parseInt(outEl.value,10);
+            var pin=parseFloat(pinEl.value), pout=parseFloat(poutEl.value);
+            inVal.textContent=inK; outVal.textContent=outK;
+            pinVal.textContent=pin; poutVal.textContent=pout;
+            var inCost=(inK*1000/1e6)*pin;
+            var outCost=(outK*1000/1e6)*pout;
+            var total=inCost+outCost;
+            var maxBar=Math.max(inCost,outCost,0.0001);
+            inFill.style.width=Math.min(100,(inCost/maxBar)*100)+"%";
+            outFill.style.width=Math.min(100,(outCost/maxBar)*100)+"%";
+            inVal2.textContent="$"+inCost.toFixed(4);
+            outVal2.textContent="$"+outCost.toFixed(4);
+            var outShare=total>0?(outCost/total)*100:0;
+            readout.textContent="Toy readout: one call like this costs about $"+total.toFixed(4)+" total — output tokens are "+outShare.toFixed(0)+"% of that cost, even though there are usually fewer of them.";
           }
-          cEl.addEventListener("input",render);
+          inEl.addEventListener("input",render); outEl.addEventListener("input",render);
+          pinEl.addEventListener("input",render); poutEl.addEventListener("input",render);
           render();
           })();</script>
         </div>
