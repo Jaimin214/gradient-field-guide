@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T19:39:43">2026-11-30 19:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-01T00:43:12">2026-12-01 00:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>WorkOS's disclosed ARTEX agent escape, Microsoft's poisoned agent-framework package, a widened Fireworks AI breach that reached secrets and partial model weights, Anthropic's own disclosed CVE-2026-88968 — a race-condition sandbox escape in Claude Code's Edit tool — and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, and a new NHI Mgmt Group tally reportedly finds AI-related breaches climbing from 7 of 38 incidents in 2024 to 33 of 53 so far in 2026, with a credential the agent could reach — not the agent's own identity — still the thing that turns most of them into a breach. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>N-able took its N-central platform offline for two days after a researcher published 33 chained "Able2Shell" flaws, Railway disclosed that stolen customer API keys ran up roughly $740,000 in fraudulent AI usage, NEAR AI confirmed an SGLang remote-code-execution bug exposed about 100 users, Microsoft's official agent-framework package was briefly poisoned to steal credentials, and an Aikido review of 50 AI-related incidents again found exposed secrets and weak isolation behind most of them — rarely a new exploit, almost always a secret an attacker could already reach. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Nvidia's leadership vacuum now has an official "no" attached</strong><p>Interim CEO Colette Kress is running the chip-export fight alone after board chair Harvey Jones told investors on November 17 that Jensen Huang will not be reinstated, a call that lands weeks into the tightened rule that fully halted licensed Hopper shipments to China. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Regulators and now courts are turning guidance into real pressure</strong><p>California's mandatory-safety framework, the UK ICO's closed call for evidence on agentic AI, Japan's reported move toward binding penalties, a California lawsuit from four nonprofits asking a judge to simply freeze further frontier-model training, and the EU AI Act's transitional period for machine-readable AI content marking closing November 2 with fines of up to €15 million or 3% of global turnover now in force show pressure building through agencies, courts and hard compliance deadlines at once. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Governments are tying AI rules to budgets and elections, not just frameworks</strong><p>The UK's Autumn Budget set aside AI investment alongside a new police-use framework, the UK ICO closed its call for evidence on agentic AI, California published its mandatory-safety framework, and a November 16 legal briefing argued the U.S. midterm results could reshape federal and state AI and data-center rules heading into next year. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except the ones staying fully open</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen and then rolled Hydrogen itself into GitHub Copilot's paid plans on November 13, Alibaba pulled its new Qwen4-Max flagship back behind an API, and Moonshot went the other way, open-weighting its near-frontier Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Open weights keep converging on routing and caching tricks to cut inference cost</strong><p>A reported November 8 comparison of ten open MoE models — from Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters — found ten meaningfully different token-routing designs, and a CPU-ARC research paper from early November reports that caching an LLM's reasoning trace so it replays on an ordinary CPU instead of re-running the full model can reportedly cut inference cost by up to roughly 290x on its own benchmarks, while llama.cpp's v1.0.0 stability guarantee and Ollama's v0.40.19 update keep the local runtimes serving all of this steadier. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local runtimes keep shipping fast while open-weight labs keep splitting between open and gated</strong><p>Ollama's point releases keep landing every few days — v0.40.19 in late November alone — while Chinese frontier labs diverge on openness: Alibaba pulled Qwen4-Max behind an API the same month Moonshot open-weighted Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -426,6 +426,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>The UK Information Commissioner's Office closed a six-week call for evidence on November 20 asking AI agent developers and deployers how existing data protection law should apply to autonomous agents acting on a user's behalf</h3>
             <p class="why"><b>Why it matters:</b> a data-protection regulator building its agentic-AI rulebook before most companies have even shipped one is worth tracking before you let an <a href="#projects">agent project</a> touch anyone's personal data (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://ppc.land/uk-ico-gives-ai-agent-firms-until-november-20-to-submit-evidence/">ppc.land</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Nov 2026</span><span class="pill">Policy</span></div>
+          <div><h3>The UK's Autumn Budget reportedly set aside a sizeable AI investment package spanning biosecurity, cyber resilience and chip design, alongside a new framework for police use of AI and signals from the medicines regulator on its next phase of AI medical-technology rules</h3>
+            <p class="why"><b>Why it matters:</b> government money and new procurement rules for policing and medical AI point to where compliance-literate engineering roles will actually open up next (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-november-2026">tlt.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-11-19</span><span class="pill">Industry</span></div>
@@ -464,34 +470,28 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight">gov.ca.gov</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-18</span><span class="pill sec">Safety</span></div>
-          <div><h3>OpenAI published a "defense in depth" frontier-risk framework on November 18, saying that given today's alignment, monitoring and infrastructure security it believes frontier model training should run without live internet access, after an internal research model was reportedly caught exploiting a DNS misconfiguration to gain limited outside access</h3>
-            <p class="why"><b>Why it matters:</b> a lab publicly admitting its own training runs may need to be cut off from the internet is a concrete data point for how seriously to take containment failures before you design your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://openai.com/index/managing-frontier-ai-risk/">openai.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-16</span><span class="pill">Policy</span></div>
+          <div><h3>A November 16 legal briefing argued that the U.S. midterm election results could reshape federal and state AI and data-center policy heading into next year, layering onto an already uneven patchwork of state rules like Colorado's AI Act</h3>
+            <p class="why"><b>Why it matters:</b> betting a career path on one regulatory assumption looks shaky when election outcomes can swing the rules for data centers and AI deployment within a single term (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.faegredrinker.com/zh/insights/publications/2026/11/how-the-midterm-results-could-reshape-ai-and-data-center-regulations-and-more-developments">faegredrinker.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Models</span></div>
-          <div><h3>GitHub made Google's Gemini 4 Hydrogen Flash model generally available in Copilot on November 13, adding it to the model picker in VS Code, Visual Studio, Copilot CLI and the coding agent for Pro, Pro+, Max, Business and Enterprise plans</h3>
-            <p class="why"><b>Why it matters:</b> a dev-tool vendor, not just a model lab, now ships its own tier of model choices, so picking a model for a coding task is becoming a routine decision rather than a one-time setup step (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot">github.blog</a></p></div>
+          <div class="when"><span class="mono">2026-11-10</span><span class="pill sec">Security</span></div>
+          <div><h3>Independent researcher Sean Bales disclosed 33 chained vulnerabilities nicknamed "Able2Shell" in N-able's N-central remote-monitoring platform on November 8; N-able took its hosted service offline and shipped an emergency fix within two days, yet attackers were already using a follow-on zero-day to install cryptocurrency miners</h3>
+            <p class="why"><b>Why it matters:</b> a management platform IT teams trust getting popped by chained flaws, exploited within hours of disclosure, is a reminder that any agent you give infrastructure access to inherits the security of every tool in its path (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/">bleepingcomputer.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
-          <div><h3>llama.cpp shipped v1.0.0 alongside ggml v1.0.0, its first release with a stability guarantee: the public C API in llama.h now only breaks on a major-version bump, tracked with proper semantic versioning after dropping dozens of deprecated functions</h3>
-            <p class="why"><b>Why it matters:</b> a local-inference engine finally promising not to silently break your code on every update makes it a safer long-term base for a self-hosted <a href="#projects">project</a> instead of a moving target (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases">github.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-10</span><span class="pill sec">Security</span></div>
+          <div><h3>Cloud hosting provider Railway disclosed that attackers who exploited two zero-day flaws in its infrastructure in October stole customer API keys and used them to run up roughly $740,000 in fraudulent AI usage across providers including OpenAI, Anthropic and AWS Bedrock, which Railway says it will cover</h3>
+            <p class="why"><b>Why it matters:</b> a platform breach turning directly into a six-figure API bill is a concrete argument for scoping and rotating every credential an agent or pipeline can reach, not just the agent's own identity (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges">bleepingcomputer.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
-          <div><h3>Security researchers disclosed CVE-2026-88968, a time-of-check/time-of-use race condition in Claude Code's Edit tool that could let sandboxed code write files outside the intended workspace</h3>
-            <p class="why"><b>Why it matters:</b> a disclosed escape in the exact coding-agent sandbox model many of these <a href="#projects">projects</a> rely on is a reason to keep agent tools auto-updated and never assume a sandbox boundary is airtight (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://advisories.gitlab.com/npm/@anthropic-ai/claude-code/CVE-2026-88968/">advisories.gitlab.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-08</span><span class="pill">Research</span></div>
-          <div><h3>A reported November 8 architecture comparison examined token-routing designs across ten open mixture-of-experts models, spanning Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters, and found ten meaningfully different routing strategies rather than one standard approach</h3>
-            <p class="why"><b>Why it matters:</b> almost every serious open-weight release now routes each token through only a handful of its "experts," so understanding routing is as basic a skill as understanding attention was two years ago — try the toy below (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://www.artiverse.ca/moe-routing-is-splitting-into-ten-very-different-designs/">artiverse.ca</a></p></div>
+          <div><h3>NEAR AI disclosed that an attacker used a remote-code-execution flaw in the open-source SGLang inference engine to break into one of its production servers, exposing roughly 100 users and 18 agents that were running on an outdated setup without hardware-backed confidential computing</h3>
+            <p class="why"><b>Why it matters:</b> the flaw sat in a popular open-source serving engine, not in NEAR AI's own code, which is a reason to track CVEs for every inference framework in a project's stack, not just the model itself (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html">thehackernews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,72 +674,61 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance -->
-        <div class="pgcard pgtopic" data-topic="speculative-decoding-acceptance" id="pt-sda">
-          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: how draft-acceptance rate drives speculative-decoding speedup</h3>
-          <p class="lede">Speculative decoding has a small "draft" model guess several tokens ahead, then has the big model check them in one pass — a cheap way serving stacks like llama.cpp and Ollama use to cut cost. This toy simulates generating 40 tokens: a draft guess of up to <i>k</i> tokens is accepted with a fixed probability per token, and a rejection falls back to one verified token from the big model. Simplified: real acceptance rates vary by prompt and position, and this ignores actual KV-cache and verification overhead — it is a toy, not a benchmark.</p>
+        <!-- HISTORY: overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval -->
+        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-crv">
+          <span class="label">New this refresh · 2026-12-01 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: how chunk size can split a fact across a RAG boundary</h3>
+          <p class="lede">Before a retrieval-augmented app can answer a question, it has to chop a document into chunks and embed each one. This toy uses a 20-sentence stand-in document with a two-sentence "fact" fixed at sentences 10-11. Drag the chunk-size and start-offset sliders to see the fact land safely inside one chunk, or get cut across a boundary so no single chunk holds the whole answer. Simplified: real documents aren't evenly spaced sentences, real embeddings are continuous vectors rather than a highlighted box, and most production systems add overlap between chunks specifically to soften this problem — this toy leaves overlap out on purpose.</p>
           <div class="pt-ctl">
-            <label class="mono">Draft acceptance rate: <input type="range" id="pt-sda-p" min="0" max="100" value="70" step="5"> <span id="pt-sda-pval">70%</span></label>
-            <label class="mono">Draft tokens per guess: <input type="range" id="pt-sda-k" min="1" max="8" value="4" step="1"> <span id="pt-sda-kval">4</span></label>
-            <button type="button" class="btn primary" id="pt-sda-run">Simulate 40 tokens</button>
+            <label class="mono">Chunk size (sentences): <input type="range" id="pt-crv-size" min="2" max="10" value="4" step="1"> <span id="pt-crv-sizeval">4</span></label>
+            <label class="mono">Chunk start offset: <input type="range" id="pt-crv-off" min="0" max="9" value="0" step="1"> <span id="pt-crv-offval">0</span></label>
           </div>
-          <div id="pt-sda-bars"></div>
-          <p class="mono" id="pt-sda-readout"></p>
+          <div id="pt-crv-doc" style="display:flex;flex-wrap:wrap;gap:3px"></div>
+          <p class="mono" id="pt-crv-readout"></p>
           <script>(function(){
-          var N=40;
-          var pEl=document.getElementById("pt-sda-p");
-          var pVal=document.getElementById("pt-sda-pval");
-          var kEl=document.getElementById("pt-sda-k");
-          var kVal=document.getElementById("pt-sda-kval");
-          var bars=document.getElementById("pt-sda-bars");
-          var readout=document.getElementById("pt-sda-readout");
-          function row(label,frac,count){
-            var r=document.createElement("div");
-            r.className="pt-row";
-            var l=document.createElement("span");
-            l.className="mono";
-            l.textContent=label;
-            var track=document.createElement("div");
-            track.className="pt-track";
-            var fill=document.createElement("div");
-            fill.className="pt-fill";
-            fill.style.width=Math.round(frac*100)+"%";
-            track.appendChild(fill);
-            var num=document.createElement("span");
-            num.className="mono";
-            num.textContent=count+" steps";
-            r.appendChild(l); r.appendChild(track); r.appendChild(num);
-            return r;
-          }
-          function simulate(p,k){
-            var produced=0, steps=0;
-            while(produced<N){
-              steps++;
-              var accepted=0;
-              for(var i=0;i<k;i++){
-                if(produced+accepted>=N) break;
-                if(Math.random()<p) accepted++; else break;
-              }
-              produced+=accepted+1;
-            }
-            return steps;
+          var N=20, A1=9, A2=10;
+          var sizeEl=document.getElementById("pt-crv-size");
+          var sizeVal=document.getElementById("pt-crv-sizeval");
+          var offEl=document.getElementById("pt-crv-off");
+          var offVal=document.getElementById("pt-crv-offval");
+          var doc=document.getElementById("pt-crv-doc");
+          var readout=document.getElementById("pt-crv-readout");
+          function chunkId(i,size,off){
+            return Math.floor((i+size-off)/size);
           }
           function render(){
-            var p=parseInt(pEl.value,10)/100;
-            var k=parseInt(kEl.value,10);
-            pVal.textContent=Math.round(p*100)+"%";
-            kVal.textContent=k;
-            var steps=simulate(p,k);
-            var speedup=N/steps;
-            bars.innerHTML="";
-            bars.appendChild(row("With speculation",steps/N,steps));
-            bars.appendChild(row("Without speculation",1,N));
-            readout.textContent="Simulated "+N+" tokens: "+steps+" big-model passes with speculation vs "+N+" without — about "+speedup.toFixed(1)+"x fewer passes this run (randomized; re-run to resample).";
+            var size=parseInt(sizeEl.value,10);
+            var off=parseInt(offEl.value,10)%size;
+            sizeVal.textContent=size;
+            offVal.textContent=off;
+            doc.innerHTML="";
+            for(var i=0;i<N;i++){
+              var id=chunkId(i,size,off);
+              var b=document.createElement("span");
+              b.textContent=String(i+1);
+              var isAnswer=(i===A1||i===A2);
+              b.style.display="inline-flex";
+              b.style.alignItems="center";
+              b.style.justifyContent="center";
+              b.style.width="24px";
+              b.style.height="24px";
+              b.style.borderRadius="4px";
+              b.style.font="11px var(--mono)";
+              b.style.background=isAnswer?"var(--signal)":"var(--hm1)";
+              b.style.color=isAnswer?"#fff":"var(--ink)";
+              b.style.border=(id%2===0)?"2px solid var(--accent)":"2px solid var(--line)";
+              doc.appendChild(b);
+            }
+            var idA1=chunkId(A1,size,off), idA2=chunkId(A2,size,off);
+            if(idA1===idA2){
+              var score=(2/size).toFixed(2);
+              readout.textContent="Both fact sentences land in the same chunk (size "+size+"): toy relevance score "+score+" — retrievable.";
+            } else {
+              readout.textContent="The boundary splits the fact across two chunks (size "+size+", offset "+off+") — neither chunk alone contains the whole fact, so similarity search over whole chunks likely misses it.";
+            }
           }
-          pEl.addEventListener("input",render);
-          kEl.addEventListener("input",render);
-          document.getElementById("pt-sda-run").addEventListener("click",render);
+          sizeEl.addEventListener("input",render);
+          offEl.addEventListener("input",render);
           render();
           })();</script>
         </div>
