@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T15:41:46">2026-11-30 15:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-11-30T19:39:43">2026-11-30 19:39</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>WorkOS's disclosed ARTEX agent escape, Microsoft's poisoned agent-framework package, a widened Fireworks AI breach that reached secrets and partial model weights, and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, and a new NHI Mgmt Group tally reportedly finds AI-related breaches climbing from 7 of 38 incidents in 2024 to 33 of 53 so far in 2026, with a credential the agent could reach — not the agent's own identity — still the thing that turns most of them into a breach. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI security incidents keep tracing back to the same few causes</strong><p>WorkOS's disclosed ARTEX agent escape, Microsoft's poisoned agent-framework package, a widened Fireworks AI breach that reached secrets and partial model weights, Anthropic's own disclosed CVE-2026-88968 — a race-condition sandbox escape in Claude Code's Edit tool — and Aikido's review of 50 incidents all point to exposed credentials and weak isolation, and a new NHI Mgmt Group tally reportedly finds AI-related breaches climbing from 7 of 38 incidents in 2024 to 33 of 53 so far in 2026, with a credential the agent could reach — not the agent's own identity — still the thing that turns most of them into a breach. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Nvidia's leadership vacuum now has an official "no" attached</strong><p>Interim CEO Colette Kress is running the chip-export fight alone after board chair Harvey Jones told investors on November 17 that Jensen Huang will not be reinstated, a call that lands weeks into the tightened rule that fully halted licensed Hopper shipments to China. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Regulators and now courts are turning guidance into real pressure</strong><p>California's mandatory-safety framework, the UK ICO's closed call for evidence on agentic AI, Japan's reported move toward binding penalties, a California lawsuit from four nonprofits asking a judge to simply freeze further frontier-model training, and the EU AI Act's transitional period for machine-readable AI content marking closing November 2 with fines of up to €15 million or 3% of global turnover now in force show pressure building through agencies, courts and hard compliance deadlines at once. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except the ones staying fully open</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen, Alibaba pulled its new Qwen4-Max flagship back behind an API, and Moonshot went the other way, open-weighting its near-frontier Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Open weights keep converging on routing and caching tricks to cut inference cost</strong><p>A reported November 8 comparison of ten open MoE models — from Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters — found ten meaningfully different token-routing designs, and a new CPU-ARC research paper reports that caching an LLM's reasoning trace so it replays on an ordinary CPU instead of re-running the full model can reportedly cut inference cost by up to roughly 290x on its own benchmarks, while llama.cpp's v1.0.0 stability guarantee and Ollama's v0.40.19 update keep the local runtimes serving all of this steadier. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs are multiplying access tiers — except the ones staying fully open</strong><p>Anthropic's Fable 5.2 and Mythos 5.2 are reportedly the same underlying model gated by an organization-verification tier, OpenAI split GPT-6.2 into Astra and the lighter Sol, Google slotted Gemini 4 Neon between Carbon and Hydrogen and then rolled Hydrogen itself into GitHub Copilot's paid plans on November 13, Alibaba pulled its new Qwen4-Max flagship back behind an API, and Moonshot went the other way, open-weighting its near-frontier Kimi K3.1 Pro instead of gating it. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Open weights keep converging on routing and caching tricks to cut inference cost</strong><p>A reported November 8 comparison of ten open MoE models — from Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters — found ten meaningfully different token-routing designs, and a CPU-ARC research paper from early November reports that caching an LLM's reasoning trace so it replays on an ordinary CPU instead of re-running the full model can reportedly cut inference cost by up to roughly 290x on its own benchmarks, while llama.cpp's v1.0.0 stability guarantee and Ollama's v0.40.19 update keep the local runtimes serving all of this steadier. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -470,28 +470,28 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://openai.com/index/managing-frontier-ai-risk/">openai.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Models</span></div>
+          <div><h3>GitHub made Google's Gemini 4 Hydrogen Flash model generally available in Copilot on November 13, adding it to the model picker in VS Code, Visual Studio, Copilot CLI and the coding agent for Pro, Pro+, Max, Business and Enterprise plans</h3>
+            <p class="why"><b>Why it matters:</b> a dev-tool vendor, not just a model lab, now ships its own tier of model choices, so picking a model for a coding task is becoming a routine decision rather than a one-time setup step (<a href="#L5">L5</a>).</p>
+            <p class="src"><a href="https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot">github.blog</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
           <div><h3>llama.cpp shipped v1.0.0 alongside ggml v1.0.0, its first release with a stability guarantee: the public C API in llama.h now only breaks on a major-version bump, tracked with proper semantic versioning after dropping dozens of deprecated functions</h3>
             <p class="why"><b>Why it matters:</b> a local-inference engine finally promising not to silently break your code on every update makes it a safer long-term base for a self-hosted <a href="#projects">project</a> instead of a moving target (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases">github.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-11-09</span><span class="pill sec">Security</span></div>
+          <div><h3>Security researchers disclosed CVE-2026-88968, a time-of-check/time-of-use race condition in Claude Code's Edit tool that could let sandboxed code write files outside the intended workspace</h3>
+            <p class="why"><b>Why it matters:</b> a disclosed escape in the exact coding-agent sandbox model many of these <a href="#projects">projects</a> rely on is a reason to keep agent tools auto-updated and never assume a sandbox boundary is airtight (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://advisories.gitlab.com/npm/@anthropic-ai/claude-code/CVE-2026-88968/">advisories.gitlab.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-11-08</span><span class="pill">Research</span></div>
           <div><h3>A reported November 8 architecture comparison examined token-routing designs across ten open mixture-of-experts models, spanning Alibaba's 35B-parameter Qwen3.6-35B-A3B up to DeepSeek-V4-Pro's 1.6 trillion parameters, and found ten meaningfully different routing strategies rather than one standard approach</h3>
             <p class="why"><b>Why it matters:</b> almost every serious open-weight release now routes each token through only a handful of its "experts," so understanding routing is as basic a skill as understanding attention was two years ago — try the toy below (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://www.artiverse.ca/moe-routing-is-splitting-into-ten-very-different-designs/">artiverse.ca</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-06</span><span class="pill">Research</span></div>
-          <div><h3>A new arXiv paper called CPU-ARC reportedly shows that caching an LLM's reasoning trace into a small lookup structure lets it replay on an ordinary CPU instead of re-running the full model, with the authors reporting cost cuts as steep as roughly 290x on their own benchmarks</h3>
-            <p class="why"><b>Why it matters:</b> caching a reasoning pattern instead of recomputing it is a cheap first optimization worth trying before assuming every agent step in a <a href="#projects">project</a> needs a fresh, expensive model call (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://arxiv.org/abs/2611.09891">arxiv.org</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Nov 2026</span><span class="pill sec">Security</span></div>
-          <div><h3>An NHI Mgmt Group review of agent and non-human-identity breaches reported that AI-related incidents climbed from 7 of 38 in 2024 to 33 of 53 so far in 2026, and that a reachable credential, not the agent's own identity, was still behind most of them</h3>
-            <p class="why"><b>Why it matters:</b> if a leaked key or token is still the usual way an agent incident turns into a breach, locking down and rotating credentials is a cheaper fix than redesigning the agent itself in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://nhimg.org/ai-agent-breaches-lessons-guide">nhimg.org</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,25 +674,27 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold -->
-        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-prt">
-          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: how the decision threshold trades precision for recall</h3>
-          <p class="lede">20 fixed "positive" and 20 fixed "negative" toy scores stand in for a classifier's output on a labeled set — not a real model or benchmark. Drag the threshold to change which scores count as a predicted positive, and watch precision, recall and F1 move against each other. Simplified: a real eval set has thousands of examples with messier, more overlapping score distributions than this toy's.</p>
+        <!-- HISTORY: learning-rate-schedules, overfitting-vs-model-size, credential-scope-blast-radius, softmax-temperature, agent-identity-verification, kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance -->
+        <div class="pgcard pgtopic" data-topic="speculative-decoding-acceptance" id="pt-sda">
+          <span class="label">New this refresh · 2026-11-30 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: how draft-acceptance rate drives speculative-decoding speedup</h3>
+          <p class="lede">Speculative decoding has a small "draft" model guess several tokens ahead, then has the big model check them in one pass — a cheap way serving stacks like llama.cpp and Ollama use to cut cost. This toy simulates generating 40 tokens: a draft guess of up to <i>k</i> tokens is accepted with a fixed probability per token, and a rejection falls back to one verified token from the big model. Simplified: real acceptance rates vary by prompt and position, and this ignores actual KV-cache and verification overhead — it is a toy, not a benchmark.</p>
           <div class="pt-ctl">
-            <label class="mono">Threshold: <input type="range" id="pt-prt-th" min="0" max="100" value="50" step="1"> <span id="pt-prt-thval">0.50</span></label>
-            <button type="button" class="btn" id="pt-prt-reset">Reset to 0.50</button>
+            <label class="mono">Draft acceptance rate: <input type="range" id="pt-sda-p" min="0" max="100" value="70" step="5"> <span id="pt-sda-pval">70%</span></label>
+            <label class="mono">Draft tokens per guess: <input type="range" id="pt-sda-k" min="1" max="8" value="4" step="1"> <span id="pt-sda-kval">4</span></label>
+            <button type="button" class="btn primary" id="pt-sda-run">Simulate 40 tokens</button>
           </div>
-          <div id="pt-prt-bars"></div>
-          <p class="mono" id="pt-prt-readout"></p>
+          <div id="pt-sda-bars"></div>
+          <p class="mono" id="pt-sda-readout"></p>
           <script>(function(){
-          var POS=[0.92,0.88,0.81,0.78,0.75,0.74,0.69,0.66,0.63,0.61,0.58,0.55,0.53,0.50,0.47,0.44,0.40,0.37,0.33,0.29];
-          var NEG=[0.09,0.12,0.15,0.18,0.21,0.24,0.27,0.30,0.34,0.37,0.41,0.44,0.48,0.51,0.55,0.58,0.62,0.66,0.70,0.74];
-          var thEl=document.getElementById("pt-prt-th");
-          var thval=document.getElementById("pt-prt-thval");
-          var bars=document.getElementById("pt-prt-bars");
-          var readout=document.getElementById("pt-prt-readout");
-          function row(label,frac){
+          var N=40;
+          var pEl=document.getElementById("pt-sda-p");
+          var pVal=document.getElementById("pt-sda-pval");
+          var kEl=document.getElementById("pt-sda-k");
+          var kVal=document.getElementById("pt-sda-kval");
+          var bars=document.getElementById("pt-sda-bars");
+          var readout=document.getElementById("pt-sda-readout");
+          function row(label,frac,count){
             var r=document.createElement("div");
             r.className="pt-row";
             var l=document.createElement("span");
@@ -706,31 +708,38 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             track.appendChild(fill);
             var num=document.createElement("span");
             num.className="mono";
-            num.textContent=frac.toFixed(2);
+            num.textContent=count+" steps";
             r.appendChild(l); r.appendChild(track); r.appendChild(num);
             return r;
           }
-          function render(){
-            var th=parseInt(thEl.value,10)/100;
-            thval.textContent=th.toFixed(2);
-            var tp=POS.filter(function(s){return s>=th;}).length;
-            var fn=POS.length-tp;
-            var fp=NEG.filter(function(s){return s>=th;}).length;
-            var tn=NEG.length-fp;
-            var precision=(tp+fp)>0?tp/(tp+fp):0;
-            var recall=(tp+fn)>0?tp/(tp+fn):0;
-            var f1=(precision+recall)>0?2*precision*recall/(precision+recall):0;
-            bars.innerHTML="";
-            bars.appendChild(row("Precision",precision));
-            bars.appendChild(row("Recall",recall));
-            bars.appendChild(row("F1",f1));
-            readout.textContent="At "+th.toFixed(2)+": "+tp+" true positives, "+fn+" false negatives, "+fp+" false positives, "+tn+" true negatives — toy scores, not a real benchmark.";
+          function simulate(p,k){
+            var produced=0, steps=0;
+            while(produced<N){
+              steps++;
+              var accepted=0;
+              for(var i=0;i<k;i++){
+                if(produced+accepted>=N) break;
+                if(Math.random()<p) accepted++; else break;
+              }
+              produced+=accepted+1;
+            }
+            return steps;
           }
-          thEl.addEventListener("input",render);
-          document.getElementById("pt-prt-reset").addEventListener("click",function(){
-            thEl.value=50;
-            render();
-          });
+          function render(){
+            var p=parseInt(pEl.value,10)/100;
+            var k=parseInt(kEl.value,10);
+            pVal.textContent=Math.round(p*100)+"%";
+            kVal.textContent=k;
+            var steps=simulate(p,k);
+            var speedup=N/steps;
+            bars.innerHTML="";
+            bars.appendChild(row("With speculation",steps/N,steps));
+            bars.appendChild(row("Without speculation",1,N));
+            readout.textContent="Simulated "+N+" tokens: "+steps+" big-model passes with speculation vs "+N+" without — about "+speedup.toFixed(1)+"x fewer passes this run (randomized; re-run to resample).";
+          }
+          pEl.addEventListener("input",render);
+          kEl.addEventListener("input",render);
+          document.getElementById("pt-sda-run").addEventListener("click",render);
           render();
           })();</script>
         </div>
