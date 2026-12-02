@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-02T05:42:15">2026-12-02 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-02T10:42:20">2026-12-02 10:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>A cloud vendor just entered the open-weight model race at full scale</strong><p>Amazon unveiled Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts model, at AWS re:Invent on December 1, pricing it near $1 per million input tokens on Bedrock even as Anthropic, OpenAI and Google keep their newest flagship tiers gated. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs keep arguing in public over whether to slow down</strong><p>Anthropic's Dario Amodei pushed for pacing frontier development in a November 30 essay, drawing public agreement from OpenAI's Sam Altman and Greg Brockman and from Elon Musk, while critics like David Sacks dismiss the warnings as overblown. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>A cloud vendor just entered the open-weight model race at full scale</strong><p>Amazon unveiled Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts coding model, at AWS re:Invent on December 1, serving it on Bedrock and in its Kiro coding agent at roughly $1 per million input tokens even as Anthropic, OpenAI and Google keep their newest flagship tiers gated. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Lab leaders keep trading public jabs over whether to slow frontier AI down</strong><p>Dario Amodei's essay calling on labs to "pace the frontier" keeps drawing fresh reactions months later, with OpenAI's Sam Altman and xAI's Elon Musk voicing agreement and Nvidia's Jensen Huang publicly pushing back on the need to slow down at all. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>AI guidance keeps hardening into dated legal deadlines</strong><p>New EU AI Act prohibitions on non-consensual deepfakes and a content-labelling duty for older AI systems are reported to take effect December 2, 2026, alongside California's mandatory safety framework and the UK's closed consultation on agentic AI and data protection. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Bankruptcy court, not a privacy policy, is deciding who gets Character.AI's chat logs</strong><p>A Delaware judge reportedly overruled around 40 states' objections to the sale rules, ordered a privacy ombudsman before any data changes hands, and let a $21.7 million Disney-led bid floor stand through the December 1 auction ahead of a December 3-4 sale hearing. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI-built attack tooling is drawing its first FBI advisories</strong><p>An FBI flash advisory reported state-aligned hackers using the open-source AI tool ARTEX since at least August to automate large-scale attacks, including a breach of South Korean banks and a supply-chain compromise through ConnectWise Cloud Backup. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Bankruptcy court, not a privacy policy, decided who gets Character.AI's chat logs</strong><p>A Delaware judge reportedly overruled around 40 states' objections to the sale rules and ordered a privacy ombudsman before any data changes hands; the December 1 auction has now been held ahead of a December 3-4 sale hearing. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Cloud platforms are shipping guardrails built specifically for AI agents</strong><p>At re:Invent, AWS previewed Greenlight, a policy-control layer that checks an agent's actions against approved rules before they run across Kiro, Claude Code and Codex, plus per-agent IAM identities — a sign agent governance is becoming its own product category. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -422,10 +422,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://ppc.land/judge-to-overrule-40-states-objections-to-character-ais-disney-sale-rules/">ppc.land</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill">Industry</span></div>
-          <div><h3>Anthropic's Dario Amodei published an essay on November 30 calling for the AI industry to pace its development, reportedly pushing Anthropic's next frontier model's pretraining from November into January 2027 and shifting over 100 technical staff onto safety work; OpenAI's Sam Altman and Greg Brockman echoed the message days later with far fewer specifics, and Anthropic's stock jumped about 16% that Monday, closing back above $100 for the first time since its debut</h3>
-            <p class="why"><b>Why it matters:</b> watch whether "slow down" talk from lab leadership actually changes compute budgets and safety headcount, or stays PR, since that shapes what a frontier-research job is really like day to day (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details">techcrunch.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
+          <div><h3>AWS previewed Greenlight at re:Invent, a policy-control service that checks an AI agent's actions against approved rules before they run, with early integrations reported across Kiro, Claude Code and OpenAI's Codex</h3>
+            <p class="why"><b>Why it matters:</b> a major cloud vendor building a dedicated permission-check layer for agents, rather than leaving guardrails to each tool, is worth studying before you wire an <a href="#projects">agent project</a> up to real credentials (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://uctoday.com/aws-brings-ai-agents-to-quick-workspaces-and-kiro">uctoday.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
+          <div><h3>AWS also previewed agent-specific IAM identities at re:Invent, giving each AI agent or workload its own credentials and permission scope instead of sharing a human user's, alongside a Bedrock Gateway preview for per-agent cost budgets</h3>
+            <p class="why"><b>Why it matters:</b> most AI breaches this year trace back to over-privileged or shared credentials, so per-agent identity is a concrete pattern worth copying in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Models</span></div>
+          <div><h3>ByteDance's Seed TTS 3.0 reportedly took the top spot in Artificial Analysis's Controlled Voice Arena across 120 languages, priced near $20 per million characters — undercutting ElevenLabs' v4 Turbo and Cartesia's Sonic 3.6 on cost</h3>
+            <p class="why"><b>Why it matters:</b> voice is becoming as competitive and commoditized a model category as text, worth knowing before adding a voice interface to a <a href="#projects">project</a> on a budget (<a href="#L5">L5</a>).</p>
+            <p class="src"><a href="https://openrouter.ai/bytedance-seed/seed-tts-3-0">openrouter.ai</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-11-26</span><span class="pill">Local</span></div>
@@ -480,18 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>OpenAI reportedly rolled out GPT-6.2 in two variants around November 18 — a full Astra model and a lighter, cheaper Sol — pitched at cutting the compute cost of complex professional tasks, echoing the tiered releases from Google and Anthropic the same week</h3>
             <p class="why"><b>Why it matters:</b> picking the right tier for a task's cost and latency budget, not just the newest model name, is becoming its own skill worth practicing before you wire a model choice into a <a href="#projects">project</a> (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://aitoolly.com/ai-news/2026-11-18">aitoolly.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-18</span><span class="pill">Policy</span></div>
-          <div><h3>California Governor Gavin Newsom published an 85-page framework on November 18 recommending mandatory state AI safety standards, independent third-party testing throughout training and deployment, incident reporting and emergency shutdown authority for frontier model developers, building on 2025's SB 53 disclosure law and a September executive order</h3>
-            <p class="why"><b>Why it matters:</b> a state moving from voluntary disclosure toward mandatory outside testing and shutdown powers previews the kind of compliance obligations a frontier-model employer, or your own agent project, may eventually face (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight">gov.ca.gov</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-13</span><span class="pill sec">Security</span></div>
-          <div><h3>An FBI flash advisory issued November 13 reported that state-aligned hackers have used the open-source AI penetration-testing tool ARTEX since at least August to automate large-scale attacks, including a breach of South Korean financial institutions and sign-in attempts against more than 2,250 tenants through a compromised ConnectWise Cloud Backup supply chain</h3>
-            <p class="why"><b>Why it matters:</b> a widely available AI tool built for legitimate security testing getting weaponized at scale is a reminder to treat your own agent's or pentest tool's credentials as a real attack surface (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.ibtimes.co.uk/fbi-warns-ai-artex-cyberattacks-1833001">ibtimes.co.uk</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,46 +674,47 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator -->
-        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kvcc">
+        <!-- HISTORY: self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator -->
+        <div class="pgcard pgtopic" data-topic="lora-rank-calculator" id="pt-lora">
           <span class="label">New this refresh · 2026-12-02 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: how fast the KV cache eats your GPU memory</h3>
-          <p class="lede">Every token a running LLM generates adds to a "KV cache" sized by two numbers per layer, per hidden dimension, per token — on top of the model weights themselves. That's why a 1-million-token context window, like this week's Amazon Ergo and the open-weight Kimi K3.1 Pro, is a serving problem as much as a training one. Pick a model-size tier, a context length and a batch size below. Simplified: real deployments use grouped-query attention, quantized caches and varying precision to shrink this well below the plain fp16 math used here, so treat the numbers as an illustrative upper bound, not a benchmark.</p>
+          <h3>Toy: how LoRA shrinks what you actually have to train</h3>
+          <p class="lede">Full fine-tuning updates every weight in a model. LoRA instead freezes the original weights and trains two small "rank r" matrices bolted onto a few of them. Pick a base model size and a rank below to see roughly what share of the full parameter count LoRA actually touches. Simplified: this assumes adapters on just the query and value projections in every layer — real setups vary which layers get adapters and often add more of them, and QLoRA layers quantization on top — so treat this as an order-of-magnitude illustration, not a benchmark.</p>
           <div class="pt-ctl">
-            <span class="mono">Model size:</span>
-            <button type="button" class="btn" id="pt-kvcc-small">~7B (32 layers)</button>
-            <button type="button" class="btn primary" id="pt-kvcc-med">~70B (80 layers)</button>
-            <button type="button" class="btn" id="pt-kvcc-large">~100B MoE active (60 layers)</button>
+            <span class="mono">Base model:</span>
+            <button type="button" class="btn primary" id="pt-lora-small">~7B (32 layers, d=4096)</button>
+            <button type="button" class="btn" id="pt-lora-med">~70B (80 layers, d=8192)</button>
+            <button type="button" class="btn" id="pt-lora-large">~100B MoE active (60 layers, d=10240)</button>
           </div>
           <div class="pt-ctl">
-            <label class="mono">Context length (tokens): <input type="range" id="pt-kvcc-ctx" min="1000" max="200000" step="1000" value="8000"> <span id="pt-kvcc-ctxval">8,000</span></label>
-            <label class="mono">Batch size: <input type="range" id="pt-kvcc-batch" min="1" max="8" step="1" value="1"> <span id="pt-kvcc-batchval">1</span></label>
+            <label class="mono">LoRA rank r: <input type="range" id="pt-lora-rank" min="1" max="128" step="1" value="8"> <span id="pt-lora-rankval">8</span></label>
           </div>
-          <div class="pt-row"><span class="mono">KV cache</span><div class="pt-track"><div class="pt-fill" id="pt-kvcc-fill"></div></div><span class="mono" id="pt-kvcc-txt"></span></div>
-          <p class="mono" id="pt-kvcc-readout"></p>
+          <div class="pt-row"><span class="mono">Trainable share</span><div class="pt-track"><div class="pt-fill" id="pt-lora-fill"></div></div><span class="mono" id="pt-lora-txt"></span></div>
+          <p class="mono" id="pt-lora-readout"></p>
           <script>(function(){
-          var cfg={layers:80,hidden:8192,label:"~70B"};
-          var ctxEl=document.getElementById("pt-kvcc-ctx"), ctxVal=document.getElementById("pt-kvcc-ctxval");
-          var batchEl=document.getElementById("pt-kvcc-batch"), batchVal=document.getElementById("pt-kvcc-batchval");
-          var fill=document.getElementById("pt-kvcc-fill"), txt=document.getElementById("pt-kvcc-txt");
-          var readout=document.getElementById("pt-kvcc-readout");
-          var CAP_GB=800;
-          function setCfg(layers,hidden,label){ cfg={layers:layers,hidden:hidden,label:label}; render(); }
-          document.getElementById("pt-kvcc-small").addEventListener("click",function(){setCfg(32,4096,"~7B");});
-          document.getElementById("pt-kvcc-med").addEventListener("click",function(){setCfg(80,8192,"~70B");});
-          document.getElementById("pt-kvcc-large").addEventListener("click",function(){setCfg(60,10240,"~100B MoE active");});
-          function render(){
-            var ctx=parseInt(ctxEl.value,10), batch=parseInt(batchEl.value,10);
-            ctxVal.textContent=ctx.toLocaleString();
-            batchVal.textContent=String(batch);
-            var bytes=2*cfg.layers*cfg.hidden*ctx*batch*2;
-            var gb=bytes/1e9;
-            txt.textContent=gb.toFixed(1)+" GB";
-            fill.style.width=Math.min(100,(gb/CAP_GB*100))+"%";
-            readout.textContent="Toy readout: "+cfg.label+" at "+ctx.toLocaleString()+" tokens x batch "+batch+" is approximately "+gb.toFixed(1)+" GB of fp16 KV cache alone, before the model weights.";
+          var cfg={layers:32,hidden:4096,total:7e9,label:"~7B"};
+          var rankEl=document.getElementById("pt-lora-rank"), rankVal=document.getElementById("pt-lora-rankval");
+          var fill=document.getElementById("pt-lora-fill"), txt=document.getElementById("pt-lora-txt");
+          var readout=document.getElementById("pt-lora-readout");
+          var btnS=document.getElementById("pt-lora-small"), btnM=document.getElementById("pt-lora-med"), btnL=document.getElementById("pt-lora-large");
+          function setCfg(layers,hidden,total,label,btn){
+            cfg={layers:layers,hidden:hidden,total:total,label:label};
+            [btnS,btnM,btnL].forEach(function(b){b.className="btn";});
+            btn.className="btn primary";
+            render();
           }
-          ctxEl.addEventListener("input",render);
-          batchEl.addEventListener("input",render);
+          btnS.addEventListener("click",function(){setCfg(32,4096,7e9,"~7B",btnS);});
+          btnM.addEventListener("click",function(){setCfg(80,8192,70e9,"~70B",btnM);});
+          btnL.addEventListener("click",function(){setCfg(60,10240,100e9,"~100B MoE active",btnL);});
+          function render(){
+            var r=parseInt(rankEl.value,10);
+            rankVal.textContent=String(r);
+            var trainable=cfg.layers*4*cfg.hidden*r;
+            var pct=trainable/cfg.total*100;
+            txt.textContent=(trainable/1e6).toFixed(2)+"M params ("+pct.toFixed(3)+"%)";
+            fill.style.width=Math.min(100,pct*60)+"%";
+            readout.textContent="Toy readout: "+cfg.label+" at rank "+r+" trains about "+(trainable/1e6).toFixed(2)+"M parameters through LoRA adapters on query and value projections alone, versus "+(cfg.total/1e9).toFixed(0)+"B for a full fine-tune.";
+          }
+          rankEl.addEventListener("input",render);
           render();
           })();</script>
         </div>
