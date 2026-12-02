@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-01T19:43:34">2026-12-01 19:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-02T00:43:20">2026-12-02 00:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -674,46 +674,43 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: kv-cache-memory-calculator, eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature -->
-        <div class="pgcard pgtopic" data-topic="softmax-sampling-temperature" id="pt-sst">
-          <span class="label">New this refresh · 2026-12-01 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: how temperature reshapes next-token odds</h3>
-          <p class="lede">Every API that serves an LLM, including this week's tiered releases, exposes a "temperature" knob: it divides each candidate token's raw score before softmax turns scores into probabilities. Low temperature sharpens the pick toward the top score; high temperature flattens the odds toward a coin flip across options. Simplified: real vocabularies have tens of thousands of candidates with scores learned from training, not the four fixed toy scores below.</p>
+        <!-- HISTORY: eval-awareness-toy, quantization-error-bit-rounding, self-attention-score-toy, top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget -->
+        <div class="pgcard pgtopic" data-topic="differential-privacy-noise-budget" id="pt-dpnb">
+          <span class="label">New this refresh · 2026-12-02 · connects to <a href="#L6">L6</a></span>
+          <h3>Toy: how much noise buys how much privacy</h3>
+          <p class="lede">Differential privacy answers a query by adding random noise to the true count, scaled by a "privacy budget" ε, so no single record can be reverse-engineered from the released number. This week's Character.AI bankruptcy fight over who gets the chat logs is exactly the kind of data this protects. Move ε and click "New query" to see the released count swing wildly at low ε and settle near the truth at high ε. Simplified: a real deployment tracks a shared budget across many queries and calibrates noise far more carefully than this one random draw.</p>
           <div class="pt-ctl">
-            <label class="mono">Temperature: <input type="range" id="pt-sst-t" min="0.1" max="2" value="1" step="0.1"> <span id="pt-sst-tval">1.0</span></label>
-            <button type="button" class="btn" id="pt-sst-reset">Reset to 1.0</button>
+            <label class="mono">Privacy budget (ε): <input type="range" id="pt-dpnb-eps" min="0.1" max="5" value="1" step="0.1"> <span id="pt-dpnb-epsval">1.0</span></label>
+            <button type="button" class="btn" id="pt-dpnb-resample">New query</button>
           </div>
-          <div class="pt-row"><span class="mono">"the"</span><div class="pt-track"><div class="pt-fill" id="pt-sst-fill0"></div></div><span class="mono" id="pt-sst-pct0"></span></div>
-          <div class="pt-row"><span class="mono">"a"</span><div class="pt-track"><div class="pt-fill" id="pt-sst-fill1"></div></div><span class="mono" id="pt-sst-pct1"></span></div>
-          <div class="pt-row"><span class="mono">"this"</span><div class="pt-track"><div class="pt-fill" id="pt-sst-fill2"></div></div><span class="mono" id="pt-sst-pct2"></span></div>
-          <div class="pt-row"><span class="mono">"some"</span><div class="pt-track"><div class="pt-fill" id="pt-sst-fill3"></div></div><span class="mono" id="pt-sst-pct3"></span></div>
-          <p class="mono" id="pt-sst-readout"></p>
+          <div class="pt-row"><span class="mono">True count</span><div class="pt-track"><div class="pt-fill" id="pt-dpnb-filltrue"></div></div><span class="mono" id="pt-dpnb-truetxt"></span></div>
+          <div class="pt-row"><span class="mono">Released</span><div class="pt-track"><div class="pt-fill" id="pt-dpnb-fillnoisy"></div></div><span class="mono" id="pt-dpnb-noisytxt"></span></div>
+          <p class="mono" id="pt-dpnb-readout"></p>
           <script>(function(){
-          var logits=[2.0,1.2,0.6,0.1];
-          var ids=[0,1,2,3];
-          var tEl=document.getElementById("pt-sst-t"), tVal=document.getElementById("pt-sst-tval");
-          var resetBtn=document.getElementById("pt-sst-reset");
-          var readout=document.getElementById("pt-sst-readout");
-          function render(){
-            var t=parseFloat(tEl.value);
-            tVal.textContent=t.toFixed(1);
-            var scaled=logits.map(function(l){ return l/t; });
-            var maxS=Math.max.apply(null,scaled);
-            var exps=scaled.map(function(s){ return Math.exp(s-maxS); });
-            var sum=exps.reduce(function(a,b){ return a+b; },0);
-            var probs=exps.map(function(e){ return e/sum; });
-            var maxP=Math.max.apply(null,probs);
-            ids.forEach(function(i){
-              var fill=document.getElementById("pt-sst-fill"+i);
-              var pct=document.getElementById("pt-sst-pct"+i);
-              fill.style.width=Math.max(2,(probs[i]/maxP)*100)+"%";
-              pct.textContent=(probs[i]*100).toFixed(1)+"%";
-            });
-            var spread=(Math.max.apply(null,probs)-Math.min.apply(null,probs))*100;
-            readout.textContent="Toy readout: top pick \"the\" gets "+(probs[0]*100).toFixed(1)+"% of the probability mass at T="+t.toFixed(1)+" — "+(t<0.7?"low temperature, nearly deterministic.":t>1.3?"high temperature, close to uniform random.":"a moderate, still-varied spread.");
+          var TRUE=742, N=1000, SENS=1;
+          var epsEl=document.getElementById("pt-dpnb-eps"), epsVal=document.getElementById("pt-dpnb-epsval");
+          var btn=document.getElementById("pt-dpnb-resample");
+          var trueFill=document.getElementById("pt-dpnb-filltrue"), trueTxt=document.getElementById("pt-dpnb-truetxt");
+          var noisyFill=document.getElementById("pt-dpnb-fillnoisy"), noisyTxt=document.getElementById("pt-dpnb-noisytxt");
+          var readout=document.getElementById("pt-dpnb-readout");
+          function laplace(scale){
+            var u=Math.random()-0.5;
+            return -scale*Math.sign(u)*Math.log(1-2*Math.abs(u));
           }
-          tEl.addEventListener("input",render);
-          resetBtn.addEventListener("click",function(){ tEl.value="1"; render(); });
+          function render(){
+            var eps=parseFloat(epsEl.value);
+            epsVal.textContent=eps.toFixed(1);
+            var scale=SENS/eps;
+            var noisy=Math.max(0,Math.min(N,Math.round(TRUE+laplace(scale))));
+            trueFill.style.width=(TRUE/N*100)+"%";
+            trueTxt.textContent=TRUE+" / "+N;
+            noisyFill.style.width=(noisy/N*100)+"%";
+            noisyTxt.textContent=noisy+" / "+N;
+            var err=Math.abs(noisy-TRUE);
+            readout.textContent="Toy readout: error of "+err+" users at ε="+eps.toFixed(1)+" — "+(eps<0.7?"small ε, strong privacy, noisy answer.":eps>3?"large ε, weak privacy, answer nearly exact.":"a moderate privacy/accuracy trade-off.");
+          }
+          epsEl.addEventListener("input",render);
+          btn.addEventListener("click",render);
           render();
           })();</script>
         </div>
