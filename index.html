@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-02T19:41:37">2026-12-02 19:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-03T00:41:20">2026-12-03 00:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,7 +396,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>A cloud vendor just entered the open-weight model race at full scale</strong><p>Amazon unveiled Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts coding model, at AWS re:Invent on December 1, serving it on Bedrock and in its Kiro coding agent at roughly $1 per million input tokens even as Anthropic, OpenAI and Google keep their newest flagship tiers gated. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Hardware vendors are shipping their own open-weight frontier models</strong><p>Amazon's 1.1-trillion-parameter Ergo and Nvidia's new Nemotron 4 family both launched within the same two days, serving on Bedrock and via Nvidia's own hub respectively, even as Anthropic, OpenAI and Google keep their newest flagship tiers gated. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier model API pricing keeps resetting right after launch</strong><p>Google reportedly doubled Gemini 4 Argon's introductory API rate on December 1 once its promotional window closed, and Alibaba's new Qwen4-Max flagship shipped API-only rather than open-weight — both reminders that a model's launch price and licensing terms rarely hold for long. → <a href="#L5">L5</a></p></div>
         <div><span class="state steady">Steady</span><strong>AI guidance keeps hardening into dated legal deadlines</strong><p>New EU AI Act prohibitions on non-consensual deepfakes and a content-labelling duty for older AI systems are reported to take effect December 2, 2026, alongside California's mandatory safety framework and the UK's closed consultation on agentic AI and data protection. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Agent safety is becoming its own research question, not just a product feature</strong><p>Two papers posted in late November and December argue that an agent's resistance to social engineering depends on the role it is playing, and that safety shown for individual agents doesn't carry over once they're combined into a multi-agent system. → <a href="#L6">L6</a></p></div>
@@ -414,6 +414,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly doubled Gemini 4 Argon's API price on December 1 as its introductory-rate window closed, moving input tokens from $2 to $4 per million and output tokens from $10 to $20 per million, with cached-input and batch rates roughly doubling too</h3>
             <p class="why"><b>Why it matters:</b> a launch-week price that quietly doubles once the promotional period ends is a concrete reason to re-check a model's current price page before estimating a <a href="#projects">project</a>'s running cost (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://apicostcalc.com/blog/gemini-4-argon-api-price-doubles-december-1.html">apicostcalc.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
+          <div><h3>Nvidia announced a new open-weight Nemotron 4 model family on December 1 at GTC Washington, with Nemotron 4 Super as the first release and a smaller Nemotron 3.5 Decision model reportedly planned for mid-December</h3>
+            <p class="why"><b>Why it matters:</b> a second major hardware vendor shipping its own open-weight models, not just the chips to run them, is one more option worth comparing before picking a self-hosted base model for a <a href="#projects">project</a> (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html">cnbc.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
@@ -486,12 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Anthropic began trading on Nasdaq on November 19 under the ticker "ANT" after pricing its IPO at $83 a share, with shares opening around $111.50 — about 34% above that price — and reportedly touching a market value near $2 trillion before slipping back below $100 by midday on a down day for the wider market</h3>
             <p class="why"><b>Why it matters:</b> a debut that swings from a sharp opening pop to a midday pullback within hours is worth weighing before judging any AI employer's equity offer by its opening-day headline number alone (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/">techrepublic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-19</span><span class="pill sec">Security</span></div>
-          <div><h3>A November 19 Aikido review of 50 disclosed AI-related security incidents found exposed secrets, over-privileged accounts and weak isolation behind most of them, and noted that stolen credentials often turn quickly into costly unauthorized usage on AI platforms</h3>
-            <p class="why"><b>Why it matters:</b> an outside analysis landing on the exact same failure modes as this week's other breach stories is a reason to audit your own agent's credential scope before shipping it, not after (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.aikido.dev/blog/ai-incidents-root-causes-patterns">aikido.dev</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,40 +674,49 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping -->
-        <div class="pgcard pgtopic" data-topic="gradient-norm-clipping" id="pt-clip">
-          <span class="label">New this refresh · 2026-12-02 · connects to <a href="#L2">L2</a></span>
-          <h3>Toy: why training clips the gradient's length, not its direction</h3>
-          <p class="lede">Training a huge model like Amazon's newly announced Ergo risks the same old failure mode at any scale: a few bad batches can produce a gradient vector so large it blows the weights apart. Gradient clipping rescales that vector down to a maximum length (its norm) while keeping its direction. Drag the two components below and set a clip threshold to see when clipping kicks in. Simplified: real training clips across millions of parameters with running statistics; this is one 2D vector against a fixed threshold.</p>
+        <!-- HISTORY: agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-k-top-p-sampling" id="pt-samp">
+          <span class="label">New this refresh · 2026-12-03 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: top-k vs. top-p (nucleus) sampling</h3>
+          <p class="lede">Ten invented probabilities stand in for a language model's next-token scores — the kind of distribution a freshly launched model like Nemotron 4 or Ergo would produce at each generation step. Drag <b>k</b> to keep only the k highest-probability tokens, or <b>p</b> to keep the smallest set of tokens whose probabilities add up to at least p — that's nucleus sampling. Simplified: a real model scores tens of thousands of tokens from actual output logits; this toy fixes ten made-up numbers to show the mechanics, not a benchmark.</p>
           <div class="pt-ctl">
-            <label class="mono">Gradient x: <input type="range" id="pt-clip-x" min="-100" max="100" step="1" value="60"> <span id="pt-clip-xtxt"></span></label>
-            <label class="mono">Gradient y: <input type="range" id="pt-clip-y" min="-100" max="100" step="1" value="80"> <span id="pt-clip-ytxt"></span></label>
+            <label class="mono">k (top-k): <input type="range" id="pt-samp-k" min="1" max="10" step="1" value="3"> <span id="pt-samp-ktxt"></span></label>
+            <label class="mono">p (top-p): <input type="range" id="pt-samp-p" min="5" max="100" step="5" value="70"> <span id="pt-samp-ptxt"></span></label>
           </div>
-          <div class="pt-ctl">
-            <label class="mono">Clip threshold: <input type="range" id="pt-clip-t" min="10" max="150" step="1" value="50"> <span id="pt-clip-ttxt"></span></label>
-          </div>
-          <div class="pt-row"><span class="mono">‖gradient‖</span><div class="pt-track"><div class="pt-fill" id="pt-clip-fill"></div></div><span class="mono" id="pt-clip-normtxt"></span></div>
-          <p class="mono" id="pt-clip-readout"></p>
+          <div id="pt-samp-rows"></div>
+          <p class="mono" id="pt-samp-readout"></p>
           <script>(function(){
-          var xEl=document.getElementById("pt-clip-x"), yEl=document.getElementById("pt-clip-y"), tEl=document.getElementById("pt-clip-t");
-          var xTxt=document.getElementById("pt-clip-xtxt"), yTxt=document.getElementById("pt-clip-ytxt"), tTxt=document.getElementById("pt-clip-ttxt");
-          var fill=document.getElementById("pt-clip-fill"), normTxt=document.getElementById("pt-clip-normtxt"), readout=document.getElementById("pt-clip-readout");
+          var TOKENS=[["the",0.30],["a",0.20],["an",0.12],["this",0.09],["that",0.08],["some",0.06],["my",0.05],["any",0.04],["those",0.03],["every",0.03]];
+          var kEl=document.getElementById("pt-samp-k"), pEl=document.getElementById("pt-samp-p");
+          var kTxt=document.getElementById("pt-samp-ktxt"), pTxt=document.getElementById("pt-samp-ptxt");
+          var rows=document.getElementById("pt-samp-rows"), readout=document.getElementById("pt-samp-readout");
           function render(){
-            var x=parseInt(xEl.value,10)/10, y=parseInt(yEl.value,10)/10, t=parseInt(tEl.value,10)/10;
-            xTxt.textContent=x.toFixed(1); yTxt.textContent=y.toFixed(1); tTxt.textContent=t.toFixed(1);
-            var norm=Math.sqrt(x*x+y*y);
-            normTxt.textContent=norm.toFixed(2);
-            var pct=t>0?Math.min(100,(norm/t)*100):100;
-            fill.style.width=pct+"%";
-            if(norm>t){
-              var scale=t/norm;
-              var cx=x*scale, cy=y*scale;
-              readout.textContent="Toy readout: ‖gradient‖="+norm.toFixed(2)+" exceeds the threshold "+t.toFixed(1)+", so it is rescaled by "+scale.toFixed(3)+" to ("+cx.toFixed(2)+", "+cy.toFixed(2)+") — same direction, shorter step.";
-            } else {
-              readout.textContent="Toy readout: ‖gradient‖="+norm.toFixed(2)+" is within the threshold "+t.toFixed(1)+", so it passes through unclipped.";
+            var k=parseInt(kEl.value,10), p=parseInt(pEl.value,10)/100;
+            kTxt.textContent=k; pTxt.textContent=p.toFixed(2);
+            rows.textContent="";
+            var cum=0, pCount=0;
+            for(var i=0;i<TOKENS.length;i++){
+              cum+=TOKENS[i][1]; pCount=i+1;
+              if(cum>=p) break;
             }
+            for(var i=0;i<TOKENS.length;i++){
+              var tok=TOKENS[i][0], prob=TOKENS[i][1];
+              var inK=i<k, inP=i<pCount;
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.className="mono";
+              label.textContent=tok+(inK&&inP?" ●k+p":inK?" ●k":inP?" ●p":"");
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill"; fill.style.width=(prob*100)+"%";
+              if(!inK&&!inP) fill.style.opacity="0.35";
+              track.appendChild(fill);
+              var pct=document.createElement("span"); pct.className="mono"; pct.textContent=(prob*100).toFixed(0)+"%";
+              row.appendChild(label); row.appendChild(track); row.appendChild(pct);
+              rows.appendChild(row);
+            }
+            var diff=Math.abs(k-pCount);
+            readout.textContent="Toy readout: top-k="+k+" keeps the "+k+" highest-probability token(s). top-p="+p.toFixed(2)+" keeps "+pCount+" token(s), reaching "+(cum*100).toFixed(0)+"% cumulative probability. "+(diff===0?"Right now both methods keep exactly the same tokens.":"Right now they differ by "+diff+" token(s), since top-p adapts its cutoff to how peaked this distribution is.");
           }
-          [xEl,yEl,tEl].forEach(function(el){el.addEventListener("input",render);});
+          [kEl,pEl].forEach(function(el){el.addEventListener("input",render);});
           render();
           })();</script>
         </div>
