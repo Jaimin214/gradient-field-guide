@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-02T15:42:20">2026-12-02 15:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-02T19:41:37">2026-12-02 19:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -399,7 +399,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state rising">Rising</span><strong>A cloud vendor just entered the open-weight model race at full scale</strong><p>Amazon unveiled Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts coding model, at AWS re:Invent on December 1, serving it on Bedrock and in its Kiro coding agent at roughly $1 per million input tokens even as Anthropic, OpenAI and Google keep their newest flagship tiers gated. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier model API pricing keeps resetting right after launch</strong><p>Google reportedly doubled Gemini 4 Argon's introductory API rate on December 1 once its promotional window closed, and Alibaba's new Qwen4-Max flagship shipped API-only rather than open-weight — both reminders that a model's launch price and licensing terms rarely hold for long. → <a href="#L5">L5</a></p></div>
         <div><span class="state steady">Steady</span><strong>AI guidance keeps hardening into dated legal deadlines</strong><p>New EU AI Act prohibitions on non-consensual deepfakes and a content-labelling duty for older AI systems are reported to take effect December 2, 2026, alongside California's mandatory safety framework and the UK's closed consultation on agentic AI and data protection. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Bankruptcy court, not a privacy policy, decided who gets Character.AI's chat logs</strong><p>A Delaware judge reportedly overruled around 40 states' objections to the sale rules and ordered a privacy ombudsman before any data changes hands; the December 1 auction has now been held ahead of a December 3-4 sale hearing. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Agent safety is becoming its own research question, not just a product feature</strong><p>Two papers posted in late November and December argue that an agent's resistance to social engineering depends on the role it is playing, and that safety shown for individual agents doesn't carry over once they're combined into a multi-agent system. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Cloud platforms are shipping guardrails built specifically for AI agents</strong><p>At re:Invent, AWS previewed Greenlight, a policy-control layer that checks an agent's actions against approved rules before they run across Kiro, Claude Code and Codex, plus per-agent IAM identities — a sign agent governance is becoming its own product category. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
@@ -446,6 +446,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://openrouter.ai/bytedance-seed/seed-tts-3-0">openrouter.ai</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Research</span></div>
+          <div><h3>A new benchmark called VishingArena, posted December 1 and accepted to AAAI-27's AI Alignment track, reported that an AI agent's resistance to voice-phishing-style social engineering changes depending on the role it is playing in a conversation, not just the attack script used against it</h3>
+            <p class="why"><b>Why it matters:</b> if an <a href="#projects">agent project</a> ever takes calls or messages from strangers, this is a reminder to test it under adversarial roles, not just one scripted prompt (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://arxiv.org/abs/2612.01196">arxiv.org</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-11-28</span><span class="pill">Research</span></div>
+          <div><h3>A paper titled "Pandora's Toolbox," revised November 28, argued that whether a multi-agent system is safe generally cannot be verified in advance, and that agents individually shown to be safe can still misbehave once combined with others</h3>
+            <p class="why"><b>Why it matters:</b> a reason not to assume a multi-agent <a href="#projects">agent project</a> inherits safety just because each individual agent passed its own tests (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://arxiv.org/abs/2611.25325">arxiv.org</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-11-26</span><span class="pill">Local</span></div>
           <div><h3>Ollama shipped v0.40.19 in late November, continuing a fast release cadence that included November 21's v0.40.17 with a compact "Inkling 2 Mini" Apple Silicon model, improved concurrent request serving and tool-calling fixes</h3>
             <p class="why"><b>Why it matters:</b> local runtimes now ship point releases every few days, so pin an exact version in any <a href="#projects">project</a> that depends on one rather than assuming "latest" behaves the same way next week (<a href="#L4">L4</a>).</p>
@@ -480,18 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A November 19 Aikido review of 50 disclosed AI-related security incidents found exposed secrets, over-privileged accounts and weak isolation behind most of them, and noted that stolen credentials often turn quickly into costly unauthorized usage on AI platforms</h3>
             <p class="why"><b>Why it matters:</b> an outside analysis landing on the exact same failure modes as this week's other breach stories is a reason to audit your own agent's credential scope before shipping it, not after (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.aikido.dev/blog/ai-incidents-root-causes-patterns">aikido.dev</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-18</span><span class="pill sec">Security</span></div>
-          <div><h3>Reported around November 17-18, two poisoned releases of Microsoft's own official "agent-framework" Python package silently installed a credential stealer that ran at Python startup and could reach Azure and CI secrets, even on machines that never imported the package</h3>
-            <p class="why"><b>Why it matters:</b> an official vendor package on PyPI getting compromised, not a random typo-squat, is a reason to pin exact dependency versions and rotate secrets after any dependency update in an <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-16</span><span class="pill">Models</span></div>
-          <div><h3>Alibaba released Qwen4-Max on November 16 as a closed, API-only flagship with a reported 2.4-trillion-parameter total size and a 1-million-token context window, with open weights for smaller Qwen4 variants still unannounced</h3>
-            <p class="why"><b>Why it matters:</b> a major lab's newest flagship shipping API-only right after its predecessor shipped with open weights is a reminder not to assume every release from an "open" lab stays open (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/">technode.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,51 +674,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: top-p-nucleus-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error -->
-        <div class="pgcard pgtopic" data-topic="quantization-rounding-error" id="pt-quant">
-          <span class="label">New this refresh · 2026-12-02 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: what quantizing a weight actually throws away</h3>
-          <p class="lede">Local runtimes like Ollama ship models at different "bit" levels (Q8, Q4, Q2…) to shrink them for your laptop — the Qwen4-Max flagship in this week's feed shipped API-only instead, which is one reason smaller quantized local models matter. Pick a bit-width and a weight value below to see what plain rounding to that many levels does to it. Simplified: this rounds to a uniform grid over [-1, 1]; real quantizers use per-channel scales, zero-points and smarter schemes (GPTQ, AWQ, GGUF k-quants), so treat the error shown as illustrative, not a measured benchmark.</p>
+        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping -->
+        <div class="pgcard pgtopic" data-topic="gradient-norm-clipping" id="pt-clip">
+          <span class="label">New this refresh · 2026-12-02 · connects to <a href="#L2">L2</a></span>
+          <h3>Toy: why training clips the gradient's length, not its direction</h3>
+          <p class="lede">Training a huge model like Amazon's newly announced Ergo risks the same old failure mode at any scale: a few bad batches can produce a gradient vector so large it blows the weights apart. Gradient clipping rescales that vector down to a maximum length (its norm) while keeping its direction. Drag the two components below and set a clip threshold to see when clipping kicks in. Simplified: real training clips across millions of parameters with running statistics; this is one 2D vector against a fixed threshold.</p>
           <div class="pt-ctl">
-            <span class="mono">Bit-width:</span>
-            <button type="button" class="btn primary" id="pt-quant-8">8-bit (256 levels)</button>
-            <button type="button" class="btn" id="pt-quant-4">4-bit (16 levels)</button>
-            <button type="button" class="btn" id="pt-quant-2">2-bit (4 levels)</button>
+            <label class="mono">Gradient x: <input type="range" id="pt-clip-x" min="-100" max="100" step="1" value="60"> <span id="pt-clip-xtxt"></span></label>
+            <label class="mono">Gradient y: <input type="range" id="pt-clip-y" min="-100" max="100" step="1" value="80"> <span id="pt-clip-ytxt"></span></label>
           </div>
           <div class="pt-ctl">
-            <label class="mono">Weight value: <input type="range" id="pt-quant-val" min="-100" max="100" step="1" value="37"> <span id="pt-quant-valtxt">0.37</span></label>
+            <label class="mono">Clip threshold: <input type="range" id="pt-clip-t" min="10" max="150" step="1" value="50"> <span id="pt-clip-ttxt"></span></label>
           </div>
-          <div class="pt-row"><span class="mono">Rounding error</span><div class="pt-track"><div class="pt-fill" id="pt-quant-fill"></div></div><span class="mono" id="pt-quant-txt"></span></div>
-          <p class="mono" id="pt-quant-readout"></p>
+          <div class="pt-row"><span class="mono">‖gradient‖</span><div class="pt-track"><div class="pt-fill" id="pt-clip-fill"></div></div><span class="mono" id="pt-clip-normtxt"></span></div>
+          <p class="mono" id="pt-clip-readout"></p>
           <script>(function(){
-          var bits=8;
-          var valEl=document.getElementById("pt-quant-val"), valTxt=document.getElementById("pt-quant-valtxt");
-          var fill=document.getElementById("pt-quant-fill"), txt=document.getElementById("pt-quant-txt");
-          var readout=document.getElementById("pt-quant-readout");
-          var b8=document.getElementById("pt-quant-8"), b4=document.getElementById("pt-quant-4"), b2=document.getElementById("pt-quant-2");
-          function setBits(n,btn){
-            bits=n;
-            [b8,b4,b2].forEach(function(b){b.className="btn";});
-            btn.className="btn primary";
-            render();
-          }
-          b8.addEventListener("click",function(){setBits(8,b8);});
-          b4.addEventListener("click",function(){setBits(4,b4);});
-          b2.addEventListener("click",function(){setBits(2,b2);});
+          var xEl=document.getElementById("pt-clip-x"), yEl=document.getElementById("pt-clip-y"), tEl=document.getElementById("pt-clip-t");
+          var xTxt=document.getElementById("pt-clip-xtxt"), yTxt=document.getElementById("pt-clip-ytxt"), tTxt=document.getElementById("pt-clip-ttxt");
+          var fill=document.getElementById("pt-clip-fill"), normTxt=document.getElementById("pt-clip-normtxt"), readout=document.getElementById("pt-clip-readout");
           function render(){
-            var raw=parseInt(valEl.value,10)/100;
-            valTxt.textContent=raw.toFixed(2);
-            var levels=Math.pow(2,bits);
-            var step=2/(levels-1);
-            var quantized=Math.round((raw+1)/step)*step-1;
-            quantized=Math.max(-1,Math.min(1,quantized));
-            var err=Math.abs(raw-quantized);
-            var pct=raw!==0?(err/Math.abs(raw)*100):0;
-            txt.textContent=quantized.toFixed(3)+" (err "+err.toFixed(4)+")";
-            fill.style.width=Math.min(100,pct*2)+"%";
-            readout.textContent="Toy readout: at "+bits+"-bit ("+levels+" levels), a weight of "+raw.toFixed(2)+" rounds to "+quantized.toFixed(3)+", an absolute error of "+err.toFixed(4)+(raw!==0?" ("+pct.toFixed(1)+"% relative)":"")+".";
+            var x=parseInt(xEl.value,10)/10, y=parseInt(yEl.value,10)/10, t=parseInt(tEl.value,10)/10;
+            xTxt.textContent=x.toFixed(1); yTxt.textContent=y.toFixed(1); tTxt.textContent=t.toFixed(1);
+            var norm=Math.sqrt(x*x+y*y);
+            normTxt.textContent=norm.toFixed(2);
+            var pct=t>0?Math.min(100,(norm/t)*100):100;
+            fill.style.width=pct+"%";
+            if(norm>t){
+              var scale=t/norm;
+              var cx=x*scale, cy=y*scale;
+              readout.textContent="Toy readout: ‖gradient‖="+norm.toFixed(2)+" exceeds the threshold "+t.toFixed(1)+", so it is rescaled by "+scale.toFixed(3)+" to ("+cx.toFixed(2)+", "+cy.toFixed(2)+") — same direction, shorter step.";
+            } else {
+              readout.textContent="Toy readout: ‖gradient‖="+norm.toFixed(2)+" is within the threshold "+t.toFixed(1)+", so it passes through unclipped.";
+            }
           }
-          valEl.addEventListener("input",render);
+          [xEl,yEl,tEl].forEach(function(el){el.addEventListener("input",render);});
           render();
           })();</script>
         </div>
