@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-03T15:41:46">2026-12-03 15:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-03T19:41:35">2026-12-03 19:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,18 +396,30 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Hardware vendors are shipping their own open-weight frontier models</strong><p>Amazon's 1.1-trillion-parameter Ergo and Nvidia's new Nemotron 4 family both launched within the same two days, serving on Bedrock and via Nvidia's own hub respectively, even as Alibaba's new Qwen4-Max flagship shipped API-only rather than open-weight. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier model API pricing keeps resetting right after launch</strong><p>Google reportedly doubled Gemini 4 Argon's introductory API rate on December 1 once its promotional window closed, while Alibaba priced Qwen4-Max roughly 25% below its predecessor on the same day — both reminders that a model's launch-week price rarely holds for long. → <a href="#L5">L5</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI-generated propaganda just became dictionary-official</strong><p>Oxford University Press named &quot;slopaganda&quot; — propaganda made with generative AI and spread at scale — its 2026 word of the year on December 1, citing a reported roughly 1,300% jump in usage, a sign synthetic misinformation is now a mainstream concern. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Agent governance tooling is multiplying faster than proof that it works</strong><p>AWS previewed Greenlight, per-agent IAM identities and a now-GA Context graph for agents at re:Invent, just as a revised &quot;Pandora's Toolbox&quot; paper argued that whether a multi-agent system is safe generally can't be verified in advance. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Malicious &quot;skills&quot; are becoming a real supply-chain risk for coding agents</strong><p>Fake &quot;improved&quot; Claude Code skill listings carrying a Windows credential-stealing trojan stayed live on GitHub and a skills marketplace through late November, even after the uploader's account was removed. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agents are getting their own dedicated hardware</strong><p>Meta's $299 Muse Charm keychain and AWS's push to give every agent its own IAM identity both point the same way: agents are being treated as independent actors with their own device or credentials, not just an app running on your phone. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Binding AI-law deadlines are starting to land</strong><p>The EU AI Act's ban on non-consensual deepfakes and CSAM, plus a content-labelling duty, reportedly took effect December 2, even as the bloc pushed its main high-risk compliance deadline back a year — regulation is arriving in pieces, not all at once. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep nipping at closed frontier ones</strong><p>Amazon's 1.1-trillion-parameter Ergo and Nvidia's Nemotron 4 both shipped open-weight within two days of each other, while llama.cpp — the engine behind Ollama and LM Studio — reached a stable 1.0 release, a sign the tooling underneath local models is maturing too. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Foundation models are moving into wet-lab science</strong><p>Google DeepMind's CellGemma, released December 1, predicts how a human cell will respond to a drug before anyone runs the experiment, reported to beat a simple population-average baseline on all 32 of its benchmark tests. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>A bankruptcy court is deciding the fate of millions of AI chat logs</strong><p>A Delaware judge overruled state objections to Character Technologies' sale process on December 1, and the sale hearing that decides who buys the company — and its users' chat data — has reportedly since slipped from December 3-4 to December 7-8. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
+          <div><h3>Meta opened US orders on December 1 for Muse Charm, a $299 screen-and-microphone keychain that lets its Muse AI agent work without a phone, with the device itself reported to ship December 3</h3>
+            <p class="why"><b>Why it matters:</b> putting an agent on its own always-on hardware, where the owner still has to approve any spending or posts it makes, is a concrete example of the permission-gate pattern worth copying in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.macrumors.com/2026/12/01/meta-launches-muse-charm">macrumors.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
           <div><h3>New EU AI Act prohibitions on non-consensual deepfakes and CSAM, plus a content-labelling duty for AI systems already on the market, are reported to take effect December 2, 2026 under the bloc's Digital Omnibus amendments, while the main high-risk compliance deadline has been pushed back to December 2027</h3>
             <p class="why"><b>Why it matters:</b> a labelling duty for synthetic audio, image, video and text content is a concrete compliance detail worth knowing before you ship anything that generates media for EU users (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.euaiact.com/blog/eu-ai-act-compliance-deadlines">euaiact.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Research</span></div>
+          <div><h3>Google DeepMind released CellGemma on December 1, an open model built on Gemma 4 that predicts how a human cell will respond to a drug, immune signal or genetic edit, trained on roughly 564 million single-cell profiles</h3>
+            <p class="why"><b>Why it matters:</b> it's a concrete example of a general-purpose foundation-model architecture repointed at biology instead of text, worth knowing if you're weighing an AI-for-science angle on a <a href="#projects">project</a> (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">blog.google</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
@@ -441,7 +453,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
-          <div><h3>A Delaware bankruptcy judge reportedly overruled objections from roughly 40 states and the US Trustee to Character Technologies' Chapter 11 sale rules, keeping a $21.7 million Disney-led bid floor and ordering a consumer-privacy ombudsman before any user chat data can be sold, with a December 1 auction held ahead of a December 3-4 sale hearing</h3>
+          <div><h3>A Delaware bankruptcy judge reportedly overruled objections from roughly 40 states and the US Trustee to Character Technologies' Chapter 11 sale rules on December 1, keeping a $21.7 million Disney-led bid floor and ordering a consumer-privacy ombudsman before any user chat data can be sold; the sale hearing itself has reportedly since slipped from December 3-4 to December 7-8</h3>
             <p class="why"><b>Why it matters:</b> a court, not a company's privacy policy, is deciding what happens to millions of people's private chat logs once the company holding them goes bankrupt (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://ppc.land/judge-to-overrule-40-states-objections-to-character-ais-disney-sale-rules/">ppc.land</a></p></div>
         </li>
@@ -456,12 +468,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>AWS also previewed agent-specific IAM identities at re:Invent, giving each AI agent or workload its own credentials and permission scope instead of sharing a human user's, alongside a Bedrock Gateway preview for per-agent cost budgets</h3>
             <p class="why"><b>Why it matters:</b> most AI breaches this year trace back to over-privileged or shared credentials, so per-agent identity is a concrete pattern worth copying in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Models</span></div>
-          <div><h3>ByteDance's Seed TTS 3.0 reportedly took the top spot in Artificial Analysis's Controlled Voice Arena across 120 languages, priced near $20 per million characters — undercutting ElevenLabs' v4 Turbo and Cartesia's Sonic 3.6 on cost</h3>
-            <p class="why"><b>Why it matters:</b> voice is becoming as competitive and commoditized a model category as text, worth knowing before adding a voice interface to a <a href="#projects">project</a> on a budget (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://openrouter.ai/bytedance-seed/seed-tts-3-0">openrouter.ai</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Research</span></div>
@@ -482,16 +488,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://arxiv.org/abs/2611.25325">arxiv.org</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-26</span><span class="pill">Local</span></div>
-          <div><h3>Ollama shipped v0.40.19 in late November, continuing a fast release cadence that included November 21's v0.40.17 with a compact "Inkling 2 Mini" Apple Silicon model, improved concurrent request serving and tool-calling fixes</h3>
-            <p class="why"><b>Why it matters:</b> local runtimes now ship point releases every few days, so pin an exact version in any <a href="#projects">project</a> that depends on one rather than assuming "latest" behaves the same way next week (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://en.wikipedia.org/wiki/Ollama">en.wikipedia.org</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-24</span><span class="pill">Industry</span></div>
-          <div><h3>Anthropic's Claude Sonnet 4.5 is on a tentative retirement schedule from the Claude API on November 30, with Claude Sonnet 5.5 listed as the recommended replacement for anyone still pinned to the older model</h3>
-            <p class="why"><b>Why it matters:</b> a hard model cutoff is a concrete reminder to check which model string your own API calls or <a href="#projects">project</a> code are pinned to before a deadline breaks them (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://platform.claude.com/docs/en/resources/model-deprecations">platform.claude.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
+          <div><h3>llama.cpp reached a stable v1.0.0 release on November 13 alongside ggml v1.0.0, adopting semantic versioning and removing 35 deprecated functions from its API after more than three years of development</h3>
+            <p class="why"><b>Why it matters:</b> llama.cpp is the engine behind Ollama and LM Studio, so a stable API contract means you can pin a version for a <a href="#projects">local-inference project</a> with less fear of it breaking on the next upgrade (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/">deeplearning.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,41 +674,48 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: bpe-tokenizer-merge-steps, agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings -->
-        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cs">
-          <span class="label">New this refresh · 2026-12-03 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: cosine similarity of embeddings</h3>
-          <p class="lede">Drag the two angle sliders to point two toy "embedding" vectors in different directions, the way a search or RAG system compares a query embedding to a document embedding. The score below is their cosine similarity: 1 means pointing the same way (very similar meaning), 0 means unrelated, -1 means opposite. Simplified: real embeddings have hundreds of dimensions, not two, and rarely land exactly on "opposite."</p>
+        <!-- HISTORY: agent-risk-tier-approval, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget -->
+        <div class="pgcard pgtopic" data-topic="context-window-budget" id="pt-cw">
+          <span class="label">New this refresh · 2026-12-03 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: context-window budget calculator</h3>
+          <p class="lede">Pick a context-window size, then drag the sliders for the system prompt, chat history, and retrieved documents (as in RAG) and the output you want to reserve. The bars show each slice's share of the window, and the total bar turns red if you've gone over budget. Simplified: it assumes roughly 1.3 tokens per word and ignores per-model overhead like reserved formatting tokens, so treat it as a feel-for-scale toy, not a billing estimate.</p>
           <div class="pt-ctl">
-            <label class="mono">Vector A angle: <input type="range" id="pt-cs-a" min="0" max="359" step="1" value="30"> <span id="pt-cs-atxt"></span></label>
-            <label class="mono">Vector B angle: <input type="range" id="pt-cs-b" min="0" max="359" step="1" value="60"> <span id="pt-cs-btxt"></span></label>
+            <label class="mono">Context window: <select id="pt-cw-win"><option value="8000">8K</option><option value="32000">32K</option><option value="128000" selected>128K</option><option value="200000">200K</option><option value="1000000">1M (e.g. Amazon Ergo)</option></select></label>
           </div>
-          <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
-            <div style="position:relative;width:120px;height:120px;border:1px solid var(--line);border-radius:50%;flex:none">
-              <div id="pt-cs-arrowa" style="position:absolute;left:50%;top:50%;width:50px;height:2px;background:var(--accent);transform-origin:0 50%"></div>
-              <div id="pt-cs-arrowb" style="position:absolute;left:50%;top:50%;width:50px;height:2px;background:var(--signal);transform-origin:0 50%"></div>
-            </div>
-            <div class="pt-row" style="flex:1;min-width:200px"><span class="mono" id="pt-cs-score">cos = 0.00</span><div class="pt-track"><div class="pt-fill" id="pt-cs-fill"></div></div><span class="mono" id="pt-cs-label">unrelated</span></div>
+          <div class="pt-ctl">
+            <label class="mono">System prompt: <input type="range" id="pt-cw-sys" min="0" max="4000" step="100" value="600"> <span id="pt-cw-systxt"></span></label>
+            <label class="mono">Chat history: <input type="range" id="pt-cw-hist" min="0" max="100000" step="1000" value="15000"> <span id="pt-cw-histtxt"></span></label>
+            <label class="mono">Retrieved docs: <input type="range" id="pt-cw-rag" min="0" max="100000" step="1000" value="10000"> <span id="pt-cw-ragtxt"></span></label>
+            <label class="mono">Output reserve: <input type="range" id="pt-cw-out" min="500" max="8000" step="500" value="2000"> <span id="pt-cw-outtxt"></span></label>
           </div>
+          <div class="pt-row"><span class="mono">System</span><div class="pt-track"><div class="pt-fill" id="pt-cw-fillsys"></div></div><span class="mono" id="pt-cw-pctsys"></span></div>
+          <div class="pt-row"><span class="mono">History</span><div class="pt-track"><div class="pt-fill" id="pt-cw-fillhist"></div></div><span class="mono" id="pt-cw-pcthist"></span></div>
+          <div class="pt-row"><span class="mono">Docs</span><div class="pt-track"><div class="pt-fill" id="pt-cw-fillrag"></div></div><span class="mono" id="pt-cw-pctrag"></span></div>
+          <div class="pt-row"><span class="mono">Output</span><div class="pt-track"><div class="pt-fill" id="pt-cw-fillout"></div></div><span class="mono" id="pt-cw-pctout"></span></div>
+          <div class="pt-row"><span class="mono" id="pt-cw-total"></span><div class="pt-track"><div class="pt-fill" id="pt-cw-filltotal"></div></div><span class="mono" id="pt-cw-status"></span></div>
           <script>(function(){
-          var aEl=document.getElementById("pt-cs-a"), bEl=document.getElementById("pt-cs-b");
-          var atxt=document.getElementById("pt-cs-atxt"), btxt=document.getElementById("pt-cs-btxt");
-          var arrowA=document.getElementById("pt-cs-arrowa"), arrowB=document.getElementById("pt-cs-arrowb");
-          var scoreEl=document.getElementById("pt-cs-score"), fillEl=document.getElementById("pt-cs-fill"), labelEl=document.getElementById("pt-cs-label");
+          var ids=["win","sys","hist","rag","out"], el={};
+          ids.forEach(function(k){el[k]=document.getElementById("pt-cw-"+k);});
+          ["sys","hist","rag","out"].forEach(function(k){el[k+"txt"]=document.getElementById("pt-cw-"+k+"txt");el["fill"+k]=document.getElementById("pt-cw-fill"+k);el["pct"+k]=document.getElementById("pt-cw-pct"+k);});
+          var totalEl=document.getElementById("pt-cw-total"), fillTotal=document.getElementById("pt-cw-filltotal"), statusEl=document.getElementById("pt-cw-status");
+          function fmt(n){return n>=1000 ? (n/1000)+"k" : String(n);}
           function render(){
-            var a=parseInt(aEl.value,10), b=parseInt(bEl.value,10);
-            atxt.textContent=a+"°"; btxt.textContent=b+"°";
-            arrowA.style.transform="rotate("+a+"deg)";
-            arrowB.style.transform="rotate("+b+"deg)";
-            var rad=(a-b)*Math.PI/180;
-            var cos=Math.cos(rad);
-            scoreEl.textContent="cos = "+cos.toFixed(2);
-            fillEl.style.width=((cos+1)/2*100)+"%";
-            var label = cos>0.7 ? "very similar" : cos>0.2 ? "somewhat related" : cos>-0.2 ? "unrelated" : cos>-0.7 ? "somewhat opposite" : "opposite";
-            labelEl.textContent=label;
+            var win=parseInt(el.win.value,10);
+            var vals={sys:parseInt(el.sys.value,10), hist:parseInt(el.hist.value,10), rag:parseInt(el.rag.value,10), out:parseInt(el.out.value,10)};
+            var total=vals.sys+vals.hist+vals.rag+vals.out;
+            ["sys","hist","rag","out"].forEach(function(k){
+              el[k+"txt"].textContent=fmt(vals[k])+" tok";
+              el["fill"+k].style.width=Math.min(100, vals[k]/win*100)+"%";
+              el["pct"+k].textContent=(vals[k]/win*100).toFixed(1)+"%";
+            });
+            var over = total>win;
+            totalEl.textContent="Total "+fmt(total)+" / "+fmt(win);
+            fillTotal.style.width=Math.min(100, total/win*100)+"%";
+            fillTotal.style.background = over ? "var(--signal)" : "var(--accent)";
+            statusEl.textContent = over ? "over budget by "+fmt(total-win) : fmt(win-total)+" tok free";
+            statusEl.style.color = over ? "var(--signal)" : "var(--muted)";
           }
-          aEl.addEventListener("input", render);
-          bEl.addEventListener("input", render);
+          ids.forEach(function(k){el[k].addEventListener("input", render);});
           render();
           })();</script>
         </div>
