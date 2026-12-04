@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-04T10:41:16">2026-12-04 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-04T15:39:12">2026-12-04 15:39</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agents are getting their own dedicated hardware and identities</strong><p>Meta's $299 Muse Charm keychain, AWS's new per-agent IAM identities, and a fresh wave of agent-tuned silicon (Graviton5, Trainium4, Nvidia Vera Rubin) announced at re:Invent all point the same way: agents are being treated as independent actors with their own device, credentials, and now dedicated compute, not just an app running on your phone. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agents are picking up their own guardrails, identities and hardware</strong><p>AWS's new per-agent IAM identities and Greenlight policy checks, plus Meta's $299 Muse Charm keychain that runs an agent off-phone, all point the same way: agents are being treated as independent actors that need their own credentials and permission gates, not just an app running inside someone else's account. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Binding AI-law deadlines are landing in pieces</strong><p>The EU AI Act's ban on non-consensual deepfakes and CSAM, plus a content-labelling duty, reportedly took effect December 2, even as the bloc pushed its main high-risk compliance deadline back a year — regulation is arriving in installments, not all at once. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models and local tooling keep maturing together</strong><p>Amazon's 1.1-trillion-parameter Ergo and Nvidia's Nemotron 4 both shipped open-weight within two days of each other, and llama.cpp reportedly added support for Xiaomi's sparse-MoE MiMo-V2.5 — the open side of the field keeps shipping at a steady clip. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Two frontier labs' roadmaps are moving through rumor before any press release</strong><p>A tracker reported Anthropic's next flagship pretraining slipping roughly six weeks to a January 2027 start, and separate reporting says Google DeepMind has quietly moved Gemini 4 into early post-training toward a release before year-end — neither lab has confirmed its own timeline publicly. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>NeurIPS week is about to reset the research agenda</strong><p>AI's largest research conference runs in Sydney December 6–12, with the main technical program December 8–10 — the accepted papers and best-paper picks that come out of it are usually the fastest signal for which research directions move toward products next year. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open and decision models keep filling in every point on the cost curve</strong><p>A 1.1-trillion-parameter Ergo, Nvidia's Nemotron 4, a sparse-MoE MiMo-V2.5 for llama.cpp, and now a small decision-focused d1.3-ultra from Liquid AI all shipped within weeks of each other — the open side of the field is covering everything from frontier-scale to pocket-sized. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>A frontier lab's roadmap is moving through rumor before any press release</strong><p>A tracker reported Anthropic's next flagship pretraining slipping roughly six weeks to a January 2027 start, a claim Anthropic itself has not confirmed — a reminder that release dates travel through secondhand reporting long before an official blog post. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>NeurIPS week is putting safety-audit limits under the microscope</strong><p>Alongside the usual wave of accepted papers, a result tied to this week's conference argues a model can hide an entire extra capability inside its weights with cryptography so that no amount of red-teaming on the released weights ever finds it. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -408,6 +408,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>NeurIPS 2026, the field's largest research conference, opens in Sydney on December 6 and runs through December 12, with the main technical program on December 8–10 and satellite events in Atlanta and Paris</h3>
             <p class="why"><b>Why it matters:</b> the accepted-paper list and best-paper awards from NeurIPS each year are a fast way to spot which research directions (<a href="#L7">L7</a>) are about to move from arXiv into products.</p>
             <p class="src"><a href="https://neurips.cc/Conferences/2026/Dates">neurips.cc</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Safety</span></div>
+          <div><h3>A paper tied to NeurIPS 2026 reportedly demonstrated hiding an entire extra computation inside a model's weights using cryptographic encryption, so the hidden capability only runs when it sees a secret trigger and otherwise looks statistically identical to an ordinary, unbackdoored model</h3>
+            <p class="why"><b>Why it matters:</b> most safety audits work by trying to elicit bad behavior from a model's weights, and this result argues that a cryptographically hidden backdoor can survive that kind of audit even with full weight access (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://arxiv.org/abs/2604.27426">arxiv.org</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
@@ -438,12 +444,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>AWS announced general availability of AWS Context at re:Invent on December 1, a context graph that gives AI agents a shared, governed map of a company's data, business terms and rules, with results reported to trace back to source and inherit existing IAM permissions</h3>
             <p class="why"><b>Why it matters:</b> a dedicated shared-understanding layer for agents, alongside the per-agent identity and policy-check tools AWS also previewed, is worth studying before wiring an <a href="#projects">agent project</a> up to real company data (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation">aboutamazon.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
-          <div><h3>AWS re:Invent's December 1 keynote also leaned on hardware for its agent push: ninth-generation Graviton5-based EC2 instances, new Nvidia Vera Rubin-based infrastructure, a Trainium4 performance update, and a new approach reported to pair agentic AI with automated reasoning to hunt for software bugs</h3>
-            <p class="why"><b>Why it matters:</b> cloud vendors are now pitching custom silicon and reasoning-backed tooling as part of the same agent story as per-agent identities and policy checks, worth factoring into how you budget compute for an <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/">eweek.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
@@ -482,10 +482,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Models</span></div>
-          <div><h3>Google DeepMind has reportedly moved Gemini 4 into early post-training and is targeting a release before the end of 2026, per industry previews, though Google itself has not confirmed a launch date</h3>
-            <p class="why"><b>Why it matters:</b> like Anthropic's reported pretraining delay above, this is another reminder that frontier release timing travels through secondhand reporting well before an official blog post (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://www.thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442">thehansindia.com</a></p></div>
+          <div class="when"><span class="mono">Nov 2026</span><span class="pill">Models</span></div>
+          <div><h3>Liquid AI's d1.3-ultra, a small decision-focused model, reportedly tied the top score on Artificial Analysis's Decision Index benchmark at roughly 60% lower cost per task than the previous leader, a 31-billion-parameter model</h3>
+            <p class="why"><b>Why it matters:</b> a specialist model that matches a much larger one on decision-making at a fraction of the cost is the kind of economics worth comparing before picking which model drives the tool-calling loop in an <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://artificialanalysis.ai/decision-models/d1-3-ultra">artificialanalysis.ai</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
@@ -674,45 +674,53 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scaling">
+        <!-- HISTORY: speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing -->
+        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
           <span class="label">New this refresh · 2026-12-04 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: the scaling-law curve</h3>
-          <p class="lede">Drag the slider to scale up a toy model's parameter count and watch the loss fall along a power-law curve: big gains at first, then flattening — diminishing returns, not a plateau. This week's news had two open-weight labs (AWS, Nvidia) and a 1.1-trillion-parameter model ship within days of each other, which is exactly the kind of scale this curve is about. Simplified: the curve is an illustrative power law, not a real benchmark's measured numbers, and it ignores training-data size and compute budget, which matter as much as parameter count in real scaling laws.</p>
+          <h3>Toy: mixture-of-experts routing</h3>
+          <p class="lede">Type a prompt (or use the sample) and watch a toy router send each word to one of four "experts" based on a simple hash, lighting up only the experts that fire. This is the trick behind this week's sparse-MoE releases (Ergo, Nemotron 4, MiMo-V2.5): a model can have huge total parameter count while only a small slice activates per token. Simplified: a real router is a trained neural network balancing load and quality, not a hash, and real experts hold full feed-forward layers, not single words.</p>
           <div class="pt-ctl">
-            <label class="mono">Parameters: <input type="range" id="pt-scale-size" min="0" max="30" value="0" step="1" aria-label="Model size, log scale"></label>
-            <span class="mono" id="pt-scale-size-val"></span>
+            <input type="text" id="pt-moe-input" class="mono" style="flex:1;min-width:200px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)" value="attention is all you need for sparse routing" aria-label="Prompt to route">
+            <button type="button" class="btn" id="pt-moe-sample">Try another sample</button>
           </div>
-          <div class="pt-row">
-            <span class="mono">Toy loss</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-scale-fill"></div></div>
-            <span class="mono" id="pt-scale-val"></span>
-          </div>
-          <p class="mono" id="pt-scale-note"></p>
+          <div class="pt-ctl" id="pt-moe-experts"></div>
+          <p class="mono" id="pt-moe-note"></p>
           <script>(function(){
-          var sizeEl=document.getElementById("pt-scale-size"), sizeVal=document.getElementById("pt-scale-size-val");
-          var fillEl=document.getElementById("pt-scale-fill"), lossVal=document.getElementById("pt-scale-val"), noteEl=document.getElementById("pt-scale-note");
-          var FLOOR=1.5, COEF=3, EXP=0.15, START=FLOOR+COEF;
-          function lossAt(step){
-            var n=Math.pow(10, step*0.1);
-            return {n:n, loss:FLOOR+COEF/Math.pow(n,EXP)};
+          var inputEl=document.getElementById("pt-moe-input"), sampleBtn=document.getElementById("pt-moe-sample");
+          var expertsEl=document.getElementById("pt-moe-experts"), noteEl=document.getElementById("pt-moe-note");
+          var N=4;
+          var SAMPLES=["route each token to its best-fit expert","only two of eight experts fire per token","sparse models trade compute for parameter count","a trained gate network picks the active experts"];
+          var sampleIdx=0;
+          function hash(word){
+            var h=0;
+            for(var i=0;i<word.length;i++){ h=(h*31+word.charCodeAt(i))>>>0; }
+            return h%N;
           }
           function render(){
-            var step=parseInt(sizeEl.value,10);
-            var cur=lossAt(step);
-            var label=cur.n<1000 ? (Math.round(cur.n*10)/10+"B params") : (Math.round(cur.n/100)/10+"T params");
-            sizeVal.textContent=label;
-            lossVal.textContent="toy loss "+cur.loss.toFixed(3);
-            var progress=Math.max(0,Math.min(1,(START-cur.loss)/(START-FLOOR)));
-            fillEl.style.width=(progress*100).toFixed(0)+"%";
-            if(step===0){
-              noteEl.textContent="Drag right to 10x the size, then 10x again — notice each further 10x buys a smaller loss drop.";
-            } else {
-              var prev=lossAt(step-1);
-              noteEl.textContent="Last step's loss drop: "+(prev.loss-cur.loss).toFixed(3)+" — scaling still helps, just less per unit of compute.";
+            var words=inputEl.value.toLowerCase().split(/\s+/).filter(Boolean);
+            var counts=[0,0,0,0];
+            words.forEach(function(w){ counts[hash(w)]++; });
+            expertsEl.innerHTML="";
+            for(var i=0;i<N;i++){
+              var box=document.createElement("span");
+              box.className="mono";
+              box.style.padding="6px 10px";
+              box.style.borderRadius="6px";
+              box.style.border="1px solid var(--line)";
+              box.style.background=counts[i]>0 ? "var(--accent)" : "var(--surface)";
+              box.style.color=counts[i]>0 ? "#fff" : "var(--ink)";
+              box.textContent="Expert "+(i+1)+": "+counts[i];
+              expertsEl.appendChild(box);
             }
+            var active=counts.filter(function(c){return c>0;}).length;
+            noteEl.textContent=words.length+" tokens routed across "+active+" of "+N+" experts active this pass.";
           }
-          sizeEl.addEventListener("input", render);
+          inputEl.addEventListener("input", render);
+          sampleBtn.addEventListener("click", function(){
+            sampleIdx=(sampleIdx+1)%SAMPLES.length;
+            inputEl.value=SAMPLES[sampleIdx];
+            render();
+          });
           render();
           })();</script>
         </div>
