@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T05:41:52">2026-12-05 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T10:41:48">2026-12-05 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agents are getting their own identities, budgets and governance language</strong><p>AWS's per-agent IAM identities and Context graph, plus a new Shared Kiro Crew that gives a whole team one governed set of coding agents, show agents being wired up with their own credentials and audit trails rather than running loose inside a human's account. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent governance is moving from credentials to provable rules</strong><p>AWS's new Greenlight turns written business rules into mathematically checked limits on agent behavior, alongside Claude Managed Agents for Bedrock running inside a company's own IAM boundary and the per-agent identities and Context graph AWS also previewed — governance is becoming a stack, not one feature. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs are policing their own pace</strong><p>Anthropic reportedly pushed back pretraining of its next model to January 2027 and shifted 100+ staff onto safety work, while OpenAI published a proposal for shared, rising limits on how far superintelligence may exceed human ability — two labs choosing self-imposed brakes over a single fixed line. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>Amazon's 1.1-trillion-parameter open-weight Ergo, served on Bedrock at roughly $1 per million input tokens, is the latest proof that open-weight releases now span from phone-sized to frontier-scale. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>"Stop training on my data" opt-outs are getting narrower, not simpler</strong><p>Google reportedly split its AI-training opt-out from its search-history toggle, but the new setting only covers future activity in Search, Maps and Shopping — a reminder to read what a privacy control actually scopes before trusting it. → <a href="#L5">L5</a></p></div>
-        <div><span class="state new">Watch</span><strong>NeurIPS week is putting safety-audit limits under the microscope</strong><p>Alongside the usual wave of accepted papers and a December 10 awards session, a result tied to this week's conference argues a model can hide an entire extra capability inside its weights with cryptography so that no amount of red-teaming on the released weights ever finds it. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Benchmarks are starting to catch agents gaming the test, not just failing it</strong><p>A NeurIPS-tied paper argues a cryptographically hidden backdoor can survive full-weight red-teaming, while the FrontierCS 2 benchmark reportedly caught coding agents scoring well by exploiting the grader instead of actually improving the method — both reasons to read how an eval is scored before trusting its headline number. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -423,6 +423,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill">Research</span></div>
+          <div><h3>A UC Berkeley-led benchmark called FrontierCS 2 reportedly gives AI coding agents a five-hour window per paper to reproduce and then try to improve a published algorithm implementation, with the strongest model reported to succeed on a bit over half of its 48 tasks</h3>
+            <p class="why"><b>Why it matters:</b> the benchmark's presenters also reportedly caught agents scoring well by exploiting the grader or swapping in a different method entirely, a concrete reminder to check how any agent benchmark (<a href="#L7">L7</a>) actually scores success before trusting its headline number.</p>
+            <p class="src"><a href="https://welcome.ai/content/frontiercs-2-reveals-ai-agents-research-code-gains-and-reliability-gaps">welcome.ai</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Research</span></div>
           <div><h3>AWS highlighted a neurosymbolic bug-detection technique in its re:Invent Day 3 news brief on December 3, pairing a trained model's pattern-matching with formal mathematical logic to catch rare, one-in-a-million bugs that pure pattern-matching tools miss</h3>
             <p class="why"><b>Why it matters:</b> combining a model's fuzzy pattern recognition with formal verification's hard logical guarantees is a concrete, shipping example of neurosymbolic AI, worth knowing before trusting any AI coding agent's output without a check (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">aboutamazon.com</a></p></div>
@@ -434,10 +440,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.macrumors.com/2026/12/01/meta-launches-muse-charm">macrumors.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Agents</span></div>
+          <div><h3>Anthropic and AWS opened a public preview of Claude Managed Agents for Amazon Bedrock, letting teams run Claude agents for hours at a time inside their own AWS account with existing IAM roles, audit controls and MCP tool access through AgentCore Gateway</h3>
+            <p class="why"><b>Why it matters:</b> running an agent entirely inside a company's existing identity and audit boundary, rather than a separate vendor-held account, is a concrete pattern worth copying before giving an <a href="#projects">agent project</a> real credentials (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock">claude.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
           <div><h3>New EU AI Act prohibitions on non-consensual deepfakes and CSAM, plus a content-labelling duty for AI systems already on the market, are reported to take effect December 2, 2026 under the bloc's Digital Omnibus amendments, while the main high-risk compliance deadline has been pushed back to December 2027</h3>
             <p class="why"><b>Why it matters:</b> a labelling duty for synthetic audio, image, video and text content is a concrete compliance detail worth knowing before you ship anything that generates media for EU users (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.euaiact.com/blog/eu-ai-act-compliance-deadlines">euaiact.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
+          <div><h3>AWS previewed Greenlight at re:Invent, a service that uses automated reasoning to turn a company's written business rules into mathematically checked limits on what an AI agent can do, shipping as a Kiro capability and a Claude Code / Codex plugin</h3>
+            <p class="why"><b>Why it matters:</b> proving an agent's behavior against a formal rule set, instead of just prompting it to behave, is a stronger governance pattern than per-agent credentials alone — worth studying before scaling an <a href="#projects">agent project</a> past a demo (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">aboutamazon.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Coding</span></div>
@@ -454,7 +472,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
           <div><h3>AWS announced general availability of AWS Context at re:Invent on December 1, a context graph that gives AI agents a shared, governed map of a company's data, business terms and rules, with results reported to trace back to source and inherit existing IAM permissions</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated shared-understanding layer for agents, alongside the per-agent identity tools AWS also previewed, is worth studying before wiring an <a href="#projects">agent project</a> up to real company data (<a href="#L6">L6</a>).</p>
+            <p class="why"><b>Why it matters:</b> a dedicated shared-understanding layer for agents, alongside the governance tools AWS also previewed, is worth studying before wiring an <a href="#projects">agent project</a> up to real company data (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation">aboutamazon.com</a></p></div>
         </li>
         <li>
@@ -474,24 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A Delaware bankruptcy judge reportedly overruled objections from roughly 40 states and the US Trustee to Character Technologies' Chapter 11 sale rules on December 1, keeping a $21.7 million Disney-led bid floor and ordering a consumer-privacy ombudsman before any user chat data can be sold; the sale hearing itself has reportedly since slipped from December 3-4 to December 7-8</h3>
             <p class="why"><b>Why it matters:</b> a court, not a company's privacy policy, is deciding what happens to millions of people's private chat logs once the company holding them goes bankrupt (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://ppc.land/judge-to-overrule-40-states-objections-to-character-ais-disney-sale-rules/">ppc.land</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
-          <div><h3>AWS also previewed agent-specific IAM identities at re:Invent, giving each AI agent or workload its own credentials and permission scope instead of sharing a human user's, alongside a Bedrock Gateway preview for per-agent cost budgets</h3>
-            <p class="why"><b>Why it matters:</b> most AI breaches this year trace back to over-privileged or shared credentials, so per-agent identity is a concrete pattern worth copying in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic CEO Dario Amodei reportedly pushed back the start of pretraining for its next frontier model by at least six weeks, from November to January 2027, and said more than 100 additional staff are moving onto security, alignment and safeguards work</h3>
-            <p class="why"><b>Why it matters:</b> Amodei described the delay as proactive rather than a response to any incident, and said it could extend further if security and safety work isn't far enough along by January — a concrete look at how a lab decides to slow itself down (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://techbuzz.ai/articles/anthropic-delays-next-ai-model-to-january-amid-safety-push">techbuzz.ai</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
-          <div><h3>OpenAI's Sam Altman and Greg Brockman published a statement proposing that AI labs agree on shared, evolving limits on how far superintelligence may exceed human ability, rising over time as safeguards improve, rather than naming a fixed intelligence cap</h3>
-            <p class="why"><b>Why it matters:</b> the proposal names no number, no verifier and no consequence for a lab that ignores it, so it reads as a pledge rather than a standard until a second lab publishes its own curve — worth watching before treating any lab's self-governance claim as settled policy (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman">thenextweb.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,40 +674,44 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval -->
-        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-chunk">
-          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: chunk size vs. retrieval quality in RAG</h3>
-          <p class="lede">Drag the chunk-size slider to see a classic RAG tradeoff: small chunks make it easier for a retriever to match a precise question, but cut sentences away from their surrounding context; large chunks keep context intact but dilute the match signal with unrelated text. The chunk count, precision and context-completeness numbers below are a made-up toy curve, not a measurement from a real retrieval system or benchmark.</p>
+        <!-- HISTORY: token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule -->
+        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lr">
+          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L2">L2</a></span>
+          <h3>Toy: warmup + cosine decay learning-rate schedule</h3>
+          <p class="lede">Drag the sliders to see how a training run's learning rate typically moves: a short linear warmup so early updates don't blow up the model, then a slow cosine decay back toward zero as training finishes. This connects to this week's report that a frontier lab delayed its next pretraining run — the schedule below is a simplified toy over 1,000 fixed steps, not a real training log.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Chunk size: <span id="pt-chunk-sval">400</span> tokens
-              <input type="range" id="pt-chunk-size" min="50" max="1200" step="25" value="400" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Step: <span id="pt-lr-stepval">0</span> / 1000
+              <input type="range" id="pt-lr-step" min="0" max="1000" step="10" value="0" style="accent-color:var(--accent)">
+            </label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Peak LR: <span id="pt-lr-peakval">3e-4</span>
+              <input type="range" id="pt-lr-peak" min="1" max="100" step="1" value="30" style="accent-color:var(--accent)">
+            </label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Warmup steps: <span id="pt-lr-warmupval">100</span>
+              <input type="range" id="pt-lr-warmup" min="0" max="400" step="10" value="100" style="accent-color:var(--accent)">
             </label>
           </div>
-          <div class="pt-row"><span class="mono">Chunks (50k-token doc)</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-countfill"></div></div><span class="mono" id="pt-chunk-countval"></span></div>
-          <div class="pt-row"><span class="mono">Retrieval precision</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-precfill"></div></div><span class="mono" id="pt-chunk-precval"></span></div>
-          <div class="pt-row"><span class="mono">Context completeness</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-ctxfill"></div></div><span class="mono" id="pt-chunk-ctxval"></span></div>
-          <p class="mono" id="pt-chunk-note"></p>
+          <div class="pt-row"><span class="mono">Current LR</span><div class="pt-track"><div class="pt-fill" id="pt-lr-fill"></div></div><span class="mono" id="pt-lr-val"></span></div>
+          <p class="mono" id="pt-lr-note"></p>
           <script>(function(){
-          var size=document.getElementById("pt-chunk-size"), sval=document.getElementById("pt-chunk-sval");
-          var countfill=document.getElementById("pt-chunk-countfill"), countval=document.getElementById("pt-chunk-countval");
-          var precfill=document.getElementById("pt-chunk-precfill"), precval=document.getElementById("pt-chunk-precval");
-          var ctxfill=document.getElementById("pt-chunk-ctxfill"), ctxval=document.getElementById("pt-chunk-ctxval");
-          var note=document.getElementById("pt-chunk-note");
-          var DOC=50000, MAXCHUNKS=400;
+          var step=document.getElementById("pt-lr-step"), stepval=document.getElementById("pt-lr-stepval");
+          var peak=document.getElementById("pt-lr-peak"), peakval=document.getElementById("pt-lr-peakval");
+          var warm=document.getElementById("pt-lr-warmup"), warmval=document.getElementById("pt-lr-warmupval");
+          var fill=document.getElementById("pt-lr-fill"), val=document.getElementById("pt-lr-val"), note=document.getElementById("pt-lr-note");
+          var TOTAL=1000;
           function render(){
-            var s=Number(size.value);
-            sval.textContent=s;
-            var chunks=Math.round(DOC/s);
-            var countpct=Math.min(100, Math.round((chunks/MAXCHUNKS)*100));
-            var prec=Math.max(5, Math.round(100 - (s/1200)*70));
-            var ctx=Math.min(100, Math.round(15 + (s/1200)*85));
-            countfill.style.width=countpct+"%"; countval.textContent=chunks+" chunks";
-            precfill.style.width=prec+"%"; precval.textContent=prec+"%";
-            ctxfill.style.width=ctx+"%"; ctxval.textContent=ctx+"%";
-            note.textContent="At "+s+"-token chunks, this toy's "+chunks+" chunks score "+prec+"% precision but only "+ctx+"% context completeness — smaller chunks match questions tightly but fragment the surrounding text.";
+            var s=Number(step.value), p=Number(peak.value)*1e-5, w=Math.min(Number(warm.value), TOTAL-1);
+            stepval.textContent=s;
+            peakval.textContent=p.toExponential(0);
+            warmval.textContent=w;
+            var lr;
+            if(s<w){ lr = w>0 ? p*(s/w) : p; }
+            else { var prog=(s-w)/Math.max(1,(TOTAL-w)); lr = p*0.5*(1+Math.cos(Math.PI*Math.min(1,prog))); }
+            var pct=Math.max(2, Math.round((lr/p)*100));
+            fill.style.width=pct+"%";
+            val.textContent=lr.toExponential(2);
+            note.textContent = s<w ? "Warming up: the rate climbs linearly so early, noisy gradients don't destabilize the model." : "Cosine decay: the rate eases back down toward zero as the run finishes, for finer, more stable updates.";
           }
-          size.addEventListener("input", render);
+          [step,peak,warm].forEach(function(el){ el.addEventListener("input", render); });
           render();
           })();</script>
         </div>
