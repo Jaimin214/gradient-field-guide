@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-04T15:39:12">2026-12-04 15:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-04T19:41:12">2026-12-04 19:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -414,6 +414,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A paper tied to NeurIPS 2026 reportedly demonstrated hiding an entire extra computation inside a model's weights using cryptographic encryption, so the hidden capability only runs when it sees a secret trigger and otherwise looks statistically identical to an ordinary, unbackdoored model</h3>
             <p class="why"><b>Why it matters:</b> most safety audits work by trying to elicit bad behavior from a model's weights, and this result argues that a cryptographically hidden backdoor can survive that kind of audit even with full weight access (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://arxiv.org/abs/2604.27426">arxiv.org</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Research</span></div>
+          <div><h3>AWS highlighted a neurosymbolic bug-detection technique in its re:Invent Day 3 news brief on December 3, pairing a trained model's pattern-matching with formal mathematical logic to catch rare, one-in-a-million bugs that pure pattern-matching tools miss</h3>
+            <p class="why"><b>Why it matters:</b> combining a model's fuzzy pattern recognition with formal verification's hard logical guarantees is a concrete, shipping example of neurosymbolic AI, worth knowing before trusting any AI coding agent's output without a check (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">aboutamazon.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
@@ -480,12 +486,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>AWS also previewed agent-specific IAM identities at re:Invent, giving each AI agent or workload its own credentials and permission scope instead of sharing a human user's, alongside a Bedrock Gateway preview for per-agent cost budgets</h3>
             <p class="why"><b>Why it matters:</b> most AI breaches this year trace back to over-privileged or shared credentials, so per-agent identity is a concrete pattern worth copying in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Nov 2026</span><span class="pill">Models</span></div>
-          <div><h3>Liquid AI's d1.3-ultra, a small decision-focused model, reportedly tied the top score on Artificial Analysis's Decision Index benchmark at roughly 60% lower cost per task than the previous leader, a 31-billion-parameter model</h3>
-            <p class="why"><b>Why it matters:</b> a specialist model that matches a much larger one on decision-making at a fraction of the cost is the kind of economics worth comparing before picking which model drives the tool-calling loop in an <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://artificialanalysis.ai/decision-models/d1-3-ultra">artificialanalysis.ai</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
@@ -674,53 +674,42 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing -->
-        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
-          <span class="label">New this refresh · 2026-12-04 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: mixture-of-experts routing</h3>
-          <p class="lede">Type a prompt (or use the sample) and watch a toy router send each word to one of four "experts" based on a simple hash, lighting up only the experts that fire. This is the trick behind this week's sparse-MoE releases (Ergo, Nemotron 4, MiMo-V2.5): a model can have huge total parameter count while only a small slice activates per token. Simplified: a real router is a trained neural network balancing load and quality, not a hash, and real experts hold full feed-forward layers, not single words.</p>
+        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold -->
+        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-pr">
+          <span class="label">New this refresh · 2026-12-04 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: precision vs. recall threshold</h3>
+          <p class="lede">Drag the threshold and watch the classic precision/recall tradeoff play out: raise it and you catch fewer false positives but miss more true ones. The 20 dots are fixed, made-up scored examples (10 actually positive, 10 actually negative) — not a trained model or a real benchmark, just enough to make the tradeoff visible.</p>
           <div class="pt-ctl">
-            <input type="text" id="pt-moe-input" class="mono" style="flex:1;min-width:200px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)" value="attention is all you need for sparse routing" aria-label="Prompt to route">
-            <button type="button" class="btn" id="pt-moe-sample">Try another sample</button>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Threshold score: <span id="pt-pr-tval">50</span>
+              <input type="range" id="pt-pr-threshold" min="0" max="100" value="50" style="accent-color:var(--accent)">
+            </label>
           </div>
-          <div class="pt-ctl" id="pt-moe-experts"></div>
-          <p class="mono" id="pt-moe-note"></p>
+          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-pr-pfill"></div></div><span class="mono" id="pt-pr-pval"></span></div>
+          <div class="pt-row"><span class="mono">Recall</span><div class="pt-track"><div class="pt-fill" id="pt-pr-rfill"></div></div><span class="mono" id="pt-pr-rval"></span></div>
+          <div class="pt-row"><span class="mono">F1</span><div class="pt-track"><div class="pt-fill" id="pt-pr-ffill"></div></div><span class="mono" id="pt-pr-fval"></span></div>
+          <p class="mono" id="pt-pr-note"></p>
           <script>(function(){
-          var inputEl=document.getElementById("pt-moe-input"), sampleBtn=document.getElementById("pt-moe-sample");
-          var expertsEl=document.getElementById("pt-moe-experts"), noteEl=document.getElementById("pt-moe-note");
-          var N=4;
-          var SAMPLES=["route each token to its best-fit expert","only two of eight experts fire per token","sparse models trade compute for parameter count","a trained gate network picks the active experts"];
-          var sampleIdx=0;
-          function hash(word){
-            var h=0;
-            for(var i=0;i<word.length;i++){ h=(h*31+word.charCodeAt(i))>>>0; }
-            return h%N;
-          }
+          var POS=[88,82,76,71,65,60,54,48,40,30], NEG=[72,66,58,52,45,38,33,27,20,10];
+          var th=document.getElementById("pt-pr-threshold"), tval=document.getElementById("pt-pr-tval");
+          var pfill=document.getElementById("pt-pr-pfill"), rfill=document.getElementById("pt-pr-rfill"), ffill=document.getElementById("pt-pr-ffill");
+          var pval=document.getElementById("pt-pr-pval"), rval=document.getElementById("pt-pr-rval"), fval=document.getElementById("pt-pr-fval");
+          var note=document.getElementById("pt-pr-note");
+          function pct(n){ return Math.round(n*100); }
           function render(){
-            var words=inputEl.value.toLowerCase().split(/\s+/).filter(Boolean);
-            var counts=[0,0,0,0];
-            words.forEach(function(w){ counts[hash(w)]++; });
-            expertsEl.innerHTML="";
-            for(var i=0;i<N;i++){
-              var box=document.createElement("span");
-              box.className="mono";
-              box.style.padding="6px 10px";
-              box.style.borderRadius="6px";
-              box.style.border="1px solid var(--line)";
-              box.style.background=counts[i]>0 ? "var(--accent)" : "var(--surface)";
-              box.style.color=counts[i]>0 ? "#fff" : "var(--ink)";
-              box.textContent="Expert "+(i+1)+": "+counts[i];
-              expertsEl.appendChild(box);
-            }
-            var active=counts.filter(function(c){return c>0;}).length;
-            noteEl.textContent=words.length+" tokens routed across "+active+" of "+N+" experts active this pass.";
+            var t=Number(th.value);
+            tval.textContent=t;
+            var tp=POS.filter(function(s){return s>=t;}).length;
+            var fn=POS.length-tp;
+            var fp=NEG.filter(function(s){return s>=t;}).length;
+            var precision=(tp+fp)>0 ? tp/(tp+fp) : 0;
+            var recall=tp/POS.length;
+            var f1=(precision+recall)>0 ? 2*precision*recall/(precision+recall) : 0;
+            pfill.style.width=pct(precision)+"%"; pval.textContent=pct(precision)+"%";
+            rfill.style.width=pct(recall)+"%"; rval.textContent=pct(recall)+"%";
+            ffill.style.width=pct(f1)+"%"; fval.textContent=pct(f1)+"%";
+            note.textContent=tp+" true positives, "+fp+" false positives, "+fn+" false negatives at this threshold.";
           }
-          inputEl.addEventListener("input", render);
-          sampleBtn.addEventListener("click", function(){
-            sampleIdx=(sampleIdx+1)%SAMPLES.length;
-            inputEl.value=SAMPLES[sampleIdx];
-            render();
-          });
+          th.addEventListener("input", render);
           render();
           })();</script>
         </div>
