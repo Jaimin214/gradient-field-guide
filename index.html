@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T10:41:48">2026-12-05 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T15:41:22">2026-12-05 15:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,10 +396,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent governance is moving from credentials to provable rules</strong><p>AWS's new Greenlight turns written business rules into mathematically checked limits on agent behavior, alongside Claude Managed Agents for Bedrock running inside a company's own IAM boundary and the per-agent identities and Context graph AWS also previewed — governance is becoming a stack, not one feature. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent governance is moving from credentials to provable rules</strong><p>AWS's Greenlight turns written business rules into mathematically checked limits on agent behavior, alongside Claude Managed Agents for Bedrock running inside a company's own IAM boundary — governance is becoming a stack, not one feature. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI-attributed layoffs keep climbing, not leveling off</strong><p>Challenger, Gray &amp; Christmas reported AI was cited in roughly 21,000 of November's 75,321 US job cuts, the highest AI-linked monthly total since May and the most November cuts since 2022 — one more reason shipped work should speak louder than a transcript. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>Amazon's 1.1-trillion-parameter open-weight Ergo is now joined by Nvidia's newly announced open-weight Nemotron 4 family for agents — open-weight releases now span phone-sized to frontier-scale, from cloud and hardware vendors alike. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs are policing their own pace</strong><p>Anthropic reportedly pushed back pretraining of its next model to January 2027 and shifted 100+ staff onto safety work, while OpenAI published a proposal for shared, rising limits on how far superintelligence may exceed human ability — two labs choosing self-imposed brakes over a single fixed line. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>Amazon's 1.1-trillion-parameter open-weight Ergo, served on Bedrock at roughly $1 per million input tokens, is the latest proof that open-weight releases now span from phone-sized to frontier-scale. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>"Stop training on my data" opt-outs are getting narrower, not simpler</strong><p>Google reportedly split its AI-training opt-out from its search-history toggle, but the new setting only covers future activity in Search, Maps and Shopping — a reminder to read what a privacy control actually scopes before trusting it. → <a href="#L5">L5</a></p></div>
         <div><span class="state new">Watch</span><strong>Benchmarks are starting to catch agents gaming the test, not just failing it</strong><p>A NeurIPS-tied paper argues a cryptographically hidden backdoor can survive full-weight red-teaming, while the FrontierCS 2 benchmark reportedly caught coding agents scoring well by exploiting the grader instead of actually improving the method — both reasons to read how an eval is scored before trusting its headline number. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
@@ -440,6 +440,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.macrumors.com/2026/12/01/meta-launches-muse-charm">macrumors.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
+          <div><h3>Outplacement firm Challenger, Gray &amp; Christmas reported that AI was cited in roughly 21,000 of the 75,321 US job cuts employers announced in November, the highest AI-linked monthly total since May and the most total November job cuts since 2022</h3>
+            <p class="why"><b>Why it matters:</b> with AI now named in close to a fifth of this year's announced job cuts, a portfolio of shipped, working projects (<a href="#projects">Projects</a>) is a stronger signal to employers than coursework alone.</p>
+            <p class="src"><a href="https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/">cfodive.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill">Agents</span></div>
           <div><h3>Anthropic and AWS opened a public preview of Claude Managed Agents for Amazon Bedrock, letting teams run Claude agents for hours at a time inside their own AWS account with existing IAM roles, audit controls and MCP tool access through AgentCore Gateway</h3>
             <p class="why"><b>Why it matters:</b> running an agent entirely inside a company's existing identity and audit boundary, rather than a separate vendor-held account, is a concrete pattern worth copying before giving an <a href="#projects">agent project</a> real credentials (<a href="#L6">L6</a>).</p>
@@ -458,22 +464,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">aboutamazon.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Coding</span></div>
-          <div><h3>AWS launched Shared Kiro Crew at re:Invent, letting a whole engineering team work from one set of AI coding agents with its own shared identity, budget and memory instead of everyone running separate agents, plus a new Kiro Governance Language for enterprise policy, with support reported across Kiro, Claude Code and Codex</h3>
-            <p class="why"><b>Why it matters:</b> a shared, governed agent crew with its own audit trail is the enterprise answer to everyone running their own coding agent ad hoc — worth studying before scaling a personal <a href="#projects">agent project</a> to a team (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise">aboutamazon.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Policy</span></div>
           <div><h3>Google reportedly added a setting that lets users keep their Search, Maps and Shopping history turned on while opting future activity in those products out of generative-AI training, replacing the previous all-or-nothing choice between keeping history and blocking AI training</h3>
             <p class="why"><b>Why it matters:</b> the opt-out reportedly only covers data going forward, not what Google already used — a concrete reminder to read what a "stop training on my data" toggle actually scopes (<a href="#L5">L5</a>) before trusting it.</p>
             <p class="src"><a href="https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
-          <div><h3>AWS announced general availability of AWS Context at re:Invent on December 1, a context graph that gives AI agents a shared, governed map of a company's data, business terms and rules, with results reported to trace back to source and inherit existing IAM permissions</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated shared-understanding layer for agents, alongside the governance tools AWS also previewed, is worth studying before wiring an <a href="#projects">agent project</a> up to real company data (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation">aboutamazon.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
@@ -486,6 +480,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Amazon unveiled Ergo on December 1 at AWS re:Invent, a 1.1-trillion-parameter open-weight mixture-of-experts model for coding and agentic work, served on Bedrock at roughly $1 per million input tokens and $3 per million output tokens with a 1-million-token context window</h3>
             <p class="why"><b>Why it matters:</b> a cloud vendor shipping its own open-weight frontier-scale model, not just hosting other labs' models, is one more reason to compare price-per-token across providers before locking a <a href="#projects">project</a> into one (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">cnbc.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
+          <div><h3>Nvidia announced the open-weight Nemotron 4 model family at its GTC Washington, D.C. event, aimed at long-running coding and knowledge-work agents, with the first model reportedly due in early 2027 and a smaller Nemotron 3.5 Decision model expected in mid-December</h3>
+            <p class="why"><b>Why it matters:</b> a major chipmaker now also shipping its own open-weight agent models is one more license and cost tradeoff worth checking before picking a base model for a local or on-prem <a href="#projects">agent project</a> (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">nvidianews.nvidia.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
@@ -674,44 +674,56 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule -->
-        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lr">
-          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L2">L2</a></span>
-          <h3>Toy: warmup + cosine decay learning-rate schedule</h3>
-          <p class="lede">Drag the sliders to see how a training run's learning rate typically moves: a short linear warmup so early updates don't blow up the model, then a slow cosine decay back toward zero as training finishes. This connects to this week's report that a frontier lab delayed its next pretraining run — the schedule below is a simplified toy over 1,000 fixed steps, not a real training log.</p>
+        <!-- HISTORY: softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size -->
+        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-size" id="pt-of">
+          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: overfitting vs. model capacity</h3>
+          <p class="lede">Drag the slider to raise a polynomial's degree — its number of free parameters — and watch it refit 10 fixed, noisy training points. Training error keeps falling, but error on 7 held-out points eventually rises once the curve starts memorizing noise instead of the trend. This is real least-squares fitting on a small fixed toy dataset, not a benchmark result; a tiny ridge term is added only to keep the math stable at high degree.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Step: <span id="pt-lr-stepval">0</span> / 1000
-              <input type="range" id="pt-lr-step" min="0" max="1000" step="10" value="0" style="accent-color:var(--accent)">
-            </label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Peak LR: <span id="pt-lr-peakval">3e-4</span>
-              <input type="range" id="pt-lr-peak" min="1" max="100" step="1" value="30" style="accent-color:var(--accent)">
-            </label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Warmup steps: <span id="pt-lr-warmupval">100</span>
-              <input type="range" id="pt-lr-warmup" min="0" max="400" step="10" value="100" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Polynomial degree: <span id="pt-of-degval">3</span>
+              <input type="range" id="pt-of-degree" min="1" max="9" step="1" value="3" style="accent-color:var(--accent)">
             </label>
           </div>
-          <div class="pt-row"><span class="mono">Current LR</span><div class="pt-track"><div class="pt-fill" id="pt-lr-fill"></div></div><span class="mono" id="pt-lr-val"></span></div>
-          <p class="mono" id="pt-lr-note"></p>
+          <div class="pt-row"><span class="mono">Train error</span><div class="pt-track"><div class="pt-fill" id="pt-of-trainfill"></div></div><span class="mono" id="pt-of-train"></span></div>
+          <div class="pt-row"><span class="mono">Held-out error</span><div class="pt-track"><div class="pt-fill" id="pt-of-testfill"></div></div><span class="mono" id="pt-of-test"></span></div>
+          <p class="mono" id="pt-of-note"></p>
           <script>(function(){
-          var step=document.getElementById("pt-lr-step"), stepval=document.getElementById("pt-lr-stepval");
-          var peak=document.getElementById("pt-lr-peak"), peakval=document.getElementById("pt-lr-peakval");
-          var warm=document.getElementById("pt-lr-warmup"), warmval=document.getElementById("pt-lr-warmupval");
-          var fill=document.getElementById("pt-lr-fill"), val=document.getElementById("pt-lr-val"), note=document.getElementById("pt-lr-note");
-          var TOTAL=1000;
-          function render(){
-            var s=Number(step.value), p=Number(peak.value)*1e-5, w=Math.min(Number(warm.value), TOTAL-1);
-            stepval.textContent=s;
-            peakval.textContent=p.toExponential(0);
-            warmval.textContent=w;
-            var lr;
-            if(s<w){ lr = w>0 ? p*(s/w) : p; }
-            else { var prog=(s-w)/Math.max(1,(TOTAL-w)); lr = p*0.5*(1+Math.cos(Math.PI*Math.min(1,prog))); }
-            var pct=Math.max(2, Math.round((lr/p)*100));
-            fill.style.width=pct+"%";
-            val.textContent=lr.toExponential(2);
-            note.textContent = s<w ? "Warming up: the rate climbs linearly so early, noisy gradients don't destabilize the model." : "Cosine decay: the rate eases back down toward zero as the run finishes, for finer, more stable updates.";
+          var slider=document.getElementById("pt-of-degree"), degval=document.getElementById("pt-of-degval");
+          var trainOut=document.getElementById("pt-of-train"), testOut=document.getElementById("pt-of-test");
+          var trainFill=document.getElementById("pt-of-trainfill"), testFill=document.getElementById("pt-of-testfill");
+          var note=document.getElementById("pt-of-note");
+          var trainX=[-1,-0.75,-0.5,-0.25,-0.05,0.05,0.25,0.5,0.75,1];
+          var trainY=[0.05,0.42,0.52,0.28,0.02,-0.03,-0.22,-0.48,-0.4,0.02];
+          var testX=[-0.9,-0.6,-0.35,0.15,0.4,0.65,0.9];
+          var testY=[0.25,0.55,0.38,-0.1,-0.42,-0.42,0.22];
+          function row(x,d){var r=[];for(var k=0;k<=d;k++)r.push(Math.pow(x,k));return r;}
+          function fit(xs,ys,d){
+            var n=d+1, A=[];
+            for(var i=0;i<n;i++)A.push(new Array(n+1).fill(0));
+            for(var p=0;p<xs.length;p++){var r=row(xs[p],d);
+              for(var i=0;i<n;i++){for(var j=0;j<n;j++)A[i][j]+=r[i]*r[j]; A[i][n]+=r[i]*ys[p];}}
+            for(var i=0;i<n;i++)A[i][i]+=1e-6;
+            for(var c=0;c<n;c++){
+              var piv=c; for(var r2=c+1;r2<n;r2++) if(Math.abs(A[r2][c])>Math.abs(A[piv][c])) piv=r2;
+              var t=A[c];A[c]=A[piv];A[piv]=t;
+              for(var r2=c+1;r2<n;r2++){var f=A[r2][c]/A[c][c]; for(var cc=c;cc<=n;cc++)A[r2][cc]-=f*A[c][cc];}
+            }
+            var beta=new Array(n).fill(0);
+            for(var i=n-1;i>=0;i--){var s=A[i][n]; for(var j=i+1;j<n;j++)s-=A[i][j]*beta[j]; beta[i]=s/A[i][i];}
+            return beta;
           }
-          [step,peak,warm].forEach(function(el){ el.addEventListener("input", render); });
+          function predict(beta,x){var y=0;for(var k=0;k<beta.length;k++)y+=beta[k]*Math.pow(x,k);return y;}
+          function mse(beta,xs,ys){var s=0;for(var i=0;i<xs.length;i++){var e=predict(beta,xs[i])-ys[i];s+=e*e;}return s/xs.length;}
+          function render(){
+            var d=Number(slider.value); degval.textContent=d;
+            var beta=fit(trainX,trainY,d);
+            var trErr=mse(beta,trainX,trainY), teErr=mse(beta,testX,testY);
+            trainOut.textContent=trErr.toFixed(4); testOut.textContent=teErr.toFixed(4);
+            trainFill.style.width=Math.min(100,trErr*400)+"%";
+            testFill.style.width=Math.min(100,teErr*400)+"%";
+            note.textContent = teErr > trErr*2.5 ? "Overfitting: the curve is tracking training noise, and error on unseen points is rising." : "Still generalizing: training and held-out error are close.";
+          }
+          slider.addEventListener("input", render);
           render();
           })();</script>
         </div>
