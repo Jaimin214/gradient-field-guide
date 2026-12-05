@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T00:42:22">2026-12-05 00:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T05:41:52">2026-12-05 05:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -397,8 +397,8 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Agents are getting their own identities, budgets and governance language</strong><p>AWS's per-agent IAM identities and Context graph, plus a new Shared Kiro Crew that gives a whole team one governed set of coding agents, show agents being wired up with their own credentials and audit trails rather than running loose inside a human's account. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Binding AI-law deadlines are landing in pieces</strong><p>The EU AI Act's ban on non-consensual deepfakes and CSAM, plus a content-labelling duty, reportedly took effect December 2, even as the bloc pushed its main high-risk compliance deadline back a year — regulation is arriving in installments, not all at once. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>A 1.1-trillion-parameter Ergo and a sparse-MoE MiMo-V2.5 for llama.cpp shipped within days of each other — one proving a cloud vendor can field a frontier-scale open-weight model, the other that sparse routing lets a 310B-parameter model run on hardware sized for a fraction of that. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are policing their own pace</strong><p>Anthropic reportedly pushed back pretraining of its next model to January 2027 and shifted 100+ staff onto safety work, while OpenAI published a proposal for shared, rising limits on how far superintelligence may exceed human ability — two labs choosing self-imposed brakes over a single fixed line. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>Amazon's 1.1-trillion-parameter open-weight Ergo, served on Bedrock at roughly $1 per million input tokens, is the latest proof that open-weight releases now span from phone-sized to frontier-scale. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>"Stop training on my data" opt-outs are getting narrower, not simpler</strong><p>Google reportedly split its AI-training opt-out from its search-history toggle, but the new setting only covers future activity in Search, Maps and Shopping — a reminder to read what a privacy control actually scopes before trusting it. → <a href="#L5">L5</a></p></div>
         <div><span class="state new">Watch</span><strong>NeurIPS week is putting safety-audit limits under the microscope</strong><p>Alongside the usual wave of accepted papers and a December 10 awards session, a result tied to this week's conference argues a model can hide an entire extra capability inside its weights with cryptography so that no amount of red-teaming on the released weights ever finds it. → <a href="#L7">L7</a></p></div>
       </div>
@@ -482,16 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill">Industry</span></div>
-          <div><h3>Nvidia said on November 30 that it will work with Crusoe, Highrise AI, Nebius and SDS AI to deploy more than 200,000 GPUs across AI data centers in Israel, coming online in phases through 2030</h3>
-            <p class="why"><b>Why it matters:</b> a chipmaker committing to a multi-year, country-scale GPU buildout is a reminder that the compute layer under every model in this feed (<a href="#L4">L4</a>) is itself a years-long industrial project, not a line item.</p>
-            <p class="src"><a href="https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/">timesofisrael.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic CEO Dario Amodei reportedly pushed back the start of pretraining for its next frontier model by at least six weeks, from November to January 2027, and said more than 100 additional staff are moving onto security, alignment and safeguards work</h3>
+            <p class="why"><b>Why it matters:</b> Amodei described the delay as proactive rather than a response to any incident, and said it could extend further if security and safety work isn't far enough along by January — a concrete look at how a lab decides to slow itself down (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://techbuzz.ai/articles/anthropic-delays-next-ai-model-to-january-amid-safety-push">techbuzz.ai</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
-          <div><h3>llama.cpp reportedly added native support for Xiaomi's MiMo-V2.5, a sparse mixture-of-experts model with roughly 310 billion total parameters but only about 15 billion active per token, with GGUF quantizations already up on Hugging Face</h3>
-            <p class="why"><b>Why it matters:</b> sparse MoE is exactly what lets a very large model run on ordinary hardware, since only a fraction of its weights fire for any given token — a core idea worth understanding before sizing a GPU for a local <a href="#projects">project</a> (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5">huggingface.co</a></p></div>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
+          <div><h3>OpenAI's Sam Altman and Greg Brockman published a statement proposing that AI labs agree on shared, evolving limits on how far superintelligence may exceed human ability, rising over time as safeguards improve, rather than naming a fixed intelligence cap</h3>
+            <p class="why"><b>Why it matters:</b> the proposal names no number, no verifier and no consequence for a lab that ignores it, so it reads as a pledge rather than a standard until a second lab publishes its own curve — worth watching before treating any lab's self-governance claim as settled policy (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman">thenextweb.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,34 +674,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius -->
-        <div class="pgcard pgtopic" data-topic="agent-permission-blast-radius" id="pt-agent">
-          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: agent permission scope vs. blast radius</h3>
-          <p class="lede">Drag the scope slider to see the tradeoff behind this week's per-agent IAM and shared-crew governance news: a narrowly scoped agent is safer if it goes wrong, but needs far more manual approvals to get anything done; a broadly scoped agent needs few approvals but puts much more at risk. The numbers below are a made-up toy formula, not a measurement from a real agent or a benchmark.</p>
+        <!-- HISTORY: overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval -->
+        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-chunk">
+          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: chunk size vs. retrieval quality in RAG</h3>
+          <p class="lede">Drag the chunk-size slider to see a classic RAG tradeoff: small chunks make it easier for a retriever to match a precise question, but cut sentences away from their surrounding context; large chunks keep context intact but dilute the match signal with unrelated text. The chunk count, precision and context-completeness numbers below are a made-up toy curve, not a measurement from a real retrieval system or benchmark.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Permission scope: <span id="pt-agent-sval">50</span>%
-              <input type="range" id="pt-agent-scope" min="0" max="100" value="50" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Chunk size: <span id="pt-chunk-sval">400</span> tokens
+              <input type="range" id="pt-chunk-size" min="50" max="1200" step="25" value="400" style="accent-color:var(--accent)">
             </label>
           </div>
-          <div class="pt-row"><span class="mono">Blast radius</span><div class="pt-track"><div class="pt-fill" id="pt-agent-blastfill"></div></div><span class="mono" id="pt-agent-blastval"></span></div>
-          <div class="pt-row"><span class="mono">Approvals / 10 actions</span><div class="pt-track"><div class="pt-fill" id="pt-agent-apprfill"></div></div><span class="mono" id="pt-agent-apprval"></span></div>
-          <p class="mono" id="pt-agent-note"></p>
+          <div class="pt-row"><span class="mono">Chunks (50k-token doc)</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-countfill"></div></div><span class="mono" id="pt-chunk-countval"></span></div>
+          <div class="pt-row"><span class="mono">Retrieval precision</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-precfill"></div></div><span class="mono" id="pt-chunk-precval"></span></div>
+          <div class="pt-row"><span class="mono">Context completeness</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-ctxfill"></div></div><span class="mono" id="pt-chunk-ctxval"></span></div>
+          <p class="mono" id="pt-chunk-note"></p>
           <script>(function(){
-          var scope=document.getElementById("pt-agent-scope"), sval=document.getElementById("pt-agent-sval");
-          var blastfill=document.getElementById("pt-agent-blastfill"), apprfill=document.getElementById("pt-agent-apprfill");
-          var blastval=document.getElementById("pt-agent-blastval"), apprval=document.getElementById("pt-agent-apprval");
-          var note=document.getElementById("pt-agent-note");
+          var size=document.getElementById("pt-chunk-size"), sval=document.getElementById("pt-chunk-sval");
+          var countfill=document.getElementById("pt-chunk-countfill"), countval=document.getElementById("pt-chunk-countval");
+          var precfill=document.getElementById("pt-chunk-precfill"), precval=document.getElementById("pt-chunk-precval");
+          var ctxfill=document.getElementById("pt-chunk-ctxfill"), ctxval=document.getElementById("pt-chunk-ctxval");
+          var note=document.getElementById("pt-chunk-note");
+          var DOC=50000, MAXCHUNKS=400;
           function render(){
-            var s=Number(scope.value);
+            var s=Number(size.value);
             sval.textContent=s;
-            var blast=s;
-            var approvals=Math.max(1, Math.round(10 - (s*9/100)));
-            blastfill.style.width=blast+"%"; blastval.textContent=blast+"%";
-            apprfill.style.width=(approvals*10)+"%"; apprval.textContent=approvals;
-            note.textContent="At "+s+"% scope, a compromised or runaway agent could reach about "+blast+"% of this toy's resources, and needs about "+approvals+" manual approval(s) per 10 actions to work outside its default scope.";
+            var chunks=Math.round(DOC/s);
+            var countpct=Math.min(100, Math.round((chunks/MAXCHUNKS)*100));
+            var prec=Math.max(5, Math.round(100 - (s/1200)*70));
+            var ctx=Math.min(100, Math.round(15 + (s/1200)*85));
+            countfill.style.width=countpct+"%"; countval.textContent=chunks+" chunks";
+            precfill.style.width=prec+"%"; precval.textContent=prec+"%";
+            ctxfill.style.width=ctx+"%"; ctxval.textContent=ctx+"%";
+            note.textContent="At "+s+"-token chunks, this toy's "+chunks+" chunks score "+prec+"% precision but only "+ctx+"% context completeness — smaller chunks match questions tightly but fragment the surrounding text.";
           }
-          scope.addEventListener("input", render);
+          size.addEventListener("input", render);
           render();
           })();</script>
         </div>
