@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-04T19:41:12">2026-12-04 19:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T00:42:22">2026-12-05 00:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,13 +396,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agents are picking up their own guardrails, identities and hardware</strong><p>AWS's new per-agent IAM identities and Greenlight policy checks, plus Meta's $299 Muse Charm keychain that runs an agent off-phone, all point the same way: agents are being treated as independent actors that need their own credentials and permission gates, not just an app running inside someone else's account. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agents are getting their own identities, budgets and governance language</strong><p>AWS's per-agent IAM identities and Context graph, plus a new Shared Kiro Crew that gives a whole team one governed set of coding agents, show agents being wired up with their own credentials and audit trails rather than running loose inside a human's account. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Binding AI-law deadlines are landing in pieces</strong><p>The EU AI Act's ban on non-consensual deepfakes and CSAM, plus a content-labelling duty, reportedly took effect December 2, even as the bloc pushed its main high-risk compliance deadline back a year — regulation is arriving in installments, not all at once. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open and decision models keep filling in every point on the cost curve</strong><p>A 1.1-trillion-parameter Ergo, Nvidia's Nemotron 4, a sparse-MoE MiMo-V2.5 for llama.cpp, and now a small decision-focused d1.3-ultra from Liquid AI all shipped within weeks of each other — the open side of the field is covering everything from frontier-scale to pocket-sized. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>A frontier lab's roadmap is moving through rumor before any press release</strong><p>A tracker reported Anthropic's next flagship pretraining slipping roughly six weeks to a January 2027 start, a claim Anthropic itself has not confirmed — a reminder that release dates travel through secondhand reporting long before an official blog post. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>NeurIPS week is putting safety-audit limits under the microscope</strong><p>Alongside the usual wave of accepted papers, a result tied to this week's conference argues a model can hide an entire extra capability inside its weights with cryptography so that no amount of red-teaming on the released weights ever finds it. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>A 1.1-trillion-parameter Ergo and a sparse-MoE MiMo-V2.5 for llama.cpp shipped within days of each other — one proving a cloud vendor can field a frontier-scale open-weight model, the other that sparse routing lets a 310B-parameter model run on hardware sized for a fraction of that. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>"Stop training on my data" opt-outs are getting narrower, not simpler</strong><p>Google reportedly split its AI-training opt-out from its search-history toggle, but the new setting only covers future activity in Search, Maps and Shopping — a reminder to read what a privacy control actually scopes before trusting it. → <a href="#L5">L5</a></p></div>
+        <div><span class="state new">Watch</span><strong>NeurIPS week is putting safety-audit limits under the microscope</strong><p>Alongside the usual wave of accepted papers and a December 10 awards session, a result tied to this week's conference argues a model can hide an entire extra capability inside its weights with cryptography so that no amount of red-teaming on the released weights ever finds it. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-05</span><span class="pill">Research</span></div>
+          <div><h3>NeurIPS confirmed its 2026 best-paper and outstanding-paper awards will be announced in a dedicated session on December 10, during the Sydney conference's main technical program</h3>
+            <p class="why"><b>Why it matters:</b> the annual best-paper list is one of the fastest ways to see which research directions (<a href="#L7">L7</a>) the field's own reviewers rate most highly, before the papers show up anywhere else.</p>
+            <p class="src"><a href="https://neurips.cc/virtual/2026/award/180677">neurips.cc</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill">Research</span></div>
           <div><h3>NeurIPS 2026, the field's largest research conference, opens in Sydney on December 6 and runs through December 12, with the main technical program on December 8–10 and satellite events in Atlanta and Paris</h3>
@@ -434,21 +440,21 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.euaiact.com/blog/eu-ai-act-compliance-deadlines">euaiact.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
-          <div><h3>A third-party AI-model tracker reported in early December that pretraining for Anthropic's next flagship model has slipped by roughly six weeks to a January 2027 start, a claim Anthropic itself has not confirmed</h3>
-            <p class="why"><b>Why it matters:</b> frontier-lab roadmaps move through secondary trackers and rumor well before any official announcement, so treat a single-source release-date claim as a lead to verify, not a date to plan a <a href="#projects">project</a> around (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://blog.mean.ceo/new-ai-model-releases-news-december-2026/">blog.mean.ceo</a></p></div>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Coding</span></div>
+          <div><h3>AWS launched Shared Kiro Crew at re:Invent, letting a whole engineering team work from one set of AI coding agents with its own shared identity, budget and memory instead of everyone running separate agents, plus a new Kiro Governance Language for enterprise policy, with support reported across Kiro, Claude Code and Codex</h3>
+            <p class="why"><b>Why it matters:</b> a shared, governed agent crew with its own audit trail is the enterprise answer to everyone running their own coding agent ad hoc — worth studying before scaling a personal <a href="#projects">agent project</a> to a team (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise">aboutamazon.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Research</span></div>
-          <div><h3>Google DeepMind released CellGemma on December 1, an open model built on Gemma 4 that predicts how a human cell will respond to a drug, immune signal or genetic edit, trained on roughly 564 million single-cell profiles</h3>
-            <p class="why"><b>Why it matters:</b> it's a concrete example of a general-purpose foundation-model architecture repointed at biology instead of text, worth knowing if you're weighing an AI-for-science angle on a <a href="#projects">project</a> (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">blog.google</a></p></div>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Policy</span></div>
+          <div><h3>Google reportedly added a setting that lets users keep their Search, Maps and Shopping history turned on while opting future activity in those products out of generative-AI training, replacing the previous all-or-nothing choice between keeping history and blocking AI training</h3>
+            <p class="why"><b>Why it matters:</b> the opt-out reportedly only covers data going forward, not what Google already used — a concrete reminder to read what a "stop training on my data" toggle actually scopes (<a href="#L5">L5</a>) before trusting it.</p>
+            <p class="src"><a href="https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history">bleepingcomputer.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
           <div><h3>AWS announced general availability of AWS Context at re:Invent on December 1, a context graph that gives AI agents a shared, governed map of a company's data, business terms and rules, with results reported to trace back to source and inherit existing IAM permissions</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated shared-understanding layer for agents, alongside the per-agent identity and policy-check tools AWS also previewed, is worth studying before wiring an <a href="#projects">agent project</a> up to real company data (<a href="#L6">L6</a>).</p>
+            <p class="why"><b>Why it matters:</b> a dedicated shared-understanding layer for agents, alongside the per-agent identity tools AWS also previewed, is worth studying before wiring an <a href="#projects">agent project</a> up to real company data (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation">aboutamazon.com</a></p></div>
         </li>
         <li>
@@ -456,12 +462,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly doubled Gemini 4 Argon's API price on December 1 as its introductory-rate window closed, moving input tokens from $2 to $4 per million and output tokens from $10 to $20 per million, with cached-input and batch rates roughly doubling too</h3>
             <p class="why"><b>Why it matters:</b> a launch-week price that quietly doubles once the promotional period ends is a concrete reason to re-check a model's current price page before estimating a <a href="#projects">project</a>'s running cost (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://apicostcalc.com/blog/gemini-4-argon-api-price-doubles-december-1.html">apicostcalc.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Nvidia announced a new open-weight Nemotron 4 model family on December 1 at GTC Washington, with Nemotron 4 Super as the first release and a smaller Nemotron 3.5 Decision model reportedly planned for mid-December</h3>
-            <p class="why"><b>Why it matters:</b> a second major hardware vendor shipping its own open-weight models, not just the chips to run them, is one more option worth comparing before picking a self-hosted base model for a <a href="#projects">project</a> (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html">cnbc.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
@@ -476,16 +476,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://ppc.land/judge-to-overrule-40-states-objections-to-character-ais-disney-sale-rules/">ppc.land</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
-          <div><h3>AWS previewed Greenlight at re:Invent, a policy-control service that checks an AI agent's actions against approved rules before they run, with early integrations reported across Kiro, Claude Code and OpenAI's Codex</h3>
-            <p class="why"><b>Why it matters:</b> a major cloud vendor building a dedicated permission-check layer for agents, rather than leaving guardrails to each tool, is worth studying before you wire an <a href="#projects">agent project</a> up to real credentials (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://uctoday.com/aws-brings-ai-agents-to-quick-workspaces-and-kiro">uctoday.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
           <div><h3>AWS also previewed agent-specific IAM identities at re:Invent, giving each AI agent or workload its own credentials and permission scope instead of sharing a human user's, alongside a Bedrock Gateway preview for per-agent cost budgets</h3>
             <p class="why"><b>Why it matters:</b> most AI breaches this year trace back to over-privileged or shared credentials, so per-agent identity is a concrete pattern worth copying in your own <a href="#projects">agent project</a> (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.all-about-security.de/aws-reinvent-2026-neuheiten-zu-ki-agenten-im-uberblick/">all-about-security.de</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill">Industry</span></div>
+          <div><h3>Nvidia said on November 30 that it will work with Crusoe, Highrise AI, Nebius and SDS AI to deploy more than 200,000 GPUs across AI data centers in Israel, coming online in phases through 2030</h3>
+            <p class="why"><b>Why it matters:</b> a chipmaker committing to a multi-year, country-scale GPU buildout is a reminder that the compute layer under every model in this feed (<a href="#L4">L4</a>) is itself a years-long industrial project, not a line item.</p>
+            <p class="src"><a href="https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/">timesofisrael.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
@@ -674,42 +674,34 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold -->
-        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-pr">
-          <span class="label">New this refresh · 2026-12-04 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: precision vs. recall threshold</h3>
-          <p class="lede">Drag the threshold and watch the classic precision/recall tradeoff play out: raise it and you catch fewer false positives but miss more true ones. The 20 dots are fixed, made-up scored examples (10 actually positive, 10 actually negative) — not a trained model or a real benchmark, just enough to make the tradeoff visible.</p>
+        <!-- HISTORY: learning-rate-schedule, overfitting-vs-model-complexity, token-cost-calculator, softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius -->
+        <div class="pgcard pgtopic" data-topic="agent-permission-blast-radius" id="pt-agent">
+          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L6">L6</a></span>
+          <h3>Toy: agent permission scope vs. blast radius</h3>
+          <p class="lede">Drag the scope slider to see the tradeoff behind this week's per-agent IAM and shared-crew governance news: a narrowly scoped agent is safer if it goes wrong, but needs far more manual approvals to get anything done; a broadly scoped agent needs few approvals but puts much more at risk. The numbers below are a made-up toy formula, not a measurement from a real agent or a benchmark.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Threshold score: <span id="pt-pr-tval">50</span>
-              <input type="range" id="pt-pr-threshold" min="0" max="100" value="50" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Permission scope: <span id="pt-agent-sval">50</span>%
+              <input type="range" id="pt-agent-scope" min="0" max="100" value="50" style="accent-color:var(--accent)">
             </label>
           </div>
-          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-pr-pfill"></div></div><span class="mono" id="pt-pr-pval"></span></div>
-          <div class="pt-row"><span class="mono">Recall</span><div class="pt-track"><div class="pt-fill" id="pt-pr-rfill"></div></div><span class="mono" id="pt-pr-rval"></span></div>
-          <div class="pt-row"><span class="mono">F1</span><div class="pt-track"><div class="pt-fill" id="pt-pr-ffill"></div></div><span class="mono" id="pt-pr-fval"></span></div>
-          <p class="mono" id="pt-pr-note"></p>
+          <div class="pt-row"><span class="mono">Blast radius</span><div class="pt-track"><div class="pt-fill" id="pt-agent-blastfill"></div></div><span class="mono" id="pt-agent-blastval"></span></div>
+          <div class="pt-row"><span class="mono">Approvals / 10 actions</span><div class="pt-track"><div class="pt-fill" id="pt-agent-apprfill"></div></div><span class="mono" id="pt-agent-apprval"></span></div>
+          <p class="mono" id="pt-agent-note"></p>
           <script>(function(){
-          var POS=[88,82,76,71,65,60,54,48,40,30], NEG=[72,66,58,52,45,38,33,27,20,10];
-          var th=document.getElementById("pt-pr-threshold"), tval=document.getElementById("pt-pr-tval");
-          var pfill=document.getElementById("pt-pr-pfill"), rfill=document.getElementById("pt-pr-rfill"), ffill=document.getElementById("pt-pr-ffill");
-          var pval=document.getElementById("pt-pr-pval"), rval=document.getElementById("pt-pr-rval"), fval=document.getElementById("pt-pr-fval");
-          var note=document.getElementById("pt-pr-note");
-          function pct(n){ return Math.round(n*100); }
+          var scope=document.getElementById("pt-agent-scope"), sval=document.getElementById("pt-agent-sval");
+          var blastfill=document.getElementById("pt-agent-blastfill"), apprfill=document.getElementById("pt-agent-apprfill");
+          var blastval=document.getElementById("pt-agent-blastval"), apprval=document.getElementById("pt-agent-apprval");
+          var note=document.getElementById("pt-agent-note");
           function render(){
-            var t=Number(th.value);
-            tval.textContent=t;
-            var tp=POS.filter(function(s){return s>=t;}).length;
-            var fn=POS.length-tp;
-            var fp=NEG.filter(function(s){return s>=t;}).length;
-            var precision=(tp+fp)>0 ? tp/(tp+fp) : 0;
-            var recall=tp/POS.length;
-            var f1=(precision+recall)>0 ? 2*precision*recall/(precision+recall) : 0;
-            pfill.style.width=pct(precision)+"%"; pval.textContent=pct(precision)+"%";
-            rfill.style.width=pct(recall)+"%"; rval.textContent=pct(recall)+"%";
-            ffill.style.width=pct(f1)+"%"; fval.textContent=pct(f1)+"%";
-            note.textContent=tp+" true positives, "+fp+" false positives, "+fn+" false negatives at this threshold.";
+            var s=Number(scope.value);
+            sval.textContent=s;
+            var blast=s;
+            var approvals=Math.max(1, Math.round(10 - (s*9/100)));
+            blastfill.style.width=blast+"%"; blastval.textContent=blast+"%";
+            apprfill.style.width=(approvals*10)+"%"; apprval.textContent=approvals;
+            note.textContent="At "+s+"% scope, a compromised or runaway agent could reach about "+blast+"% of this toy's resources, and needs about "+approvals+" manual approval(s) per 10 actions to work outside its default scope.";
           }
-          th.addEventListener("input", render);
+          scope.addEventListener("input", render);
           render();
           })();</script>
         </div>
