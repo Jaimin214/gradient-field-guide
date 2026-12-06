@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-06T10:39:08">2026-12-06 10:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-06T15:38:54">2026-12-06 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -465,6 +465,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
+          <div><h3>Senator Bernie Sanders called AI a national emergency in a US Senate floor speech, pushing legislation to pause advanced AI development and ban research into superintelligence</h3>
+            <p class="why"><b>Why it matters:</b> a sitting senator publicly pushing to pause frontier-scale AI work is a sign that policy risk around the most capability-pushing research (<a href="#L7">L7</a>) is becoming as real a planning variable as the technical risk itself.</p>
+            <p class="src"><a href="https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action">aljazeera.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
           <div><h3>The EU AI Act's transparency rules, including labeling requirements for AI-generated content, reportedly took effect on December 2, while the Act's heavier obligations for high-risk autonomous systems stay delayed under a political agreement until December 2027</h3>
             <p class="why"><b>Why it matters:</b> any generative-media feature aimed at EU users now has to account for mandatory AI-content labeling, a concrete constraint worth checking before shipping a <a href="#projects">project</a> that touches images, audio or video (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://thenewstack.io/a-field-guide-to-2026-federal-state-and-eu-ai-laws/">thenewstack.io</a></p></div>
@@ -486,12 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google launched Gemini 4 Live and Gemini 4 Live Translate, a speech-to-speech voice model covering 70+ languages that reportedly cuts translation start latency from over three seconds to under two, with its audio watermarked by SynthID</h3>
             <p class="why"><b>Why it matters:</b> shipping a provenance watermark by default on a mainstream voice product is a concrete pattern worth copying in any audio feature you build on an LLM (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">blog.google</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Coding</span></div>
-          <div><h3>SpaceX rebranded Cursor as Grok Build, merging the editor with its Grok Build terminal agent into one product behind a redesigned Agents window that the company says responds about three times faster</h3>
-            <p class="why"><b>Why it matters:</b> folding a $60B acquisition straight into one coding-agent brand shows how fast that market (<a href="#L6">L6</a>) is consolidating around a handful of platforms, worth weighing when picking tools for a <a href="#projects">project</a>.</p>
-            <p class="src"><a href="https://www.webpronews.com/spacex-renames-cursor-to-grok-build/">webpronews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,54 +674,33 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator -->
-        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
-          <span class="label">New this refresh · 2026-12-06 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: KV-cache memory calculator</h3>
-          <p class="lede">Every token a transformer generates adds one slice of "key" and "value" vectors per layer to a running cache, so serving memory grows with context length, not just model size — this is the KV cache behind local-model tools like Ollama and llama.cpp. Pick a rough model size and precision, then drag the context-length slider to see the estimated cache size. The math here is layers × hidden size × tokens × bytes-per-number and ignores grouped-query attention, which shrinks the real number a lot in modern models — treat the result as an order-of-magnitude estimate, not a benchmark.</p>
+        <!-- HISTORY: gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness -->
+        <div class="pgcard pgtopic" data-topic="watermark-detection-robustness" id="pt-wm">
+          <span class="label">New this refresh · 2026-12-06 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: watermark robustness under editing</h3>
+          <p class="lede">Google's new Gemini 4 Live watermarks its audio with SynthID, and more products are shipping provenance watermarks by default — but a watermark signal isn't indestructible. This toy models, very roughly, how a text or audio watermark's detectability might erode as more of the content gets edited, paraphrased or re-encoded. Drag the slider to simulate heavier editing and watch the estimated detection confidence fall. The decay curve below is an illustrative formula for building intuition, not a measurement from SynthID or any real watermark system.</p>
           <div class="pt-ctl">
-            <label class="mono">Model size
-              <select id="pt-kv-size">
-                <option value="7">~7B-class (32 layers × 4096 dim)</option>
-                <option value="70">~70B-class (80 layers × 8192 dim)</option>
-                <option value="400">~400B-class (126 layers × 16384 dim)</option>
-              </select>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Edit intensity: <span id="pt-wm-pct">0%</span> of content altered
+              <input type="range" id="pt-wm-range" min="0" max="100" step="1" value="0" style="accent-color:var(--accent)">
             </label>
-            <label class="mono">Precision
-              <select id="pt-kv-prec">
-                <option value="2">fp16 (2 bytes)</option>
-                <option value="1">int8 (1 byte)</option>
-                <option value="0.5">int4 (0.5 byte)</option>
-              </select>
-            </label>
+            <button type="button" class="btn" id="pt-wm-reset">Reset</button>
           </div>
-          <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Context length: <span id="pt-kv-tok">8,000</span> tokens
-              <input type="range" id="pt-kv-slider" min="1000" max="128000" step="1000" value="8000" style="accent-color:var(--accent)">
-            </label>
-          </div>
-          <div class="pt-row"><span class="mono">Est. cache size</span><div class="pt-track"><div class="pt-fill" id="pt-kv-fill"></div></div><span class="mono" id="pt-kv-out">—</span></div>
-          <p class="mono" id="pt-kv-note">bytes ≈ 2 × layers × hidden_dim × tokens × bytes/number. Real serving stacks use grouped-query attention and paged allocation, both of which cut this well below the toy's estimate.</p>
+          <div class="pt-row"><span class="mono">Est. detection confidence</span><div class="pt-track"><div class="pt-fill" id="pt-wm-fill"></div></div><span class="mono" id="pt-wm-out">100%</span></div>
+          <p class="mono" id="pt-wm-note">toy formula: confidence ≈ 100 × (1 − edited_fraction)^1.8, floored at 2%. Real watermark robustness depends on the scheme, the edit type, and how much content survives untouched.</p>
           <script>(function(){
-          var sizes={"7":[32,4096],"70":[80,8192],"400":[126,16384]};
-          var sizeSel=document.getElementById("pt-kv-size"), precSel=document.getElementById("pt-kv-prec");
-          var slider=document.getElementById("pt-kv-slider"), tokOut=document.getElementById("pt-kv-tok");
-          var fill=document.getElementById("pt-kv-fill"), out=document.getElementById("pt-kv-out");
-          function fmt(n){ return n.toLocaleString("en-US"); }
+          var range=document.getElementById("pt-wm-range"), pct=document.getElementById("pt-wm-pct");
+          var fill=document.getElementById("pt-wm-fill"), out=document.getElementById("pt-wm-out");
+          var resetBtn=document.getElementById("pt-wm-reset");
           function render(){
-            var cfg=sizes[sizeSel.value], layers=cfg[0], hidden=cfg[1];
-            var bytesPer=Number(precSel.value);
-            var tokens=Number(slider.value);
-            tokOut.textContent=fmt(tokens);
-            var bytes=2*layers*hidden*tokens*bytesPer;
-            var gb=bytes/1e9;
-            out.textContent = gb<1 ? (bytes/1e6).toFixed(0)+" MB" : gb.toFixed(2)+" GB";
-            var pct=Math.min(100, Math.round(gb/80*100));
-            fill.style.width=pct+"%";
+            var edit=Number(range.value);
+            pct.textContent=edit+"%";
+            var frac=edit/100;
+            var conf=Math.max(2, Math.round(100*Math.pow(1-frac,1.8)));
+            fill.style.width=conf+"%";
+            out.textContent=conf+"%";
           }
-          sizeSel.addEventListener("change", render);
-          precSel.addEventListener("change", render);
-          slider.addEventListener("input", render);
+          range.addEventListener("input", render);
+          resetBtn.addEventListener("click", function(){ range.value=0; render(); });
           render();
           })();</script>
         </div>
