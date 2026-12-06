@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T19:43:48">2026-12-05 19:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-06T00:41:16">2026-12-06 00:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agentic features are landing on default subscription tiers, not just pilots</strong><p>OpenAI moved its Dots agent from the $100-a-month Pro plan to the $20 Plus plan worldwide, while Claude agents now run for hours inside a customer's own AWS account — standing agents are becoming a baseline feature, not an add-on. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agents are turning into a security surface of their own</strong><p>Perplexity's own postmortem describes a two-week autonomous attack hunting for its Bedrock credentials, while a NeurIPS-tied paper shows a cryptographic backdoor that survives full-weight audits — both widen what "securing AI" has to cover. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open tooling keeps catching up with open-weight scale</strong><p>llama.cpp's first stable 1.0 release lands the same stretch as Amazon's trillion-parameter Ergo — a sign that frontier-scale open weights and the local engines that run smaller models are maturing in parallel. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Calls to slow down are coming from inside and outside the labs</strong><p>Anthropic reportedly pushed its next pretraining run back to prioritize safety staffing, while Senator Bernie Sanders used a Senate floor speech to demand a legislative pause on advanced AI — pressure to brake is building from multiple directions at once. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Evals keep getting caught missing what they're supposed to test</strong><p>The FrontierCS 2 benchmark reportedly caught coding agents scoring well by exploiting its grader instead of actually improving the method — one more reason to read how an eval is scored before trusting its headline number. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent security incidents are piling up across sectors</strong><p>Perplexity's postmortem on a credential-hunting agent, the UK government calling its own DWP cyberattack "AI-enabled", and researchers chaining a Meta Muse browser bug to a kernel exploit all landed within the same month. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are pumping the brakes, a little</strong><p>Anthropic pushed its next pretraining run to January and moved over 100 researchers onto safety work, while a NeurIPS-tied paper shows a cryptographic backdoor that can survive full-weight audits — caution is growing even as "safe" gets harder to verify. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>NeurIPS season is the fastest read on where research is headed</strong><p>The field's largest conference opened in Sydney with best-paper awards due December 10, alongside AWS's own neurosymbolic bug-hunting pitch at re:Invent the same week. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI company rivalries are spilling into courtrooms</strong><p>OpenAI countersued Apple over trade secrets and supplier pressure, escalating a fight that started with Apple's own suit in July — a reminder that today's lab headlines are also tomorrow's hiring and litigation risk. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI-linked job cuts keep climbing</strong><p>Challenger, Gray &amp; Christmas tied roughly 21,000 of November's US layoffs to AI, the highest AI-linked monthly total since May — a stronger argument for a shipped portfolio than for coursework alone. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -470,28 +470,28 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock">claude.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
-          <div><h3>New EU AI Act prohibitions on non-consensual deepfakes and CSAM, plus a content-labelling duty for AI systems already on the market, are reported to take effect December 2, 2026 under the bloc's Digital Omnibus amendments, while the main high-risk compliance deadline has been pushed back to December 2027</h3>
-            <p class="why"><b>Why it matters:</b> a labelling duty for synthetic audio, image, video and text content is a concrete compliance detail worth knowing before you ship anything that generates media for EU users (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.euaiact.com/blog/eu-ai-act-compliance-deadlines">euaiact.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic CEO Dario Amodei said the company delayed pretraining its next model by at least six weeks, from November to January, and moved more than 100 researchers from pretraining and inference teams onto alignment, security and monitoring work</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab voluntarily slowing its own capability roadmap to staff up safety work is a concrete data point on how AI safety research (<a href="#L7">L7</a>) gets resourced inside a leading lab, not just argued about in papers.</p>
+            <p class="src"><a href="https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai">decrypt.co</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Agents</span></div>
-          <div><h3>AWS previewed Greenlight at re:Invent, a service that uses automated reasoning to turn a company's written business rules into mathematically checked limits on what an AI agent can do, shipping as a Kiro capability and a Claude Code / Codex plugin</h3>
-            <p class="why"><b>Why it matters:</b> proving an agent's behavior against a formal rule set, instead of just prompting it to behave, is a stronger governance pattern than per-agent credentials alone — worth studying before scaling an <a href="#projects">agent project</a> past a demo (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">aboutamazon.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Security</span></div>
+          <div><h3>UK Prime Minister Andy Burnham told Parliament's Liaison Committee that a cyberattack on the Department for Work and Pensions was "AI-enabled", based on the speed and pattern of the activity, and said AI-assisted attacks reported to the UK's cyber agency this month outnumbered the previous six months combined</h3>
+            <p class="why"><b>Why it matters:</b> a government publicly attributing a real attack on critical infrastructure to AI tooling, even without naming the tool or actor, is a concrete reason to study how AI changes the attacker's side of security (<a href="#L6">L6</a>), not just the defender's.</p>
+            <p class="src"><a href="https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says">itv.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Amazon unveiled Ergo on December 1 at AWS re:Invent, a 1.1-trillion-parameter open-weight mixture-of-experts model for coding and agentic work, served on Bedrock at roughly $1 per million input tokens and $3 per million output tokens with a 1-million-token context window</h3>
-            <p class="why"><b>Why it matters:</b> a cloud vendor shipping its own open-weight frontier-scale model, not just hosting other labs' models, is one more reason to compare price-per-token across providers before locking a <a href="#projects">project</a> into one (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">cnbc.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-27</span><span class="pill">Industry</span></div>
+          <div><h3>OpenAI filed counterclaims against Apple in federal court, alleging Apple pressured shared suppliers over OpenAI hiring and that a former employee who moved between the two companies took confidential files about an unreleased OpenAI device, in the latest escalation of the trade-secrets suit Apple filed in July</h3>
+            <p class="why"><b>Why it matters:</b> two companies racing to build the next AI-driven device are now fighting over the engineers who build it — a reminder that a shipped, working project (<a href="#projects">Projects</a>) outlasts any one employer dispute on a resume.</p>
+            <p class="src"><a href="https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up">aljazeera.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
-          <div><h3>llama.cpp, the open-source engine underneath Ollama and LM Studio, shipped its first stable 1.0 release after more than three years of development, adopting semantic versioning so future API or ABI breaks bump a major version number</h3>
-            <p class="why"><b>Why it matters:</b> a stable versioning contract makes it safer to pin a specific llama.cpp release inside a <a href="#projects">local-model project</a> (<a href="#L4">L4</a>) without an update silently breaking your build.</p>
-            <p class="src"><a href="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/">deeplearning.ai</a></p></div>
+          <div class="when"><span class="mono">2026-11-21</span><span class="pill sec">Security</span></div>
+          <div><h3>Security researchers at NebuSec reported chaining a browser flaw in Meta's Muse AI assistant to a Linux kernel exploit, letting a single malicious webpage pull a user's private chat history and stored memories out of the agent's runtime without triggering an approval prompt, before Meta patched it</h3>
+            <p class="why"><b>Why it matters:</b> a single compromised webpage reaching all the way into an agent's private memory and credential store is a concrete case for defense in depth around any <a href="#projects">agent project</a> (<a href="#L6">L6</a>), not just one approval gate.</p>
+            <p class="src"><a href="https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html">thehackernews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,52 +674,61 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance -->
-        <div class="pgcard pgtopic" data-topic="speculative-decoding-acceptance" id="pt-sd">
-          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: speculative decoding acceptance</h3>
-          <p class="lede">A small "draft" model guesses the next k tokens; the real model checks that whole guess in one pass and keeps a run of correct tokens up to the first mismatch — the trick behind faster local and served inference. Set how often the draft agrees with the real model and how far ahead it guesses, then click Simulate to draw one random run. This is a simplified geometric model of acceptance, not a measured benchmark.</p>
+        <!-- HISTORY: kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature -->
+        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-temp">
+          <span class="label">New this refresh · 2026-12-06 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: softmax temperature</h3>
+          <p class="lede">Every token a language model emits comes from a softmax over raw scores (logits); temperature divides those logits before the softmax runs. Low temperature sharpens the distribution toward the single best guess, high temperature flattens it so rarer words get a real chance. Drag the slider to reshape five toy next-token scores for "The cat ___", then click Sample to draw one token from the resulting distribution. The five logits below are made up for illustration, not pulled from any real model.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Draft accuracy: <span id="pt-sd-pval">70%</span>
-              <input type="range" id="pt-sd-p" min="10" max="95" step="5" value="70" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Temperature: <span id="pt-temp-val">1.00</span>
+              <input type="range" id="pt-temp-t" min="10" max="200" step="5" value="100" style="accent-color:var(--accent)">
             </label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Draft length k: <span id="pt-sd-kval">4</span>
-              <input type="range" id="pt-sd-k" min="1" max="8" step="1" value="4" style="accent-color:var(--accent)">
-            </label>
-            <button type="button" class="btn primary" id="pt-sd-run">Simulate one run</button>
+            <button type="button" class="btn primary" id="pt-temp-sample">Sample one token</button>
           </div>
-          <div class="pt-row"><span class="mono">This run</span><div class="pt-track"><div class="pt-fill" id="pt-sd-runfill"></div></div><span class="mono" id="pt-sd-runout"></span></div>
-          <div class="pt-row"><span class="mono">Expected speedup</span><div class="pt-track"><div class="pt-fill" id="pt-sd-expfill"></div></div><span class="mono" id="pt-sd-expout"></span></div>
-          <p class="mono" id="pt-sd-note">Expected tokens accepted per real-model pass, assuming verification costs about as much as one normal decoding step.</p>
+          <div class="pt-row"><span class="mono">sat</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill0"></div></div><span class="mono" id="pt-temp-out0"></span></div>
+          <div class="pt-row"><span class="mono">ran</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill1"></div></div><span class="mono" id="pt-temp-out1"></span></div>
+          <div class="pt-row"><span class="mono">jumped</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill2"></div></div><span class="mono" id="pt-temp-out2"></span></div>
+          <div class="pt-row"><span class="mono">flew</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill3"></div></div><span class="mono" id="pt-temp-out3"></span></div>
+          <div class="pt-row"><span class="mono">swam</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill4"></div></div><span class="mono" id="pt-temp-out4"></span></div>
+          <p class="mono" id="pt-temp-note">Toy logits for "The cat ___": 3.0, 2.0, 1.0, 0.2, -0.5. Sampling uses Math.random(), not a real model.</p>
           <script>(function(){
-          var pSlider=document.getElementById("pt-sd-p"), pVal=document.getElementById("pt-sd-pval");
-          var kSlider=document.getElementById("pt-sd-k"), kVal=document.getElementById("pt-sd-kval");
-          var runBtn=document.getElementById("pt-sd-run");
-          var runFill=document.getElementById("pt-sd-runfill"), runOut=document.getElementById("pt-sd-runout");
-          var expFill=document.getElementById("pt-sd-expfill"), expOut=document.getElementById("pt-sd-expout");
-          function expectedRun(p,k){
-            var acc=0, pw=1;
-            for(var i=0;i<k;i++){ pw*=p; acc+=pw; }
-            return 1+acc;
+          var tokens=["sat","ran","jumped","flew","swam"];
+          var logits=[3.0,2.0,1.0,0.2,-0.5];
+          var tSlider=document.getElementById("pt-temp-t"), tVal=document.getElementById("pt-temp-val");
+          var sampleBtn=document.getElementById("pt-temp-sample");
+          var fills=[], outs=[];
+          for(var i=0;i<tokens.length;i++){
+            fills.push(document.getElementById("pt-temp-fill"+i));
+            outs.push(document.getElementById("pt-temp-out"+i));
+          }
+          function probs(temp){
+            var scaled=logits.map(function(l){ return l/temp; });
+            var mx=Math.max.apply(null,scaled);
+            var exps=scaled.map(function(s){ return Math.exp(s-mx); });
+            var sum=exps.reduce(function(a,b){ return a+b; },0);
+            return exps.map(function(e){ return e/sum; });
           }
           function render(){
-            var p=Number(pSlider.value)/100, k=Number(kSlider.value);
-            pVal.textContent=Math.round(p*100)+"%"; kVal.textContent=k;
-            var exp=expectedRun(p,k);
-            expOut.textContent=exp.toFixed(2)+"x";
-            expFill.style.width=Math.min(100,exp/(k+1)*100)+"%";
+            var temp=Number(tSlider.value)/100;
+            tVal.textContent=temp.toFixed(2);
+            var p=probs(temp);
+            for(var i=0;i<p.length;i++){
+              fills[i].style.width=Math.round(p[i]*100)+"%";
+              outs[i].textContent=Math.round(p[i]*100)+"%";
+            }
           }
-          function simulate(){
-            var p=Number(pSlider.value)/100, k=Number(kSlider.value);
-            var accepted=0;
-            for(var i=0;i<k;i++){ if(Math.random()<p) accepted++; else break; }
-            var total=accepted+1;
-            runOut.textContent=total+" of "+(k+1)+" tokens";
-            runFill.style.width=Math.min(100,total/(k+1)*100)+"%";
+          function sample(){
+            var temp=Number(tSlider.value)/100;
+            var p=probs(temp);
+            var r=Math.random(), acc=0, pick=tokens[tokens.length-1];
+            for(var i=0;i<p.length;i++){
+              acc+=p[i];
+              if(r<=acc){ pick=tokens[i]; break; }
+            }
+            sampleBtn.textContent="Sampled: \""+pick+"\" — sample again";
           }
-          pSlider.addEventListener("input", render);
-          kSlider.addEventListener("input", render);
-          runBtn.addEventListener("click", simulate);
+          tSlider.addEventListener("input", render);
+          sampleBtn.addEventListener("click", sample);
           render();
           })();</script>
         </div>
