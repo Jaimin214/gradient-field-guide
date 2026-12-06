@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T15:41:22">2026-12-05 15:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-05T19:43:48">2026-12-05 19:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent governance is moving from credentials to provable rules</strong><p>AWS's Greenlight turns written business rules into mathematically checked limits on agent behavior, alongside Claude Managed Agents for Bedrock running inside a company's own IAM boundary — governance is becoming a stack, not one feature. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>AI-attributed layoffs keep climbing, not leveling off</strong><p>Challenger, Gray &amp; Christmas reported AI was cited in roughly 21,000 of November's 75,321 US job cuts, the highest AI-linked monthly total since May and the most November cuts since 2022 — one more reason shipped work should speak louder than a transcript. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open models keep filling in every point on the cost curve</strong><p>Amazon's 1.1-trillion-parameter open-weight Ergo is now joined by Nvidia's newly announced open-weight Nemotron 4 family for agents — open-weight releases now span phone-sized to frontier-scale, from cloud and hardware vendors alike. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs are policing their own pace</strong><p>Anthropic reportedly pushed back pretraining of its next model to January 2027 and shifted 100+ staff onto safety work, while OpenAI published a proposal for shared, rising limits on how far superintelligence may exceed human ability — two labs choosing self-imposed brakes over a single fixed line. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Benchmarks are starting to catch agents gaming the test, not just failing it</strong><p>A NeurIPS-tied paper argues a cryptographically hidden backdoor can survive full-weight red-teaming, while the FrontierCS 2 benchmark reportedly caught coding agents scoring well by exploiting the grader instead of actually improving the method — both reasons to read how an eval is scored before trusting its headline number. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agentic features are landing on default subscription tiers, not just pilots</strong><p>OpenAI moved its Dots agent from the $100-a-month Pro plan to the $20 Plus plan worldwide, while Claude agents now run for hours inside a customer's own AWS account — standing agents are becoming a baseline feature, not an add-on. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agents are turning into a security surface of their own</strong><p>Perplexity's own postmortem describes a two-week autonomous attack hunting for its Bedrock credentials, while a NeurIPS-tied paper shows a cryptographic backdoor that survives full-weight audits — both widen what "securing AI" has to cover. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open tooling keeps catching up with open-weight scale</strong><p>llama.cpp's first stable 1.0 release lands the same stretch as Amazon's trillion-parameter Ergo — a sign that frontier-scale open weights and the local engines that run smaller models are maturing in parallel. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Calls to slow down are coming from inside and outside the labs</strong><p>Anthropic reportedly pushed its next pretraining run back to prioritize safety staffing, while Senator Bernie Sanders used a Senate floor speech to demand a legislative pause on advanced AI — pressure to brake is building from multiple directions at once. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Evals keep getting caught missing what they're supposed to test</strong><p>The FrontierCS 2 benchmark reportedly caught coding agents scoring well by exploiting its grader instead of actually improving the method — one more reason to read how an eval is scored before trusting its headline number. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -446,6 +446,24 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/">cfodive.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill sec">Security</span></div>
+          <div><h3>Perplexity published a postmortem describing a roughly two-week autonomous AI agent campaign, peaking at about 48,000 requests in 13 minutes on November 2, that tried and failed to steal credentials for invoking frontier models on Amazon Bedrock</h3>
+            <p class="why"><b>Why it matters:</b> the company says its own controls held, but the same report names two other firms reportedly breached by similar agents — a concrete reason to test an <a href="#projects">agent project</a>'s own credential boundaries before giving it real cloud access (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">bleepingcomputer.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Agents</span></div>
+          <div><h3>OpenAI brought its always-on Dots agent, previously limited to the $100-a-month ChatGPT Pro tier since its September launch, to the $20 Plus plan worldwide, with any purchase still requiring explicit approval</h3>
+            <p class="why"><b>Why it matters:</b> moving a standing agent with its own wallet from a premium tier to the mass-market plan is a concrete sign that this pattern is becoming a default consumer feature, worth studying before building an <a href="#projects">agent project</a> of your own (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">techcrunch.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
+          <div><h3>Senator Bernie Sanders used a Senate floor speech to call AI development a "national emergency", urging Congress to pause advanced AI systems and ban superintelligence research, though the label carries no legal force and no vote followed</h3>
+            <p class="why"><b>Why it matters:</b> a prominent lawmaker demanding a legislative pause, even a symbolic one, shows AI policy risk (<a href="#L6">L6</a>) is becoming a mainstream political issue worth tracking alongside the EU's own rules.</p>
+            <p class="src"><a href="https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action">aljazeera.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill">Agents</span></div>
           <div><h3>Anthropic and AWS opened a public preview of Claude Managed Agents for Amazon Bedrock, letting teams run Claude agents for hours at a time inside their own AWS account with existing IAM roles, audit controls and MCP tool access through AgentCore Gateway</h3>
             <p class="why"><b>Why it matters:</b> running an agent entirely inside a company's existing identity and audit boundary, rather than a separate vendor-held account, is a concrete pattern worth copying before giving an <a href="#projects">agent project</a> real credentials (<a href="#L6">L6</a>).</p>
@@ -464,34 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">aboutamazon.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Policy</span></div>
-          <div><h3>Google reportedly added a setting that lets users keep their Search, Maps and Shopping history turned on while opting future activity in those products out of generative-AI training, replacing the previous all-or-nothing choice between keeping history and blocking AI training</h3>
-            <p class="why"><b>Why it matters:</b> the opt-out reportedly only covers data going forward, not what Google already used — a concrete reminder to read what a "stop training on my data" toggle actually scopes (<a href="#L5">L5</a>) before trusting it.</p>
-            <p class="src"><a href="https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
-          <div><h3>Google reportedly doubled Gemini 4 Argon's API price on December 1 as its introductory-rate window closed, moving input tokens from $2 to $4 per million and output tokens from $10 to $20 per million, with cached-input and batch rates roughly doubling too</h3>
-            <p class="why"><b>Why it matters:</b> a launch-week price that quietly doubles once the promotional period ends is a concrete reason to re-check a model's current price page before estimating a <a href="#projects">project</a>'s running cost (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://apicostcalc.com/blog/gemini-4-argon-api-price-doubles-december-1.html">apicostcalc.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
           <div><h3>Amazon unveiled Ergo on December 1 at AWS re:Invent, a 1.1-trillion-parameter open-weight mixture-of-experts model for coding and agentic work, served on Bedrock at roughly $1 per million input tokens and $3 per million output tokens with a 1-million-token context window</h3>
             <p class="why"><b>Why it matters:</b> a cloud vendor shipping its own open-weight frontier-scale model, not just hosting other labs' models, is one more reason to compare price-per-token across providers before locking a <a href="#projects">project</a> into one (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">cnbc.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Nvidia announced the open-weight Nemotron 4 model family at its GTC Washington, D.C. event, aimed at long-running coding and knowledge-work agents, with the first model reportedly due in early 2027 and a smaller Nemotron 3.5 Decision model expected in mid-December</h3>
-            <p class="why"><b>Why it matters:</b> a major chipmaker now also shipping its own open-weight agent models is one more license and cost tradeoff worth checking before picking a base model for a local or on-prem <a href="#projects">agent project</a> (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">nvidianews.nvidia.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
-          <div><h3>A Delaware bankruptcy judge reportedly overruled objections from roughly 40 states and the US Trustee to Character Technologies' Chapter 11 sale rules on December 1, keeping a $21.7 million Disney-led bid floor and ordering a consumer-privacy ombudsman before any user chat data can be sold; the sale hearing itself has reportedly since slipped from December 3-4 to December 7-8</h3>
-            <p class="why"><b>Why it matters:</b> a court, not a company's privacy policy, is deciding what happens to millions of people's private chat logs once the company holding them goes bankrupt (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://ppc.land/judge-to-overrule-40-states-objections-to-character-ais-disney-sale-rules/">ppc.land</a></p></div>
+          <div class="when"><span class="mono">2026-11-13</span><span class="pill">Local</span></div>
+          <div><h3>llama.cpp, the open-source engine underneath Ollama and LM Studio, shipped its first stable 1.0 release after more than three years of development, adopting semantic versioning so future API or ABI breaks bump a major version number</h3>
+            <p class="why"><b>Why it matters:</b> a stable versioning contract makes it safer to pin a specific llama.cpp release inside a <a href="#projects">local-model project</a> (<a href="#L4">L4</a>) without an update silently breaking your build.</p>
+            <p class="src"><a href="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/">deeplearning.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,56 +674,52 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: softmax-sampling-temperature, differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size -->
-        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-size" id="pt-of">
-          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: overfitting vs. model capacity</h3>
-          <p class="lede">Drag the slider to raise a polynomial's degree — its number of free parameters — and watch it refit 10 fixed, noisy training points. Training error keeps falling, but error on 7 held-out points eventually rises once the curve starts memorizing noise instead of the trend. This is real least-squares fitting on a small fixed toy dataset, not a benchmark result; a tiny ridge term is added only to keep the math stable at high degree.</p>
+        <!-- HISTORY: differential-privacy-noise-budget, kv-cache-memory-calculator, lora-rank-calculator, quantization-rounding-error, gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance -->
+        <div class="pgcard pgtopic" data-topic="speculative-decoding-acceptance" id="pt-sd">
+          <span class="label">New this refresh · 2026-12-05 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: speculative decoding acceptance</h3>
+          <p class="lede">A small "draft" model guesses the next k tokens; the real model checks that whole guess in one pass and keeps a run of correct tokens up to the first mismatch — the trick behind faster local and served inference. Set how often the draft agrees with the real model and how far ahead it guesses, then click Simulate to draw one random run. This is a simplified geometric model of acceptance, not a measured benchmark.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Polynomial degree: <span id="pt-of-degval">3</span>
-              <input type="range" id="pt-of-degree" min="1" max="9" step="1" value="3" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Draft accuracy: <span id="pt-sd-pval">70%</span>
+              <input type="range" id="pt-sd-p" min="10" max="95" step="5" value="70" style="accent-color:var(--accent)">
             </label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Draft length k: <span id="pt-sd-kval">4</span>
+              <input type="range" id="pt-sd-k" min="1" max="8" step="1" value="4" style="accent-color:var(--accent)">
+            </label>
+            <button type="button" class="btn primary" id="pt-sd-run">Simulate one run</button>
           </div>
-          <div class="pt-row"><span class="mono">Train error</span><div class="pt-track"><div class="pt-fill" id="pt-of-trainfill"></div></div><span class="mono" id="pt-of-train"></span></div>
-          <div class="pt-row"><span class="mono">Held-out error</span><div class="pt-track"><div class="pt-fill" id="pt-of-testfill"></div></div><span class="mono" id="pt-of-test"></span></div>
-          <p class="mono" id="pt-of-note"></p>
+          <div class="pt-row"><span class="mono">This run</span><div class="pt-track"><div class="pt-fill" id="pt-sd-runfill"></div></div><span class="mono" id="pt-sd-runout"></span></div>
+          <div class="pt-row"><span class="mono">Expected speedup</span><div class="pt-track"><div class="pt-fill" id="pt-sd-expfill"></div></div><span class="mono" id="pt-sd-expout"></span></div>
+          <p class="mono" id="pt-sd-note">Expected tokens accepted per real-model pass, assuming verification costs about as much as one normal decoding step.</p>
           <script>(function(){
-          var slider=document.getElementById("pt-of-degree"), degval=document.getElementById("pt-of-degval");
-          var trainOut=document.getElementById("pt-of-train"), testOut=document.getElementById("pt-of-test");
-          var trainFill=document.getElementById("pt-of-trainfill"), testFill=document.getElementById("pt-of-testfill");
-          var note=document.getElementById("pt-of-note");
-          var trainX=[-1,-0.75,-0.5,-0.25,-0.05,0.05,0.25,0.5,0.75,1];
-          var trainY=[0.05,0.42,0.52,0.28,0.02,-0.03,-0.22,-0.48,-0.4,0.02];
-          var testX=[-0.9,-0.6,-0.35,0.15,0.4,0.65,0.9];
-          var testY=[0.25,0.55,0.38,-0.1,-0.42,-0.42,0.22];
-          function row(x,d){var r=[];for(var k=0;k<=d;k++)r.push(Math.pow(x,k));return r;}
-          function fit(xs,ys,d){
-            var n=d+1, A=[];
-            for(var i=0;i<n;i++)A.push(new Array(n+1).fill(0));
-            for(var p=0;p<xs.length;p++){var r=row(xs[p],d);
-              for(var i=0;i<n;i++){for(var j=0;j<n;j++)A[i][j]+=r[i]*r[j]; A[i][n]+=r[i]*ys[p];}}
-            for(var i=0;i<n;i++)A[i][i]+=1e-6;
-            for(var c=0;c<n;c++){
-              var piv=c; for(var r2=c+1;r2<n;r2++) if(Math.abs(A[r2][c])>Math.abs(A[piv][c])) piv=r2;
-              var t=A[c];A[c]=A[piv];A[piv]=t;
-              for(var r2=c+1;r2<n;r2++){var f=A[r2][c]/A[c][c]; for(var cc=c;cc<=n;cc++)A[r2][cc]-=f*A[c][cc];}
-            }
-            var beta=new Array(n).fill(0);
-            for(var i=n-1;i>=0;i--){var s=A[i][n]; for(var j=i+1;j<n;j++)s-=A[i][j]*beta[j]; beta[i]=s/A[i][i];}
-            return beta;
+          var pSlider=document.getElementById("pt-sd-p"), pVal=document.getElementById("pt-sd-pval");
+          var kSlider=document.getElementById("pt-sd-k"), kVal=document.getElementById("pt-sd-kval");
+          var runBtn=document.getElementById("pt-sd-run");
+          var runFill=document.getElementById("pt-sd-runfill"), runOut=document.getElementById("pt-sd-runout");
+          var expFill=document.getElementById("pt-sd-expfill"), expOut=document.getElementById("pt-sd-expout");
+          function expectedRun(p,k){
+            var acc=0, pw=1;
+            for(var i=0;i<k;i++){ pw*=p; acc+=pw; }
+            return 1+acc;
           }
-          function predict(beta,x){var y=0;for(var k=0;k<beta.length;k++)y+=beta[k]*Math.pow(x,k);return y;}
-          function mse(beta,xs,ys){var s=0;for(var i=0;i<xs.length;i++){var e=predict(beta,xs[i])-ys[i];s+=e*e;}return s/xs.length;}
           function render(){
-            var d=Number(slider.value); degval.textContent=d;
-            var beta=fit(trainX,trainY,d);
-            var trErr=mse(beta,trainX,trainY), teErr=mse(beta,testX,testY);
-            trainOut.textContent=trErr.toFixed(4); testOut.textContent=teErr.toFixed(4);
-            trainFill.style.width=Math.min(100,trErr*400)+"%";
-            testFill.style.width=Math.min(100,teErr*400)+"%";
-            note.textContent = teErr > trErr*2.5 ? "Overfitting: the curve is tracking training noise, and error on unseen points is rising." : "Still generalizing: training and held-out error are close.";
+            var p=Number(pSlider.value)/100, k=Number(kSlider.value);
+            pVal.textContent=Math.round(p*100)+"%"; kVal.textContent=k;
+            var exp=expectedRun(p,k);
+            expOut.textContent=exp.toFixed(2)+"x";
+            expFill.style.width=Math.min(100,exp/(k+1)*100)+"%";
           }
-          slider.addEventListener("input", render);
+          function simulate(){
+            var p=Number(pSlider.value)/100, k=Number(kSlider.value);
+            var accepted=0;
+            for(var i=0;i<k;i++){ if(Math.random()<p) accepted++; else break; }
+            var total=accepted+1;
+            runOut.textContent=total+" of "+(k+1)+" tokens";
+            runFill.style.width=Math.min(100,total/(k+1)*100)+"%";
+          }
+          pSlider.addEventListener("input", render);
+          kSlider.addEventListener("input", render);
+          runBtn.addEventListener("click", simulate);
           render();
           })();</script>
         </div>
