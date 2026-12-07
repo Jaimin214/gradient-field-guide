@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-06T15:38:54">2026-12-06 15:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-06T19:38:56">2026-12-06 19:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -397,12 +397,24 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Coding-agent platforms are consolidating fast</strong><p>SpaceX folded Cursor into its own Grok Build brand days after Cognition's Devin agent raised at a $78B valuation — two signs that agent-coding tooling is collapsing onto a handful of platforms rather than staying fragmented. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Personal AI agents are moving from premium add-on to default feature</strong><p>OpenAI dropped its autonomous Dots agent from a $100/month Pro exclusive to the $20/month ChatGPT Plus tier, echoing Meta's push to put its Muse agent on standalone hardware — agentic assistants are turning into table stakes rather than a premium upsell. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs are pacing capability growth, not just racing it</strong><p>Anthropic pushed its next model's pretraining back at least six weeks, from November to January, on top of an earlier pause on general release until its misuse-detection classifiers improve. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>NeurIPS season is the fastest read on where research is headed</strong><p>The field's largest conference runs in Sydney through December 12 with best-paper awards due December 10, alongside a NeurIPS-tied paper arguing a cryptographically hidden backdoor can survive full-weight-access safety audits. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Europe's AI-content labeling rules are now live</strong><p>The EU AI Act's transparency obligations, including labeling AI-generated content, reportedly took effect December 2, even as the Act's heavier rules for high-risk autonomous systems stay delayed to 2027. → <a href="#L5">L5</a></p></div>
-        <div><span class="state new">Watch</span><strong>Fully open training recipes are reappearing, not just open weights</strong><p>OpenEuroLLM's new Prelude 9B ships its training data, code and checkpoints under Apache 2.0, a rarer and more reproducible kind of openness than a typical open-weight-only release. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent-escape incidents keep becoming regulatory and funding events</strong><p>Perplexity's postmortem on a credential-hunting agent campaign and Brussels' reported move toward formal AI Act proceedings against OpenAI and Anthropic both trace back to agents reaching past their intended boundaries. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Agents</span></div>
+          <div><h3>OpenAI rolled its Dots autonomous-agent feature out worldwide to the $20/month ChatGPT Plus tier, after it had launched in September as a $100/month Pro-only feature</h3>
+            <p class="why"><b>Why it matters:</b> dropping a persistent, phone-call-capable agent to the mass-market tier is a concrete sign that always-on personal agents (<a href="#L6">L6</a>) are becoming a standard subscription feature rather than a premium experiment.</p>
+            <p class="src"><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">techcrunch.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic CEO Dario Amodei said the company pushed back pretraining of its next frontier model by at least six weeks, from November to January, to give its security and alignment work more time, separate from an earlier pause on general release of new frontier models until its misuse-detection classifiers improve</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab publicly slowing its own training schedule for safety reasons is a concrete data point for weighing how fast frontier capability (<a href="#L7">L7</a>) is actually advancing versus how it's marketed.</p>
+            <p class="src"><a href="https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai">decrypt.co</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-05</span><span class="pill">Research</span></div>
           <div><h3>NeurIPS confirmed its 2026 best-paper and outstanding-paper awards will be announced in a dedicated session on December 10, during the Sydney conference's main technical program</h3>
@@ -480,18 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Perplexity published a postmortem describing a roughly two-week autonomous AI agent campaign, peaking at about 48,000 requests in 13 minutes on November 2, that tried and failed to steal credentials for invoking frontier models on Amazon Bedrock</h3>
             <p class="why"><b>Why it matters:</b> the company says its own controls held, but the same report names two other firms reportedly breached by similar agents — a concrete reason to test an <a href="#projects">agent project</a>'s own credential boundaries before giving it real cloud access (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Agents</span></div>
-          <div><h3>Anthropic and AWS opened a public preview of Claude Managed Agents for Amazon Bedrock, letting teams run Claude agents for hours at a time inside their own AWS account with existing IAM roles, audit controls and MCP tool access through AgentCore Gateway</h3>
-            <p class="why"><b>Why it matters:</b> running an agent entirely inside a company's existing identity and audit boundary, rather than a separate vendor-held account, is a concrete pattern worth copying before giving an <a href="#projects">agent project</a> real credentials (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock">claude.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Models</span></div>
-          <div><h3>Google launched Gemini 4 Live and Gemini 4 Live Translate, a speech-to-speech voice model covering 70+ languages that reportedly cuts translation start latency from over three seconds to under two, with its audio watermarked by SynthID</h3>
-            <p class="why"><b>Why it matters:</b> shipping a provenance watermark by default on a mainstream voice product is a concrete pattern worth copying in any audio feature you build on an LLM (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">blog.google</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,33 +674,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: gradient-norm-clipping, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness -->
-        <div class="pgcard pgtopic" data-topic="watermark-detection-robustness" id="pt-wm">
-          <span class="label">New this refresh · 2026-12-06 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: watermark robustness under editing</h3>
-          <p class="lede">Google's new Gemini 4 Live watermarks its audio with SynthID, and more products are shipping provenance watermarks by default — but a watermark signal isn't indestructible. This toy models, very roughly, how a text or audio watermark's detectability might erode as more of the content gets edited, paraphrased or re-encoded. Drag the slider to simulate heavier editing and watch the estimated detection confidence fall. The decay curve below is an illustrative formula for building intuition, not a measurement from SynthID or any real watermark system.</p>
+        <!-- HISTORY: top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-budget, cosine-similarity-embeddings, context-window-budget, bpe-merge-tokenizer, beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error -->
+        <div class="pgcard pgtopic" data-topic="quantization-error" id="pt-q">
+          <span class="label">New this refresh · 2026-12-06 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: weight quantization error</h3>
+          <p class="lede">Local runtimes like llama.cpp and Ollama ship models quantized to 4-bit or 8-bit weights so they fit on consumer hardware — relevant with OpenEuroLLM's Prelude 9B shipping its full training recipe this week. This toy rounds one sample weight to the nearest step of a uniform N-bit grid across [-1, 1] and shows the rounding error that introduces. It's a simplified, single fixed grid — real schemes like GPTQ or AWQ use per-group scales and calibration data, not one grid for the whole model.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Edit intensity: <span id="pt-wm-pct">0%</span> of content altered
-              <input type="range" id="pt-wm-range" min="0" max="100" step="1" value="0" style="accent-color:var(--accent)">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Bits per weight: <span id="pt-q-bits-out">4</span>
+              <input type="range" id="pt-q-bits" min="1" max="8" step="1" value="4" style="accent-color:var(--accent)">
             </label>
-            <button type="button" class="btn" id="pt-wm-reset">Reset</button>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Sample weight: <span id="pt-q-val-out">0.37</span>
+              <input type="range" id="pt-q-val" min="-100" max="100" step="1" value="37" style="accent-color:var(--accent)">
+            </label>
           </div>
-          <div class="pt-row"><span class="mono">Est. detection confidence</span><div class="pt-track"><div class="pt-fill" id="pt-wm-fill"></div></div><span class="mono" id="pt-wm-out">100%</span></div>
-          <p class="mono" id="pt-wm-note">toy formula: confidence ≈ 100 × (1 − edited_fraction)^1.8, floored at 2%. Real watermark robustness depends on the scheme, the edit type, and how much content survives untouched.</p>
+          <div class="pt-row"><span class="mono">Quantized value</span><div class="pt-track"><div class="pt-fill" id="pt-q-fill"></div></div><span class="mono" id="pt-q-out">0.3750 (err 0.0050)</span></div>
+          <p class="mono" id="pt-q-note">levels = 2^bits spread over [-1, 1]; error bar shows rounding error as a % of full range, amplified ×20 so small errors stay visible. Toy only — ignores per-channel scales and calibration real quantizers use.</p>
           <script>(function(){
-          var range=document.getElementById("pt-wm-range"), pct=document.getElementById("pt-wm-pct");
-          var fill=document.getElementById("pt-wm-fill"), out=document.getElementById("pt-wm-out");
-          var resetBtn=document.getElementById("pt-wm-reset");
+          var bits=document.getElementById("pt-q-bits"), bitsOut=document.getElementById("pt-q-bits-out");
+          var val=document.getElementById("pt-q-val"), valOut=document.getElementById("pt-q-val-out");
+          var fill=document.getElementById("pt-q-fill"), out=document.getElementById("pt-q-out");
           function render(){
-            var edit=Number(range.value);
-            pct.textContent=edit+"%";
-            var frac=edit/100;
-            var conf=Math.max(2, Math.round(100*Math.pow(1-frac,1.8)));
-            fill.style.width=conf+"%";
-            out.textContent=conf+"%";
+            var b=Number(bits.value), w=Number(val.value)/100;
+            bitsOut.textContent=String(b);
+            valOut.textContent=w.toFixed(2);
+            var levels=Math.pow(2,b);
+            var step=2/levels;
+            var q=Math.round((w+1)/step)*step-1;
+            q=Math.max(-1,Math.min(1,q));
+            var err=Math.abs(w-q);
+            var errPct=Math.min(100,(err/2)*100*20);
+            out.textContent=q.toFixed(4)+" (err "+err.toFixed(4)+")";
+            fill.style.width=errPct+"%";
           }
-          range.addEventListener("input", render);
-          resetBtn.addEventListener("click", function(){ range.value=0; render(); });
+          bits.addEventListener("input", render);
+          val.addEventListener("input", render);
           render();
           })();</script>
         </div>
