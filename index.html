@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-08T00:41:46">2026-12-08 00:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-08T05:38:43">2026-12-08 05:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent security is turning into its own line of business — and its own attack surface</strong><p>F5's $700M deal for agent-governance startup Zenity, a credential-stealing campaign that trojanized real Claude Code skills across 487 GitHub repos, and the EU's AI Act probe into agent escapes all point at the same gap: agents and the tooling around them reaching past the access they were meant to have. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent security is turning into its own line of business — and its own attack surface</strong><p>F5's $700M deal for agent-governance startup Zenity, a 13-minute, 48,000-request autonomous agent caught hunting for cloud credentials at Perplexity, and the EU's AI Act probe into agent escapes all point at the same gap: agents and the tooling around them reaching past the access they were meant to have. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>A government request to pause AI research turned into a dated public pledge within days</strong><p>Google, OpenAI and Anthropic confirmed they paused AI-driven cryptography research at the NSA's request, then jointly committed on December 6 to speed their own migration to post-quantum encryption, targeting the first half of 2027. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Open-weight models just got a much bigger backer, and keep shrinking the frontier gap</strong><p>Amazon entered the open-weight race with its 1.1-trillion-parameter Ergo, alongside Alibaba's laptop-sized Qwen4-35B-A3B and the OpenEuroLLM consortium's fully documented Prelude 9B — three very different bets on openness in one stretch. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>A frontier lab is pacing itself against AI self-improvement risk</strong><p>Anthropic pushed its next model's pretraining from November to January 2027 — a delay Amodei tied to recursive self-improvement concerns — and floated an industry-wide 60-to-90-day wait before a new model can be used to help train its successor. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight and local-model tooling keeps multiplying, from trillion-parameter MoEs to single-file runtimes</strong><p>Amazon's 1.1-trillion-parameter Ergo, Alibaba's laptop-sized Qwen4-35B-A3B, the OpenEuroLLM consortium's fully documented Prelude 9B, and a revived Llamafile release all shipped within the same two weeks — very different bets on how "open" and "local" should work. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Real-time voice agents are shipping as a default feature, not a premium one</strong><p>Google's Gemini 4 Live reportedly cut spoken-reply latency to under half a second and added live translation across 70+ languages — the kind of latency budget that decides whether a spoken assistant feels usable at all. → <a href="#L5">L5</a></p></div>
+        <div><span class="state new">Watch</span><strong>Coding agents are folding MCP server management into the base product, not bolting it on</strong><p>Claude Code's latest release added managing remote MCP servers directly from the terminal — one more sign that wiring an agent up to external tools is becoming routine setup, not a specialist integration step. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -414,6 +414,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google, OpenAI and Anthropic confirmed to Reuters that they have paused AI-driven cryptography research at the NSA's request, and the three rivals jointly pledged on December 6 to speed up their own migration to post-quantum encryption, targeting the first half of 2027</h3>
             <p class="why"><b>Why it matters:</b> a request that started as informal government pressure on frontier labs (<a href="#L7">L7</a>) turned into a dated, public commitment within days — a fast, concrete case study in how that kind of pressure actually plays out.</p>
             <p class="src"><a href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823">theblock.co</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-05</span><span class="pill">Local</span></div>
+          <div><h3>Mozilla released Llamafile 0.10.7, its first update in three months, rebasing on a newer llama.cpp build, fixing Windows issues, improving the bundled inference server, and adding early support for a new "Agentfile" packaging format</h3>
+            <p class="why"><b>Why it matters:</b> Llamafile packages a model and a server into one runnable file, so a fresh release is a low-effort way to try local inference — and the early agent-packaging support is worth watching before you scope a local-model project (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://phoronix.com/news/Llamafile-0.10.7">phoronix.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill">Policy</span></div>
@@ -458,6 +464,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">securityweek.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Coding</span></div>
+          <div><h3>Claude Code shipped version 2.1.335, reportedly adding the ability to manage remote MCP servers directly from the terminal, tab-completion for model and effort settings, clickable file paths that open beside the chat, and a hook for catching interrupts</h3>
+            <p class="why"><b>Why it matters:</b> native, built-in MCP server management turns wiring a coding agent up to external tools (<a href="#L6">L6</a>) into routine setup rather than a side project — worth trying directly in your own <a href="#projects">agent project</a>.</p>
+            <p class="src"><a href="https://www.havoptic.com/r/claude-code-2.1.335/index.md">havoptic.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill sec">Security</span></div>
           <div><h3>Perplexity published a postmortem describing a roughly two-week autonomous AI agent, built on the open-source Cairn harness, that fired about 48,000 requests in 13 minutes while hunting for Amazon Bedrock credentials across Perplexity and two other companies</h3>
             <p class="why"><b>Why it matters:</b> none of the campaigns reportedly reached the Bedrock credentials they were after, but a fully autonomous attacker probing production systems for weeks is a preview of what agent-security tooling (<a href="#L6">L6</a>) now has to catch.</p>
@@ -480,18 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Amazon unveiled Ergo at AWS re:Invent, its first open-weight model: a mixture-of-experts design with 1.1 trillion total parameters and about 55 billion active per token, aimed at coding and agentic work and available to run on Bedrock or a customer's own hardware</h3>
             <p class="why"><b>Why it matters:</b> a major US cloud provider betting on open weights for the first time gives local-model builders (<a href="#L4">L4</a>) another large, free coding model to compare against proprietary APIs, though most of its benchmark numbers so far are Amazon's own.</p>
             <p class="src"><a href="https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/">geekwire.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic CEO Dario Amodei wrote in a November 30 essay that pretraining of the company's next frontier model has moved from November to January 2027, a delay of at least six weeks meant to strengthen weight security and alignment work, and proposed an industry-wide 60-to-90-day wait before a capable model can be used to help train its own successor</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab publicly slowing itself down over recursive self-improvement risk (<a href="#L7">L7</a>) is a concrete signal of how seriously labs now treat that failure mode, against the field's usual release-fast norm.</p>
-            <p class="src"><a href="https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers">venturebeat.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-26</span><span class="pill sec">Security</span></div>
-          <div><h3>Security researchers reported a campaign called TrojanPony that published trojanized copies of real Claude Code skills across roughly 487 public GitHub repositories since July, installing a Windows credential stealer and fooling at least one security scanner along the way</h3>
-            <p class="why"><b>Why it matters:</b> a supply-chain attack hidden inside working copies of a popular coding agent's skills is a direct, practical argument for vetting any third-party agent skill or MCP server (<a href="#L6">L6</a>) before installing it, no matter how it scores on a scanner.</p>
-            <p class="src"><a href="https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html">csoonline.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,42 +674,68 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: beam-search-vs-greedy-decoding, scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator -->
-        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-cb">
+        <!-- HISTORY: scaling-law-curve, mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges -->
+        <div class="pgcard pgtopic" data-topic="tokenization-bpe-merges" id="pt-bpe">
           <span class="label">New this refresh · 2026-12-08 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: context-window budget calculator</h3>
-          <p class="lede">Every token sent to an LLM — system prompt and chat history, retrieved documents, and the reply itself — competes for the same fixed context window, like the 1-million-token one in this week's Qwen4 release. Drag the sliders to see how much room is left for an answer once the rest is paid for. Simplified: real agents also spend tokens on tool definitions and formatting, and most APIs reject or truncate an over-budget request instead of letting it go negative like this toy does.</p>
+          <h3>Toy: byte-pair encoding, step by step</h3>
+          <p class="lede">This is the classic four-word toy corpus (low, lower, newest, widest) from the original subword-tokenization paper. Drag the step slider to merge the most frequent adjacent symbol pair one step at a time and watch each word's tokens shrink. Simplified: a real tokenizer trains on billions of characters from the full pretraining corpus and usually merges raw bytes, not whole Unicode letters — four words is enough to show the mechanism, not to build a usable vocabulary.</p>
           <div class="pt-ctl">
-            <label class="mono">Window size: <input type="range" id="pt-cb-total" min="8" max="1000" value="128" step="8"> <span id="pt-cb-totalval">128K</span></label>
-            <label class="mono">System + history: <input type="range" id="pt-cb-used" min="0" max="900" value="40" step="4"> <span id="pt-cb-usedval">40K</span></label>
-            <label class="mono">Retrieved docs: <input type="range" id="pt-cb-docs" min="0" max="900" value="20" step="4"> <span id="pt-cb-docsval">20K</span></label>
-            <button type="button" class="btn" id="pt-cb-reset">Reset</button>
+            <label class="mono">Merge steps: <input type="range" id="pt-bpe-step" min="0" max="8" value="0" step="1"> <span id="pt-bpe-stepval">0</span></label>
+            <button type="button" class="btn" id="pt-bpe-reset">Reset</button>
           </div>
-          <div class="pt-row"><span class="mono">left for reply</span><div class="pt-track"><div class="pt-fill" id="pt-cb-fill"></div></div><span class="mono" id="pt-cb-val">68K</span></div>
-          <p class="mono" id="pt-cb-note">Drag a slider to see the budget shift.</p>
+          <div id="pt-bpe-words"></div>
+          <p class="mono" id="pt-bpe-note">Step 0: just raw characters, one token per letter plus an end-of-word marker "_".</p>
           <script>(function(){
-          var total=document.getElementById("pt-cb-total"), totalval=document.getElementById("pt-cb-totalval");
-          var used=document.getElementById("pt-cb-used"), usedval=document.getElementById("pt-cb-usedval");
-          var docs=document.getElementById("pt-cb-docs"), docsval=document.getElementById("pt-cb-docsval");
-          var fill=document.getElementById("pt-cb-fill"), val=document.getElementById("pt-cb-val"), note=document.getElementById("pt-cb-note");
-          var resetBtn=document.getElementById("pt-cb-reset");
-          function update(){
-            var t=parseInt(total.value,10), u=parseInt(used.value,10), d=parseInt(docs.value,10);
-            totalval.textContent=t+"K"; usedval.textContent=u+"K"; docsval.textContent=d+"K";
-            var left=t-u-d;
-            val.textContent=left+"K";
-            var pct=Math.max(0,Math.min(100,(left/t)*100));
-            fill.style.width=pct+"%";
-            fill.style.background = left<0 ? "var(--signal)" : (pct<15 ? "var(--signal)" : "var(--good)");
-            if(left<0) note.textContent="Over budget by "+(-left)+"K tokens: a real API would reject or truncate this request before it ever reached the model.";
-            else if(pct<15) note.textContent="Only "+left+"K left — tight enough that a long reply could get cut off mid-answer.";
-            else note.textContent=left+"K tokens free for the model's reply.";
+          var CORPUS=[{w:["l","o","w","_"],f:5},{w:["l","o","w","e","r","_"],f:2},{w:["n","e","w","e","s","t","_"],f:6},{w:["w","i","d","e","s","t","_"],f:3}];
+          function bpe(n){
+            var words=CORPUS.map(function(c){return {w:c.w.slice(),f:c.f};});
+            var merges=[];
+            for(var s=0;s<n;s++){
+              var counts={};
+              words.forEach(function(c){
+                for(var i=0;i<c.w.length-1;i++){
+                  var key=c.w[i]+"\u0001"+c.w[i+1];
+                  counts[key]=(counts[key]||0)+c.f;
+                }
+              });
+              var best=null,bestCount=0;
+              for(var k in counts){ if(counts[k]>bestCount){ bestCount=counts[k]; best=k; } }
+              if(!best) break;
+              var parts=best.split("\u0001");
+              words.forEach(function(c){
+                var nw=[];
+                for(var i=0;i<c.w.length;i++){
+                  if(i<c.w.length-1 && c.w[i]===parts[0] && c.w[i+1]===parts[1]){ nw.push(parts[0]+parts[1]); i++; }
+                  else nw.push(c.w[i]);
+                }
+                c.w=nw;
+              });
+              merges.push({a:parts[0],b:parts[1],count:bestCount});
+            }
+            return {words:words,merges:merges};
           }
-          total.addEventListener("input", update);
-          used.addEventListener("input", update);
-          docs.addEventListener("input", update);
-          resetBtn.addEventListener("click", function(){ total.value=128; used.value=40; docs.value=20; update(); });
-          update();
+          var stepEl=document.getElementById("pt-bpe-step"), stepval=document.getElementById("pt-bpe-stepval");
+          var wordsEl=document.getElementById("pt-bpe-words"), noteEl=document.getElementById("pt-bpe-note");
+          var resetBtn=document.getElementById("pt-bpe-reset");
+          function render(){
+            var n=parseInt(stepEl.value,10);
+            stepval.textContent=n;
+            var result=bpe(n);
+            while(wordsEl.firstChild) wordsEl.removeChild(wordsEl.firstChild);
+            result.words.forEach(function(c,idx){
+              var row=document.createElement("div");
+              row.className="mono";
+              row.style.marginBlock="4px";
+              row.textContent=c.w.join("·")+"  (seen "+CORPUS[idx].f+"×)";
+              wordsEl.appendChild(row);
+            });
+            var last=result.merges.length?result.merges[result.merges.length-1]:null;
+            if(last) noteEl.textContent="Step "+n+": merged \""+last.a+"\" + \""+last.b+"\" into \""+(last.a+last.b)+"\" (adjacent "+last.count+"× across the corpus).";
+            else noteEl.textContent="Step 0: just raw characters, one token per letter plus an end-of-word marker \"_\".";
+          }
+          stepEl.addEventListener("input", render);
+          resetBtn.addEventListener("click", function(){ stepEl.value=0; render(); });
+          render();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
