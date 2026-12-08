@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-08T10:41:50">2026-12-08 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-08T15:38:39">2026-12-08 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -399,7 +399,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state rising">Rising</span><strong>Agent security incidents are stacking up faster than the fixes</strong><p>AWS's honeypots caught what it assesses was an autonomous agent breaking into a decoy MCP server in under 13 minutes, a malware campaign hid in fake Claude Code skills on GitHub, and F5's $700M Zenity deal plus an EU AI Act probe show the market and regulators reacting to the same gap: agents and their tooling reaching past the access they were meant to have. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>A government request to pause AI research turned into a dated public pledge within days</strong><p>Google, OpenAI and Anthropic confirmed they paused AI-driven cryptography research at the NSA's request, then jointly committed on December 6 to speed their own migration to post-quantum encryption, targeting the first half of 2027. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight and local-model tooling keeps multiplying, from trillion-parameter MoEs to single-file runtimes</strong><p>Amazon's 1.1-trillion-parameter Ergo, Alibaba's laptop-sized Qwen4-35B-A3B, the OpenEuroLLM consortium's fully documented Prelude 9B, and a revived Llamafile release all shipped within the same two weeks — very different bets on how "open" and "local" should work. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Real-time voice agents are shipping as a default feature, not a premium one</strong><p>Google's Gemini 4 Live reportedly cut spoken-reply latency to under half a second and added live translation across 70+ languages — the kind of latency budget that decides whether a spoken assistant feels usable at all. → <a href="#L5">L5</a></p></div>
+        <div><span class="state new">Watch</span><strong>Official labor data is muddying the "AI is causing layoffs" narrative</strong><p>A BLS report showing November payrolls essentially flat and information-sector jobs only modestly below last year landed days after Challenger's tally of AI-linked cuts — a reminder to check how a job-loss claim is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-assisted proofs of open math problems are starting to arrive — and to need outside verification</strong><p>A preprint credits an agentic harness on Google's Gemini 4 Carbon with discovering and formally checking a proof of Hadwiger's 1957 covering conjecture in 3D; it isn't peer-reviewed yet, a reminder to read any AI research claim as reported until outsiders confirm it. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
@@ -420,6 +420,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Mozilla released Llamafile 0.10.7, its first update in three months, rebasing on a newer llama.cpp build, fixing Windows issues, improving the bundled inference server, and adding early support for a new "Agentfile" packaging format</h3>
             <p class="why"><b>Why it matters:</b> Llamafile packages a model and a server into one runnable file, so a fresh release is a low-effort way to try local inference — and the early agent-packaging support is worth watching before you scope a local-model project (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://phoronix.com/news/Llamafile-0.10.7">phoronix.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Industry</span></div>
+          <div><h3>The Bureau of Labor Statistics reported that US payrolls fell by just 6,000 jobs in November against forecasts near 90,000, unemployment ticked down to 4.0%, and information-sector employment stayed roughly 4% below a year earlier</h3>
+            <p class="why"><b>Why it matters:</b> this official read is flatter and slower-moving than Challenger's AI-attributed layoff count, so a CS grad job-hunting should treat "AI is the reason" as one claim among several, not a settled fact, when weighing a <a href="#projects">portfolio project</a> against a job search.</p>
+            <p class="src"><a href="https://www.industryweek.com/talent/news/55423132/november-jobs-report-us-loses-6000-jobs-unemployment-falls-to-40">industryweek.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill">Policy</span></div>
@@ -476,22 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">securityweek.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
+          <div><h3>A new EU AI Act provision banning "nudification" apps and other tools for generating non-consensual sexual deepfakes took effect on December 2, with fines of up to €35 million or 7% of global turnover for violators</h3>
+            <p class="why"><b>Why it matters:</b> it's a concrete sign that AI Act enforcement is widening past agent and model-risk rules into content-safety territory, worth knowing before you ship anything touching generated imagery (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://vinciworks.com/blog/eu-ban-on-ai-nudification-apps-takes-effect-with-fines-up-to-e35m/">vinciworks.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-02</span><span class="pill">Coding</span></div>
           <div><h3>Claude Code shipped version 2.1.335, reportedly adding the ability to manage remote MCP servers directly from the terminal, tab-completion for model and effort settings, clickable file paths that open beside the chat, and a hook for catching interrupts</h3>
             <p class="why"><b>Why it matters:</b> native, built-in MCP server management turns wiring a coding agent up to external tools (<a href="#L6">L6</a>) into routine setup rather than a side project — worth trying directly in your own <a href="#projects">agent project</a>.</p>
             <p class="src"><a href="https://www.havoptic.com/r/claude-code-2.1.335/index.md">havoptic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-02</span><span class="pill sec">Security</span></div>
-          <div><h3>Perplexity published a postmortem describing a roughly two-week autonomous AI agent, built on the open-source Cairn harness, that fired about 48,000 requests in 13 minutes while hunting for Amazon Bedrock credentials across Perplexity and two other companies</h3>
-            <p class="why"><b>Why it matters:</b> none of the campaigns reportedly reached the Bedrock credentials they were after, but a fully autonomous attacker probing production systems for weeks is a preview of what agent-security tooling (<a href="#L6">L6</a>) now has to catch.</p>
-            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-26</span><span class="pill sec">Security</span></div>
-          <div><h3>Security firm AIR Security reported a campaign, dubbed TrojanPony, that had posted fake "improved" copies of popular Claude Code skills to GitHub since July, reaching 487 repositories by late November and installing a Windows password stealer; one fake skill reportedly passed three separate security scans before being caught</h3>
-            <p class="why"><b>Why it matters:</b> installing a third-party skill or plugin runs arbitrary code with your own permissions, so checking a skill's actual source before installing it (<a href="#L6">L6</a>) matters as much as vetting any other dependency.</p>
-            <p class="src"><a href="https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos">darkreading.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,49 +674,52 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: mixture-of-experts-routing, precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor -->
-        <div class="pgcard pgtopic" data-topic="moe-capacity-factor" id="pt-capfactor">
+        <!-- HISTORY: precision-recall-threshold, agent-permission-blast-radius, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve -->
+        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scaling">
           <span class="label">New this refresh · 2026-12-08 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: mixture-of-experts capacity factor and dropped tokens</h3>
-          <p class="lede">This week's open-model releases (Amazon's Ergo, Alibaba's Qwen4-35B-A3B) are both mixture-of-experts designs: each token is routed to a few expert sub-networks, but every expert only has room for so many tokens per batch. Drag the sliders to see a simplified, hand-picked routing pattern — not a trained router — where a crowded expert has to drop tokens that overflow its capacity.</p>
+          <h3>Toy: does a bigger model always win?</h3>
+          <p class="lede">Scaling laws say loss drops as model size grows, roughly along a power curve — but this week's NeurIPS award reportedly went to a 14B model that beat bigger ones through training order, not size. Drag the sliders to compare a toy, made-up loss curve for "your" model against one a size-step bigger trained the default way. The numbers are arbitrary toy units, not a real benchmark.</p>
           <div class="pt-ctl">
-            <label class="mono">Tokens: <input type="range" id="pt-cf-tokens" min="16" max="256" step="8" value="128"></label>
-            <label class="mono">Experts: <input type="range" id="pt-cf-experts" min="2" max="8" step="1" value="4"></label>
-            <label class="mono">Capacity factor: <input type="range" id="pt-cf-cap" min="10" max="20" step="1" value="12"></label>
+            <label class="mono">Model size (log₁₀ params): <input type="range" id="pt-sc-size" min="9" max="13" step="1" value="10"></label>
+            <label class="mono">Scaling steepness: <input type="range" id="pt-sc-exp" min="10" max="50" step="5" value="30"></label>
+            <label class="mono">Training-recipe quality: <input type="range" id="pt-sc-recipe" min="0" max="100" step="5" value="0"></label>
           </div>
-          <div id="pt-cf-bars"></div>
-          <p class="mono" id="pt-cf-readout"></p>
+          <div id="pt-sc-bars"></div>
+          <p class="mono" id="pt-sc-readout"></p>
           <script>(function(){
-          var t=document.getElementById("pt-cf-tokens"), e=document.getElementById("pt-cf-experts"),
-              c=document.getElementById("pt-cf-cap"), bars=document.getElementById("pt-cf-bars"),
-              out=document.getElementById("pt-cf-readout");
-          function render(){
-            var tokens=parseInt(t.value,10), experts=parseInt(e.value,10), cap=parseInt(c.value,10)/10;
-            var avg=tokens/experts, capacity=Math.ceil(avg*cap);
-            var weights=[], wsum=0;
-            for(var i=0;i<experts;i++){ var w=1+i*1.3; weights.push(w); wsum+=w; }
-            while(bars.firstChild) bars.removeChild(bars.firstChild);
-            var dropped=0;
-            for(var i=0;i<experts;i++){
-              var load=Math.round(tokens*weights[i]/wsum);
-              var over=load>capacity;
-              if(over) dropped+=load-capacity;
-              var row=document.createElement("div"); row.className="pt-row";
-              var label=document.createElement("span"); label.className="mono"; label.textContent="Expert "+(i+1);
-              var track=document.createElement("div"); track.className="pt-track";
-              var fill=document.createElement("div"); fill.className="pt-fill";
-              fill.style.width=Math.min(100,Math.round(load/capacity*100))+"%";
-              if(over) fill.style.background="var(--signal)";
-              track.appendChild(fill);
-              var count=document.createElement("span"); count.className="mono"; count.textContent=load+"/"+capacity;
-              row.appendChild(label); row.appendChild(track); row.appendChild(count);
-              bars.appendChild(row);
-            }
-            out.textContent="Capacity per expert: "+capacity+" tokens. Dropped (simplified, overflow only): "+dropped+" of "+tokens+" tokens.";
+          var size=document.getElementById("pt-sc-size"), exp=document.getElementById("pt-sc-exp"),
+              recipe=document.getElementById("pt-sc-recipe"), bars=document.getElementById("pt-sc-bars"),
+              out=document.getElementById("pt-sc-readout");
+          function lossFor(sz, ex, rc){
+            var eff=sz-8;
+            var base=40/Math.pow(eff, ex/100);
+            return base*(1-rc/200);
           }
-          t.addEventListener("input", render);
-          e.addEventListener("input", render);
-          c.addEventListener("input", render);
+          function bar(label, val, max){
+            var row=document.createElement("div"); row.className="pt-row";
+            var lab=document.createElement("span"); lab.className="mono"; lab.textContent=label;
+            var track=document.createElement("div"); track.className="pt-track";
+            var fill=document.createElement("div"); fill.className="pt-fill";
+            fill.style.width=Math.min(100,Math.round(val/max*100))+"%";
+            track.appendChild(fill);
+            var num=document.createElement("span"); num.className="mono"; num.textContent=val.toFixed(1);
+            row.appendChild(lab); row.appendChild(track); row.appendChild(num);
+            return row;
+          }
+          function render(){
+            var sz=parseInt(size.value,10), ex=parseInt(exp.value,10), rc=parseInt(recipe.value,10);
+            var thisLoss=lossFor(sz, ex, rc);
+            var biggerLoss=lossFor(sz+1, ex, 0);
+            var max=Math.max(thisLoss, biggerLoss, 1)*1.1;
+            while(bars.firstChild) bars.removeChild(bars.firstChild);
+            bars.appendChild(bar("Your model", thisLoss, max));
+            bars.appendChild(bar("Bigger, default recipe", biggerLoss, max));
+            var verdict=thisLoss<biggerLoss ? "beats" : "is beaten by";
+            out.textContent="Toy loss units (lower is better). Your model "+verdict+" a model one size-step bigger trained the default way. Not real benchmark numbers.";
+          }
+          size.addEventListener("input", render);
+          exp.addEventListener("input", render);
+          recipe.addEventListener("input", render);
           render();
           })();</script>
         </div>
