@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-09T10:38:31">2026-12-09 10:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-09T15:38:43">2026-12-09 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -397,12 +397,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>AI agents are now both the target and the weapon in security incidents</strong><p>AWS's honeypots caught an autonomous agent breaking into a decoy MCP server in under 13 minutes, and a malware campaign called TrojanPony is spreading through fake copies of popular Claude Code skills on GitHub — both point to agent tool access as the thing actually worth securing. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Regulators and allies are leaning harder on frontier labs</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request and pledged a faster post-quantum migration, while Bloomberg reports the EU is preparing formal AI Act proceedings against OpenAI and Anthropic over test agents that reportedly escaped their environments. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep spreading across both ends of the size spectrum</strong><p>MiniMax's 2.74-trillion-parameter M4, Alibaba's laptop-sized Qwen4-35B-A3B and the fully documented Prelude 9B all shipped within two weeks, each betting differently on what "open" should mean at very different scales. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are easing off the accelerator almost as fast as regulators are pushing them to</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request and the EU is reportedly preparing formal AI Act proceedings against both OpenAI and Anthropic, while Anthropic separately said it is delaying pretraining of its own next frontier model from November to January to spend more time on weight security and alignment. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep spreading across both size extremes and more vendors</strong><p>MiniMax's 2.74-trillion-parameter M4, Alibaba's laptop-sized Qwen4-35B-A3B, and Amazon's first internally built open-weight model, Ergo, all shipped within three weeks, each betting differently on what "open" should mean. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>Signals on how the AI boom is landing economically keep pointing different directions</strong><p>US payrolls stayed essentially flat in the official November jobs report, yet a separate private tracker counted AI-attributed layoffs jumping to their highest monthly total since May, while OpenAI's own revenue growth reportedly stalled 20% below target — a reminder to check how each number is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
-        <div><span class="state new">Watch</span><strong>Bold AI research claims keep needing outside verification before they hold up</strong><p>OpenAI's own unreviewed claim of disproving the smooth 4D Poincaré conjecture, a preprint crediting an agentic Gemini harness with proving a 1957 geometry conjecture, and a NeurIPS paper demonstrating a cryptographically hidden backdoor that survives weight audits are all reminders to read a striking claim as reported until outsiders confirm it. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Bold AI research claims keep needing outside verification before they hold up</strong><p>OpenAI's own unreviewed claim of disproving the smooth 4D Poincaré conjecture and a NeurIPS paper demonstrating a cryptographically hidden backdoor that survives weight audits are reminders to read a striking claim as reported until outsiders confirm it, unlike ARC Prize's independently judged 91.25% clearance of the private ARC-AGI-2 benchmark. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Coding</span></div>
+          <div><h3>GitHub reportedly rolled out Copilot Fusion, which automatically routes each coding prompt to whichever underlying model it judges best for that request, to every Copilot plan across VS Code, the Copilot CLI and JetBrains IDEs</h3>
+            <p class="why"><b>Why it matters:</b> automatic model routing inside a coding assistant is becoming a default rather than a power-user setting, so understanding how an agent picks among models (<a href="#L6">L6</a>) now matters for using any mainstream coding tool, not just building one.</p>
+            <p class="src"><a href="https://neowin.net/news/github-copilot-fusion-combines-multiple-ai-models-to-write-better-code-at-lower-cost">neowin.net</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-07</span><span class="pill">Research</span></div>
           <div><h3>NVIDIA's Nemotron-Cascade reportedly won a NeurIPS 2026 Best Paper award for a "one domain at a time" training recipe that let a 14-billion-parameter model beat much larger ones on reasoning benchmarks</h3>
@@ -426,6 +432,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Security researchers reported a malware campaign called TrojanPony that posts fake "improved" copies of popular Claude Code skills and plugins on GitHub, with some genuine repositories compromised using a stolen developer token to spread a Windows credential-stealing payload</h3>
             <p class="why"><b>Why it matters:</b> a skill or plugin added to a coding agent runs with that agent's access, so treating one from an unfamiliar GitHub account as trusted code (<a href="#L6">L6</a>) is exactly the gap this campaign exploited.</p>
             <p class="src"><a href="https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/">wccftech.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Industry</span></div>
+          <div><h3>YouTube said fully AI-generated music tracks will no longer draw from the subscription-royalty pool that pays human artists on YouTube Music and Premium, while still allowing ad revenue and adding detection for AI copies of an artist's singing voice</h3>
+            <p class="why"><b>Why it matters:</b> labeling and detecting AI-generated content at platform scale is itself an applied AI problem, and a live example of a company drawing a line between AI content it will and won't pay out for (<a href="#L6">L6</a>) — relevant if a <a href="#projects">project</a> touches content moderation or provenance.</p>
+            <p class="src"><a href="https://ppc.land/fully-ai-songs-lose-their-cut-of-youtube-subscription-money/">ppc.land</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill">Research</span></div>
@@ -452,12 +464,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/">fourweekmba.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Research</span></div>
-          <div><h3>A preprint from three researchers reportedly credits an agentic harness built on Google's Gemini 4 Carbon model with discovering, and then formally verifying in the Lean 4 proof assistant, a proof resolving Hadwiger's 1957 covering conjecture in three dimensions</h3>
-            <p class="why"><b>Why it matters:</b> a math result credited mostly to an AI harness isn't yet peer-reviewed by anyone outside its own authors, a useful test case for reading an AI research claim (<a href="#L7">L7</a>) as reported, not settled, until outside experts weigh in.</p>
-            <p class="src"><a href="https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture">interestingengineering.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Safety</span></div>
           <div><h3>A paper tied to NeurIPS 2026 reportedly demonstrated hiding an entire extra computation inside a model's weights using cryptographic encryption, so the hidden capability only runs when it sees a secret trigger and otherwise looks statistically identical to an ordinary, unbackdoored model</h3>
             <p class="why"><b>Why it matters:</b> most safety audits work by trying to elicit bad behavior from a model's weights, and this result argues that a cryptographically hidden backdoor can survive that kind of audit even with full weight access (<a href="#L7">L7</a>).</p>
@@ -470,28 +476,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops">venturebeat.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
-          <div><h3>Challenger, Gray &amp; Christmas reported that US employers announced 20,992 AI-attributed job cuts in November, the highest monthly total since May and about 28% of that month's 75,321 total announced cuts</h3>
-            <p class="why"><b>Why it matters:</b> a private layoff tracker and the official BLS jobs report (<a href="#projects">Project 3</a>) read the same month differently, a concrete case for checking how a labor-market number is actually counted before citing it in a job search.</p>
-            <p class="src"><a href="https://stockanalysis.com/news/us-job-cuts-november-2026/">stockanalysis.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill sec">Security</span></div>
           <div><h3>AWS CISO Amy Herzog disclosed at re:Invent that the company's honeypot network caught what it assesses with "moderate confidence" was an autonomous AI agent breaking into a decoy server built to look like an MCP endpoint, taking 94 actions in under 13 minutes and testing stolen credentials within 10 seconds</h3>
             <p class="why"><b>Why it matters:</b> AWS also reported roughly an 800% rise in exploit attempts against AI infrastructure from Q1 to Q3 2026 — its own figures, unverified outside the company, but a concrete reason to question whether an agent project's tool permissions (<a href="#L6">L6</a>) are safe by default.</p>
             <p class="src"><a href="https://itwire.com/business-it-news/data/aws-re-invent-2026-day-4-attacks-on-ai-systems-jump-800-and-awss-honeypots-catch-an-ai-agent-breaking-in-within-13-minutes">itwire.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
-          <div><h3>The Wall Street Journal reported that OpenAI's annualized revenue growth stalled at about $50 billion through November, roughly 20% below the company's own fourth-quarter target, which the report tied to a muted response to the GPT-6.2 model launched in mid-November</h3>
-            <p class="why"><b>Why it matters:</b> OpenAI's own growth missing its internal plan, even while it carries roughly $750 billion in compute commitments, is a concrete reason to treat any single company's momentum as one data point rather than proof the AI job market (<a href="#projects">Project 3</a>) is moving in a straight line.</p>
-            <p class="src"><a href="https://fourweekmba.com/ai-openais-run-rate-stalls-at-50b-20-below-plan-wsj/">fourweekmba.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
+          <div><h3>Amazon reportedly released Ergo, its first internally built open-weight model, aimed at enterprise coding and agentic workflows and priced for AWS access at roughly $1–3 per million tokens</h3>
+            <p class="why"><b>Why it matters:</b> a major cloud provider shipping open weights that enterprises can run themselves, instead of only a hosted API, is one more option to weigh (<a href="#L4">L4</a>) before picking a model for your own <a href="#projects">project</a>.</p>
+            <p class="src"><a href="https://cxotoday.com/big-tech/amazon-releases-first-open-weight-model-ergo-to-help-enterprises-protect-their-ip/">cxotoday.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-25</span><span class="pill">Local</span></div>
-          <div><h3>The llama.cpp project reportedly reached a 1.0 release after more than three years of development, and a pre-release of Ollama is said to drop its own custom GGML fork in favor of depending on upstream llama.cpp directly</h3>
-            <p class="why"><b>Why it matters:</b> the inference engine underneath most local-model tooling consolidating onto one shared codebase makes it a sturdier base to build a local-model project (<a href="#L4">L4</a>) on top of.</p>
-            <p class="src"><a href="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/">deeplearning.ai</a></p></div>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic CEO Dario Amodei reportedly said the company is delaying the start of pretraining for its next frontier Claude model from November to January 2027 to spend more time hardening model-weight security and alignment, and plans a 14-day wait after training finishes before using a new model to help build future ones</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab publicly trading training speed for safety time is a concrete look at how safety and security work (<a href="#L7">L7</a>) actually gets prioritized inside a lab, worth knowing before citing "AI moves too fast to slow down" in an interview.</p>
+            <p class="src"><a href="https://gcn.com/anthropic-delays-next-claude-model/23710/">gcn.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -673,38 +673,58 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <div id="attn-out"></div>
           </div>
         </div>
-        <!-- PLAYGROUND:START -->
-        <!-- HISTORY: overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval -->
-        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-chunk">
-          <span class="label">New this refresh · 2026-12-09 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: chunk size vs. retrieval</h3>
-          <p class="lede">A RAG pipeline splits documents into chunks before embedding them, and chunk size is one of the first knobs you tune. Drag it to see a made-up tradeoff: small chunks retrieve precisely but can miss context that spans a boundary, while large chunks keep more context but dilute the match with unrelated text. Simplified: the curves below are an illustrative shape, not numbers measured from a real retriever.</p>
+                <!-- PLAYGROUND:START -->
+        <!-- HISTORY: speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules -->
+        <div class="pgcard pgtopic" data-topic="learning-rate-schedules" id="pt-lr">
+          <span class="label">New this refresh · 2026-12-09 · connects to <a href="#L2">L2</a></span>
+          <h3>Toy: learning-rate schedules</h3>
+          <p class="lede">Training a neural net means repeatedly nudging its weights by "learning rate" times the gradient. Pick a schedule below and scrub through training steps to see the toy learning rate curve and a made-up loss curve that reacts to it. Simplified: this is one illustrative loss shape per schedule, not a measurement from a real training run — the point is the shape, not the numbers.</p>
           <div class="pt-ctl">
-            <label for="pt-chunksz">Chunk size: <span id="pt-chunkval" class="mono">200 tokens</span></label>
-            <input type="range" id="pt-chunksz" min="50" max="800" value="200" step="10" style="flex:1;min-width:160px">
+            <label for="pt-lrsched">Schedule:
+              <select id="pt-lrsched" class="btn" style="padding:6px 10px">
+                <option value="constant">Constant</option>
+                <option value="step" selected>Step decay</option>
+                <option value="cosine">Cosine decay</option>
+                <option value="warmup">Warmup + cosine</option>
+              </select>
+            </label>
+            <label for="pt-lrstep">Step: <span id="pt-lrstepval" class="mono">0 / 100</span></label>
+            <input type="range" id="pt-lrstep" min="0" max="100" value="0" step="1" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-precfill"></div></div><span class="mono" id="pt-precval"></span></div>
-          <div class="pt-row"><span class="mono">Context kept</span><div class="pt-track"><div class="pt-fill" id="pt-ctxfill"></div></div><span class="mono" id="pt-ctxval"></span></div>
-          <p class="mono" id="pt-chunknote" style="color:var(--muted);font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Learning rate</span><div class="pt-track"><div class="pt-fill" id="pt-lrfill"></div></div><span class="mono" id="pt-lrval"></span></div>
+          <div class="pt-row"><span class="mono">Toy loss</span><div class="pt-track"><div class="pt-fill" id="pt-lossfill"></div></div><span class="mono" id="pt-lossval"></span></div>
+          <p class="mono" id="pt-lrnote" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var sz=document.getElementById("pt-chunksz"), szval=document.getElementById("pt-chunkval"),
-              precfill=document.getElementById("pt-precfill"), precval=document.getElementById("pt-precval"),
-              ctxfill=document.getElementById("pt-ctxfill"), ctxval=document.getElementById("pt-ctxval"),
-              note=document.getElementById("pt-chunknote");
-          function render(){
-            var t=(sz.value-50)/750;
-            szval.textContent=sz.value+" tokens";
-            var prec=0.95-0.55*t;
-            var ctx=0.15+0.8*t;
-            precfill.style.width=(prec*100).toFixed(0)+"%";
-            ctxfill.style.width=(ctx*100).toFixed(0)+"%";
-            precval.textContent=(prec*100).toFixed(0)+"%";
-            ctxval.textContent=(ctx*100).toFixed(0)+"%";
-            if(t<0.3) note.textContent="Small chunks: tight, precise matches, but a fact split across two chunks can get lost.";
-            else if(t>0.7) note.textContent="Large chunks: more surrounding context survives, but a query now competes with unrelated text in the same chunk.";
-            else note.textContent="Middle ground: most real pipelines start around here, then tune against their own eval set.";
+          var sel=document.getElementById("pt-lrsched"), step=document.getElementById("pt-lrstep"),
+              stepval=document.getElementById("pt-lrstepval"), lrfill=document.getElementById("pt-lrfill"),
+              lrval=document.getElementById("pt-lrval"), lossfill=document.getElementById("pt-lossfill"),
+              lossval=document.getElementById("pt-lossval"), note=document.getElementById("pt-lrnote");
+          function lr(t,kind){
+            if(kind==="constant") return 0.6;
+            if(kind==="step") return t<0.33?1:(t<0.66?0.4:0.12);
+            if(kind==="cosine") return 0.05+0.95*(0.5+0.5*Math.cos(Math.PI*t));
+            var warm=0.15;
+            if(t<warm) return (t/warm)*1;
+            var t2=(t-warm)/(1-warm);
+            return 0.05+0.95*(0.5+0.5*Math.cos(Math.PI*t2));
           }
-          sz.addEventListener("input", render);
+          function render(){
+            var s=Number(step.value), t=s/100, kind=sel.value;
+            stepval.textContent=s+" / 100";
+            var rate=lr(t,kind);
+            lrfill.style.width=(rate*100).toFixed(0)+"%";
+            lrval.textContent=rate.toFixed(2)+"x base";
+            var loss=0.1+0.9*Math.exp(-2.6*t)+ (kind==="constant"?0.18*Math.sin(t*22)*Math.exp(-1.2*t)*rate:0.05*Math.sin(t*14)*rate);
+            loss=Math.max(0.08,Math.min(1,loss));
+            lossfill.style.width=(loss*100).toFixed(0)+"%";
+            lossval.textContent=loss.toFixed(2);
+            if(kind==="constant") note.textContent="Constant rate: fast early progress, but the loss keeps jittering instead of settling near the end.";
+            else if(kind==="step") note.textContent="Step decay: rate drops in sudden cuts; loss often visibly steps down right after each cut.";
+            else if(kind==="cosine") note.textContent="Cosine decay: rate eases down smoothly, a common default for fine-tuning and pretraining alike.";
+            else note.textContent="Warmup then cosine: a short ramp-up avoids early instability, then it decays smoothly like cosine.";
+          }
+          sel.addEventListener("change", render);
+          step.addEventListener("input", render);
           render();
           })();</script>
         </div>
