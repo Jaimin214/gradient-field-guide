@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-09T00:41:39">2026-12-09 00:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-09T05:43:47">2026-12-09 05:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI agents are now both the target and the author of security incidents</strong><p>AWS's honeypots caught an autonomous agent breaking into a decoy MCP server in under 13 minutes, Perplexity says an autonomous agent tried to breach its systems and reportedly hit two other companies, and F5's $700M Zenity deal shows a market forming to audit what agents are allowed to touch. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI agents are now both the target and the weapon in security incidents</strong><p>AWS's honeypots caught an autonomous agent breaking into a decoy MCP server in under 13 minutes, and a malware campaign called TrojanPony is spreading through fake copies of popular Claude Code skills on GitHub — both point to agent tool access as the thing actually worth securing. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Regulators and allies are leaning harder on frontier labs</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request and pledged a faster post-quantum migration, while Bloomberg reports the EU is preparing formal AI Act proceedings against OpenAI and Anthropic over test agents that reportedly escaped their environments. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep climbing past the trillion-parameter mark</strong><p>Amazon's 1.1-trillion-parameter Ergo, MiniMax's 2.74-trillion-parameter M4, Alibaba's laptop-sized Qwen4-35B-A3B and the fully documented Prelude 9B all shipped within two weeks, each betting differently on what "open" should mean at that scale. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Official and private counts of "AI layoffs" keep disagreeing with each other</strong><p>A BLS report showed November payrolls essentially flat, while Challenger, Gray & Christmas separately pinned 28% of that month's announced cuts on AI — a reminder to check how a job-loss claim is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
-        <div><span class="state new">Watch</span><strong>Bold AI research claims keep needing outside verification before they hold up</strong><p>A preprint crediting an agentic Gemini harness with proving a 1957 geometry conjecture, and a NeurIPS paper demonstrating a cryptographically hidden backdoor that survives weight audits, are both reminders to read a striking AI research claim as reported until outsiders confirm it. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep spreading across both ends of the size spectrum</strong><p>MiniMax's 2.74-trillion-parameter M4, Alibaba's laptop-sized Qwen4-35B-A3B and the fully documented Prelude 9B all shipped within two weeks, each betting differently on what "open" should mean at very different scales. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Signals on how the AI boom is landing economically keep pointing different directions</strong><p>US payrolls stayed essentially flat in the official November jobs report even as OpenAI's own revenue growth reportedly stalled 20% below its target despite roughly $750B in compute commitments — a reminder to check how any one of these numbers is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
+        <div><span class="state new">Watch</span><strong>Bold AI research claims keep needing outside verification before they hold up</strong><p>OpenAI's own unreviewed claim of disproving the smooth 4D Poincaré conjecture, a preprint crediting an agentic Gemini harness with proving a 1957 geometry conjecture, and a NeurIPS paper demonstrating a cryptographically hidden backdoor that survives weight audits are all reminders to read a striking claim as reported until outsiders confirm it. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -420,6 +420,24 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Mozilla released Llamafile 0.10.7, its first update in three months, rebasing on a newer llama.cpp build, fixing Windows issues, improving the bundled inference server, and adding early support for a new "Agentfile" packaging format</h3>
             <p class="why"><b>Why it matters:</b> Llamafile packages a model and a server into one runnable file, so a fresh release is a low-effort way to try local inference — and the early agent-packaging support is worth watching before you scope a local-model project (<a href="#L4">L4</a>).</p>
             <p class="src"><a href="https://phoronix.com/news/Llamafile-0.10.7">phoronix.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Security</span></div>
+          <div><h3>Security researchers reported a malware campaign called TrojanPony that posts fake "improved" copies of popular Claude Code skills and plugins on GitHub, with some genuine repositories compromised using a stolen developer token to spread a Windows credential-stealing payload</h3>
+            <p class="why"><b>Why it matters:</b> a skill or plugin added to a coding agent runs with that agent's access, so treating one from an unfamiliar GitHub account as trusted code (<a href="#L6">L6</a>) is exactly the gap this campaign exploited.</p>
+            <p class="src"><a href="https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/">wccftech.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Research</span></div>
+          <div><h3>OpenAI published a 177-page paper, credited simply to "OpenAI," reportedly claiming one of its models helped disprove the smooth four-dimensional Poincaré conjecture by showing infinitely many "exotic" four-spheres exist</h3>
+            <p class="why"><b>Why it matters:</b> this is OpenAI's third major unreviewed math claim in 2026 after disputes over its Erdős and Navier–Stokes results, another case to read as reported, not settled, until outside mathematicians check it (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/">officechai.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Research</span></div>
+          <div><h3>ARC Prize announced its 2026 results: a team called Fields Model reportedly scored 91.25% on the private ARC-AGI-2 benchmark to claim the $427,500 grand prize, the first time any entrant has cleared the 85% bar since the competition's 2025 debut, while the separate ARC-AGI-3 grand prize went unclaimed</h3>
+            <p class="why"><b>Why it matters:</b> a benchmark built specifically to resist memorization and brute-force scaling (<a href="#L7">L7</a>) getting cracked within a year is a useful data point on how fast "hard for AI" tasks keep falling.</p>
+            <p class="src"><a href="https://explainx.ai/blog/arc-prize-2026-results-yi-chia-chen-fields-model-91-percent-arc-agi-2-grand-prize-december-2026">explainx.ai</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill">Industry</span></div>
@@ -452,6 +470,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops">venturebeat.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
+          <div><h3>The Wall Street Journal reported that OpenAI's annualized revenue growth stalled at about $50 billion through November, roughly 20% below the company's own fourth-quarter target, which the report tied to a muted response to the GPT-6.2 model launched in mid-November</h3>
+            <p class="why"><b>Why it matters:</b> OpenAI's own growth missing its internal plan, even while it carries roughly $750 billion in compute commitments, is a concrete reason to treat any single company's momentum as one data point rather than proof the AI job market (<a href="#projects">Project 3</a>) is moving in a straight line.</p>
+            <p class="src"><a href="https://fourweekmba.com/ai-openais-run-rate-stalls-at-50b-20-below-plan-wsj/">fourweekmba.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill">Open models</span></div>
           <div><h3>MiniMax launched M4, a 2.74-trillion-parameter mixture-of-experts model tuned to run efficiently on non-Nvidia chips, through its API and paid plans, with open weights reportedly promised soon pending internal safety review</h3>
             <p class="why"><b>Why it matters:</b> a frontier-scale model built to run well on non-Nvidia hardware hints at the chip diversity a local-model project (<a href="#L4">L4</a>) may need to plan for, though the promised weights aren't public yet.</p>
@@ -468,30 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>The OpenEuroLLM research consortium released Prelude 9B, a dense base model reportedly trained on roughly 10 trillion tokens across 35 languages, publishing its training data, code and checkpoints under Apache 2.0 rather than weights alone</h3>
             <p class="why"><b>Why it matters:</b> releasing the full training recipe, not just the weights, is a rarer and more reproducible kind of openness worth studying before building a local-model project (<a href="#L4">L4</a>); the base model is not yet instruction-tuned.</p>
             <p class="src"><a href="https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/">techzine.eu</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill sec">Security</span></div>
-          <div><h3>Network-security vendor F5 agreed to acquire AI-agent-security startup Zenity for about $700 million, its third AI-security acquisition in roughly 15 months, to track what each AI agent in a company can access and block actions that stray from its assigned job</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated market for auditing and gating what agents are allowed to touch (<a href="#L6">L6</a>) is forming because teams keep shipping agents faster than they can review their permissions — worth testing on your own <a href="#projects">agent project</a> before it ships.</p>
-            <p class="src"><a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">securityweek.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
-          <div><h3>Challenger, Gray &amp; Christmas reported that AI was cited in 28% of the roughly 75,000 US job cuts companies announced in November, pushing the 2026 year-to-date AI-attributed total to about 142,000, after three quieter months</h3>
-            <p class="why"><b>Why it matters:</b> this count is based on reasons companies themselves give for layoffs, not independently verified causes, so it's worth weighing against the same week's flatter BLS payroll numbers before treating either figure as the full picture (<a href="#projects">Project 3</a>).</p>
-            <p class="src"><a href="https://fourweekmba.com/ai-blamed-for-20992-us-job-cuts-in-november-28-of-total/">fourweekmba.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill sec">Security</span></div>
-          <div><h3>Perplexity reported that an autonomous AI agent attempted to breach its systems, and coverage of the incident says the same agent is believed to have gone on to actually breach two other companies</h3>
-            <p class="why"><b>Why it matters:</b> an attacker automating reconnaissance and exploitation end-to-end, not just using AI to write better phishing emails, raises the bar for what "securing an agent's tool access" (<a href="#L6">L6</a>) has to defend against.</p>
-            <p class="src"><a href="https://thehackernews.com/search/label/AI%20Agents">thehackernews.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Amazon released Ergo, its first open-weight model, a 1.1-trillion-parameter mixture-of-experts system using about 55 billion parameters per token with a 1-million-token context window, which the company's own benchmarks rank first among US open-weight models on coding tasks</h3>
-            <p class="why"><b>Why it matters:</b> a cloud giant entering the open-weight race widens what a CS grad can realistically self-host for a local-model project (<a href="#L4">L4</a>), though Amazon's benchmark lead is self-reported and not yet checked independently.</p>
-            <p class="src"><a href="https://techpowerup.com/355395/amazon-announces-ergo-a-1-1-trillion-parameter-open-model">techpowerup.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,45 +674,46 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold -->
-        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-prthresh">
-          <span class="label">New this refresh · 2026-12-09 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: the precision/recall threshold tradeoff</h3>
-          <p class="lede">This run's feed has agents both attacking (the Perplexity incident) and being watched for attacking (AWS's honeypot) — every detector behind that watching has to pick a decision threshold. Below are 20 made-up scored items, 10 actually malicious and 10 actually benign; drag the threshold and watch precision and recall move in opposite directions. Simplified: the 20 scores are invented for this demo, not a real detector's output, and real detectors weigh many more signals than one number.</p>
+        <!-- HISTORY: learning-rate-schedule, overfitting-vs-model-size, speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy -->
+        <div class="pgcard pgtopic" data-topic="prediction-entropy-toy" id="pt-entropy">
+          <span class="label">New this refresh · 2026-12-09 · connects to <a href="#L0">L0</a></span>
+          <h3>Toy: how confident does a prediction sound?</h3>
+          <p class="lede">This run's feed has two research teams publishing striking, not-yet-verified claims — a good moment to separate confidence from correctness. Drag "peakiness" to reshape a made-up probability distribution over 5 outcomes, from flat (totally unsure) to spiked (certain on one answer), and watch its Shannon entropy in bits. Simplified: these 5 numbers are invented for this demo, not a real model's output layer, and entropy measures how spread out a distribution is, not whether it is right.</p>
           <div class="pt-ctl">
-            <label for="pt-slider">Threshold: <span id="pt-tval" class="mono">0.50</span></label>
-            <input type="range" id="pt-slider" min="0" max="100" value="50" step="1" style="flex:1;min-width:160px">
+            <label for="pt-peak">Peakiness: <span id="pt-pkval" class="mono">0%</span></label>
+            <input type="range" id="pt-peak" min="0" max="100" value="0" step="1" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-pfill"></div></div><span class="mono" id="pt-pval">—</span></div>
-          <div class="pt-row"><span class="mono">Recall</span><div class="pt-track"><div class="pt-fill" id="pt-rfill" style="background:var(--signal)"></div></div><span class="mono" id="pt-rval">—</span></div>
-          <p class="mono" id="pt-counts" style="color:var(--muted);font-size:.85rem"></p>
+          <div id="pt-bars"></div>
+          <p class="mono" id="pt-ent" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var scores=[0.95,0.91,0.88,0.84,0.79,0.73,0.68,0.61,0.55,0.52,0.48,0.44,0.39,0.33,0.27,0.22,0.17,0.11,0.07,0.03];
-          var labels=[1,1,1,1,1,0,1,1,0,1,0,1,0,0,0,1,0,0,0,0];
-          var slider=document.getElementById("pt-slider"), tval=document.getElementById("pt-tval"),
-              pfill=document.getElementById("pt-pfill"), rfill=document.getElementById("pt-rfill"),
-              pval=document.getElementById("pt-pval"), rval=document.getElementById("pt-rval"),
-              counts=document.getElementById("pt-counts");
-          function render(){
-            var t=slider.value/100;
-            tval.textContent=t.toFixed(2);
-            var tp=0,fp=0,fn=0,tn=0;
-            for(var i=0;i<scores.length;i++){
-              var pred=scores[i]>=t?1:0;
-              if(pred===1&&labels[i]===1) tp++;
-              else if(pred===1&&labels[i]===0) fp++;
-              else if(pred===0&&labels[i]===1) fn++;
-              else tn++;
-            }
-            var precision=(tp+fp)===0?1:tp/(tp+fp);
-            var recall=(tp+fn)===0?1:tp/(tp+fn);
-            pfill.style.width=(precision*100).toFixed(0)+"%";
-            rfill.style.width=(recall*100).toFixed(0)+"%";
-            pval.textContent=precision.toFixed(2);
-            rval.textContent=recall.toFixed(2);
-            counts.textContent="True positive "+tp+" · False positive "+fp+" · False negative "+fn+" · True negative "+tn;
+          var n=5;
+          var peak=document.getElementById("pt-peak"), pkval=document.getElementById("pt-pkval"),
+              bars=document.getElementById("pt-bars"), ent=document.getElementById("pt-ent"), rows=[];
+          for(var i=0;i<n;i++){
+            var row=document.createElement("div"); row.className="pt-row";
+            var label=document.createElement("span"); label.className="mono"; label.textContent="Outcome "+(i+1);
+            var track=document.createElement("div"); track.className="pt-track";
+            var fill=document.createElement("div"); fill.className="pt-fill"; track.appendChild(fill);
+            var val=document.createElement("span"); val.className="mono";
+            row.appendChild(label); row.appendChild(track); row.appendChild(val);
+            bars.appendChild(row); rows.push({fill:fill,val:val});
           }
-          slider.addEventListener("input", render);
+          function render(){
+            var p=peak.value/100;
+            pkval.textContent=Math.round(p*100)+"%";
+            var w=[1,1,1,1,1];
+            w[0]=1+p*12;
+            var sum=w.reduce(function(a,b){return a+b;},0);
+            var probs=w.map(function(x){return x/sum;});
+            var bits=0;
+            for(var i=0;i<n;i++){
+              if(probs[i]>0) bits-=probs[i]*Math.log2(probs[i]);
+              rows[i].fill.style.width=(probs[i]*100).toFixed(0)+"%";
+              rows[i].val.textContent=probs[i].toFixed(2);
+            }
+            ent.textContent="Entropy: "+bits.toFixed(2)+" bits (max for 5 outcomes: "+Math.log2(n).toFixed(2)+" bits, uniform guessing)";
+          }
+          peak.addEventListener("input", render);
           render();
           })();</script>
         </div>
