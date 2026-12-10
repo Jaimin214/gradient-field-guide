@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-10T00:39:42">2026-12-10 00:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-10T05:41:22">2026-12-10 05:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -397,12 +397,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>AI agents are now both the target and the weapon in security incidents</strong><p>AWS's honeypots caught an autonomous agent breaking into a decoy MCP server in under 13 minutes, and a malware campaign called TrojanPony is spreading through fake copies of popular Claude Code skills on GitHub — both point to agent tool access as the thing actually worth securing. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs are easing off the accelerator almost as fast as regulators are closing in from every direction</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request, the EU is reportedly preparing formal AI Act proceedings against OpenAI and Anthropic, and California lawmakers introduced bills to cap how much compute the biggest labs can spend improving their own models — while Anthropic separately delayed pretraining its next frontier model to make room for more safety work. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep spreading across both size extremes and more vendors</strong><p>MiniMax's 2.74-trillion-parameter M4 is now out (though its open weights are still pending safety review), alongside Alibaba's laptop-sized Qwen4-35B-A3B and Amazon's first internally built open-weight model, Ergo — each betting differently on what "open" should mean. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Signals on how the AI boom is landing economically keep pointing different directions</strong><p>US payrolls stayed essentially flat in the official November jobs report, yet a separate private tracker counted AI-attributed layoffs jumping to their highest monthly total since May, while OpenAI's own revenue growth reportedly stalled 20% below target — a reminder to check how each number is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Personal and coding agents are shipping to everyone, not just early adopters</strong><p>GitHub rolled automatic multi-model routing into every Copilot plan, Meta pushed its Muse personal agent from the UK to the whole EU, and AWS put Anthropic's Claude Managed Agents into public preview on Bedrock — agent products are becoming defaults, so how they pick models and handle permissions now matters to ordinary users, not just builders. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Frontier labs are easing off the accelerator almost as fast as regulators are closing in from every direction</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request, the EU is reportedly preparing formal AI Act proceedings against OpenAI and Anthropic, and California lawmakers introduced bills to cap how much compute the biggest labs can spend improving their own models — while Anthropic separately delayed pretraining its next frontier model to make room for more safety work. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Signals on how the AI boom is landing economically keep pointing different directions</strong><p>US payrolls stayed essentially flat in the official November jobs report, yet a separate private tracker counted AI-attributed layoffs jumping to their highest monthly total since May, and the World Economic Forum's Future of Jobs Report 2027 now projects a net 89 million new jobs by 2032 even as it expects roles like cashiers and web developers to shrink — a reminder to check how each number is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
         <div><span class="state new">Watch</span><strong>Bold AI research claims keep needing outside verification before they hold up</strong><p>OpenAI's own unreviewed claim of disproving the smooth 4D Poincaré conjecture, a NeurIPS paper demonstrating a cryptographically hidden backdoor that survives weight audits, and a Google-team preprint claiming an AI-discovered, Lean-4-verified proof of Hadwiger's covering conjecture in three dimensions are all reminders to read a striking claim as reported until outside mathematicians or security researchers confirm it, unlike ARC Prize's independently judged 91.25% clearance of the private ARC-AGI-2 benchmark. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Agents</span></div>
+          <div><h3>Meta reportedly expanded its Muse personal AI agent from the UK to the entire European Union, giving adults 18 and over access on iOS, Android and the web, with Meta saying Muse cannot see passwords or payment details</h3>
+            <p class="why"><b>Why it matters:</b> a platform-scale personal agent rollout makes permission boundaries and data-use defaults (<a href="#L6">L6</a>) a product decision affecting hundreds of millions of people, not a dev-preview detail.</p>
+            <p class="src"><a href="https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/">9to5mac.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-07</span><span class="pill">Industry</span></div>
           <div><h3>Independent testing of the iOS 27.3 beta reportedly found Apple cut Siri's AI daily request allowance by as much as 94%, from 320 requests per device down to 20, with most requests now counted on Apple's servers and reset once a day instead of tracked on-device</h3>
@@ -482,16 +488,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://arxiv.org/abs/2604.27426">arxiv.org</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, reportedly the first open-weight model in its new Qwen4 family, as a sparse mixture-of-experts model with a 1-million-token context window under the Apache 2.0 license</h3>
-            <p class="why"><b>Why it matters:</b> a model reported to run on a standard laptop while licensed for any use is a concrete local-model target (<a href="#L4">L4</a>) to benchmark against the proprietary APIs behind your own <a href="#projects">project</a>.</p>
-            <p class="src"><a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops">venturebeat.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Open models</span></div>
-          <div><h3>MiniMax released M4, a 2.74-trillion-parameter mixture-of-experts model with roughly 66 billion active parameters per token and a 1-million-token context window, though it has not yet published the open weights it promised pending a safety review</h3>
-            <p class="why"><b>Why it matters:</b> MiniMax's own technical report claims M4 leads other open-weight models on 27 of 30 benchmarks, but that is a self-reported table until independent evaluators can test the actual weights — a reminder to treat benchmark claims cautiously until reproduced (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/">technode.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
+          <div><h3>The World Economic Forum's Future of Jobs Report 2027 projected a net gain of roughly 89 million jobs globally by 2032, named AI literacy and AI/automation skills the top two skills employers want, and expects roles like cashiers and web developers to shrink even as new ones emerge</h3>
+            <p class="why"><b>Why it matters:</b> these are employer-survey projections, not guarantees, but the skills ranking is a direct, reported signal for which parts of this path (<a href="#projects">Project 3</a>) are worth prioritizing before a job search.</p>
+            <p class="src"><a href="https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032">weforum.org</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,49 +674,44 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency -->
-        <div class="pgcard pgtopic" data-topic="model-routing-cost-latency" id="pt-mr">
-          <span class="label">New this refresh · 2026-12-10 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: picking a model by cost, latency and quality</h3>
-          <p class="lede">GitHub's new Copilot Fusion (in this run's feed) routes each coding prompt to whichever model it judges best for that request. This toy shows the same idea in miniature: three made-up models with fixed cost, latency and quality, and a router that scores them against how much you favor cost/speed vs. quality, and how hard the task is. Simplified: it's one linear formula over invented numbers, not how any real router actually scores requests.</p>
+        <!-- HISTORY: kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature -->
+        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-sm">
+          <span class="label">New this refresh · 2026-12-10 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: softmax temperature</h3>
+          <p class="lede">A model scores each possible next token with a number called a logit, then softmax turns those scores into probabilities an agent samples from. Temperature rescales the logits before that step: low temperature makes the top token dominate, high temperature flattens the distribution toward a coin flip. The five logits below are made up for this toy, not pulled from a real model — only the shape of the curve as you move the slider is real.</p>
           <div class="pt-ctl">
-            <label for="pt-mrprio">Favor cost/speed ↔ favor quality: <span id="pt-mrprioval" class="mono">50</span></label>
-            <input type="range" id="pt-mrprio" min="0" max="100" value="50" step="1" style="flex:1;min-width:160px">
+            <label for="pt-smtemp">Temperature: <span id="pt-smtempval" class="mono">1.0</span></label>
+            <input type="range" id="pt-smtemp" min="0.1" max="2" value="1" step="0.1" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-ctl">
-            <label for="pt-mrdiff">Task difficulty: <span id="pt-mrdiffval" class="mono">50</span></label>
-            <input type="range" id="pt-mrdiff" min="0" max="100" value="50" step="1" style="flex:1;min-width:160px">
-          </div>
-          <div class="pt-row"><span class="mono">Small/Fast</span><div class="pt-track"><div class="pt-fill" id="pt-mrfillA"></div></div><span class="mono" id="pt-mrvalA"></span></div>
-          <div class="pt-row"><span class="mono">Balanced</span><div class="pt-track"><div class="pt-fill" id="pt-mrfillB" style="background:var(--signal)"></div></div><span class="mono" id="pt-mrvalB"></span></div>
-          <div class="pt-row"><span class="mono">Large/Max</span><div class="pt-track"><div class="pt-fill" id="pt-mrfillC" style="background:var(--good)"></div></div><span class="mono" id="pt-mrvalC"></span></div>
-          <p class="mono" id="pt-mrnote" style="color:var(--muted);font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">cat</span><div class="pt-track"><div class="pt-fill" id="pt-smfill0"></div></div><span class="mono" id="pt-smval0"></span></div>
+          <div class="pt-row"><span class="mono">dog</span><div class="pt-track"><div class="pt-fill" id="pt-smfill1" style="background:var(--signal)"></div></div><span class="mono" id="pt-smval1"></span></div>
+          <div class="pt-row"><span class="mono">bird</span><div class="pt-track"><div class="pt-fill" id="pt-smfill2" style="background:var(--good)"></div></div><span class="mono" id="pt-smval2"></span></div>
+          <div class="pt-row"><span class="mono">car</span><div class="pt-track"><div class="pt-fill" id="pt-smfill3"></div></div><span class="mono" id="pt-smval3"></span></div>
+          <div class="pt-row"><span class="mono">tree</span><div class="pt-track"><div class="pt-fill" id="pt-smfill4" style="background:var(--signal)"></div></div><span class="mono" id="pt-smval4"></span></div>
+          <p class="mono" id="pt-smnote" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var prio=document.getElementById("pt-mrprio"), prioval=document.getElementById("pt-mrprioval"),
-              diff=document.getElementById("pt-mrdiff"), diffval=document.getElementById("pt-mrdiffval"),
-              note=document.getElementById("pt-mrnote");
-          var models=[
-            {name:"Small/Fast", cost:1, latency:1, quality:40, fill:document.getElementById("pt-mrfillA"), val:document.getElementById("pt-mrvalA")},
-            {name:"Balanced", cost:4, latency:3, quality:70, fill:document.getElementById("pt-mrfillB"), val:document.getElementById("pt-mrvalB")},
-            {name:"Large/Max", cost:12, latency:8, quality:92, fill:document.getElementById("pt-mrfillC"), val:document.getElementById("pt-mrvalC")}
-          ];
+          var tokens=["cat","dog","bird","car","tree"];
+          var logits=[2.1,1.8,1.5,0.3,-0.5];
+          var temp=document.getElementById("pt-smtemp"), tempval=document.getElementById("pt-smtempval"),
+              note=document.getElementById("pt-smnote");
+          var rows=tokens.map(function(_,i){
+            return {fill:document.getElementById("pt-smfill"+i), val:document.getElementById("pt-smval"+i)};
+          });
           function render(){
-            var p=Number(prio.value), d=Number(diff.value);
-            prioval.textContent=p; diffval.textContent=d;
-            var qW=p/100, cW=1-qW, best=null, bestScore=-Infinity;
-            models.forEach(function(m){
-              var normCost=(m.cost-1)/11, normLat=(m.latency-1)/7;
-              var miss=Math.max(0, d-m.quality);
-              var score=qW*(m.quality/100) - cW*((normCost+normLat)/2) - (miss/100)*0.8;
-              var pct=Math.max(2, Math.min(100, (score+1)*50));
-              m.fill.style.width=pct.toFixed(0)+"%";
-              m.val.textContent=score.toFixed(2);
-              if(score>bestScore){bestScore=score; best=m;}
+            var t=Number(temp.value);
+            tempval.textContent=t.toFixed(1);
+            var exps=logits.map(function(l){ return Math.exp(l/t); });
+            var sum=exps.reduce(function(a,b){ return a+b; },0);
+            var probs=exps.map(function(e){ return e/sum; });
+            var bestI=0;
+            probs.forEach(function(p,i){
+              rows[i].fill.style.width=(p*100).toFixed(1)+"%";
+              rows[i].val.textContent=(p*100).toFixed(1)+"%";
+              if(p>probs[bestI]) bestI=i;
             });
-            note.textContent="This toy router would pick "+best.name+" here. A real router weighs far more than three numbers — context length, tool access, past accuracy — and these cost/latency/quality figures are invented, not real benchmark results.";
+            note.textContent="At T="+t.toFixed(1)+", a sampler would pick \""+tokens[bestI]+"\" most often. Real models score tens of thousands of tokens at once, and sampling also involves top-k/top-p cutoffs this toy skips.";
           }
-          prio.addEventListener("input", render);
-          diff.addEventListener("input", render);
+          temp.addEventListener("input", render);
           render();
           })();</script>
         </div>
