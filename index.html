@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-09T15:38:43">2026-12-09 15:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-09T19:44:18">2026-12-09 19:44</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -397,7 +397,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>AI agents are now both the target and the weapon in security incidents</strong><p>AWS's honeypots caught an autonomous agent breaking into a decoy MCP server in under 13 minutes, and a malware campaign called TrojanPony is spreading through fake copies of popular Claude Code skills on GitHub — both point to agent tool access as the thing actually worth securing. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs are easing off the accelerator almost as fast as regulators are pushing them to</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request and the EU is reportedly preparing formal AI Act proceedings against both OpenAI and Anthropic, while Anthropic separately said it is delaying pretraining of its own next frontier model from November to January to spend more time on weight security and alignment. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are easing off the accelerator almost as fast as regulators are closing in from every direction</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request, the EU is reportedly preparing formal AI Act proceedings against OpenAI and Anthropic, and California lawmakers introduced bills to cap how much compute the biggest labs can spend improving their own models — while Anthropic separately delayed pretraining its next frontier model to make room for more safety work. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep spreading across both size extremes and more vendors</strong><p>MiniMax's 2.74-trillion-parameter M4, Alibaba's laptop-sized Qwen4-35B-A3B, and Amazon's first internally built open-weight model, Ergo, all shipped within three weeks, each betting differently on what "open" should mean. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>Signals on how the AI boom is landing economically keep pointing different directions</strong><p>US payrolls stayed essentially flat in the official November jobs report, yet a separate private tracker counted AI-attributed layoffs jumping to their highest monthly total since May, while OpenAI's own revenue growth reportedly stalled 20% below target — a reminder to check how each number is actually measured before citing it on a resume or in an interview. → <a href="#projects">Project 3</a></p></div>
         <div><span class="state new">Watch</span><strong>Bold AI research claims keep needing outside verification before they hold up</strong><p>OpenAI's own unreviewed claim of disproving the smooth 4D Poincaré conjecture and a NeurIPS paper demonstrating a cryptographically hidden backdoor that survives weight audits are reminders to read a striking claim as reported until outsiders confirm it, unlike ARC Prize's independently judged 91.25% clearance of the private ARC-AGI-2 benchmark. → <a href="#L7">L7</a></p></div>
@@ -414,6 +414,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>NVIDIA's Nemotron-Cascade reportedly won a NeurIPS 2026 Best Paper award for a "one domain at a time" training recipe that let a 14-billion-parameter model beat much larger ones on reasoning benchmarks</h3>
             <p class="why"><b>Why it matters:</b> a small model beating bigger ones through a training-order trick, not raw scale, is a concrete reminder that research direction (<a href="#L7">L7</a>) matters as much as parameter count.</p>
             <p class="src"><a href="https://cryptobriefing.com/nvidia-open-models-neurips-2026/">cryptobriefing.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Policy</span></div>
+          <div><h3>California's Attorney General and a state senator introduced a bill to cap how much computing power the largest AI companies can spend on AI that improves AI itself and require monthly, independently verified reports on their most advanced models, while a separate bill from an assemblywoman would give state officials emergency power to halt a risky model's development or release</h3>
+            <p class="why"><b>Why it matters:</b> a compute cap plus state emergency power over named labs would be a far more direct form of AI regulation than anything so far, worth tracking before assuming only federal or EU rules (<a href="#L7">L7</a>) end up shaping how labs operate.</p>
+            <p class="src"><a href="https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/">sfstandard.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-06</span><span class="pill">Policy</span></div>
@@ -482,16 +488,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://itwire.com/business-it-news/data/aws-re-invent-2026-day-4-attacks-on-ai-systems-jump-800-and-awss-honeypots-catch-an-ai-agent-breaking-in-within-13-minutes">itwire.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Amazon reportedly released Ergo, its first internally built open-weight model, aimed at enterprise coding and agentic workflows and priced for AWS access at roughly $1–3 per million tokens</h3>
-            <p class="why"><b>Why it matters:</b> a major cloud provider shipping open weights that enterprises can run themselves, instead of only a hosted API, is one more option to weigh (<a href="#L4">L4</a>) before picking a model for your own <a href="#projects">project</a>.</p>
-            <p class="src"><a href="https://cxotoday.com/big-tech/amazon-releases-first-open-weight-model-ergo-to-help-enterprises-protect-their-ip/">cxotoday.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic CEO Dario Amodei reportedly said the company is delaying the start of pretraining for its next frontier Claude model from November to January 2027 to spend more time hardening model-weight security and alignment, and plans a 14-day wait after training finishes before using a new model to help build future ones</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab publicly trading training speed for safety time is a concrete look at how safety and security work (<a href="#L7">L7</a>) actually gets prioritized inside a lab, worth knowing before citing "AI moves too fast to slow down" in an interview.</p>
-            <p class="src"><a href="https://gcn.com/anthropic-delays-next-claude-model/23710/">gcn.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Models</span></div>
+          <div><h3>Google's own recap of its November work confirmed it shipped a full Gemini 4 family — Neon, Carbon and Hydrogen variants across the Gemini API, Workspace and Search — alongside a generally available Omni 1.2 Flash update with native 15-second video generation</h3>
+            <p class="why"><b>Why it matters:</b> shipping several model variants at once instead of one flagship release is becoming the norm for frontier labs, so knowing which variant actually fits a given latency, cost or context budget (<a href="#L4">L4</a>) matters more than chasing a single "best" model name.</p>
+            <p class="src"><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/">blog.google</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,57 +674,50 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: speculative-decoding-acceptance, softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules -->
-        <div class="pgcard pgtopic" data-topic="learning-rate-schedules" id="pt-lr">
-          <span class="label">New this refresh · 2026-12-09 · connects to <a href="#L2">L2</a></span>
-          <h3>Toy: learning-rate schedules</h3>
-          <p class="lede">Training a neural net means repeatedly nudging its weights by "learning rate" times the gradient. Pick a schedule below and scrub through training steps to see the toy learning rate curve and a made-up loss curve that reacts to it. Simplified: this is one illustrative loss shape per schedule, not a measurement from a real training run — the point is the shape, not the numbers.</p>
+        <!-- HISTORY: softmax-temperature, positional-encoding-toy, kv-cache-memory-calculator, watermark-detection-robustness, quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size -->
+        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-size" id="pt-of">
+          <span class="label">New this refresh · 2026-12-09 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: overfitting vs. model size</h3>
+          <p class="lede">Bigger models fit the training data better almost by definition — but past a point they start memorizing noise instead of learning the pattern, and error on held-out data gets worse, not better. Drag the capacity slider and switch dataset size to see training error keep falling while validation error forms a U-shape. Simplified: both curves are illustrative formulas, not a real training run, and real overfitting depends on regularization, data quality and architecture too.</p>
           <div class="pt-ctl">
-            <label for="pt-lrsched">Schedule:
-              <select id="pt-lrsched" class="btn" style="padding:6px 10px">
-                <option value="constant">Constant</option>
-                <option value="step" selected>Step decay</option>
-                <option value="cosine">Cosine decay</option>
-                <option value="warmup">Warmup + cosine</option>
+            <label for="pt-ofsize">Dataset size:
+              <select id="pt-ofsize" class="btn" style="padding:6px 10px">
+                <option value="small">Small</option>
+                <option value="medium" selected>Medium</option>
+                <option value="large">Large</option>
               </select>
             </label>
-            <label for="pt-lrstep">Step: <span id="pt-lrstepval" class="mono">0 / 100</span></label>
-            <input type="range" id="pt-lrstep" min="0" max="100" value="0" step="1" style="flex:1;min-width:160px">
+            <label for="pt-ofcap">Model capacity: <span id="pt-ofcapval" class="mono">15 / 30</span></label>
+            <input type="range" id="pt-ofcap" min="1" max="30" value="15" step="1" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-row"><span class="mono">Learning rate</span><div class="pt-track"><div class="pt-fill" id="pt-lrfill"></div></div><span class="mono" id="pt-lrval"></span></div>
-          <div class="pt-row"><span class="mono">Toy loss</span><div class="pt-track"><div class="pt-fill" id="pt-lossfill"></div></div><span class="mono" id="pt-lossval"></span></div>
-          <p class="mono" id="pt-lrnote" style="color:var(--muted);font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Training error</span><div class="pt-track"><div class="pt-fill" id="pt-oftrainfill"></div></div><span class="mono" id="pt-oftrainval"></span></div>
+          <div class="pt-row"><span class="mono">Validation error</span><div class="pt-track"><div class="pt-fill" id="pt-ofvalfill" style="background:var(--signal)"></div></div><span class="mono" id="pt-ofvalval"></span></div>
+          <p class="mono" id="pt-ofnote" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var sel=document.getElementById("pt-lrsched"), step=document.getElementById("pt-lrstep"),
-              stepval=document.getElementById("pt-lrstepval"), lrfill=document.getElementById("pt-lrfill"),
-              lrval=document.getElementById("pt-lrval"), lossfill=document.getElementById("pt-lossfill"),
-              lossval=document.getElementById("pt-lossval"), note=document.getElementById("pt-lrnote");
-          function lr(t,kind){
-            if(kind==="constant") return 0.6;
-            if(kind==="step") return t<0.33?1:(t<0.66?0.4:0.12);
-            if(kind==="cosine") return 0.05+0.95*(0.5+0.5*Math.cos(Math.PI*t));
-            var warm=0.15;
-            if(t<warm) return (t/warm)*1;
-            var t2=(t-warm)/(1-warm);
-            return 0.05+0.95*(0.5+0.5*Math.cos(Math.PI*t2));
-          }
+          var sizeSel=document.getElementById("pt-ofsize"), cap=document.getElementById("pt-ofcap"),
+              capval=document.getElementById("pt-ofcapval"), trainfill=document.getElementById("pt-oftrainfill"),
+              trainval=document.getElementById("pt-oftrainval"), valfill=document.getElementById("pt-ofvalfill"),
+              valval=document.getElementById("pt-ofvalval"), note=document.getElementById("pt-ofnote");
+          var onset={small:0.28,medium:0.5,large:0.78};
+          var spread={small:2.2,medium:1.3,large:0.7};
           function render(){
-            var s=Number(step.value), t=s/100, kind=sel.value;
-            stepval.textContent=s+" / 100";
-            var rate=lr(t,kind);
-            lrfill.style.width=(rate*100).toFixed(0)+"%";
-            lrval.textContent=rate.toFixed(2)+"x base";
-            var loss=0.1+0.9*Math.exp(-2.6*t)+ (kind==="constant"?0.18*Math.sin(t*22)*Math.exp(-1.2*t)*rate:0.05*Math.sin(t*14)*rate);
-            loss=Math.max(0.08,Math.min(1,loss));
-            lossfill.style.width=(loss*100).toFixed(0)+"%";
-            lossval.textContent=loss.toFixed(2);
-            if(kind==="constant") note.textContent="Constant rate: fast early progress, but the loss keeps jittering instead of settling near the end.";
-            else if(kind==="step") note.textContent="Step decay: rate drops in sudden cuts; loss often visibly steps down right after each cut.";
-            else if(kind==="cosine") note.textContent="Cosine decay: rate eases down smoothly, a common default for fine-tuning and pretraining alike.";
-            else note.textContent="Warmup then cosine: a short ramp-up avoids early instability, then it decays smoothly like cosine.";
+            var c=Number(cap.value), t=c/30, size=sizeSel.value;
+            capval.textContent=c+" / 30";
+            var trainErr=0.03+0.55*Math.exp(-4.5*t);
+            trainfill.style.width=(trainErr*100).toFixed(0)+"%";
+            trainval.textContent=trainErr.toFixed(2);
+            var bias=0.6*Math.exp(-6*t);
+            var over=Math.max(0,t-onset[size]);
+            var variance=spread[size]*over*over;
+            var valErr=Math.max(0.04,Math.min(1,0.05+bias+variance));
+            valfill.style.width=(valErr*100).toFixed(0)+"%";
+            valval.textContent=valErr.toFixed(2);
+            if(t<onset[size]-0.05) note.textContent="Underfitting zone: the model is too small to capture the pattern, so both errors stay fairly high.";
+            else if(t<onset[size]+0.1) note.textContent="Near the sweet spot: capacity roughly matches what this dataset size can support.";
+            else note.textContent="Overfitting zone: training error keeps dropping, but validation error is climbing — the model is memorizing, not learning. A "+size+" dataset reaches this zone at "+(size==="small"?"lower":(size==="large"?"higher":"mid-range"))+" capacity.";
           }
-          sel.addEventListener("change", render);
-          step.addEventListener("input", render);
+          sizeSel.addEventListener("change", render);
+          cap.addEventListener("input", render);
           render();
           })();</script>
         </div>
