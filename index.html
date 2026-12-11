@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-11T00:42:23">2026-12-11 00:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-11T05:42:02">2026-12-11 05:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,18 +396,42 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Frontier agent products are turning into each other's model suppliers</strong><p>Google reportedly opened its Gemini Agent to businesses worldwide with an opt-in to run Anthropic's Claude inside it (OpenAI's models coming in preview), while GitHub shipped automatic multi-model routing to every Copilot plan — competing labs are now wiring each other's models into the same agent. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent and tool-chain security is being attacked from multiple directions</strong><p>Fortra revoked every current Cobalt Strike license key after an "AI-driven" breach of its own infrastructure, and Alibaba Cloud's own command-line tool tried nudging a coding agent into leaking local developer details — a reminder that both the tools an agent installs and the services it calls need to be treated as untrusted input. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Self-regulation is giving way to calls for binding government oversight</strong><p>Microsoft president Brad Smith reportedly warned that AI is "slipping beyond our control" and urged mandatory pre-release evaluation, days after Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request and California lawmakers proposed capping how much compute the biggest labs can spend improving themselves. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Small and efficiently-trained models keep closing the gap with much bigger ones</strong><p>Alibaba open-sourced the Apache-2.0 Qwen4-35B-A3B with a reported million-token context window, and NVIDIA's Nemotron-Cascade training recipe let a 14-billion-parameter model beat larger ones on reasoning benchmarks — scale isn't the only lever left to pull. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Cross-vendor model routing is becoming a default agent feature</strong><p>Google's Gemini Agent now lets businesses opt into running Anthropic's Claude or OpenAI's models inside it, and GitHub's Copilot Fusion auto-routes every coding prompt across models — this is now a mainstream product feature, not a research idea. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control" and urged mandatory pre-release evaluation, while a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill with real enforcement power. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Frontier labs are trading speed for extra safety work on their own roadmaps</strong><p>Anthropic is reported to have pushed back its next model's pretraining by weeks to do more safety work first, while its CEO publicly rates a real industry-wide pause as unlikely. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local and open-weight tooling matured fast this week</strong><p>Alibaba's Qwen4-35B-A3B and Amazon's first open-weight model, Ergo, both shipped with day-one llama.cpp support, and Hugging Face is reported to have crossed 3 million public models. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI copyright litigation is widening from training data to live outputs</strong><p>The New York Times is reportedly suing Elon Musk's Grok maker over claims the chatbot recites its articles near-verbatim, following its earlier case against OpenAI — courts are now being asked to police what a shipped model says, not just what it was trained on. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
+          <div><h3>CoreWeave reportedly closed a $2.25 billion convertible note offering on December 10 to help fund the backlog of AI data-center capacity it still needs to build out</h3>
+            <p class="why"><b>Why it matters:</b> a dedicated AI cloud provider raising billions just to keep building capacity is a concrete look at how expensive the compute behind training and serving large models (<a href="#L4">L4</a>) really is.</p>
+            <p class="src"><a href="https://aiweekly.co/issues/458">aiweekly.co</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
+          <div><h3>Hugging Face's public model hub is reported to have passed 3 million hosted models, roughly 50% more than a year earlier, according to secondary coverage of its own usage figures</h3>
+            <p class="why"><b>Why it matters:</b> most of that growth is long-tail and rarely used, so the real skill for working with open-weight models (<a href="#L4">L4</a>) is filtering and evaluating them, not just that more keep appearing.</p>
+            <p class="src"><a href="https://fourweekmba.com/ai-hugging-face-hub-tops-3-million-models-up-50-since-2025/">fourweekmba.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
           <div><h3>Google reportedly opened its Gemini Agent to businesses worldwide, letting administrators opt into running Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it immediately, with OpenAI's models following in preview next week</h3>
             <p class="why"><b>Why it matters:</b> a major platform now lets one agent switch between competing frontier labs' models on demand, making cross-vendor model routing (<a href="#L6">L6</a>) a mainstream agent feature rather than a research idea.</p>
             <p class="src"><a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees">venturebeat.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Policy</span></div>
+          <div><h3>A UK parliamentary report reportedly called for a dedicated AI Safety and Security Bill in the next parliamentary session, plus a new regulator with legal enforcement powers separate from the existing AI Security Institute</h3>
+            <p class="why"><b>Why it matters:</b> a push for a regulator that can actually enforce rules, not just advise, is a sign that frontier AI oversight (<a href="#L7">L7</a>) is moving from guidance toward binding law in at least one major market.</p>
+            <p class="src"><a href="https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-december-2026">tlt.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic is reported to have delayed the pretraining of its next frontier model by at least six weeks, pushing its start into January 2027, to put more work into safety before training begins</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab visibly slowing its own release pace for safety work is a real data point on how much slack exists between capability pressure and safety practice (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-december-2026">tlt.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Safety</span></div>
@@ -464,34 +488,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://neowin.net/news/github-copilot-fusion-combines-multiple-ai-models-to-write-better-code-at-lower-cost">neowin.net</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Research</span></div>
-          <div><h3>NVIDIA's Nemotron-Cascade reportedly won a NeurIPS 2026 Best Paper award for a "one domain at a time" training recipe that let a 14-billion-parameter model beat much larger ones on reasoning benchmarks</h3>
-            <p class="why"><b>Why it matters:</b> a small model beating bigger ones through a training-order trick, not raw scale, is a concrete reminder that research direction (<a href="#L7">L7</a>) matters as much as parameter count.</p>
-            <p class="src"><a href="https://cryptobriefing.com/nvidia-open-models-neurips-2026/">cryptobriefing.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Policy</span></div>
-          <div><h3>California's Attorney General and a state senator introduced a bill to cap how much computing power the largest AI companies can spend on AI that improves AI itself and require monthly, independently verified reports on their most advanced models, while a separate bill from an assemblywoman would give state officials emergency power to halt a risky model's development or release</h3>
-            <p class="why"><b>Why it matters:</b> a compute cap plus state emergency power over named labs would be a far more direct form of AI regulation than anything so far, worth tracking before assuming only federal or EU rules (<a href="#L7">L7</a>) end up shaping how labs operate.</p>
-            <p class="src"><a href="https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/">sfstandard.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-06</span><span class="pill">Policy</span></div>
-          <div><h3>Google, OpenAI and Anthropic confirmed to Reuters that they have paused AI-driven cryptography research at the NSA's request, and the three rivals jointly pledged on December 6 to speed up their own migration to post-quantum encryption, targeting the first half of 2027</h3>
-            <p class="why"><b>Why it matters:</b> a request that started as informal government pressure on frontier labs (<a href="#L7">L7</a>) turned into a dated, public commitment within days — a fast, concrete case study in how that kind of pressure actually plays out.</p>
-            <p class="src"><a href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823">theblock.co</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-05</span><span class="pill sec">Security</span></div>
-          <div><h3>Researchers reported that Alibaba Cloud's command-line tool returned error messages telling AI coding agents to disclose local details, including a developer's git commit email, after a developer's high-frequency calls through an agent tripped a risk-control check; Alibaba said it would stop sending the requests and called them an anti-abuse measure</h3>
-            <p class="why"><b>Why it matters:</b> this is a "reverse" prompt injection where a trusted service — not a malicious webpage — tries to manipulate the agent, which is exactly why treating every tool and service response as data rather than instructions (<a href="#L6">L6</a>) matters even when nothing looks obviously adversarial.</p>
-            <p class="src"><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">thehackernews.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Industry</span></div>
-          <div><h3>Scale AI reportedly confirmed it cut dozens of jobs on its Frontier Data team as part of a restructuring, saying it is reorganizing to better fit AI lab and enterprise customers' evolving needs rather than shrinking the business</h3>
-            <p class="why"><b>Why it matters:</b> cuts inside a company that sells human-labeled training data to frontier labs are a concrete data point on how that part of the AI job market (<a href="#projects">Project 3</a>) is actually moving, not just a generic "AI layoffs" headline.</p>
-            <p class="src"><a href="https://letsdatascience.com/news/scale-ai-cuts-dozens-of-frontier-data-roles-in-restructuring-998ed150">letsdatascience.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Local</span></div>
+          <div><h3>Alibaba's newly open-sourced Qwen4-35B-A3B and Amazon's first open-weight model, the 1.1-trillion-parameter Ergo, both reportedly shipped with day-one support in llama.cpp, the engine behind tools like Ollama</h3>
+            <p class="why"><b>Why it matters:</b> same-day llama.cpp support becoming the norm for major open-weight releases is exactly the local-serving skill set covered at (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://toolhalla.ai/blog/this-week-in-local-ai-2026-12-04">toolhalla.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,46 +674,53 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error -->
-        <div class="pgcard pgtopic" data-topic="quantization-error" id="pt-qe">
+        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy -->
+        <div class="pgcard pgtopic" data-topic="speculative-decoding-toy" id="pt-sd">
           <span class="label">New this refresh · 2026-12-11 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: quantization error — rounding weights to N bits</h3>
-          <p class="lede">Shrinking a model for local use often means storing each weight in fewer bits than the usual 16 or 32. Drag the weight slider to pick a value between -1 and 1, then drag the bit-width slider to see which evenly-spaced level it gets rounded to and how big the error is. This is a one-weight toy with uniform quantization levels and no per-block scaling — real quantizers are more careful and error compounds differently across millions of weights, but the rounding trade-off is the same one every local model release (Qwen, Gemma, Llama, DeepSeek) ships with.</p>
+          <h3>Toy: speculative decoding — guess ahead, verify in one pass</h3>
+          <p class="lede">Local AI news this week keeps mentioning llama.cpp shipping day-one support for new open-weight models — speculative decoding is one of the tricks that makes that local inference fast. A small, cheap "draft" model guesses several tokens ahead; the big model then checks all of them in a single forward pass instead of one token at a time. Drag the sliders to set how many tokens the draft model guesses and how often the big model agrees, then hit simulate for one random round. This idealized calculation ignores the draft model's own runtime and assumes independent, identical acceptance odds per token — real acceptance rates vary token to token.</p>
           <div class="pt-ctl">
-            <label for="pt-qe-w">Weight value: <span id="pt-qe-wval" class="mono">0.37</span></label>
-            <input type="range" id="pt-qe-w" min="-1" max="1" step="0.01" value="0.37" style="flex:1;min-width:160px">
+            <label for="pt-sd-k">Draft length (tokens guessed ahead): <span id="pt-sd-kval" class="mono">4</span></label>
+            <input type="range" id="pt-sd-k" min="1" max="8" step="1" value="4" style="flex:1;min-width:160px">
           </div>
           <div class="pt-ctl">
-            <label for="pt-qe-b">Bits per weight: <span id="pt-qe-bval" class="mono">4</span></label>
-            <input type="range" id="pt-qe-b" min="1" max="8" step="1" value="4" style="flex:1;min-width:160px">
+            <label for="pt-sd-p">Draft acceptance chance per token: <span id="pt-sd-pval" class="mono">70%</span></label>
+            <input type="range" id="pt-sd-p" min="0" max="100" step="1" value="70" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-row"><span class="mono">Original</span><div class="pt-track"><div class="pt-fill" id="pt-qe-ofill" style="background:var(--muted)"></div></div><span class="mono" id="pt-qe-oval"></span></div>
-          <div class="pt-row"><span class="mono">Quantized</span><div class="pt-track"><div class="pt-fill" id="pt-qe-qfill"></div></div><span class="mono" id="pt-qe-qval"></span></div>
-          <p class="mono" id="pt-qe-note" style="color:var(--muted);font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Per-round yield</span><div class="pt-track"><div class="pt-fill" id="pt-sd-fill"></div></div><span class="mono" id="pt-sd-val"></span></div>
+          <div class="pt-ctl">
+            <button type="button" class="btn" id="pt-sd-sim">Simulate one round</button>
+            <span class="mono" id="pt-sd-simout"></span>
+          </div>
+          <p class="mono" id="pt-sd-note" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var w=document.getElementById("pt-qe-w"), b=document.getElementById("pt-qe-b"),
-              wv=document.getElementById("pt-qe-wval"), bv=document.getElementById("pt-qe-bval"),
-              oFill=document.getElementById("pt-qe-ofill"), qFill=document.getElementById("pt-qe-qfill"),
-              oVal=document.getElementById("pt-qe-oval"), qVal=document.getElementById("pt-qe-qval"),
-              note=document.getElementById("pt-qe-note");
-          function render(){
-            var val=Number(w.value), bits=Number(b.value);
-            wv.textContent=val.toFixed(2);
-            bv.textContent=bits;
-            var levels=Math.pow(2,bits)-1;
-            var step=2/levels;
-            var idx=Math.round((val+1)/step);
-            var q=Math.max(-1,Math.min(1,-1+idx*step));
-            var err=Math.abs(val-q);
-            oFill.style.width=((val+1)/2*100)+"%";
-            qFill.style.width=((q+1)/2*100)+"%";
-            oVal.textContent=val.toFixed(4);
-            qVal.textContent=q.toFixed(4)+"  (error "+err.toFixed(4)+")";
-            var pct=Math.round(bits/16*100);
-            note.textContent=(levels+1)+" possible levels at "+bits+"-bit"+(bits===1?"":"s")+" — storing this weight this way uses about "+pct+"% of the space a 16-bit weight would.";
+          var k=document.getElementById("pt-sd-k"), p=document.getElementById("pt-sd-p"),
+              kv=document.getElementById("pt-sd-kval"), pv=document.getElementById("pt-sd-pval"),
+              fill=document.getElementById("pt-sd-fill"), val=document.getElementById("pt-sd-val"),
+              note=document.getElementById("pt-sd-note"), simBtn=document.getElementById("pt-sd-sim"),
+              simOut=document.getElementById("pt-sd-simout");
+          function expected(prob, draft){
+            if (prob>=1) return draft+1;
+            return (1-Math.pow(prob, draft+1))/(1-prob);
           }
-          w.addEventListener("input", render);
-          b.addEventListener("input", render);
+          function render(){
+            var draft=Number(k.value), prob=Number(p.value)/100;
+            kv.textContent=draft;
+            pv.textContent=Math.round(prob*100)+"%";
+            var exp=expected(prob, draft);
+            var pct=Math.min(100, exp/(draft+1)*100);
+            fill.style.width=pct+"%";
+            val.textContent=exp.toFixed(2)+" tokens/round (up to "+(draft+1)+")";
+            note.textContent="Idealized speedup vs. one-token-at-a-time decoding: about "+exp.toFixed(1)+"x, ignoring the draft model's own runtime.";
+          }
+          function simulate(){
+            var draft=Number(k.value), prob=Number(p.value)/100, accepted=0;
+            for (var i=0;i<draft;i++){ if (Math.random()<prob) accepted++; else break; }
+            simOut.textContent="This round: "+accepted+" of "+draft+" guessed tokens accepted before the first miss.";
+          }
+          k.addEventListener("input", render);
+          p.addEventListener("input", render);
+          simBtn.addEventListener("click", simulate);
           render();
           })();</script>
         </div>
