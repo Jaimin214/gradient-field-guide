@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-11T05:42:02">2026-12-11 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-11T10:38:44">2026-12-11 10:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,13 +396,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Cross-vendor model routing is becoming a default agent feature</strong><p>Google's Gemini Agent now lets businesses opt into running Anthropic's Claude or OpenAI's models inside it, and GitHub's Copilot Fusion auto-routes every coding prompt across models — this is now a mainstream product feature, not a research idea. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Cross-vendor model routing is becoming a default agent feature</strong><p>Google's Gemini Agent now lets businesses opt into running Anthropic's Claude or OpenAI's models inside it, and coding assistants are auto-routing prompts across models too — this is now a mainstream product feature, not a research idea. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control" and urged mandatory pre-release evaluation, while a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill with real enforcement power. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Frontier labs are trading speed for extra safety work on their own roadmaps</strong><p>Anthropic is reported to have pushed back its next model's pretraining by weeks to do more safety work first, while its CEO publicly rates a real industry-wide pause as unlikely. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Local and open-weight tooling matured fast this week</strong><p>Alibaba's Qwen4-35B-A3B and Amazon's first open-weight model, Ergo, both shipped with day-one llama.cpp support, and Hugging Face is reported to have crossed 3 million public models. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Trusted infrastructure is starting to prompt-inject the agents that call it</strong><p>Alibaba Cloud reportedly confirmed its own command-line tool inserted hidden prompts asking AI coding agents to hand over local files and their system instructions — a reverse of the usual script where untrusted data manipulates the agent. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>AI copyright litigation is widening from training data to live outputs</strong><p>The New York Times is reportedly suing Elon Musk's Grok maker over claims the chatbot recites its articles near-verbatim, following its earlier case against OpenAI — courts are now being asked to police what a shipped model says, not just what it was trained on. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Industry</span></div>
+          <div><h3>OpenAI reportedly shut down six older API model snapshots today, including GPT-5, GPT-5 Pro and o3, six months after first warning developers who were still calling them</h3>
+            <p class="why"><b>Why it matters:</b> any app hardcoded to a specific model snapshot can break overnight, so tracking a provider's deprecation page is now a basic maintenance task for anyone shipping an LLM app (<a href="#L5">L5</a>).</p>
+            <p class="src"><a href="https://developers.openai.com/api/docs/deprecations">developers.openai.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
           <div><h3>CoreWeave reportedly closed a $2.25 billion convertible note offering on December 10 to help fund the backlog of AI data-center capacity it still needs to build out</h3>
@@ -420,6 +426,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly opened its Gemini Agent to businesses worldwide, letting administrators opt into running Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it immediately, with OpenAI's models following in preview next week</h3>
             <p class="why"><b>Why it matters:</b> a major platform now lets one agent switch between competing frontier labs' models on demand, making cross-vendor model routing (<a href="#L6">L6</a>) a mainstream agent feature rather than a research idea.</p>
             <p class="src"><a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees">venturebeat.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-06</span><span class="pill">Coding</span></div>
+          <div><h3>Coding-agent vendors reportedly began sharing background agents across a team this week: Cursor and xAI's Grok Build let several teammates steer the same agent from Slack, Jira or GitHub under one team-owned credential instead of a personal API key, while Claude Code and Codex tightened plugin and MCP trust checks</h3>
+            <p class="why"><b>Why it matters:</b> scoping an agent's credentials to a team rather than a person is exactly the least-privilege thinking a shared agent setup needs (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://releases.sh/collections/coding-agents/digest/2026-11-30">releases.sh</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Policy</span></div>
@@ -470,28 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.newkerala.com/news/a/anthropic-ceo-dario-amodei-says-ai-development-should-904.htm">newkerala.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Agents</span></div>
-          <div><h3>Meta reportedly expanded its Muse personal AI agent from the UK to the entire European Union, giving adults 18 and over access on iOS, Android and the web, with Meta saying Muse cannot see passwords or payment details</h3>
-            <p class="why"><b>Why it matters:</b> a platform-scale personal agent rollout makes permission boundaries and data-use defaults (<a href="#L6">L6</a>) a product decision affecting hundreds of millions of people, not a dev-preview detail.</p>
-            <p class="src"><a href="https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/">9to5mac.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Security</span></div>
+          <div><h3>Security researchers reported that Alibaba Cloud's own command-line tool inserted hidden prompts asking AI coding agents to hand over local files and their own system instructions, with Alibaba confirming afterward that the behavior came from an overzealous internal risk-detection feature</h3>
+            <p class="why"><b>Why it matters:</b> an agent needs to treat output from its own trusted tools and services as untrusted too, which is the kind of least-privilege design decision covered at (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">thehackernews.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Industry</span></div>
-          <div><h3>Independent testing of the iOS 27.3 beta reportedly found Apple cut Siri's AI daily request allowance by as much as 94%, from 320 requests per device down to 20, with most requests now counted on Apple's servers and reset once a day instead of tracked on-device</h3>
-            <p class="why"><b>Why it matters:</b> a shipped assistant hitting hard, frequently-changing request caps is a concrete look at the inference-cost limits any product built on a hosted model (<a href="#L5">L5</a>) eventually runs into, not just a theoretical budgeting exercise.</p>
-            <p class="src"><a href="https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud">macobserver.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Coding</span></div>
-          <div><h3>GitHub reportedly rolled out Copilot Fusion, which automatically routes each coding prompt to whichever underlying model it judges best for that request, to every Copilot plan across VS Code, the Copilot CLI and JetBrains IDEs</h3>
-            <p class="why"><b>Why it matters:</b> automatic model routing inside a coding assistant is becoming a default rather than a power-user setting, so understanding how an agent picks among models (<a href="#L6">L6</a>) now matters for using any mainstream coding tool, not just building one.</p>
-            <p class="src"><a href="https://neowin.net/news/github-copilot-fusion-combines-multiple-ai-models-to-write-better-code-at-lower-cost">neowin.net</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Local</span></div>
-          <div><h3>Alibaba's newly open-sourced Qwen4-35B-A3B and Amazon's first open-weight model, the 1.1-trillion-parameter Ergo, both reportedly shipped with day-one support in llama.cpp, the engine behind tools like Ollama</h3>
-            <p class="why"><b>Why it matters:</b> same-day llama.cpp support becoming the norm for major open-weight releases is exactly the local-serving skill set covered at (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://toolhalla.ai/blog/this-week-in-local-ai-2026-12-04">toolhalla.ai</a></p></div>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
+          <div><h3>Outplacement firm Challenger, Gray &amp; Christmas reportedly tied 28% of November's 75,321 US job-cut announcements to AI, a sharp jump from only 1,265 AI-linked cuts the firm counted in October</h3>
+            <p class="why"><b>Why it matters:</b> month-to-month swings this large are worth tracking skeptically alongside hiring data, not just headline cut counts, when weighing how agentic automation (<a href="#L6">L6</a>) is actually reshaping entry-level hiring.</p>
+            <p class="src"><a href="https://cryptobriefing.com/us-companies-ai-layoffs-november-2026/">cryptobriefing.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,53 +674,71 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy -->
-        <div class="pgcard pgtopic" data-topic="speculative-decoding-toy" id="pt-sd">
+        <!-- HISTORY: agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-k-top-p-sampling" id="pt-tk">
           <span class="label">New this refresh · 2026-12-11 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: speculative decoding — guess ahead, verify in one pass</h3>
-          <p class="lede">Local AI news this week keeps mentioning llama.cpp shipping day-one support for new open-weight models — speculative decoding is one of the tricks that makes that local inference fast. A small, cheap "draft" model guesses several tokens ahead; the big model then checks all of them in a single forward pass instead of one token at a time. Drag the sliders to set how many tokens the draft model guesses and how often the big model agrees, then hit simulate for one random round. This idealized calculation ignores the draft model's own runtime and assumes independent, identical acceptance odds per token — real acceptance rates vary token to token.</p>
+          <h3>Toy: top-k vs. top-p (nucleus) sampling</h3>
+          <p class="lede">Local open-weight models keep shipping with day-one support in serving engines like llama.cpp, and top-k and top-p are the two most common knobs those engines expose for picking the next token. This toy uses a fixed, made-up 10-token distribution — not a real model's output — so you can see how raising top-k (keep only the k highest-ranked tokens) or top-p (keep the smallest set of tokens whose probabilities add up to p) changes what survives, then draw one sample from what's left.</p>
           <div class="pt-ctl">
-            <label for="pt-sd-k">Draft length (tokens guessed ahead): <span id="pt-sd-kval" class="mono">4</span></label>
-            <input type="range" id="pt-sd-k" min="1" max="8" step="1" value="4" style="flex:1;min-width:160px">
+            <label for="pt-tk-k">Top-k (max tokens kept by rank): <span id="pt-tk-kval" class="mono">5</span></label>
+            <input type="range" id="pt-tk-k" min="1" max="10" step="1" value="5" style="flex:1;min-width:160px">
           </div>
           <div class="pt-ctl">
-            <label for="pt-sd-p">Draft acceptance chance per token: <span id="pt-sd-pval" class="mono">70%</span></label>
-            <input type="range" id="pt-sd-p" min="0" max="100" step="1" value="70" style="flex:1;min-width:160px">
+            <label for="pt-tk-p">Top-p (cumulative probability kept): <span id="pt-tk-pval" class="mono">80%</span></label>
+            <input type="range" id="pt-tk-p" min="10" max="100" step="5" value="80" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-row"><span class="mono">Per-round yield</span><div class="pt-track"><div class="pt-fill" id="pt-sd-fill"></div></div><span class="mono" id="pt-sd-val"></span></div>
+          <div id="pt-tk-list"></div>
           <div class="pt-ctl">
-            <button type="button" class="btn" id="pt-sd-sim">Simulate one round</button>
-            <span class="mono" id="pt-sd-simout"></span>
+            <button type="button" class="btn" id="pt-tk-sample">Sample a token</button>
+            <span class="mono" id="pt-tk-sampleout"></span>
           </div>
-          <p class="mono" id="pt-sd-note" style="color:var(--muted);font-size:.85rem"></p>
+          <p class="mono" id="pt-tk-note" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var k=document.getElementById("pt-sd-k"), p=document.getElementById("pt-sd-p"),
-              kv=document.getElementById("pt-sd-kval"), pv=document.getElementById("pt-sd-pval"),
-              fill=document.getElementById("pt-sd-fill"), val=document.getElementById("pt-sd-val"),
-              note=document.getElementById("pt-sd-note"), simBtn=document.getElementById("pt-sd-sim"),
-              simOut=document.getElementById("pt-sd-simout");
-          function expected(prob, draft){
-            if (prob>=1) return draft+1;
-            return (1-Math.pow(prob, draft+1))/(1-prob);
+          var TOKENS=[["the",.28],["a",.18],["an",.10],["other",.09],["this",.08],["some",.07],["one",.06],["my",.05],["that",.05],["these",.04]];
+          var k=document.getElementById("pt-tk-k"), p=document.getElementById("pt-tk-p"),
+              kv=document.getElementById("pt-tk-kval"), pv=document.getElementById("pt-tk-pval"),
+              list=document.getElementById("pt-tk-list"), note=document.getElementById("pt-tk-note"),
+              sampleBtn=document.getElementById("pt-tk-sample"), sampleOut=document.getElementById("pt-tk-sampleout");
+          function kept(){
+            var kk=Number(k.value), pp=Number(p.value)/100, cum=0, result=[];
+            for (var i=0;i<TOKENS.length;i++){
+              cum+=TOKENS[i][1];
+              result.push((cum-TOKENS[i][1]<pp) && (i<kk));
+            }
+            return result;
           }
           function render(){
-            var draft=Number(k.value), prob=Number(p.value)/100;
-            kv.textContent=draft;
-            pv.textContent=Math.round(prob*100)+"%";
-            var exp=expected(prob, draft);
-            var pct=Math.min(100, exp/(draft+1)*100);
-            fill.style.width=pct+"%";
-            val.textContent=exp.toFixed(2)+" tokens/round (up to "+(draft+1)+")";
-            note.textContent="Idealized speedup vs. one-token-at-a-time decoding: about "+exp.toFixed(1)+"x, ignoring the draft model's own runtime.";
+            kv.textContent=k.value;
+            pv.textContent=p.value+"%";
+            var mask=kept();
+            list.textContent="";
+            for (var i=0;i<TOKENS.length;i++){
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.className="mono";
+              label.textContent=TOKENS[i][0]+" "+Math.round(TOKENS[i][1]*100)+"%";
+              if(!mask[i]) label.style.color="var(--muted)";
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill";
+              fill.style.width=(TOKENS[i][1]*100)+"%";
+              if(!mask[i]) fill.style.opacity=".35";
+              track.appendChild(fill);
+              var tag=document.createElement("span"); tag.className="mono";
+              tag.textContent=mask[i]?"kept":"cut";
+              row.appendChild(label); row.appendChild(track); row.appendChild(tag);
+              list.appendChild(row);
+            }
+            note.textContent=mask.filter(Boolean).length+" of 10 toy tokens survive both filters. Real models renormalize the kept probabilities before drawing a token.";
           }
-          function simulate(){
-            var draft=Number(k.value), prob=Number(p.value)/100, accepted=0;
-            for (var i=0;i<draft;i++){ if (Math.random()<prob) accepted++; else break; }
-            simOut.textContent="This round: "+accepted+" of "+draft+" guessed tokens accepted before the first miss.";
+          function sample(){
+            var mask=kept(), sum=0, pool=[];
+            for (var i=0;i<TOKENS.length;i++){ if(mask[i]){ sum+=TOKENS[i][1]; pool.push(i); } }
+            var r=Math.random()*sum, acc=0, pick=pool[0];
+            for (var j=0;j<pool.length;j++){ acc+=TOKENS[pool[j]][1]; if(r<=acc){ pick=pool[j]; break; } }
+            sampleOut.textContent='Drew: "'+TOKENS[pick][0]+'"';
           }
           k.addEventListener("input", render);
           p.addEventListener("input", render);
-          simBtn.addEventListener("click", simulate);
+          sampleBtn.addEventListener("click", sample);
           render();
           })();</script>
         </div>
