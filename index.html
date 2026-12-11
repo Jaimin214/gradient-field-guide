@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-10T15:38:36">2026-12-10 15:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-10T19:42:35">2026-12-10 19:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,13 +396,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent and tool-chain security is being attacked from both directions</strong><p>Fortra revoked every current Cobalt Strike license key after an "AI-driven" breach of its own infrastructure, on top of the ongoing TrojanPony fake-skill malware campaign and Alibaba Cloud's tool nudging a coding agent to leak data — a reminder that both the tools an agent installs and the services it calls need to be treated as untrusted input. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Personal and coding agents are shipping to everyone, not just early adopters</strong><p>GitHub rolled automatic multi-model routing into every Copilot plan and Meta pushed its Muse personal agent from the UK to the whole EU — agent products are becoming defaults, so how they pick models and handle permissions now matters to ordinary users, not just builders. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Frontier labs are easing off the accelerator almost as fast as regulators close in, even as a real global pause stays a distant idea</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request and California lawmakers introduced bills to cap how much compute the biggest labs can spend improving their own models, even as Anthropic's Dario Amodei said he'd back a pause only if it were global, verifiable and included China — rating the odds of that at "very low." → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Small open-weight models keep closing the gap with much bigger ones</strong><p>Alibaba open-sourced the Apache-2.0 Qwen4-35B-A3B with a reported million-token context window, and NVIDIA's Nemotron-Cascade training recipe let a 14-billion-parameter model beat larger ones on reasoning benchmarks — scale isn't the only lever left to pull. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Mundane causes keep beating exotic ones in real AI-agent security incidents</strong><p>A review of roughly 50 AI-related security incidents from 2026 found exposed secrets and credentials, not novel model exploits, were the most common root cause, while separately US lawmakers pushed the Department of Labor to expand AI workforce training — both practical signals worth tracking over hype. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier agent products are turning into each other's model suppliers</strong><p>Google reportedly opened its Gemini Agent to businesses worldwide with an opt-in to run Anthropic's Claude inside it (OpenAI's models coming in preview), while GitHub shipped automatic multi-model routing to every Copilot plan — competing labs are now wiring each other's models into the same agent. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent and tool-chain security is being attacked from multiple directions</strong><p>Fortra revoked every current Cobalt Strike license key after an "AI-driven" breach of its own infrastructure, on top of the ongoing TrojanPony fake-skill malware campaign and Alibaba Cloud's tool nudging a coding agent to leak data — a reminder that both the tools an agent installs and the services it calls need to be treated as untrusted input. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Policy is tightening around compute, workforce and sensitive research all at once</strong><p>Google, OpenAI and Anthropic paused AI-driven cryptography research at the NSA's request, California lawmakers introduced bills to cap how much compute the biggest labs can spend improving their own models, and a new NVIDIA-backed task force report proposed 19 AI-workforce recommendations — even as Anthropic's Dario Amodei rated the odds of a real global pause "very low." → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Small and efficiently-trained models keep closing the gap with much bigger ones</strong><p>Alibaba open-sourced the Apache-2.0 Qwen4-35B-A3B with a reported million-token context window, and NVIDIA's Nemotron-Cascade training recipe let a 14-billion-parameter model beat larger ones on reasoning benchmarks — scale isn't the only lever left to pull. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Hidden backdoors are getting harder to catch with ordinary weight audits</strong><p>A paper tied to NeurIPS 2026 reportedly showed a cryptographically encrypted backdoor can hide inside a model's weights and look statistically normal to standard audits — a reminder that having full weight access doesn't by itself guarantee a model is safe. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
+          <div><h3>Google reportedly opened its Gemini Agent to businesses worldwide, letting administrators opt into running Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it immediately, with OpenAI's models following in preview next week</h3>
+            <p class="why"><b>Why it matters:</b> a major platform now lets one agent switch between competing frontier labs' models on demand, making cross-vendor model routing (<a href="#L6">L6</a>) a mainstream agent feature rather than a research idea.</p>
+            <p class="src"><a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees">venturebeat.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
+          <div><h3>Google DeepMind released Nano Banana 3, a Gemini image-generation model that can edit a single object in a picture while leaving the rest untouched, split an image into layers, and export editable SVGs, though coverage says OpenAI's image model still wins on some fronts like color and font control</h3>
+            <p class="why"><b>Why it matters:</b> precise, layer-aware image editing moving into a mainstream multimodal model is a concrete look at how generative capabilities inside real products (<a href="#L5">L5</a>) keep expanding beyond text.</p>
+            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Security</span></div>
           <div><h3>Fortra reportedly revoked every current Cobalt Strike license key and took its download server offline after detecting what it called an "AI-driven cybersecurity event," saying customer data and installer packages were not affected while an outside incident-response firm investigates</h3>
@@ -470,28 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/">wccftech.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba reportedly open-sourced Qwen4-35B-A3B under an Apache-2.0 license, a mixture-of-experts model accepting text, image and video input, with roughly 3 billion active parameters per token and a context window reported near 1,048,576 tokens, while the flagship Qwen4-Max stays API-only</h3>
-            <p class="why"><b>Why it matters:</b> a permissively licensed, sub-40B model with a million-token context window is realistic to fine-tune or self-host, worth comparing against other open options before scoping a local-model project (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/">marktechpost.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Policy</span></div>
-          <div><h3>Bloomberg Law reported that US lawmakers are urging the Department of Labor to expand AI-related workforce training programs, pointing to the pace of AI adoption outstripping existing retraining funding</h3>
-            <p class="why"><b>Why it matters:</b> federal workforce-training funding debates affect what retraining grants or certificate programs actually exist for new grads pivoting into AI-adjacent roles (<a href="#projects">Project 3</a>).</p>
-            <p class="src"><a href="https://news.bloomberglaw.com/daily-labor-report/lawmakers-urge-labor-department-to-boost-workforce-ai-training">news.bloomberglaw.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Safety</span></div>
           <div><h3>A paper tied to NeurIPS 2026 reportedly demonstrated hiding an entire extra computation inside a model's weights using cryptographic encryption, so the hidden capability only runs when it sees a secret trigger and otherwise looks statistically identical to an ordinary, unbackdoored model</h3>
             <p class="why"><b>Why it matters:</b> most safety audits work by trying to elicit bad behavior from a model's weights, and this result argues that a cryptographically hidden backdoor can survive that kind of audit even with full weight access (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://arxiv.org/abs/2604.27426">arxiv.org</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-11-19</span><span class="pill sec">Security</span></div>
-          <div><h3>A review by security firm Aikido of roughly 50 AI-related security incidents from 2026 reportedly found that exposed secrets and credentials, not novel model exploits, were the most common root cause</h3>
-            <p class="why"><b>Why it matters:</b> before worrying about exotic prompt-injection or jailbreak attacks, basic credential hygiene around an agent's API keys and tokens is still the practical place most real incidents start (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.aikido.dev/blog/ai-incidents-root-causes-patterns">aikido.dev</a></p></div>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Policy</span></div>
+          <div><h3>A task force backed by NVIDIA and the Special Competitive Studies Project reportedly released its final report, "Realizing AI's Promise for All Americans," concluding AI has not yet caused mass unemployment but proposing 19 recommendations — including a new AI Prosperity Fund and better AI-labor-market data — anchored on the chance that disruption grows from here</h3>
+            <p class="why"><b>Why it matters:</b> concrete federal proposals on AI-workforce funding and retraining directly shape what support actually exists for new grads navigating an AI-disrupted job market (<a href="#projects">Project 3</a>).</p>
+            <p class="src"><a href="https://www.unite.ai/scsp-nvidia-task-force-issues-19-ai-workforce-recommendations/">unite.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,62 +674,64 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: quantization-error, perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator -->
-        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
+        <!-- HISTORY: perplexity-calculator, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy -->
+        <div class="pgcard pgtopic" data-topic="beam-search-vs-greedy" id="pt-bs">
           <span class="label">New this refresh · 2026-12-10 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: KV-cache memory calculator</h3>
-          <p class="lede">Serving a long-context model means keeping a growing key/value cache in GPU memory for every token seen so far. Drag the sliders to see how context length, model depth and numeric precision change that cache's size against a single 80GB GPU — roughly the scale behind this week's million-token open-weight release. This ignores grouped/multi-query attention, batching and the model's own weights, all of which change the real number a lot.</p>
+          <h3>Toy: beam search vs. greedy decoding</h3>
+          <p class="lede">A language model generates text one token at a time. Greedy decoding always takes the single most-likely next token; beam search keeps several candidate sequences alive at once and only picks the best-scoring one at the very end. Drag the beam-width slider and watch beam search sometimes beat greedy by not committing too early. The token tree and its probabilities below are a fixed, made-up toy — not a real model's output — just enough to show why the two strategies can disagree.</p>
           <div class="pt-ctl">
-            <label for="pt-kv-seq">Context length (tokens): <span id="pt-kv-seqval" class="mono">8192</span></label>
-            <input type="range" id="pt-kv-seq" min="1024" max="131072" step="1024" value="8192" style="flex:1;min-width:160px">
+            <label for="pt-bs-k">Beam width: <span id="pt-bs-kval" class="mono">1</span></label>
+            <input type="range" id="pt-bs-k" min="1" max="4" step="1" value="1" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-ctl">
-            <label for="pt-kv-layers">Transformer layers: <span id="pt-kv-layersval" class="mono">32</span></label>
-            <input type="range" id="pt-kv-layers" min="12" max="80" step="4" value="32" style="flex:1;min-width:160px">
-          </div>
-          <div class="pt-ctl">
-            <label for="pt-kv-dim">Hidden width d: <span id="pt-kv-dimval" class="mono">4096</span></label>
-            <input type="range" id="pt-kv-dim" min="1024" max="8192" step="512" value="4096" style="flex:1;min-width:160px">
-          </div>
-          <div class="pt-ctl">
-            <label for="pt-kv-prec">Precision:</label>
-            <select id="pt-kv-prec" style="font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)">
-              <option value="fp16" selected>fp16 (2 bytes)</option>
-              <option value="int8">int8 (1 byte)</option>
-              <option value="int4">int4 (0.5 byte)</option>
-            </select>
-          </div>
-          <div class="pt-row"><span class="mono">KV cache</span><div class="pt-track"><div class="pt-fill" id="pt-kv-fill"></div></div><span class="mono" id="pt-kv-val"></span></div>
-          <p class="mono" id="pt-kv-note" style="color:var(--muted);font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Greedy</span><div class="pt-track"><div class="pt-fill" id="pt-bs-gfill" style="background:var(--muted)"></div></div><span class="mono" id="pt-bs-greedy"></span></div>
+          <div class="pt-row"><span class="mono">Beam</span><div class="pt-track"><div class="pt-fill" id="pt-bs-bfill"></div></div><span class="mono" id="pt-bs-beam"></span></div>
+          <p class="mono" id="pt-bs-note" style="color:var(--muted);font-size:.85rem"></p>
           <script>(function(){
-          var GPU_BYTES=80*1024*1024*1024;
-          var seq=document.getElementById("pt-kv-seq"), seqv=document.getElementById("pt-kv-seqval"),
-              layers=document.getElementById("pt-kv-layers"), layersv=document.getElementById("pt-kv-layersval"),
-              dim=document.getElementById("pt-kv-dim"), dimv=document.getElementById("pt-kv-dimval"),
-              prec=document.getElementById("pt-kv-prec"),
-              fill=document.getElementById("pt-kv-fill"), val=document.getElementById("pt-kv-val"),
-              note=document.getElementById("pt-kv-note");
-          function bytesFor(p){
-            if(p==="fp16") return 2;
-            if(p==="int8") return 1;
-            return 0.5;
+          var TREE={
+            "":{t:["The","A"],p:[0.51,0.49]},
+            "The":{t:["cat","dog"],p:[0.9,0.1]},
+            "A":{t:["cat","dog"],p:[0.05,0.95]},
+            "The cat":{t:["sat","ran"],p:[0.3,0.7]},
+            "The dog":{t:["sat","ran"],p:[0.5,0.5]},
+            "A cat":{t:["sat","ran"],p:[0.5,0.5]},
+            "A dog":{t:["sat","ran"],p:[0.9,0.1]}
+          };
+          function search(k){
+            var beams=[{seq:[],lp:0}];
+            for(var step=0;step<3;step++){
+              var cand=[];
+              beams.forEach(function(b){
+                var node=TREE[b.seq.join(" ")];
+                if(!node) return;
+                node.t.forEach(function(tok,i){
+                  cand.push({seq:b.seq.concat([tok]), lp:b.lp+Math.log(node.p[i])});
+                });
+              });
+              cand.sort(function(a,b){return b.lp-a.lp;});
+              beams=cand.slice(0,k);
+            }
+            beams.sort(function(a,b){return b.lp-a.lp;});
+            return beams[0];
           }
-          function fmtGB(b){
-            return (b/1073741824).toFixed(2)+" GB";
-          }
+          var BEST=Math.exp(search(8).lp);
+          var k=document.getElementById("pt-bs-k"), kv=document.getElementById("pt-bs-kval"),
+              gEl=document.getElementById("pt-bs-greedy"), bEl=document.getElementById("pt-bs-beam"),
+              gFill=document.getElementById("pt-bs-gfill"), bFill=document.getElementById("pt-bs-bfill"),
+              note=document.getElementById("pt-bs-note");
           function render(){
-            var s=Number(seq.value), l=Number(layers.value), d=Number(dim.value), bpe=bytesFor(prec.value);
-            seqv.textContent=s.toLocaleString(); layersv.textContent=l; dimv.textContent=d;
-            var bytes=2*l*s*d*bpe;
-            var pct=bytes/GPU_BYTES*100;
-            fill.style.width=Math.max(0.5,Math.min(100,pct))+"%";
-            val.textContent=fmtGB(bytes)+" of KV cache";
-            note.textContent="That's "+pct.toFixed(1)+"% of a single 80GB GPU's memory for the KV cache alone at "+prec.value+" — before the model's own weights or any batching. Real serving stacks cut this with grouped/multi-query attention and cache eviction, which this toy ignores.";
+            var width=Number(k.value);
+            kv.textContent=width;
+            var greedy=search(1), beam=search(width);
+            var gs=Math.exp(greedy.lp), bs=Math.exp(beam.lp);
+            gFill.style.width=Math.max(2,gs/BEST*100)+"%";
+            bFill.style.width=Math.max(2,bs/BEST*100)+"%";
+            gEl.textContent='"'+greedy.seq.join(" ")+'" score '+gs.toFixed(4);
+            bEl.textContent='"'+beam.seq.join(" ")+'" score '+bs.toFixed(4);
+            note.textContent=(bs>gs)
+              ? "At width "+width+", beam search beats greedy: it kept a locally weaker option alive and it paid off by the final token."
+              : "At width "+width+", beam search lands on the same sequence as greedy decoding.";
           }
-          seq.addEventListener("input", render);
-          layers.addEventListener("input", render);
-          dim.addEventListener("input", render);
-          prec.addEventListener("change", render);
+          k.addEventListener("input", render);
           render();
           })();</script>
         </div>
