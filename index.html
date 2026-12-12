@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-11T19:40:36">2026-12-11 19:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T00:42:14">2026-12-12 00:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Cross-vendor model routing is becoming a default agent feature</strong><p>Google's Gemini Agent now lets businesses opt into running Anthropic's Claude or OpenAI's models inside it, and coding assistants are auto-routing prompts across models too — this is now a mainstream product feature, not a research idea. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control" and urged mandatory pre-release evaluation, while a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill with real enforcement power. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight multimodal models are closing the on-device gap</strong><p>Alibaba's newly open-sourced Qwen4-35B-A3B pairs a 1-million-token context window and image/video input with only about 3B active parameters, reportedly runnable on a single consumer GPU — a steady march toward frontier-ish capability you can self-host. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Critical bugs in AI infrastructure keep landing on emergency patch lists</strong><p>A remote-code-execution flaw in the widely used LiteLLM gateway reportedly joined CISA's Known Exploited Vulnerabilities catalog with a federal patch deadline, on top of an earlier Docker agent-sandbox flaw that could leak stored API keys. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Frontier labs are starting to claim research results straight from their own models</strong><p>OpenAI reportedly published unreviewed preprints saying an internal model helped disprove a long-standing open math conjecture — a preview of AI-generated research claims that still need independent verification before anyone should trust them. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent interoperability is splitting into rival standards</strong><p>Google's Gemini Agent now runs Anthropic's and OpenAI's models side by side, while Nvidia, Microsoft, OpenAI and Notion just formed a separate "Interoperable Context" effort for portable agent skills and instructions — notably without Anthropic, which already has MCP. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control," a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill, and a new third-party scorecard says even the leading labs' safety practices lost ground this quarter. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Frontier-scale models are diversifying away from Nvidia-only compute</strong><p>MiniMax's new M4, a 2.74-trillion-parameter mixture-of-experts model, is reportedly built to run efficiently on non-Nvidia chips, even as CoreWeave raises billions more just to keep expanding Nvidia-based data-center capacity. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI-linked tech layoffs keep outpacing last year's pace</strong><p>A hiring-platform tally reportedly puts 2026 US tech-sector layoffs at roughly 223,000, with AI-attributed cuts said to be more than double all of 2025 — a concrete reason to track which skills are holding up in a tightening market. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Agent and gateway security flaws keep landing on emergency patch lists</strong><p>A Docker AI-agent sandbox flaw let a malicious dependency update redirect a developer's stored API key to an attacker without a new approval prompt — a reminder that one-time credential checks aren't enough for agent tooling. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -446,6 +446,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Agents</span></div>
+          <div><h3>Nvidia, Microsoft, OpenAI and Notion reportedly formed an "Interoperable Context" working group so AI agents can share skills, instructions and documents across vendors, building on ideas like MCP and AGENTS.md — with Anthropic notably absent, and no concrete spec, timeline or governance announced yet</h3>
+            <p class="why"><b>Why it matters:</b> a rival coalition forming around agent interoperability (<a href="#L6">L6</a>), rather than everyone converging on one existing protocol, is worth watching since it could reshape how portable your agent tooling actually is.</p>
+            <p class="src"><a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">siliconangle.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-07</span><span class="pill">Industry</span></div>
           <div><h3>A hiring-platform tally reportedly put 2026 US tech-sector layoffs at roughly 223,000 as of December 7, with AI-attributed job cuts for the year said to be more than double all of 2025's total</h3>
             <p class="why"><b>Why it matters:</b> a concrete yearly number for AI-linked cuts is a reason to keep tracking which skills — agentic tooling, evals, security — are reportedly holding up best in a tightening market (<a href="#L7">L7</a>).</p>
@@ -456,6 +462,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Coding-agent vendors reportedly began sharing background agents across a team this week: Cursor and xAI's Grok Build let several teammates steer the same agent from Slack, Jira or GitHub under one team-owned credential instead of a personal API key, while Claude Code and Codex tightened plugin and MCP trust checks</h3>
             <p class="why"><b>Why it matters:</b> scoping an agent's credentials to a team rather than a person is exactly the least-privilege thinking a shared agent setup needs (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://releases.sh/collections/coding-agents/digest/2026-11-30">releases.sh</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Models</span></div>
+          <div><h3>MiniMax reportedly launched M4, a 2.74-trillion-parameter mixture-of-experts model with about 66B active parameters and a 1-million-token context window, explicitly optimized to run efficiently on non-Nvidia chips, with open weights promised but not yet released</h3>
+            <p class="why"><b>Why it matters:</b> a frontier-scale model built around non-Nvidia hardware is a sign that the compute strategy behind training and serving large models (<a href="#L4">L4</a>) is no longer a single-vendor bet.</p>
+            <p class="src"><a href="https://www.minimax.io/blog/m4">minimax.io</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Policy</span></div>
@@ -470,28 +482,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-december-2026">tlt.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
+          <div><h3>The Future of Life Institute's Winter 2026 AI Safety Index reportedly assessed 11 AI companies and found Anthropic, Google DeepMind and OpenAI still lead on safety practices, but all three lost ground since the last edition, with OpenAI slipping to third place</h3>
+            <p class="why"><b>Why it matters:</b> a recurring independent scorecard showing safety practice going backward even at the top labs is a concrete way to track whether safety work (<a href="#L7">L7</a>) is keeping pace with capability, rather than taking any lab's word for it.</p>
+            <p class="src"><a href="https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-2-Pager.pdf">futureoflife.org</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Security</span></div>
           <div><h3>Researchers reportedly disclosed CVE-2026-136998, a flaw in Docker's AI agent sandboxes where a malicious update to a third-party agent kit could redirect a developer's stored Anthropic, OpenAI or GitHub API key to an attacker without triggering a new approval prompt; Docker shipped a fix in version 0.55.0 on November 30</h3>
             <p class="why"><b>Why it matters:</b> an agent's one-time credential approval isn't enough if later dependency updates are trusted by default, a least-privilege lesson for anyone wiring real API keys into agent tooling (<a href="#L6">L6</a>).</p>
             <p class="src"><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba reportedly open-sourced Qwen4-35B-A3B under Apache 2.0, a natively multimodal mixture-of-experts model with roughly 3B active parameters, a 1,048,576-token context window, and weights light enough to self-host on a single high-end GPU</h3>
-            <p class="why"><b>Why it matters:</b> a frontier-ish, self-hostable multimodal model is exactly the kind of open-weight release (<a href="#L4">L4</a>) worth pulling down and benchmarking yourself rather than reading about.</p>
-            <p class="src"><a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/">marktechpost.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Research</span></div>
-          <div><h3>OpenAI reportedly posted six unreviewed preprints claiming an unnamed internal model helped construct infinitely many exotic four-spheres, disproving the smooth four-dimensional Poincaré conjecture, though no independent topologist had confirmed the roughly 465-page argument days later</h3>
-            <p class="why"><b>Why it matters:</b> a lab marking its own model's output as "raw research data" rather than a finished proof is a useful reminder that AI-assisted research claims (<a href="#L7">L7</a>) still need outside verification before they count.</p>
-            <p class="src"><a href="https://fourweekmba.com/ai-openai-says-it-disproved-the-smooth-4d-poincare-conjecture/">fourweekmba.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-02</span><span class="pill sec">Security</span></div>
-          <div><h3>CISA reportedly added CVE-2026-40217, a remote-code-execution flaw in the widely used LiteLLM AI gateway's guardrail test endpoint, to its Known Exploited Vulnerabilities catalog, giving federal agencies until December 2 to patch after evidence of active exploitation</h3>
-            <p class="why"><b>Why it matters:</b> LiteLLM proxies sit in front of production model traffic at many companies, so a gateway-level RCE is a sharp lesson in hardening the agent and tooling stack (<a href="#L6">L6</a>) long before a prompt ever reaches a model.</p>
-            <p class="src"><a href="https://ecorpit.com/litellm-cve-2026-40217-cisa-kev-patch-ai-gateway-2-december-2026/">ecorpit.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,56 +674,47 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: cosine-similarity-embeddings, context-window-budget-calculator, tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter -->
-        <div class="pgcard pgtopic" data-topic="agent-loop-step-counter" id="pt-al">
-          <span class="label">New this refresh · 2026-12-11 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: how many steps does an agent loop take?</h3>
-          <p class="lede">An AI agent rarely finishes a task in one shot: it plans subtasks, calls tools, and sometimes has to retry a step that failed. Drag the sliders for how many subtasks the plan has and how often a step needs a retry, and the toy estimates the expected number of loop iterations, plus a rough wall-clock time and dollar cost. The per-step time and cost are made-up round numbers for illustration, not a real benchmark, and retries here are assumed independent of each other, which real agent failures usually aren't.</p>
+        <!-- HISTORY: tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing -->
+        <div class="pgcard pgtopic" data-topic="moe-expert-routing" id="pt-mr">
+          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: how much of a mixture-of-experts model actually turns on?</h3>
+          <p class="lede">Big mixture-of-experts (MoE) models in this week's feed, like MiniMax M4, have a huge total parameter count but route each token to only a handful of "expert" sub-networks. Drag the sliders for the total number of experts and how many are picked per token (top-k), and the toy shows what fraction of the model activates per token and a rough speed multiplier versus a dense model of the same total size. The speedup number ignores real routing, memory-bandwidth and load-balancing overhead, so treat it as an illustration, not a benchmark result.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Subtasks in the plan: <span id="pt-al-stepsval">6</span>
-              <input type="range" id="pt-al-steps" min="1" max="20" value="6"></label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Chance a step needs a retry: <span id="pt-al-retryval">15%</span>
-              <input type="range" id="pt-al-retry" min="0" max="80" value="15"></label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Total experts: <span id="pt-mr-totalval">64</span>
+              <input type="range" id="pt-mr-total" min="4" max="128" value="64"></label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Experts per token (top-k): <span id="pt-mr-kval">2</span>
+              <input type="range" id="pt-mr-k" min="1" max="8" value="2"></label>
           </div>
           <div class="pt-row">
-            <span class="mono">Expected loop steps</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-al-fillsteps"></div></div>
-            <span class="mono" id="pt-al-outsteps"></span>
+            <span class="mono">Active fraction per token</span>
+            <div class="pt-track"><div class="pt-fill" id="pt-mr-fillfrac"></div></div>
+            <span class="mono" id="pt-mr-outfrac"></span>
           </div>
           <div class="pt-row">
-            <span class="mono">Est. wall-clock (8s/step, toy)</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-al-filltime"></div></div>
-            <span class="mono" id="pt-al-outtime"></span>
-          </div>
-          <div class="pt-row">
-            <span class="mono">Est. cost ($0.01/step, toy)</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-al-fillcost"></div></div>
-            <span class="mono" id="pt-al-outcost"></span>
+            <span class="mono">Illustrative speedup vs. dense (toy)</span>
+            <div class="pt-track"><div class="pt-fill" id="pt-mr-fillspeed"></div></div>
+            <span class="mono" id="pt-mr-outspeed"></span>
           </div>
           <script>(function(){
-          var stepsIn=document.getElementById("pt-al-steps"), retryIn=document.getElementById("pt-al-retry");
-          var stepsVal=document.getElementById("pt-al-stepsval"), retryVal=document.getElementById("pt-al-retryval");
-          var outSteps=document.getElementById("pt-al-outsteps"), outTime=document.getElementById("pt-al-outtime"), outCost=document.getElementById("pt-al-outcost");
-          var fillSteps=document.getElementById("pt-al-fillsteps"), fillTime=document.getElementById("pt-al-filltime"), fillCost=document.getElementById("pt-al-fillcost");
-          var MAXSTEPS=20, SEC_PER_STEP=8, COST_PER_STEP=0.01;
+          var totalIn=document.getElementById("pt-mr-total"), kIn=document.getElementById("pt-mr-k");
+          var totalVal=document.getElementById("pt-mr-totalval"), kVal=document.getElementById("pt-mr-kval");
+          var outFrac=document.getElementById("pt-mr-outfrac"), outSpeed=document.getElementById("pt-mr-outspeed");
+          var fillFrac=document.getElementById("pt-mr-fillfrac"), fillSpeed=document.getElementById("pt-mr-fillspeed");
+          var MAXSPEED=32;
           function render(){
-            var subtasks=parseInt(stepsIn.value,10), retryPct=parseInt(retryIn.value,10);
-            stepsVal.textContent=subtasks;
-            retryVal.textContent=retryPct+"%";
-            var r=Math.min(retryPct/100, 0.95);
-            var expected=subtasks/(1-r);
-            var expRound=Math.round(expected*10)/10;
-            outSteps.textContent=expRound+" steps";
-            fillSteps.style.width=Math.min(100,(expected/(MAXSTEPS*3))*100)+"%";
-            var secs=expected*SEC_PER_STEP;
-            outTime.textContent=secs<60?Math.round(secs)+"s":(Math.round(secs/6)/10)+"min";
-            fillTime.style.width=Math.min(100,(secs/(MAXSTEPS*3*SEC_PER_STEP))*100)+"%";
-            var cost=expected*COST_PER_STEP;
-            outCost.textContent="$"+cost.toFixed(2);
-            fillCost.style.width=Math.min(100,(cost/(MAXSTEPS*3*COST_PER_STEP))*100)+"%";
+            var total=parseInt(totalIn.value,10), k=parseInt(kIn.value,10);
+            if(k>total){k=total; kIn.value=k;}
+            totalVal.textContent=total;
+            kVal.textContent=k;
+            var frac=k/total;
+            outFrac.textContent=(frac*100).toFixed(1)+"%";
+            fillFrac.style.width=Math.min(100, frac*100)+"%";
+            var speed=total/k;
+            outSpeed.textContent=speed.toFixed(1)+"×";
+            fillSpeed.style.width=Math.min(100, (speed/MAXSPEED)*100)+"%";
           }
-          stepsIn.addEventListener("input", render);
-          retryIn.addEventListener("input", render);
+          totalIn.addEventListener("input", render);
+          kIn.addEventListener("input", render);
           render();
           })();</script>
         </div>
