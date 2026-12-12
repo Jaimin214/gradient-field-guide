@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T00:42:14">2026-12-12 00:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T05:40:57">2026-12-12 05:40</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent interoperability is splitting into rival standards</strong><p>Google's Gemini Agent now runs Anthropic's and OpenAI's models side by side, while Nvidia, Microsoft, OpenAI and Notion just formed a separate "Interoperable Context" effort for portable agent skills and instructions — notably without Anthropic, which already has MCP. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control," a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill, and a new third-party scorecard says even the leading labs' safety practices lost ground this quarter. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Frontier-scale models are diversifying away from Nvidia-only compute</strong><p>MiniMax's new M4, a 2.74-trillion-parameter mixture-of-experts model, is reportedly built to run efficiently on non-Nvidia chips, even as CoreWeave raises billions more just to keep expanding Nvidia-based data-center capacity. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI-linked tech layoffs keep outpacing last year's pace</strong><p>A hiring-platform tally reportedly puts 2026 US tech-sector layoffs at roughly 223,000, with AI-attributed cuts said to be more than double all of 2025 — a concrete reason to track which skills are holding up in a tightening market. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Agent and gateway security flaws keep landing on emergency patch lists</strong><p>A Docker AI-agent sandbox flaw let a malicious dependency update redirect a developer's stored API key to an attacker without a new approval prompt — a reminder that one-time credential checks aren't enough for agent tooling. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Open-weight models are closing the context-window gap</strong><p>Alibaba's Qwen4-35B-A3B and MiniMax's M4 both reportedly ship roughly 1-million-token context windows as mixture-of-experts models that activate only a small slice of their parameters per token, pushing frontier-scale context onto far cheaper hardware. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent interoperability is splitting into rival standards</strong><p>Google's Gemini Agent now runs Anthropic's and OpenAI's models side by side, while Nvidia, Microsoft, OpenAI and Notion's separate "Interoperable Context" effort for portable agent skills still has no spec — and Anthropic, which already has MCP, is notably absent. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Coding agents are tightening default safety guardrails</strong><p>Claude Code reportedly now asks for confirmation before every <span class="mono">mv</span> command, Codex CLI added cloud-hosted chat sessions, and last week's shared-credential features for team agents are still rolling out — all signs vendors are hardening defaults rather than just adding capability. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI-automated hacking tools are going mainstream</strong><p>The FBI reportedly warned that ARTEX, an autonomous multi-agent penetration-testing framework that plugs into chatbots like Claude, ChatGPT and DeepSeek, has powered real breaches at banks and a software supply-chain target, with over 1,600 public deployments found. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control," a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill, and a third-party scorecard says even the leading labs' safety practices lost ground this quarter. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -408,12 +408,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>OpenAI reportedly shut down six older API model snapshots today, including GPT-5, GPT-5 Pro and o3, six months after first warning developers who were still calling them</h3>
             <p class="why"><b>Why it matters:</b> any app hardcoded to a specific model snapshot can break overnight, so tracking a provider's deprecation page is now a basic maintenance task for anyone shipping an LLM app (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://developers.openai.com/api/docs/deprecations">developers.openai.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
-          <div><h3>CoreWeave reportedly closed a $2.25 billion convertible note offering on December 10 to help fund the backlog of AI data-center capacity it still needs to build out</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated AI cloud provider raising billions just to keep building capacity is a concrete look at how expensive the compute behind training and serving large models (<a href="#L4">L4</a>) really is.</p>
-            <p class="src"><a href="https://aiweekly.co/issues/458">aiweekly.co</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
@@ -426,6 +420,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly opened its Gemini Agent to businesses worldwide, letting administrators opt into running Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it immediately, with OpenAI's models following in preview next week</h3>
             <p class="why"><b>Why it matters:</b> a major platform now lets one agent switch between competing frontier labs' models on demand, making cross-vendor model routing (<a href="#L6">L6</a>) a mainstream agent feature rather than a research idea.</p>
             <p class="src"><a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees">venturebeat.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Coding</span></div>
+          <div><h3>Claude Code reportedly began asking for confirmation before every <span class="mono">mv</span> command as of version 2.1.340, while Codex CLI added cloud-hosted chat sessions and the ability to kick off cloud tasks directly from scripts</h3>
+            <p class="why"><b>Why it matters:</b> a coding agent silently renaming or moving files is a real way to lose work, so knowing which destructive commands your agent still auto-approves (<a href="#L6">L6</a>) is worth checking in your own config.</p>
+            <p class="src"><a href="https://wmedia.es/en/tips/claude-code-accept-edits-mv-asks-permission">wmedia.es</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Safety</span></div>
@@ -464,10 +464,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://releases.sh/collections/coding-agents/digest/2026-11-30">releases.sh</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba's Qwen team reportedly open-sourced Qwen4-35B-A3B under Apache 2.0, a 35-billion-parameter mixture-of-experts model that activates only about 3 billion parameters per token yet handles a 1-million-token, multimodal context window</h3>
+            <p class="why"><b>Why it matters:</b> a permissively licensed model this size with day-0 support in vLLM, SGLang and llama.cpp is a realistic option to actually run and fine-tune yourself (<a href="#L4">L4</a>), not just read about.</p>
+            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill">Models</span></div>
           <div><h3>MiniMax reportedly launched M4, a 2.74-trillion-parameter mixture-of-experts model with about 66B active parameters and a 1-million-token context window, explicitly optimized to run efficiently on non-Nvidia chips, with open weights promised but not yet released</h3>
             <p class="why"><b>Why it matters:</b> a frontier-scale model built around non-Nvidia hardware is a sign that the compute strategy behind training and serving large models (<a href="#L4">L4</a>) is no longer a single-vendor bet.</p>
             <p class="src"><a href="https://www.minimax.io/blog/m4">minimax.io</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
+          <div><h3>The FBI reportedly issued a flash alert on ARTEX, an autonomous multi-agent penetration-testing framework that plugs into chatbots including Claude, ChatGPT and DeepSeek to automate reconnaissance and exploitation; coverage says it has already been tied to breaches at South Korean banks and a software supply-chain attacker</h3>
+            <p class="why"><b>Why it matters:</b> agent frameworks that chain a capable chat model to real tool access cut both ways — the same orchestration pattern you'd build for a helpful agent (<a href="#L6">L6</a>) is what makes a malicious one dangerous.</p>
+            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/">bleepingcomputer.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Policy</span></div>
@@ -477,21 +489,9 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic is reported to have delayed the pretraining of its next frontier model by at least six weeks, pushing its start into January 2027, to put more work into safety before training begins</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab visibly slowing its own release pace for safety work is a real data point on how much slack exists between capability pressure and safety practice (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-december-2026">tlt.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
           <div><h3>The Future of Life Institute's Winter 2026 AI Safety Index reportedly assessed 11 AI companies and found Anthropic, Google DeepMind and OpenAI still lead on safety practices, but all three lost ground since the last edition, with OpenAI slipping to third place</h3>
             <p class="why"><b>Why it matters:</b> a recurring independent scorecard showing safety practice going backward even at the top labs is a concrete way to track whether safety work (<a href="#L7">L7</a>) is keeping pace with capability, rather than taking any lab's word for it.</p>
             <p class="src"><a href="https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-2-Pager.pdf">futureoflife.org</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Security</span></div>
-          <div><h3>Researchers reportedly disclosed CVE-2026-136998, a flaw in Docker's AI agent sandboxes where a malicious update to a third-party agent kit could redirect a developer's stored Anthropic, OpenAI or GitHub API key to an attacker without triggering a new approval prompt; Docker shipped a fix in version 0.55.0 on November 30</h3>
-            <p class="why"><b>Why it matters:</b> an agent's one-time credential approval isn't enough if later dependency updates are trusted by default, a least-privilege lesson for anyone wiring real API keys into agent tooling (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/">bleepingcomputer.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,47 +674,43 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: tokenization-bpe-merges, moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing -->
-        <div class="pgcard pgtopic" data-topic="moe-expert-routing" id="pt-mr">
-          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: how much of a mixture-of-experts model actually turns on?</h3>
-          <p class="lede">Big mixture-of-experts (MoE) models in this week's feed, like MiniMax M4, have a huge total parameter count but route each token to only a handful of "expert" sub-networks. Drag the sliders for the total number of experts and how many are picked per token (top-k), and the toy shows what fraction of the model activates per token and a rough speed multiplier versus a dense model of the same total size. The speedup number ignores real routing, memory-bandwidth and load-balancing overhead, so treat it as an illustration, not a benchmark result.</p>
+        <!-- HISTORY: moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings -->
+        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cs">
+          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: how "similar" are two embeddings?</h3>
+          <p class="lede">Real embeddings — the kind behind the retrieval that's getting harder to filter as Hugging Face's hub passes 3 million models — live in hundreds of dimensions, but the similarity score RAG systems use, cosine similarity, only cares about the angle between two vectors, not their length. Drag the slider to change the angle between two simplified 2D vectors and watch the score move. Dropping real embeddings down to 2 dimensions makes the geometry visible but is not how any real embedding model actually works.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Total experts: <span id="pt-mr-totalval">64</span>
-              <input type="range" id="pt-mr-total" min="4" max="128" value="64"></label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Experts per token (top-k): <span id="pt-mr-kval">2</span>
-              <input type="range" id="pt-mr-k" min="1" max="8" value="2"></label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Angle between vectors: <span id="pt-cs-angleval">60°</span>
+              <input type="range" id="pt-cs-angle" min="0" max="180" value="60"></label>
           </div>
+          <svg id="pt-cs-svg" viewBox="-110 -110 220 120" style="width:100%;max-width:320px;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)">
+            <line x1="0" y1="0" x2="100" y2="0" stroke="var(--accent)" stroke-width="3"/>
+            <line id="pt-cs-vecb" x1="0" y1="0" x2="100" y2="0" stroke="var(--signal)" stroke-width="3"/>
+          </svg>
           <div class="pt-row">
-            <span class="mono">Active fraction per token</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-mr-fillfrac"></div></div>
-            <span class="mono" id="pt-mr-outfrac"></span>
+            <span class="mono">Cosine similarity</span>
+            <div class="pt-track"><div class="pt-fill" id="pt-cs-fill"></div></div>
+            <span class="mono" id="pt-cs-out"></span>
           </div>
-          <div class="pt-row">
-            <span class="mono">Illustrative speedup vs. dense (toy)</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-mr-fillspeed"></div></div>
-            <span class="mono" id="pt-mr-outspeed"></span>
-          </div>
+          <p class="lede mono" id="pt-cs-note" style="font-size:.85rem"></p>
           <script>(function(){
-          var totalIn=document.getElementById("pt-mr-total"), kIn=document.getElementById("pt-mr-k");
-          var totalVal=document.getElementById("pt-mr-totalval"), kVal=document.getElementById("pt-mr-kval");
-          var outFrac=document.getElementById("pt-mr-outfrac"), outSpeed=document.getElementById("pt-mr-outspeed");
-          var fillFrac=document.getElementById("pt-mr-fillfrac"), fillSpeed=document.getElementById("pt-mr-fillspeed");
-          var MAXSPEED=32;
+          var angleIn=document.getElementById("pt-cs-angle"), angleVal=document.getElementById("pt-cs-angleval");
+          var vecB=document.getElementById("pt-cs-vecb"), fill=document.getElementById("pt-cs-fill");
+          var out=document.getElementById("pt-cs-out"), note=document.getElementById("pt-cs-note");
           function render(){
-            var total=parseInt(totalIn.value,10), k=parseInt(kIn.value,10);
-            if(k>total){k=total; kIn.value=k;}
-            totalVal.textContent=total;
-            kVal.textContent=k;
-            var frac=k/total;
-            outFrac.textContent=(frac*100).toFixed(1)+"%";
-            fillFrac.style.width=Math.min(100, frac*100)+"%";
-            var speed=total/k;
-            outSpeed.textContent=speed.toFixed(1)+"×";
-            fillSpeed.style.width=Math.min(100, (speed/MAXSPEED)*100)+"%";
+            var deg=parseInt(angleIn.value,10);
+            angleVal.textContent=deg+"°";
+            var rad=deg*Math.PI/180;
+            var x=100*Math.cos(rad), y=-100*Math.sin(rad);
+            vecB.setAttribute("x2", x.toFixed(1));
+            vecB.setAttribute("y2", y.toFixed(1));
+            var sim=Math.cos(rad);
+            out.textContent=sim.toFixed(2);
+            fill.style.width=(((sim+1)/2)*100).toFixed(1)+"%";
+            var msg = sim>0.8 ? "Nearly identical direction — a search system would treat these as highly relevant." : sim>0.3 ? "Related but distinct direction — a plausible but imperfect match." : sim>-0.3 ? "Roughly unrelated directions — a weak or irrelevant match." : "Pointing opposite ways — the vectors disagree.";
+            note.textContent=msg;
           }
-          totalIn.addEventListener("input", render);
-          kIn.addEventListener("input", render);
+          angleIn.addEventListener("input", render);
           render();
           })();</script>
         </div>
