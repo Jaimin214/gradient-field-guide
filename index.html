@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T05:40:57">2026-12-12 05:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T10:42:39">2026-12-12 10:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Open-weight models are closing the context-window gap</strong><p>Alibaba's Qwen4-35B-A3B and MiniMax's M4 both reportedly ship roughly 1-million-token context windows as mixture-of-experts models that activate only a small slice of their parameters per token, pushing frontier-scale context onto far cheaper hardware. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent interoperability is splitting into rival standards</strong><p>Google's Gemini Agent now runs Anthropic's and OpenAI's models side by side, while Nvidia, Microsoft, OpenAI and Notion's separate "Interoperable Context" effort for portable agent skills still has no spec — and Anthropic, which already has MCP, is notably absent. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Coding agents are tightening default safety guardrails</strong><p>Claude Code reportedly now asks for confirmation before every <span class="mono">mv</span> command, Codex CLI added cloud-hosted chat sessions, and last week's shared-credential features for team agents are still rolling out — all signs vendors are hardening defaults rather than just adding capability. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI-automated hacking tools are going mainstream</strong><p>The FBI reportedly warned that ARTEX, an autonomous multi-agent penetration-testing framework that plugs into chatbots like Claude, ChatGPT and DeepSeek, has powered real breaches at banks and a software supply-chain target, with over 1,600 public deployments found. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president publicly warned AI is "slipping beyond control," a UK parliamentary report is reportedly pushing for a dedicated AI Safety and Security Bill, and a third-party scorecard says even the leading labs' safety practices lost ground this quarter. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Open-weight models are overtaking closed ones in raw usage</strong><p>OpenRouter reportedly logged open-weight models carrying about 78% of token traffic in November, and heavyweight open releases like Alibaba's Qwen4-35B-A3B and Amazon's 1.1-trillion-parameter Ergo keep pushing that share up, even though closed models still take most of the money spent. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Spy agencies and AI labs are getting closer</strong><p>The CIA is reportedly briefing OpenAI, Anthropic, Google, Meta and xAI on classified intelligence about China's AI programs, while separately officials are pushing frontier labs to lock down the offices where their most advanced models are actually trained. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Coding agents keep tightening default guardrails</strong><p>Claude Code reportedly now asks for confirmation before every <span class="mono">mv</span> command and Codex CLI added cloud-hosted sessions, continuing a run of vendors hardening default agent behavior rather than only adding new capability. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, closely following an FBI alert on the ARTEX autonomous hacking framework — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president warned AI is "slipping beyond control" and a recurring safety scorecard found even the leading labs lost ground this quarter, adding pressure for government-run evaluation rather than self-regulation. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -410,10 +410,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://developers.openai.com/api/docs/deprecations">developers.openai.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
-          <div><h3>Hugging Face's public model hub is reported to have passed 3 million hosted models, roughly 50% more than a year earlier, according to secondary coverage of its own usage figures</h3>
-            <p class="why"><b>Why it matters:</b> most of that growth is long-tail and rarely used, so the real skill for working with open-weight models (<a href="#L4">L4</a>) is filtering and evaluating them, not just that more keep appearing.</p>
-            <p class="src"><a href="https://fourweekmba.com/ai-hugging-face-hub-tops-3-million-models-up-50-since-2025/">fourweekmba.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
+          <div><h3>US national-security officials reportedly told Axios that frontier AI labs including Anthropic, OpenAI and Google still train their most advanced models in loosely secured offices, with one official calling the setup "reckless," and floated fixes ranging from NSA-secured facilities to federal licensing</h3>
+            <p class="why"><b>Why it matters:</b> if training environments move toward mandatory security standards, that could reshape where and how frontier model work (<a href="#L7">L7</a>) actually happens, not just what gets published.</p>
+            <p class="src"><a href="https://www.axios.com/2026/12/10/ai-nsa-safety-offices">axios.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Security</span></div>
+          <div><h3>The AP reportedly found AI-powered attacks disrupting unemployment-benefit systems in at least 17 US states over about a week, with several states taking portals offline and the Department of Labor opening a criminal investigation</h3>
+            <p class="why"><b>Why it matters:</b> public-sector systems being targeted by AI-assisted attacks is a reason to treat agent-style attack tooling (<a href="#L6">L6</a>) as a defense problem for civic infrastructure, not just companies.</p>
+            <p class="src"><a href="https://www.itv.com/news/2026-12-10/ai-attacks-hit-at-least-17-states-unemployment-systems-ap-source-says">itv.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
@@ -426,6 +432,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Claude Code reportedly began asking for confirmation before every <span class="mono">mv</span> command as of version 2.1.340, while Codex CLI added cloud-hosted chat sessions and the ability to kick off cloud tasks directly from scripts</h3>
             <p class="why"><b>Why it matters:</b> a coding agent silently renaming or moving files is a real way to lose work, so knowing which destructive commands your agent still auto-approves (<a href="#L6">L6</a>) is worth checking in your own config.</p>
             <p class="src"><a href="https://wmedia.es/en/tips/claude-code-accept-edits-mv-asks-permission">wmedia.es</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Policy</span></div>
+          <div><h3>The Washington Post reportedly revealed the CIA has begun sharing top-secret intelligence on China's AI programs with OpenAI, Anthropic, Google, Meta and xAI, a shift from a decades-old policy against passing espionage-derived material to private companies</h3>
+            <p class="why"><b>Why it matters:</b> government intelligence flowing directly into a handful of labs raises a fairness question worth tracking for anyone weighing frontier-lab policy (<a href="#L7">L7</a>) against smaller, open competitors.</p>
+            <p class="src"><a href="https://securityboulevard.com/2026/12/cia-shares-top-secret-intelligence-on-china-with-leading-u-s-ai-firms-upending-decades-old-policy-report/">securityboulevard.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Safety</span></div>
@@ -452,18 +464,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">siliconangle.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Industry</span></div>
-          <div><h3>A hiring-platform tally reportedly put 2026 US tech-sector layoffs at roughly 223,000 as of December 7, with AI-attributed job cuts for the year said to be more than double all of 2025's total</h3>
-            <p class="why"><b>Why it matters:</b> a concrete yearly number for AI-linked cuts is a reason to keep tracking which skills — agentic tooling, evals, security — are reportedly holding up best in a tightening market (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://stealthagents.com/news/ai-cuts-223-000-tech-jobs-but-chip-and-security-roles-get-pricier">stealthagents.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-06</span><span class="pill">Coding</span></div>
-          <div><h3>Coding-agent vendors reportedly began sharing background agents across a team this week: Cursor and xAI's Grok Build let several teammates steer the same agent from Slack, Jira or GitHub under one team-owned credential instead of a personal API key, while Claude Code and Codex tightened plugin and MCP trust checks</h3>
-            <p class="why"><b>Why it matters:</b> scoping an agent's credentials to a team rather than a person is exactly the least-privilege thinking a shared agent setup needs (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://releases.sh/collections/coding-agents/digest/2026-11-30">releases.sh</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
           <div><h3>Alibaba's Qwen team reportedly open-sourced Qwen4-35B-A3B under Apache 2.0, a 35-billion-parameter mixture-of-experts model that activates only about 3 billion parameters per token yet handles a 1-million-token, multimodal context window</h3>
             <p class="why"><b>Why it matters:</b> a permissively licensed model this size with day-0 support in vLLM, SGLang and llama.cpp is a realistic option to actually run and fine-tune yourself (<a href="#L4">L4</a>), not just read about.</p>
@@ -476,16 +476,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.minimax.io/blog/m4">minimax.io</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
+          <div><h3>Amazon reportedly released Ergo, its first in-house open-weight model: a 1.1-trillion-parameter mixture-of-experts system that activates only about 55 billion parameters per token, handles a 1-million-token context window, and is available on Bedrock and Hugging Face</h3>
+            <p class="why"><b>Why it matters:</b> a hyperscaler shipping its own large open-weight model, not just hosting others', is worth watching when you're deciding which local or open models (<a href="#L4">L4</a>) are worth running yourself.</p>
+            <p class="src"><a href="https://www.techpowerup.com/355395/amazon-announces-ergo-a-1-1-trillion-parameter-open-model">techpowerup.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
           <div><h3>The FBI reportedly issued a flash alert on ARTEX, an autonomous multi-agent penetration-testing framework that plugs into chatbots including Claude, ChatGPT and DeepSeek to automate reconnaissance and exploitation; coverage says it has already been tied to breaches at South Korean banks and a software supply-chain attacker</h3>
             <p class="why"><b>Why it matters:</b> agent frameworks that chain a capable chat model to real tool access cut both ways — the same orchestration pattern you'd build for a helpful agent (<a href="#L6">L6</a>) is what makes a malicious one dangerous.</p>
             <p class="src"><a href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Policy</span></div>
-          <div><h3>A UK parliamentary report reportedly called for a dedicated AI Safety and Security Bill in the next parliamentary session, plus a new regulator with legal enforcement powers separate from the existing AI Security Institute</h3>
-            <p class="why"><b>Why it matters:</b> a push for a regulator that can actually enforce rules, not just advise, is a sign that frontier AI oversight (<a href="#L7">L7</a>) is moving from guidance toward binding law in at least one major market.</p>
-            <p class="src"><a href="https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-december-2026">tlt.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
@@ -674,43 +674,51 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: moe-capacity-factor, scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings -->
-        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cs">
-          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: how "similar" are two embeddings?</h3>
-          <p class="lede">Real embeddings — the kind behind the retrieval that's getting harder to filter as Hugging Face's hub passes 3 million models — live in hundreds of dimensions, but the similarity score RAG systems use, cosine similarity, only cares about the angle between two vectors, not their length. Drag the slider to change the angle between two simplified 2D vectors and watch the score move. Dropping real embeddings down to 2 dimensions makes the geometry visible but is not how any real embedding model actually works.</p>
+        <!-- HISTORY: scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator -->
+        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-cw">
+          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: context-window budget calculator</h3>
+          <p class="lede">This run's news is full of million-token context windows (Qwen4-35B-A3B, Amazon's Ergo, MiniMax's M4). But a bigger window still has to cover the system prompt, conversation history and any documents you paste in before there's room left for the answer. Pick a window size, set how much is already "spent," then type or paste text to see what's left. Token counts here are a rough text.length/4 estimate — real tokenizers split words differently, and this ignores images or code.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Angle between vectors: <span id="pt-cs-angleval">60°</span>
-              <input type="range" id="pt-cs-angle" min="0" max="180" value="60"></label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Context window: <span id="pt-cw-totalval">128K tokens</span>
+              <input type="range" id="pt-cw-total" min="0" max="4" step="1" value="2"></label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Already spent (system + history): <span id="pt-cw-usedval">20%</span>
+              <input type="range" id="pt-cw-used" min="0" max="90" step="5" value="20"></label>
           </div>
-          <svg id="pt-cs-svg" viewBox="-110 -110 220 120" style="width:100%;max-width:320px;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)">
-            <line x1="0" y1="0" x2="100" y2="0" stroke="var(--accent)" stroke-width="3"/>
-            <line id="pt-cs-vecb" x1="0" y1="0" x2="100" y2="0" stroke="var(--signal)" stroke-width="3"/>
-          </svg>
+          <textarea id="pt-cw-text" rows="3" style="width:100%;font:400 .9rem var(--mono);padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)" placeholder="Paste or type text to add to the budget…">Paste the text you'd send a model here to see how many tokens it roughly costs.</textarea>
           <div class="pt-row">
-            <span class="mono">Cosine similarity</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-cs-fill"></div></div>
-            <span class="mono" id="pt-cs-out"></span>
+            <span class="mono">Budget used</span>
+            <div class="pt-track"><div class="pt-fill" id="pt-cw-fill"></div></div>
+            <span class="mono" id="pt-cw-out"></span>
           </div>
-          <p class="lede mono" id="pt-cs-note" style="font-size:.85rem"></p>
+          <p class="lede mono" id="pt-cw-note" style="font-size:.85rem"></p>
           <script>(function(){
-          var angleIn=document.getElementById("pt-cs-angle"), angleVal=document.getElementById("pt-cs-angleval");
-          var vecB=document.getElementById("pt-cs-vecb"), fill=document.getElementById("pt-cs-fill");
-          var out=document.getElementById("pt-cs-out"), note=document.getElementById("pt-cs-note");
+          var totals=[8000,32000,128000,200000,1000000];
+          var totalIn=document.getElementById("pt-cw-total"), totalVal=document.getElementById("pt-cw-totalval");
+          var usedIn=document.getElementById("pt-cw-used"), usedVal=document.getElementById("pt-cw-usedval");
+          var text=document.getElementById("pt-cw-text");
+          var fill=document.getElementById("pt-cw-fill"), out=document.getElementById("pt-cw-out"), note=document.getElementById("pt-cw-note");
+          function fmt(n){ return n>=1000000 ? (n/1000000)+"M" : n>=1000 ? (n/1000)+"K" : String(n); }
           function render(){
-            var deg=parseInt(angleIn.value,10);
-            angleVal.textContent=deg+"°";
-            var rad=deg*Math.PI/180;
-            var x=100*Math.cos(rad), y=-100*Math.sin(rad);
-            vecB.setAttribute("x2", x.toFixed(1));
-            vecB.setAttribute("y2", y.toFixed(1));
-            var sim=Math.cos(rad);
-            out.textContent=sim.toFixed(2);
-            fill.style.width=(((sim+1)/2)*100).toFixed(1)+"%";
-            var msg = sim>0.8 ? "Nearly identical direction — a search system would treat these as highly relevant." : sim>0.3 ? "Related but distinct direction — a plausible but imperfect match." : sim>-0.3 ? "Roughly unrelated directions — a weak or irrelevant match." : "Pointing opposite ways — the vectors disagree.";
-            note.textContent=msg;
+            var total=totals[parseInt(totalIn.value,10)];
+            totalVal.textContent=fmt(total)+" tokens";
+            var usedPct=parseInt(usedIn.value,10);
+            usedVal.textContent=usedPct+"%";
+            var usedTok=Math.round(total*usedPct/100);
+            var textTok=Math.ceil(text.value.length/4);
+            var spent=usedTok+textTok;
+            var pct=Math.min(100,(spent/total)*100);
+            fill.style.width=pct.toFixed(1)+"%";
+            out.textContent=spent.toLocaleString()+" / "+total.toLocaleString()+" tokens";
+            var remaining=total-spent;
+            note.textContent = remaining>=0
+              ? "~"+remaining.toLocaleString()+" tokens left for the model's answer."
+              : "Over budget by ~"+Math.abs(remaining).toLocaleString()+" tokens — this would get truncated or rejected.";
+            fill.style.background = remaining<0 ? "var(--signal)" : "var(--accent)";
           }
-          angleIn.addEventListener("input", render);
+          totalIn.addEventListener("input", render);
+          usedIn.addEventListener("input", render);
+          text.addEventListener("input", render);
           render();
           })();</script>
         </div>
