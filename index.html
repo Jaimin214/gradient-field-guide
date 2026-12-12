@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T10:42:39">2026-12-12 10:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T15:38:28">2026-12-12 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,11 +396,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Open-weight models are overtaking closed ones in raw usage</strong><p>OpenRouter reportedly logged open-weight models carrying about 78% of token traffic in November, and heavyweight open releases like Alibaba's Qwen4-35B-A3B and Amazon's 1.1-trillion-parameter Ergo keep pushing that share up, even though closed models still take most of the money spent. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Open-weight models are overtaking closed ones in raw usage</strong><p>OpenRouter reportedly logged open-weight models carrying about 78% of token traffic in November, and heavyweight open releases like Alibaba's Qwen4-35B-A3B and MiniMax's M4 keep pushing that share up, even though closed models still take most of the money spent. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Spy agencies and AI labs are getting closer</strong><p>The CIA is reportedly briefing OpenAI, Anthropic, Google, Meta and xAI on classified intelligence about China's AI programs, while separately officials are pushing frontier labs to lock down the offices where their most advanced models are actually trained. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Coding agents keep tightening default guardrails</strong><p>Claude Code reportedly now asks for confirmation before every <span class="mono">mv</span> command and Codex CLI added cloud-hosted sessions, continuing a run of vendors hardening default agent behavior rather than only adding new capability. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, closely following an FBI alert on the ARTEX autonomous hacking framework — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Calls for binding AI oversight keep escalating</strong><p>Microsoft's president warned AI is "slipping beyond control" and a recurring safety scorecard found even the leading labs lost ground this quarter, adding pressure for government-run evaluation rather than self-regulation. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, with several portals taken offline — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs are starting to write their own hard limits</strong><p>Anthropic and OpenAI jointly moved to ban using their models to attack widely used cryptography after separately finding weaknesses while testing unreleased models, even as Microsoft's president warns AI is "slipping beyond control." → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -423,6 +423,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
+          <div><h3>Anthropic reportedly made async tools generally available in the Claude Messages API, letting a custom tool report that it is still running while Claude keeps talking or calls other tools instead of blocking, with the same feature landing in Claude Managed Agents as a public beta</h3>
+            <p class="why"><b>Why it matters:</b> long-running tool calls like a web crawl or a build no longer have to freeze the whole agent loop, which is the kind of orchestration detail that separates a toy agent demo from something you'd actually ship (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://claude.com/blog/async-tools">claude.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
           <div><h3>Google reportedly opened its Gemini Agent to businesses worldwide, letting administrators opt into running Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it immediately, with OpenAI's models following in preview next week</h3>
             <p class="why"><b>Why it matters:</b> a major platform now lets one agent switch between competing frontier labs' models on demand, making cross-vendor model routing (<a href="#L6">L6</a>) a mainstream agent feature rather than a research idea.</p>
             <p class="src"><a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees">venturebeat.com</a></p></div>
@@ -432,6 +438,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Claude Code reportedly began asking for confirmation before every <span class="mono">mv</span> command as of version 2.1.340, while Codex CLI added cloud-hosted chat sessions and the ability to kick off cloud tasks directly from scripts</h3>
             <p class="why"><b>Why it matters:</b> a coding agent silently renaming or moving files is a real way to lose work, so knowing which destructive commands your agent still auto-approves (<a href="#L6">L6</a>) is worth checking in your own config.</p>
             <p class="src"><a href="https://wmedia.es/en/tips/claude-code-accept-edits-mv-asks-permission">wmedia.es</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Security</span></div>
+          <div><h3>Anthropic reportedly updated its usage policy, effective December 8, to bar Claude from being used to develop new or improved attacks on widely used cryptography, a step it took alongside a joint statement with OpenAI after both companies separately found weaknesses while red-teaming unreleased models</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab writing a hard no into its own policy, rather than filtering case by case, is a concrete look at AI safety and security practice (<a href="#L7">L7</a>) moving from guidance into enforced rules.</p>
+            <p class="src"><a href="https://cryptobriefing.com/anthropic-claude-usage-policy-cryptography-ban/">cryptobriefing.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-08</span><span class="pill">Policy</span></div>
@@ -476,22 +488,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.minimax.io/blog/m4">minimax.io</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Amazon reportedly released Ergo, its first in-house open-weight model: a 1.1-trillion-parameter mixture-of-experts system that activates only about 55 billion parameters per token, handles a 1-million-token context window, and is available on Bedrock and Hugging Face</h3>
-            <p class="why"><b>Why it matters:</b> a hyperscaler shipping its own large open-weight model, not just hosting others', is worth watching when you're deciding which local or open models (<a href="#L4">L4</a>) are worth running yourself.</p>
-            <p class="src"><a href="https://www.techpowerup.com/355395/amazon-announces-ergo-a-1-1-trillion-parameter-open-model">techpowerup.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill sec">Security</span></div>
-          <div><h3>The FBI reportedly issued a flash alert on ARTEX, an autonomous multi-agent penetration-testing framework that plugs into chatbots including Claude, ChatGPT and DeepSeek to automate reconnaissance and exploitation; coverage says it has already been tied to breaches at South Korean banks and a software supply-chain attacker</h3>
-            <p class="why"><b>Why it matters:</b> agent frameworks that chain a capable chat model to real tool access cut both ways — the same orchestration pattern you'd build for a helpful agent (<a href="#L6">L6</a>) is what makes a malicious one dangerous.</p>
-            <p class="src"><a href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
-          <div><h3>The Future of Life Institute's Winter 2026 AI Safety Index reportedly assessed 11 AI companies and found Anthropic, Google DeepMind and OpenAI still lead on safety practices, but all three lost ground since the last edition, with OpenAI slipping to third place</h3>
-            <p class="why"><b>Why it matters:</b> a recurring independent scorecard showing safety practice going backward even at the top labs is a concrete way to track whether safety work (<a href="#L7">L7</a>) is keeping pace with capability, rather than taking any lab's word for it.</p>
-            <p class="src"><a href="https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-2-Pager.pdf">futureoflife.org</a></p></div>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Industry</span></div>
+          <div><h3>Google reportedly doubled paid API prices for Gemini 4 Carbon and Gemini 4 Argon to $4/$20 per million input/output tokens once their launch discounts expired, and plans to retire Argon on December 15 and auto-route its traffic to Carbon</h3>
+            <p class="why"><b>Why it matters:</b> introductory LLM API pricing is usually temporary, so budgeting any app you build on a frontier model's API (<a href="#L5">L5</a>) means checking the vendor's pricing page for a scheduled expiry date, not just today's rate.</p>
+            <p class="src"><a href="https://cryptobriefing.com/google-doubles-gemini-coding-api-prices/">cryptobriefing.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,51 +674,55 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: scaling-law-curve, backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator -->
-        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-cw">
-          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: context-window budget calculator</h3>
-          <p class="lede">This run's news is full of million-token context windows (Qwen4-35B-A3B, Amazon's Ergo, MiniMax's M4). But a bigger window still has to cover the system prompt, conversation history and any documents you paste in before there's room left for the answer. Pick a window size, set how much is already "spent," then type or paste text to see what's left. Token counts here are a rough text.length/4 estimate — real tokenizers split words differently, and this ignores images or code.</p>
+        <!-- HISTORY: backdoor-trigger-probe, precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges -->
+        <div class="pgcard pgtopic" data-topic="bpe-tokenizer-merges" id="pt-bpe">
+          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: watch byte-pair encoding merge tokens</h3>
+          <p class="lede">The tokenizers behind this run's million-token models (Qwen4-35B-A3B, MiniMax's M4) start from single characters and repeatedly merge the most frequent adjacent pair into one symbol. Type some words, drag the slider to add merge steps, and watch the symbol list shrink. This toy only looks at whole words typed here and skips punctuation, byte-level encoding and the end-of-word markers real BPE tokenizers use.</p>
+          <label class="mono" style="display:flex;flex-direction:column;gap:4px">Text to tokenize
+            <input type="text" id="pt-bpe-text" value="low lower newest widest low" style="font:400 .9rem var(--mono);padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)"></label>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Context window: <span id="pt-cw-totalval">128K tokens</span>
-              <input type="range" id="pt-cw-total" min="0" max="4" step="1" value="2"></label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Already spent (system + history): <span id="pt-cw-usedval">20%</span>
-              <input type="range" id="pt-cw-used" min="0" max="90" step="5" value="20"></label>
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Merge steps: <span id="pt-bpe-stepsval">0</span>
+              <input type="range" id="pt-bpe-steps" min="0" max="8" step="1" value="0"></label>
           </div>
-          <textarea id="pt-cw-text" rows="3" style="width:100%;font:400 .9rem var(--mono);padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)" placeholder="Paste or type text to add to the budget…">Paste the text you'd send a model here to see how many tokens it roughly costs.</textarea>
-          <div class="pt-row">
-            <span class="mono">Budget used</span>
-            <div class="pt-track"><div class="pt-fill" id="pt-cw-fill"></div></div>
-            <span class="mono" id="pt-cw-out"></span>
-          </div>
-          <p class="lede mono" id="pt-cw-note" style="font-size:.85rem"></p>
+          <div id="pt-bpe-words" class="mono" style="display:flex;flex-direction:column;gap:4px"></div>
+          <p class="lede mono" id="pt-bpe-merges" style="font-size:.85rem"></p>
           <script>(function(){
-          var totals=[8000,32000,128000,200000,1000000];
-          var totalIn=document.getElementById("pt-cw-total"), totalVal=document.getElementById("pt-cw-totalval");
-          var usedIn=document.getElementById("pt-cw-used"), usedVal=document.getElementById("pt-cw-usedval");
-          var text=document.getElementById("pt-cw-text");
-          var fill=document.getElementById("pt-cw-fill"), out=document.getElementById("pt-cw-out"), note=document.getElementById("pt-cw-note");
-          function fmt(n){ return n>=1000000 ? (n/1000000)+"M" : n>=1000 ? (n/1000)+"K" : String(n); }
+          var textIn=document.getElementById("pt-bpe-text");
+          var stepsIn=document.getElementById("pt-bpe-steps"), stepsVal=document.getElementById("pt-bpe-stepsval");
+          var wordsOut=document.getElementById("pt-bpe-words"), mergesOut=document.getElementById("pt-bpe-merges");
           function render(){
-            var total=totals[parseInt(totalIn.value,10)];
-            totalVal.textContent=fmt(total)+" tokens";
-            var usedPct=parseInt(usedIn.value,10);
-            usedVal.textContent=usedPct+"%";
-            var usedTok=Math.round(total*usedPct/100);
-            var textTok=Math.ceil(text.value.length/4);
-            var spent=usedTok+textTok;
-            var pct=Math.min(100,(spent/total)*100);
-            fill.style.width=pct.toFixed(1)+"%";
-            out.textContent=spent.toLocaleString()+" / "+total.toLocaleString()+" tokens";
-            var remaining=total-spent;
-            note.textContent = remaining>=0
-              ? "~"+remaining.toLocaleString()+" tokens left for the model's answer."
-              : "Over budget by ~"+Math.abs(remaining).toLocaleString()+" tokens — this would get truncated or rejected.";
-            fill.style.background = remaining<0 ? "var(--signal)" : "var(--accent)";
+            var steps=parseInt(stepsIn.value,10);
+            stepsVal.textContent=steps;
+            var words=textIn.value.toLowerCase().split(/\s+/).filter(Boolean).map(function(w){ return w.split(""); });
+            var merges=[];
+            for(var s=0;s<steps;s++){
+              var counts={};
+              words.forEach(function(arr){ for(var i=0;i<arr.length-1;i++){ var k=arr[i]+"\u0001"+arr[i+1]; counts[k]=(counts[k]||0)+1; } });
+              var best=null, bestCount=1;
+              Object.keys(counts).forEach(function(k){ if(counts[k]>bestCount){ bestCount=counts[k]; best=k; } });
+              if(!best) break;
+              var parts=best.split("\u0001");
+              merges.push(parts[0]+"+"+parts[1]+" → "+parts[0]+parts[1]);
+              words=words.map(function(arr){
+                var out=[]; var i=0;
+                while(i<arr.length){
+                  if(i<arr.length-1 && arr[i]===parts[0] && arr[i+1]===parts[1]){ out.push(parts[0]+parts[1]); i+=2; }
+                  else{ out.push(arr[i]); i+=1; }
+                }
+                return out;
+              });
+            }
+            wordsOut.textContent="";
+            words.forEach(function(arr){
+              var line=document.createElement("div");
+              line.textContent=arr.join(" · ");
+              wordsOut.appendChild(line);
+            });
+            mergesOut.textContent = merges.length ? ("Merges applied: "+merges.join(", ")) : "No merges yet — raise the slider.";
           }
-          totalIn.addEventListener("input", render);
-          usedIn.addEventListener("input", render);
-          text.addEventListener("input", render);
+          textIn.addEventListener("input", render);
+          stepsIn.addEventListener("input", render);
           render();
           })();</script>
         </div>
