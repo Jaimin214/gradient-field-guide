@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-12T19:40:51">2026-12-12 19:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T00:40:59">2026-12-13 00:40</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,18 +396,30 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Open-weight models are overtaking closed ones in raw usage</strong><p>OpenRouter reportedly logged open-weight models carrying about 78% of token traffic in November, and heavyweight open releases keep pushing that share up, even though closed models still take most of the money spent. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Governments are moving from AI safety guidance to testable rules</strong><p>The UK's AI Security Institute published draft frontier-safety best practices ahead of the G20, and at least 14 US states are reportedly advancing their own AI laws — a shift from voluntary pledges toward written, checkable requirements. → <a href="#L7">L7</a></p></div>
         <div><span class="state rising">Rising</span><strong>AI models are starting to find real vulnerabilities before attackers do</strong><p>OpenAI's Daybreak model reportedly helped Searchlight Cyber find a critical .NET Framework flaw patched in this week's Patch Tuesday, adding to a run of AI-assisted vulnerability discoveries this year. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Coding agents keep tightening default guardrails</strong><p>Claude Code reportedly now asks for confirmation before every <span class="mono">mv</span> command and Codex CLI added cloud-hosted sessions, continuing a run of vendors hardening default agent behavior rather than only adding new capability. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Physical and spatial foundation models are entering robotics</strong><p>Niantic Spatial's new Vega model turns photos and sensor data into 3D maps for machines to navigate, a sign foundation models are expanding past text and images into physical-world perception. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Open-weight models are closing the gap on context length</strong><p>Alibaba's newly open-sourced Qwen4-35B-A3B reportedly ships a 1-million-token context window and same-day llama.cpp support, a sign open models are catching up on capabilities once reserved for closed frontier APIs. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, with several portals taken offline — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Policy</span></div>
+          <div><h3>A diginomica column reportedly tallied at least 14 US states moving to restrict AI development through new state laws even as the federal government pushes to preempt them, citing roughly 48 new state AI laws enacted so far this year</h3>
+            <p class="why"><b>Why it matters:</b> which state you build or ship a product from can increasingly determine which AI compliance rules apply, so it's worth tracking state law alongside federal policy (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://diginomica.com/node/31627">diginomica.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Industry</span></div>
           <div><h3>OpenAI reportedly shut down six older API model snapshots today, including GPT-5, GPT-5 Pro and o3, six months after first warning developers who were still calling them</h3>
             <p class="why"><b>Why it matters:</b> any app hardcoded to a specific model snapshot can break overnight, so tracking a provider's deprecation page is now a basic maintenance task for anyone shipping an LLM app (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://developers.openai.com/api/docs/deprecations">developers.openai.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
+          <div><h3>The UK's AI Security Institute reportedly published three draft technical best-practice guidelines for frontier AI safety on December 10, days ahead of a G20 summit in Miami, covering incident response, transparency about development pace, and documented risk ownership — the guidance stays voluntary for now</h3>
+            <p class="why"><b>Why it matters:</b> voluntary guidelines like this often become the template regulators reach for once mandatory rules follow, so the specific asks placed on frontier labs (<a href="#L7">L7</a>) are worth reading now.</p>
+            <p class="src"><a href="https://www.gov.uk/government/publications/emerging-processes-for-frontier-ai-safety">gov.uk</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
@@ -471,27 +483,15 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
-          <div><h3>Google DeepMind released Nano Banana 3, a Gemini image-generation model that can edit a single object in a picture while leaving the rest untouched, split an image into layers, and export editable SVGs, though coverage says OpenAI's image model still wins on some fronts like color and font control</h3>
-            <p class="why"><b>Why it matters:</b> precise, layer-aware image editing moving into a mainstream multimodal model is a concrete look at how generative capabilities inside real products (<a href="#L5">L5</a>) keep expanding beyond text.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
           <div><h3>Niantic Spatial reportedly launched Vega, a foundation model built from its Pokémon GO-era mapping data that turns photos and sensor input into metric-scale 3D maps so robots can localize themselves, with general availability planned for January 2027</h3>
             <p class="why"><b>Why it matters:</b> physical-world, spatial foundation models aimed at robotics are a growing branch of frontier research worth watching alongside pure language models (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/">technologyreview.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-07</span><span class="pill">Agents</span></div>
-          <div><h3>Nvidia, Microsoft, OpenAI and Notion reportedly formed an "Interoperable Context" working group so AI agents can share skills, instructions and documents across vendors, building on ideas like MCP and AGENTS.md — with Anthropic notably absent, and no concrete spec, timeline or governance announced yet</h3>
-            <p class="why"><b>Why it matters:</b> a rival coalition forming around agent interoperability (<a href="#L6">L6</a>), rather than everyone converging on one existing protocol, is worth watching since it could reshape how portable your agent tooling actually is.</p>
-            <p class="src"><a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">siliconangle.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-05</span><span class="pill">Local</span></div>
-          <div><h3>Mozilla reportedly shipped Llamafile 0.10.7 after a three-month hiatus, rebasing it on a newer llama.cpp release and adding early support for Agentfile, a CLI agent built on its new Agent.cpp project for running small local agents written in C++</h3>
-            <p class="why"><b>Why it matters:</b> the local-model tooling ecosystem keeps adding agent support rather than just faster inference, so it is worth testing if you are already running models yourself (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://phoronix.com/news/Llamafile-0.10.7">phoronix.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba's Qwen team reportedly open-sourced Qwen4-35B-A3B under an Apache 2.0 license, a multimodal mixture-of-experts model with about 3B active parameters and a native 1-million-token context window, with GGUF checkpoints running in llama.cpp the same day</h3>
+            <p class="why"><b>Why it matters:</b> a frontier-class context window landing in a freely downloadable, locally runnable model is worth trying yourself if you want hands-on experience with long-context retrieval (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,54 +674,43 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold, prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-sl">
-          <span class="label">New this refresh · 2026-12-12 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: a scaling-law curve for loss vs. compute</h3>
-          <p class="lede">Real training-loss curves tend to fall as a power law in compute: roughly loss ≈ compute^−α. Drag the compute slider to pick where a run lands on a toy curve, and the steepness slider to see how a bigger α makes extra compute pay off faster. The numbers here are invented for illustration only — no benchmark result is real, and fitting a genuine scaling law needs many real training runs, not one formula.</p>
+        <!-- HISTORY: prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost -->
+        <div class="pgcard pgtopic" data-topic="attention-quadratic-cost" id="pt-aq">
+          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: why longer context gets expensive</h3>
+          <p class="lede">Self-attention compares every token to every other token, so its cost grows with the square of the sequence length. Drag the slider to change context length and watch the number of attention pairs, and the compute multiplier versus a 512-token baseline. Simplified: this toy counts score pairs only — it ignores multi-head attention, feed-forward layers, and the caching tricks (like a KV-cache) that make real long-context inference cheaper than the raw count suggests.</p>
+          <div class="pt-row"><span>Sequence length</span><input type="range" id="pt-aq-n" min="0" max="8" step="1" value="2"><span id="pt-aq-ntxt" class="mono">— tok</span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-aq-fill"></div></div>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Compute, as 10^x FLOPs: <span id="pt-sl-computeval">4</span>
-              <input type="range" id="pt-sl-compute" min="0" max="8" step="1" value="4"></label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Steepness α: <span id="pt-sl-alphaval">0.15</span>
-              <input type="range" id="pt-sl-alpha" min="5" max="40" step="1" value="15"></label>
+            <span>Attention score pairs: <b id="pt-aq-pairs" class="mono">—</b></span>
+            <span>Compute vs. 512-tok baseline: <b id="pt-aq-mult" class="mono">—</b></span>
+            <button type="button" class="btn" id="pt-aq-double">Double length</button>
           </div>
-          <div id="pt-sl-rows"></div>
-          <p class="lede mono" id="pt-sl-readout" style="font-size:.85rem"></p>
+          <p class="lede mono" id="pt-aq-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var computeIn=document.getElementById("pt-sl-compute"), computeVal=document.getElementById("pt-sl-computeval");
-          var alphaIn=document.getElementById("pt-sl-alpha"), alphaVal=document.getElementById("pt-sl-alphaval");
-          var rows=document.getElementById("pt-sl-rows"), readout=document.getElementById("pt-sl-readout");
-          var points=[0,1,2,3,4,5,6,7,8];
-          function loss(c,alpha){ return Math.pow(10, 1 - alpha*c); }
+          var steps=[512,1024,2048,4096,8192,16384,32768,65536,131072];
+          var basePairs=steps[0]*(steps[0]-1);
+          var slider=document.getElementById("pt-aq-n"), ntxt=document.getElementById("pt-aq-ntxt");
+          var pairsEl=document.getElementById("pt-aq-pairs"), multEl=document.getElementById("pt-aq-mult");
+          var fill=document.getElementById("pt-aq-fill"), readout=document.getElementById("pt-aq-readout");
+          var doubleBtn=document.getElementById("pt-aq-double");
           function render(){
-            var c=parseInt(computeIn.value,10);
-            var alpha=parseInt(alphaIn.value,10)/100;
-            computeVal.textContent=c;
-            alphaVal.textContent=alpha.toFixed(2);
-            var maxLoss=loss(0,alpha);
-            rows.textContent="";
-            points.forEach(function(p){
-              var l=loss(p,alpha);
-              var row=document.createElement("div");
-              row.className="pt-row";
-              var label=document.createElement("span");
-              label.textContent="10^"+p;
-              var track=document.createElement("div");
-              track.className="pt-track";
-              var fill=document.createElement("div");
-              fill.className="pt-fill";
-              fill.style.width=Math.max(2,(l/maxLoss*100))+"%";
-              if(p===c){ fill.style.background="var(--signal)"; }
-              track.appendChild(fill);
-              var val=document.createElement("span");
-              val.textContent=l.toFixed(2);
-              row.appendChild(label); row.appendChild(track); row.appendChild(val);
-              rows.appendChild(row);
-            });
-            readout.textContent="At 10^"+c+" FLOPs with α="+alpha.toFixed(2)+", toy loss ≈ "+loss(c,alpha).toFixed(3)+". A bigger α means each extra decade of compute buys a bigger drop.";
+            var idx=parseInt(slider.value,10);
+            var n=steps[idx];
+            var pairs=n*(n-1);
+            var mult=pairs/basePairs;
+            ntxt.textContent=n.toLocaleString()+" tok";
+            pairsEl.textContent=pairs.toLocaleString();
+            multEl.textContent=mult.toFixed(1)+"×";
+            fill.style.width=Math.min(100,(idx/(steps.length-1))*100)+"%";
+            readout.textContent="Doubling the sequence length roughly quadruples the pairwise attention work in this toy count.";
           }
-          computeIn.addEventListener("input", render);
-          alphaIn.addEventListener("input", render);
+          slider.addEventListener("input", render);
+          doubleBtn.addEventListener("click", function(){
+            var idx=Math.min(steps.length-1, parseInt(slider.value,10)+1);
+            slider.value=idx;
+            render();
+          });
           render();
           })();</script>
         </div>
