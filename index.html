@@ -352,7 +352,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T00:40:59">2026-12-13 00:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T05:40:40">2026-12-13 05:40</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -396,13 +396,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Governments are moving from AI safety guidance to testable rules</strong><p>The UK's AI Security Institute published draft frontier-safety best practices ahead of the G20, and at least 14 US states are reportedly advancing their own AI laws — a shift from voluntary pledges toward written, checkable requirements. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>AI models are starting to find real vulnerabilities before attackers do</strong><p>OpenAI's Daybreak model reportedly helped Searchlight Cyber find a critical .NET Framework flaw patched in this week's Patch Tuesday, adding to a run of AI-assisted vulnerability discoveries this year. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Coding agents keep tightening default guardrails</strong><p>Claude Code reportedly now asks for confirmation before every <span class="mono">mv</span> command and Codex CLI added cloud-hosted sessions, continuing a run of vendors hardening default agent behavior rather than only adding new capability. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI policy keeps turning from voluntary guidance into testable, written rules</strong><p>At least 14 US states are reportedly advancing new AI laws and the UK's AI Security Institute published draft frontier-safety best practices ahead of the G20 — both shifts from pledges toward checkable requirements. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Unpatched software and AI-found vulnerabilities are both climbing</strong><p>Trail of Bits and OpenAI reportedly disclosed unfixed critical flaws in the widely used orjson library days after OpenAI's Daybreak model reportedly helped find a critical .NET flaw fixed in this week's Patch Tuesday — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Coding agents keep layering reliability features on top of new capability</strong><p>Claude Code reportedly added workflow-resume and confirm-before-<span class="mono">mv</span> in back-to-back releases while Codex CLI added cloud-hosted sessions, continuing a run of vendors hardening default agent behavior as fast as they ship features. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Open-weight models are closing the gap on context length</strong><p>Alibaba's newly open-sourced Qwen4-35B-A3B reportedly ships a 1-million-token context window and same-day llama.cpp support, a sign open models are catching up on capabilities once reserved for closed frontier APIs. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, with several portals taken offline — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill sec">Security</span></div>
+          <div><h3>Trail of Bits and OpenAI reportedly disclosed unpatched critical flaws in orjson, a Python JSON library used directly by roughly 3,000 packages, after the maintainer did not respond to a months-long private disclosure attempt</h3>
+            <p class="why"><b>Why it matters:</b> a core dependency going unpatched after a serious private-disclosure effort is a reminder that software supply-chain risk (<a href="#L6">L6</a>) lives in ordinary utility libraries, not only in AI models themselves.</p>
+            <p class="src"><a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">thehackernews.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Policy</span></div>
           <div><h3>A diginomica column reportedly tallied at least 14 US states moving to restrict AI development through new state laws even as the federal government pushes to preempt them, citing roughly 48 new state AI laws enacted so far this year</h3>
@@ -414,6 +420,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>OpenAI reportedly shut down six older API model snapshots today, including GPT-5, GPT-5 Pro and o3, six months after first warning developers who were still calling them</h3>
             <p class="why"><b>Why it matters:</b> any app hardcoded to a specific model snapshot can break overnight, so tracking a provider's deprecation page is now a basic maintenance task for anyone shipping an LLM app (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://developers.openai.com/api/docs/deprecations">developers.openai.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Coding</span></div>
+          <div><h3>Anthropic reportedly shipped Claude Code v2.1.345, adding the ability to resume a failed or manually stopped multi-agent workflow without rerunning agents that had already finished, plus new enterprise sign-in options</h3>
+            <p class="why"><b>Why it matters:</b> resuming a broken multi-agent workflow instead of rerunning everything is the kind of reliability feature that matters once you're actually running agent pipelines (<a href="#L6">L6</a>) rather than just demoing one.</p>
+            <p class="src"><a href="https://www.havoptic.com/r/claude-code-2.1.345">havoptic.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
@@ -480,18 +492,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>NeurIPS 2026 reportedly announced its Best Paper Awards across its Sydney and Atlanta tracks, with winning work spanning geometry-aware similarity metrics for neural representations, scale-sensitive learning theory, and wildlife-movement forecasting benchmarks, alongside NVIDIA's already-covered Nemotron-Cascade recipe</h3>
             <p class="why"><b>Why it matters:</b> winning topics spreading beyond pure scaling, into interpretability metrics and learning theory, is a useful signal of where machine-learning research (<a href="#L7">L7</a>) is actually rewarding effort right now.</p>
             <p class="src"><a href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">blog.neurips.cc</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
-          <div><h3>Niantic Spatial reportedly launched Vega, a foundation model built from its Pokémon GO-era mapping data that turns photos and sensor input into metric-scale 3D maps so robots can localize themselves, with general availability planned for January 2027</h3>
-            <p class="why"><b>Why it matters:</b> physical-world, spatial foundation models aimed at robotics are a growing branch of frontier research worth watching alongside pure language models (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/">technologyreview.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba's Qwen team reportedly open-sourced Qwen4-35B-A3B under an Apache 2.0 license, a multimodal mixture-of-experts model with about 3B active parameters and a native 1-million-token context window, with GGUF checkpoints running in llama.cpp the same day</h3>
-            <p class="why"><b>Why it matters:</b> a frontier-class context window landing in a freely downloadable, locally runnable model is worth trying yourself if you want hands-on experience with long-context retrieval (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -674,43 +674,47 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prediction-entropy-toy, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost -->
-        <div class="pgcard pgtopic" data-topic="attention-quadratic-cost" id="pt-aq">
-          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: why longer context gets expensive</h3>
-          <p class="lede">Self-attention compares every token to every other token, so its cost grows with the square of the sequence length. Drag the slider to change context length and watch the number of attention pairs, and the compute multiplier versus a 512-token baseline. Simplified: this toy counts score pairs only — it ignores multi-head attention, feed-forward layers, and the caching tricks (like a KV-cache) that make real long-context inference cheaper than the raw count suggests.</p>
-          <div class="pt-row"><span>Sequence length</span><input type="range" id="pt-aq-n" min="0" max="8" step="1" value="2"><span id="pt-aq-ntxt" class="mono">— tok</span></div>
-          <div class="pt-track"><div class="pt-fill" id="pt-aq-fill"></div></div>
+        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider -->
+        <div class="pgcard pgtopic" data-topic="precision-recall-threshold-slider" id="pt-pr">
+          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: sliding the classification threshold</h3>
+          <p class="lede">A toy spam filter scored 12 made-up emails from 0–100. Drag the threshold to decide how high a score must be before an email gets flagged, and watch precision, recall and F1 move as the cutoff shifts. Simplified: these are 12 hand-picked scores on a fixed list, not a real trained model or real emails — it's here to make the precision/recall trade-off concrete, not to benchmark anything.</p>
+          <div class="pt-row"><span>Flag threshold</span><input type="range" id="pt-pr-th" min="0" max="100" step="5" value="50"><span id="pt-pr-thtxt" class="mono">score ≥ 50</span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-pr-fill"></div></div>
           <div class="pt-ctl">
-            <span>Attention score pairs: <b id="pt-aq-pairs" class="mono">—</b></span>
-            <span>Compute vs. 512-tok baseline: <b id="pt-aq-mult" class="mono">—</b></span>
-            <button type="button" class="btn" id="pt-aq-double">Double length</button>
+            <span>Precision: <b id="pt-pr-prec" class="mono">—</b></span>
+            <span>Recall: <b id="pt-pr-rec" class="mono">—</b></span>
+            <span>F1: <b id="pt-pr-f1" class="mono">—</b></span>
           </div>
-          <p class="lede mono" id="pt-aq-readout" style="font-size:.85rem"></p>
+          <p class="lede mono" id="pt-pr-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var steps=[512,1024,2048,4096,8192,16384,32768,65536,131072];
-          var basePairs=steps[0]*(steps[0]-1);
-          var slider=document.getElementById("pt-aq-n"), ntxt=document.getElementById("pt-aq-ntxt");
-          var pairsEl=document.getElementById("pt-aq-pairs"), multEl=document.getElementById("pt-aq-mult");
-          var fill=document.getElementById("pt-aq-fill"), readout=document.getElementById("pt-aq-readout");
-          var doubleBtn=document.getElementById("pt-aq-double");
+          var data=[{s:95,y:1},{s:88,y:1},{s:81,y:0},{s:76,y:1},{s:70,y:1},{s:64,y:0},
+                    {s:58,y:1},{s:52,y:0},{s:45,y:0},{s:38,y:1},{s:24,y:0},{s:12,y:0}];
+          var slider=document.getElementById("pt-pr-th"), thtxt=document.getElementById("pt-pr-thtxt");
+          var precEl=document.getElementById("pt-pr-prec"), recEl=document.getElementById("pt-pr-rec");
+          var f1El=document.getElementById("pt-pr-f1"), fill=document.getElementById("pt-pr-fill");
+          var readout=document.getElementById("pt-pr-readout");
           function render(){
-            var idx=parseInt(slider.value,10);
-            var n=steps[idx];
-            var pairs=n*(n-1);
-            var mult=pairs/basePairs;
-            ntxt.textContent=n.toLocaleString()+" tok";
-            pairsEl.textContent=pairs.toLocaleString();
-            multEl.textContent=mult.toFixed(1)+"×";
-            fill.style.width=Math.min(100,(idx/(steps.length-1))*100)+"%";
-            readout.textContent="Doubling the sequence length roughly quadruples the pairwise attention work in this toy count.";
+            var t=parseInt(slider.value,10);
+            var tp=0,fp=0,fn=0,tn=0;
+            for(var i=0;i<data.length;i++){
+              var pred=data[i].s>=t?1:0;
+              if(pred===1&&data[i].y===1)tp++;
+              else if(pred===1&&data[i].y===0)fp++;
+              else if(pred===0&&data[i].y===1)fn++;
+              else tn++;
+            }
+            var prec=(tp+fp)===0?0:tp/(tp+fp);
+            var rec=(tp+fn)===0?0:tp/(tp+fn);
+            var f1=(prec+rec)===0?0:2*prec*rec/(prec+rec);
+            thtxt.textContent="score ≥ "+t;
+            precEl.textContent=(prec*100).toFixed(0)+"%";
+            recEl.textContent=(rec*100).toFixed(0)+"%";
+            f1El.textContent=(f1*100).toFixed(0)+"%";
+            fill.style.width=t+"%";
+            readout.textContent="Flagged "+(tp+fp)+" of 12 emails ("+tp+" correct, "+fp+" false alarms). Lower the threshold to catch more spam at the cost of more false alarms; raise it to cut false alarms at the cost of missed spam.";
           }
           slider.addEventListener("input", render);
-          doubleBtn.addEventListener("click", function(){
-            var idx=Math.min(steps.length-1, parseInt(slider.value,10)+1);
-            slider.value=idx;
-            render();
-          });
           render();
           })();</script>
         </div>
