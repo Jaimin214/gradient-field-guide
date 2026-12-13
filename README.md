@@ -7,6 +7,7 @@ A living syllabus for CS grads who want to go from AI basics to the current fron
 ## What's in here
 
 - **Latest in AI** — a rotating carousel of recent developments, refreshed automatically every 5 hours by a Claude Code cloud routine, with a full searchable timeline behind a "View full timeline" button.
+- **Weekly sources** — five doodle-illustrated cards (Fresh Weights, How to AI, AI Enthusiasts, Two Minute Papers, No Priors), each showing that source's newest item, read from its public feed by the same 5-hour routine.
 - **Learning path (L0–L7)** — math and Python through to the research frontier, each level with curated resources, a hands-on checkpoint, and a notes box.
 - **Playground** — a gradient descent visualizer and a real softmax self-attention demo (untrained embeddings, real math).
 - **Top 5 projects** — hybrid Claude + local-model builds, each with a status tracker (kanban board).
@@ -18,4 +19,4 @@ The site is a self-contained `index.html` (no build step, no dependencies beyond
 
 ## Updating
 
-The "Latest in AI" section is rewritten automatically every 5 hours by a Claude Code cloud routine, which commits and pushes the change here directly (no local machine needed). Everything else is edited by hand.
+The "Latest in AI" section, the playground topic and the "latest item" line on each Weekly sources card are rewritten automatically every 5 hours by a Claude Code cloud routine, which commits and pushes the change here directly (no local machine needed). Everything else is edited by hand.
