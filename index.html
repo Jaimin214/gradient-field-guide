@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T15:40:41">2026-12-13 15:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T16:54:55">2026-12-13 16:54</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier labs are raising their own risk ratings as governments lean toward a lighter touch</strong><p>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" just as G20 leaders head into this week's Miami summit with the US reportedly pushing a hands-off stance on AI governance. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Unpatched software and AI-found vulnerabilities are both climbing</strong><p>Trail of Bits and OpenAI reportedly disclosed unfixed critical flaws in the widely used orjson library days after OpenAI's Daybreak model reportedly helped find a critical .NET flaw fixed in this week's Patch Tuesday — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Coding agents keep layering reliability features on top of new capability</strong><p>Claude Code reportedly added workflow-resume and confirm-before-<span class="mono">mv</span> in back-to-back releases while Codex CLI added cloud-hosted sessions, continuing a run of vendors hardening default agent behavior as fast as they ship features. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI is now finding real vulnerabilities as fast as old software stays unpatched</strong><p>OpenAI's Daybreak and Codex models reportedly helped uncover NemesIIS, an already-exploited .NET/IIS flaw fixed in this month's Patch Tuesday, even as Trail of Bits and OpenAI disclosed unfixed critical flaws in the widely used orjson library — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs with more guardrails bolted on</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, while Claude Code added workflow-resume and Codex CLI added cloud-hosted sessions — capability and reliability keep shipping in the same breath. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Compute-constrained, non-Nvidia-first models are entering the frontier conversation</strong><p>MiniMax reportedly unveiled a 2.74-trillion-parameter M4 model tuned for Huawei and other domestic chips, while Google rolled out its layer-editing Nano Banana 3 image model — a sign the frontier race is no longer only about Nvidia GPUs or closed labs. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, with several portals taken offline — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Models</span></div>
+          <div><h3>OpenAI reportedly shipped GPT-6.3 Astra, its new flagship model, adding a "persistent mode" that can stay on one problem for over a day, roughly 25% faster API responses, and tripled usage limits for Plus, Pro and Business subscribers</h3>
+            <p class="why"><b>Why it matters:</b> a model built to run unsupervised for more than a day pushes the agent-loop ideas you study at L6 from a demo toward something closer to a long-running worker.</p>
+            <p class="src"><a href="https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements">siliconangle.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Policy</span></div>
           <div><h3>G20 leaders reportedly convene in Miami on December 14–15 with the US pushing other members toward a hands-off, light-touch stance on AI governance rather than a binding regulatory framework</h3>
@@ -476,6 +482,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.itv.com/news/2026-12-10/ai-attacks-hit-at-least-17-states-unemployment-systems-ap-source-says">itv.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-09</span><span class="pill sec">Security</span></div>
+          <div><h3>A researcher reportedly used OpenAI's Daybreak and Codex models to find NemesIIS, a critical pre-authentication remote-code-execution flaw in Microsoft IIS and ASP.NET (CVE-2026-142748), which Microsoft patched in this month's Patch Tuesday while attackers were already exploiting it</h3>
+            <p class="why"><b>Why it matters:</b> AI-assisted vulnerability research is moving from lab demos to finding real, actively exploited flaws in decades-old web infrastructure, a two-sided trend worth tracking at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday">thenextweb.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
           <div><h3>Anthropic reportedly made async tools generally available in the Claude Messages API, letting a custom tool report that it is still running while Claude keeps talking or calls other tools instead of blocking, with the same feature landing in Claude Managed Agents as a public beta</h3>
             <p class="why"><b>Why it matters:</b> long-running tool calls like a web crawl or a build no longer have to freeze the whole agent loop, which is the kind of orchestration detail that separates a toy agent demo from something you'd actually ship (<a href="#L6">L6</a>).</p>
@@ -492,18 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly rolled out Nano Banana 3, a new Gemini image model that can isolate and edit individual objects, split images into editable layers, and upscale to 8K</h3>
             <p class="why"><b>Why it matters:</b> object-level editing and layer separation show image models catching up to the fine-grained, structured control text models already offer, worth knowing if you build multimodal features (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-05</span><span class="pill">Local</span></div>
-          <div><h3>Mozilla reportedly shipped Llamafile 0.10.7 after a three-month hiatus, rebasing it on a newer llama.cpp and adding early support for Agentfile, a bundled command-line coding agent</h3>
-            <p class="why"><b>Why it matters:</b> a single-file local model runtime adding its own bundled agent is a sign local-model tooling (<a href="#L4">L4</a>) is chasing the same agent features cloud coding assistants already ship.</p>
-            <p class="src"><a href="https://phoronix.com/news/Llamafile-0.10.7">phoronix.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Models</span></div>
-          <div><h3>MiniMax reportedly unveiled M4, a 2.74-trillion-parameter multimodal mixture-of-experts model designed to run efficiently on non-Nvidia chips such as Huawei's Ascend line, with a 1-million-token context window and weights still unreleased despite being billed as open-weight</h3>
-            <p class="why"><b>Why it matters:</b> a frontier-scale model built around non-Nvidia hardware is a concrete sign of hardware diversification in model training and serving (<a href="#L4">L4</a>), worth watching alongside Nvidia-centric roadmaps.</p>
-            <p class="src"><a href="https://minimax.io/blog/m4">minimax.io</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,45 +786,42 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: overfitting-vs-model-size, model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff -->
-        <div class="pgcard pgtopic" data-topic="chunk-size-retrieval-tradeoff" id="pt-ch">
-          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: chunk size vs. retrieval</h3>
-          <p class="lede">RAG systems split documents into chunks before embedding and retrieving them. Drag the chunk-size and overlap sliders to see a 1,200-token toy document get split, and watch whether a fixed 60-token "answer" passage stays inside one chunk or gets cut across a boundary. Simplified: a real answer isn't always one fixed span, and real retrieval ranks chunks by embedding similarity, not just position — this only shows the boundary-cutting mechanics.</p>
-          <div class="pt-row"><span>Chunk size</span><input type="range" id="pt-ch-size" min="100" max="400" step="50" value="150"><span id="pt-ch-sizetxt" class="mono">150 tok</span></div>
-          <div class="pt-row"><span>Overlap</span><input type="range" id="pt-ch-overlap" min="0" max="75" step="25" value="0"><span id="pt-ch-overlaptxt" class="mono">0 tok</span></div>
-          <div id="pt-ch-bar" style="display:flex;height:22px;border-radius:4px;overflow:hidden;border:1px solid var(--line)"></div>
-          <p class="lede mono" id="pt-ch-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules -->
+        <div class="pgcard pgtopic" data-topic="learning-rate-schedules" id="pt-lr">
+          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L2">L2</a></span>
+          <h3>Toy: learning-rate schedules</h3>
+          <p class="lede">Training a neural net needs the step size turned down over time, not left constant — the idea behind L2's "SGD · Adam" chip. Pick a schedule and drag the training-step slider to see how big a step the optimizer would take at each point in training. Simplified: this skips warmup, uses an arbitrary starting rate, and computes no real loss — it only shows the shape of each schedule.</p>
+          <div class="pt-ctl">
+            <label>Schedule <select id="pt-lr-type" class="btn">
+              <option value="constant">Constant</option>
+              <option value="step">Step decay (halve every 25 steps)</option>
+              <option value="cosine" selected>Cosine decay to zero</option>
+            </select></label>
+          </div>
+          <div class="pt-row"><span>Training step</span><input type="range" id="pt-lr-step" min="0" max="100" step="1" value="0"><span id="pt-lr-steptxt" class="mono">step 0 / 100</span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-lr-fill"></div></div>
+          <p class="lede mono" id="pt-lr-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var DOC=1200, ASTART=500, ALEN=60;
-          var size=document.getElementById("pt-ch-size"), sizetxt=document.getElementById("pt-ch-sizetxt");
-          var ovl=document.getElementById("pt-ch-overlap"), ovltxt=document.getElementById("pt-ch-overlaptxt");
-          var bar=document.getElementById("pt-ch-bar"), readout=document.getElementById("pt-ch-readout");
-          function render(){
-            var c=parseInt(size.value,10), o=parseInt(ovl.value,10);
-            sizetxt.textContent=c+" tok"; ovltxt.textContent=o+" tok";
-            var stride=Math.max(1,c-o);
-            var starts=[], s=0;
-            while(s<DOC){ starts.push(s); s+=stride; }
-            while(bar.firstChild){ bar.removeChild(bar.firstChild); }
-            var hit=0;
-            for(var i=0;i<starts.length;i++){
-              var cs=starts[i], ce=Math.min(DOC,cs+c);
-              var seg=document.createElement("div");
-              seg.style.flex=(ce-cs)+" 0 0";
-              seg.style.background=(i%2===0)?"var(--accent-soft)":"var(--hm1)";
-              var overlapsAnswer = cs<ASTART+ALEN && ce>ASTART;
-              if(overlapsAnswer){ seg.style.outline="2px solid var(--signal)"; seg.style.outlineOffset="-2px"; hit++; }
-              bar.appendChild(seg);
-            }
-            if(hit<=1){
-              readout.textContent="chunk "+c+", overlap "+o+" -> "+starts.length+" chunks. The 60-token answer passage lands inside a single chunk (outlined) - a top-1 retrieval would get the whole thing.";
-            } else {
-              readout.textContent="chunk "+c+", overlap "+o+" -> "+starts.length+" chunks. The 60-token answer passage is split across "+hit+" chunks (outlined) - a top-1 retrieval could grab only part of it.";
-            }
+          var BASE=0.001, TOTAL=100;
+          var typeSel=document.getElementById("pt-lr-type");
+          var stepRange=document.getElementById("pt-lr-step"), steptxt=document.getElementById("pt-lr-steptxt");
+          var fill=document.getElementById("pt-lr-fill"), readout=document.getElementById("pt-lr-readout");
+          function lrAt(step,type){
+            if(type==="constant") return BASE;
+            if(type==="step") return BASE*Math.pow(0.5, Math.floor(step/25));
+            var t=step/TOTAL;
+            return BASE*0.5*(1+Math.cos(Math.PI*t));
           }
-          size.addEventListener("input", render);
-          ovl.addEventListener("input", render);
+          function render(){
+            var step=parseInt(stepRange.value,10), type=typeSel.value;
+            steptxt.textContent="step "+step+" / "+TOTAL;
+            var lr=lrAt(step,type);
+            var pct=Math.max(2, Math.round((lr/BASE)*100));
+            fill.style.width=pct+"%";
+            readout.textContent="learning rate ≈ "+lr.toFixed(5)+" ("+pct+"% of the initial "+BASE+")";
+          }
+          typeSel.addEventListener("change", render);
+          stepRange.addEventListener("input", render);
           render();
           })();</script>
         </div>
