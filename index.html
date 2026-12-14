@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-14T10:42:19">2026-12-14 10:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-14T15:41:33">2026-12-14 15:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -410,11 +410,17 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Governments are splitting between hands-off AI policy and new human-control mandates</strong><p>The G20's push toward light-touch AI governance is running into counter-moves: the UK's Andy Burnham is pitching an international "Manchester Compact" that keeps humans in control of AI, and a leaked EU Quality Jobs Act draft would ban AI systems from deciding to fire a worker. → <a href="#L7">L7</a></p></div>
         <div><span class="state rising">Rising</span><strong>AI security pressure keeps building on both ends</strong><p>Trail of Bits and OpenAI's still-unpatched orjson disclosure shows how long a serious flaw can sit unfixed in a core dependency, even as AI-assisted research keeps turning up real, actively exploited vulnerabilities elsewhere. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs — and starting to talk to each other</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, Claude Code added workflow-resume and async tools, and work-assistant agents like Steer and the newly launched Weaver reportedly now act across threads and negotiate with other people's AI agents. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Agents are chasing longer runs — and some now share control with a person directly</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day and Claude Code added workflow-resume and async tools, while Charm's new Crush v1.0 reportedly lets a person type into the same terminal session an agent is driving. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Open-weight models are moving from chatbots into real-time robot and tool control</strong><p>Striding AI, Tsinghua University and Infinigence AI reportedly open-sourced Lento 1.0, a 27.8B robot-control agent built on a Qwen3.8-27B base, around the same time LocalAI shipped a faster, agent-capable local inference engine — a sign open weights are reaching past chat. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>Multimodal image models keep adding finer, layer-level editing control</strong><p>Google's new Nano Banana 3 reportedly can isolate a single object or layer to edit without touching the rest of an image and upscale to 8K — the kind of fast-moving multimodal progress worth tracking alongside text models. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Local pushback is slowing the AI data-center buildout</strong><p>Queensland reportedly paused approval of a $32 billion data center anchored by Anthropic after only 2 of 627 public submissions supported it — a sign the physical infrastructure behind frontier AI is meeting real local resistance. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Open models</span></div>
+          <div><h3>Striding AI, Tsinghua University and Infinigence AI reportedly open-sourced Lento 1.0, a 27.8-billion-parameter robot-control agent built on a Qwen3.8-27B base model, releasing its weights, harness and serving code under Apache-2.0</h3>
+            <p class="why"><b>Why it matters:</b> an open-weight agent built directly on a released Qwen checkpoint shows local, downloadable models moving from chat into real-time robot control, the same open-weight serving skills covered at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/lento-1-0-open-weight-robot-use-agent-that-decides-in-0-89-seconds-from/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-13</span><span class="pill">Research</span></div>
           <div><h3>OpenAI's math research repo reportedly posted unverified preprints claiming progress on the abc conjecture and extended Riemann and Schanuel conjectures, generated by an internal model without formal proof-checking or independent mathematician review</h3>
@@ -476,6 +482,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.havoptic.com/r/claude-code-2.1.345">havoptic.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Coding</span></div>
+          <div><h3>Charm reportedly shipped Crush v1.0, a terminal-based coding agent that adds a shared interactive terminal session both the agent and the developer can type into at the same time</h3>
+            <p class="why"><b>Why it matters:</b> a terminal a human and an agent both drive live is a concrete alternative to today's approve-then-run agent loops, worth comparing against your own tool-use design at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/crush-v1-0/">freshweights.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-09</span><span class="pill">Policy</span></div>
           <div><h3>A leaked draft of the EU's planned Quality Jobs Act would reportedly require a human being, not an AI or algorithmic management system, to decide on firing a worker or any other disciplinary action, covering most software that monitors or evaluates staff performance</h3>
             <p class="why"><b>Why it matters:</b> it's a concrete legal boundary on how much decision-making power an automated system can hold over a person's job — the same mandatory-human-approval pattern worth studying when you design agent guardrails at <a href="#L6">L6</a>.</p>
@@ -492,18 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>The Queensland state government reportedly paused council approval of a $32 billion data center anchored by Anthropic's first Australian facility, after only 2 of 627 public submissions supported the project</h3>
             <p class="why"><b>Why it matters:</b> frontier AI's compute buildout depends on power, water and local approval just as much as on model weights, a constraint worth keeping in mind alongside the training and serving costs covered at <a href="#L4">L4</a>.</p>
             <p class="src"><a href="https://thenextweb.com/news/queensland-pauses-anthropic-data-centre">thenextweb.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-30</span><span class="pill">Policy</span></div>
-          <div><h3>UK Prime Minister Andy Burnham reportedly pitched an international "Manchester Compact" that would commit nations to keep humans in control of AI systems at every level, aiming to build consensus ahead of the UK's 2027 G20 presidency</h3>
-            <p class="why"><b>Why it matters:</b> it's one more attempt to turn a broad safety principle into something governments actually sign, worth tracking alongside the lab-side risk-rating changes and voluntary guidelines already in this feed (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://letsdatascience.com/news/uk-prime-minister-burnham-calls-for-international-human-cont-60c4f4ce">letsdatascience.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-11-25</span><span class="pill">Coding</span></div>
-          <div><h3>GitHub reportedly changed Copilot code review's default billing so that, starting December 30, reviews are billed to the organization instead of an individual member's entitlement, unless an admin opts back into member-based billing beforehand</h3>
-            <p class="why"><b>Why it matters:</b> a billing default flip like this can quietly change what a coding agent costs your team to run, the kind of operational detail easy to miss once you're actually shipping with agent tooling at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization">github.blog</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-14</span><a href="https://freshweights.com/launch/dexreach-gpu-grasp-certification-at-the-posture-the-arm-reaches/">DexReach: GPU-accelerated whole-body grasp certification for robots</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-14</span><a href="https://freshweights.com/launch/lento-1-0-open-weight-robot-use-agent-that-decides-in-0-89-seconds-from/">Lento 1.0: open-weight robot-use agent that decides in under a second</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,51 +786,48 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin -->
-        <div class="pgcard pgtopic" data-topic="dpo-preference-margin" id="pt-dpo">
+        <!-- HISTORY: quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator -->
+        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
           <span class="label">New this refresh · 2026-12-14 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: DPO preference margin</h3>
-          <p class="lede">DPO fine-tunes a model by nudging it to prefer a "chosen" response over a "rejected" one. The slider is the current score gap the model assigns between the two; a sigmoid turns that gap into a probability the model already favors the chosen response, and the loss is -ln(that probability). Hit "Train one step" to nudge the gap up, the way a real gradient step would. Simplified: real DPO computes this over full-sequence log-probabilities across a whole response, not one scalar gap, and the step size here is fixed rather than computed from gradients.</p>
+          <h3>Toy: KV-cache memory calculator</h3>
+          <p class="lede">Every token a model generates needs its attention keys and values cached so the next token doesn't recompute the whole prompt — the "KV cache" from <a href="#L4">L4</a>. Drag the sliders to see how context length, model depth and numeric precision change its memory footprint, the same trade-off behind this run's LocalAI and Lento 1.0 open-weight releases. Simplified: this assumes one uniform hidden size per layer and ignores grouped-query attention, which shrinks real caches well below this estimate, and it leaves out the separate memory the model's own weights need.</p>
           <div class="pt-ctl">
-            <label>Score gap <input type="range" id="pt-dpo-gap" min="-6" max="6" step="0.2" value="0"> <span id="pt-dpo-gaptxt" class="mono">0.0</span></label>
-            <button type="button" class="btn primary" id="pt-dpo-train">Train one step</button>
+            <label>Context length <input type="range" id="pt-kv-ctx" min="512" max="131072" step="512" value="8192"> <span id="pt-kv-ctxtxt" class="mono">8192 tok</span></label>
+            <label>Layers <input type="range" id="pt-kv-layers" min="12" max="96" step="4" value="32"> <span id="pt-kv-layerstxt" class="mono">32</span></label>
+            <label>Hidden size <input type="range" id="pt-kv-hidden" min="1024" max="8192" step="256" value="4096"> <span id="pt-kv-hiddentxt" class="mono">4096</span></label>
+            <label>Precision
+              <select id="pt-kv-prec" class="statussel">
+                <option value="2">fp16 (2 bytes)</option>
+                <option value="1">int8 (1 byte)</option>
+                <option value="0.5">int4 (0.5 byte)</option>
+              </select>
+            </label>
           </div>
-          <div id="pt-dpo-bars"></div>
-          <p class="lede mono" id="pt-dpo-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span>vs. 24 GB GPU</span><div class="pt-track"><div class="pt-fill" id="pt-kv-fill"></div></div><span class="mono" id="pt-kv-pct"></span></div>
+          <p class="lede mono" id="pt-kv-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var gap=document.getElementById("pt-dpo-gap"), gaptxt=document.getElementById("pt-dpo-gaptxt");
-          var bars=document.getElementById("pt-dpo-bars"), readout=document.getElementById("pt-dpo-readout");
-          var trainBtn=document.getElementById("pt-dpo-train");
-          var steps=0;
-          function sig(x){ return 1/(1+Math.exp(-x)); }
-          function row(label,p){
-            var r=document.createElement("div"); r.className="pt-row";
-            var name=document.createElement("span"); name.textContent=label;
-            var track=document.createElement("div"); track.className="pt-track";
-            var fill=document.createElement("div"); fill.className="pt-fill";
-            fill.style.width=(p*100).toFixed(1)+"%";
-            track.appendChild(fill);
-            var pct=document.createElement("span"); pct.className="mono"; pct.textContent=(p*100).toFixed(1)+"%";
-            r.appendChild(name); r.appendChild(track); r.appendChild(pct);
-            bars.appendChild(r);
-          }
+          var ctxEl=document.getElementById("pt-kv-ctx"), ctxtxt=document.getElementById("pt-kv-ctxtxt");
+          var layersEl=document.getElementById("pt-kv-layers"), layerstxt=document.getElementById("pt-kv-layerstxt");
+          var hiddenEl=document.getElementById("pt-kv-hidden"), hiddentxt=document.getElementById("pt-kv-hiddentxt");
+          var precEl=document.getElementById("pt-kv-prec");
+          var fill=document.getElementById("pt-kv-fill"), pct=document.getElementById("pt-kv-pct"), readout=document.getElementById("pt-kv-readout");
+          var GPU_BYTES=24*1024*1024*1024;
           function render(){
-            var g=parseFloat(gap.value);
-            gaptxt.textContent=g.toFixed(1);
-            var p=sig(g);
-            bars.innerHTML="";
-            row("chosen response",p);
-            row("rejected response",1-p);
-            var loss=-Math.log(Math.max(p,1e-6));
-            readout.textContent="gap="+g.toFixed(2)+"  P(chosen)="+(p*100).toFixed(1)+"%  loss=-ln(p)="+loss.toFixed(3)+"  steps="+steps;
+            var c=parseInt(ctxEl.value,10), l=parseInt(layersEl.value,10), h=parseInt(hiddenEl.value,10), b=parseFloat(precEl.value);
+            ctxtxt.textContent=c+" tok";
+            layerstxt.textContent=l;
+            hiddentxt.textContent=h;
+            var bytes=2*l*c*h*b;
+            var gb=bytes/(1024*1024*1024);
+            var frac=Math.min(1, bytes/GPU_BYTES);
+            fill.style.width=(frac*100).toFixed(1)+"%";
+            pct.textContent=(frac*100).toFixed(1)+"% of 24 GB";
+            readout.textContent="KV cache ≈ "+gb.toFixed(2)+" GB  (2 × "+l+" layers × "+c+" tokens × "+h+" hidden × "+b+" bytes)";
           }
-          trainBtn.addEventListener("click", function(){
-            var g=Math.min(6, parseFloat(gap.value)+0.4);
-            gap.value=g.toFixed(1);
-            steps++;
-            render();
-          });
-          gap.addEventListener("input", render);
+          ctxEl.addEventListener("input", render);
+          layersEl.addEventListener("input", render);
+          hiddenEl.addEventListener("input", render);
+          precEl.addEventListener("change", render);
           render();
           })();</script>
         </div>
