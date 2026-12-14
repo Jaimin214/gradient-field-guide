@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-14T05:41:24">2026-12-14 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-14T10:42:19">2026-12-14 10:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,11 +408,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Frontier labs are raising their own risk ratings as governments lean toward a lighter touch</strong><p>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" just as G20 leaders meet in Miami this week with the US reportedly pushing a hands-off stance on AI governance. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>AI is now finding real vulnerabilities about as fast as old software stays unpatched</strong><p>OpenAI's Daybreak and Codex models reportedly helped uncover NemesIIS, an already-exploited .NET/IIS flaw fixed in this month's Patch Tuesday, even as Trail of Bits and OpenAI disclosed unfixed critical flaws in the widely used orjson library — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Governments are splitting between hands-off AI policy and new human-control mandates</strong><p>The G20's push toward light-touch AI governance is running into counter-moves: the UK's Andy Burnham is pitching an international "Manchester Compact" that keeps humans in control of AI, and a leaked EU Quality Jobs Act draft would ban AI systems from deciding to fire a worker. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI security pressure keeps building on both ends</strong><p>Trail of Bits and OpenAI's still-unpatched orjson disclosure shows how long a serious flaw can sit unfixed in a core dependency, even as AI-assisted research keeps turning up real, actively exploited vulnerabilities elsewhere. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs — and starting to talk to each other</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, Claude Code added workflow-resume and async tools, and work-assistant agents like Steer and the newly launched Weaver reportedly now act across threads and negotiate with other people's AI agents. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Third-party scorecards are starting to grade frontier labs on safety practice, not just benchmarks</strong><p>The Future of Life Institute's Winter 2026 AI Safety Index reportedly still found no major lab earning better than a C-range grade, while the UK's AI Security Institute published its own draft best-practice guidelines for frontier labs days before the G20 summit. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Large open-weight models keep landing under permissive licenses, closing the gap with closed frontier models</strong><p>Alibaba's Qwen team reportedly open-sourced Qwen4-35B-A3B, a multimodal mixture-of-experts model with a 1-million-token context window, under the Apache 2.0 license — a free, locally-runnable alternative to worry about keeping up with. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Multimodal image models keep adding finer, layer-level editing control</strong><p>Google's new Nano Banana 3 reportedly can isolate a single object or layer to edit without touching the rest of an image and upscale to 8K — the kind of fast-moving multimodal progress worth tracking alongside text models. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local pushback is slowing the AI data-center buildout</strong><p>Queensland reportedly paused approval of a $32 billion data center anchored by Anthropic after only 2 of 627 public submissions supported it — a sign the physical infrastructure behind frontier AI is meeting real local resistance. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -476,34 +476,34 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.havoptic.com/r/claude-code-2.1.345">havoptic.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
-          <div><h3>The UK's AI Security Institute reportedly published three draft technical best-practice guidelines for frontier AI safety on December 10, days ahead of a G20 summit in Miami, covering incident response, transparency about development pace, and documented risk ownership — the guidance stays voluntary for now</h3>
-            <p class="why"><b>Why it matters:</b> voluntary guidelines like this often become the template regulators reach for once mandatory rules follow, so the specific asks placed on frontier labs (<a href="#L7">L7</a>) are worth reading now.</p>
-            <p class="src"><a href="https://www.gov.uk/government/publications/emerging-processes-for-frontier-ai-safety">gov.uk</a></p></div>
+          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Policy</span></div>
+          <div><h3>A leaked draft of the EU's planned Quality Jobs Act would reportedly require a human being, not an AI or algorithmic management system, to decide on firing a worker or any other disciplinary action, covering most software that monitors or evaluates staff performance</h3>
+            <p class="why"><b>Why it matters:</b> it's a concrete legal boundary on how much decision-making power an automated system can hold over a person's job — the same mandatory-human-approval pattern worth studying when you design agent guardrails at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking">euronews.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Security</span></div>
-          <div><h3>The AP reportedly found AI-powered attacks disrupting unemployment-benefit systems in at least 17 US states over about a week, with several states taking portals offline and the Department of Labor opening a criminal investigation</h3>
-            <p class="why"><b>Why it matters:</b> public-sector systems being targeted by AI-assisted attacks is a reason to treat agent-style attack tooling (<a href="#L6">L6</a>) as a defense problem for civic infrastructure, not just companies.</p>
-            <p class="src"><a href="https://www.itv.com/news/2026-12-10/ai-attacks-hit-at-least-17-states-unemployment-systems-ap-source-says">itv.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
+          <div><h3>Google reportedly released Nano Banana 3, a new Gemini image model that can edit a single object or layer in an image without touching the rest, produce transparent backgrounds, and upscale to 8K, available free in the Gemini app and through the API as gemini-nano-banana-3</h3>
+            <p class="why"><b>Why it matters:</b> image models are picking up the same kind of fine-grained, structured editing control that text models already have over tokens, worth watching as part of the broader multimodal frontier at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">blog.google</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-09</span><span class="pill sec">Security</span></div>
-          <div><h3>A researcher reportedly used OpenAI's Daybreak and Codex models to find NemesIIS, a critical pre-authentication remote-code-execution flaw in Microsoft IIS and ASP.NET (CVE-2026-142748), which Microsoft patched in this month's Patch Tuesday while attackers were already exploiting it</h3>
-            <p class="why"><b>Why it matters:</b> AI-assisted vulnerability research is moving from lab demos to finding real, actively exploited flaws in decades-old web infrastructure, a two-sided trend worth tracking at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday">thenextweb.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Industry</span></div>
+          <div><h3>The Queensland state government reportedly paused council approval of a $32 billion data center anchored by Anthropic's first Australian facility, after only 2 of 627 public submissions supported the project</h3>
+            <p class="why"><b>Why it matters:</b> frontier AI's compute buildout depends on power, water and local approval just as much as on model weights, a constraint worth keeping in mind alongside the training and serving costs covered at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://thenextweb.com/news/queensland-pauses-anthropic-data-centre">thenextweb.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
-          <div><h3>Anthropic reportedly made async tools generally available in the Claude Messages API, letting a custom tool report that it is still running while Claude keeps talking or calls other tools instead of blocking, with the same feature landing in Claude Managed Agents as a public beta</h3>
-            <p class="why"><b>Why it matters:</b> long-running tool calls like a web crawl or a build no longer have to freeze the whole agent loop, which is the kind of orchestration detail that separates a toy agent demo from something you'd actually ship (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://claude.com/blog/async-tools">claude.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-30</span><span class="pill">Policy</span></div>
+          <div><h3>UK Prime Minister Andy Burnham reportedly pitched an international "Manchester Compact" that would commit nations to keep humans in control of AI systems at every level, aiming to build consensus ahead of the UK's 2027 G20 presidency</h3>
+            <p class="why"><b>Why it matters:</b> it's one more attempt to turn a broad safety principle into something governments actually sign, worth tracking alongside the lab-side risk-rating changes and voluntary guidelines already in this feed (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://letsdatascience.com/news/uk-prime-minister-burnham-calls-for-international-human-cont-60c4f4ce">letsdatascience.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba's Qwen team reportedly open-sourced Qwen4-35B-A3B, a multimodal mixture-of-experts model with roughly 3B parameters active per token and a 1-million-token context window, released under the permissive Apache 2.0 license</h3>
-            <p class="why"><b>Why it matters:</b> a free, commercially usable model with a million-token context is the kind of open-weight checkpoint worth trying once you reach local-model serving and fine-tuning at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
+          <div class="when"><span class="mono">2026-11-25</span><span class="pill">Coding</span></div>
+          <div><h3>GitHub reportedly changed Copilot code review's default billing so that, starting December 30, reviews are billed to the organization instead of an individual member's entitlement, unless an admin opts back into member-based billing beforehand</h3>
+            <p class="why"><b>Why it matters:</b> a billing default flip like this can quietly change what a coding agent costs your team to run, the kind of operational detail easy to miss once you're actually shipping with agent tooling at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization">github.blog</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,53 +786,51 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature -->
-        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-st">
+        <!-- HISTORY: beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin -->
+        <div class="pgcard pgtopic" data-topic="dpo-preference-margin" id="pt-dpo">
           <span class="label">New this refresh · 2026-12-14 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: softmax temperature</h3>
-          <p class="lede">Five candidate next-tokens have fixed scores. Softmax turns those scores into probabilities, and temperature stretches or squashes that conversion before a model samples — low temperature makes the top token almost certain, high temperature flattens the field toward a coin flip. Drag the slider, then hit "Sample one" to draw a token from the current distribution. Simplified: a real model chooses among tens of thousands of tokens with scores it computes itself; here the five scores are fixed so temperature's effect is easy to see in isolation.</p>
+          <h3>Toy: DPO preference margin</h3>
+          <p class="lede">DPO fine-tunes a model by nudging it to prefer a "chosen" response over a "rejected" one. The slider is the current score gap the model assigns between the two; a sigmoid turns that gap into a probability the model already favors the chosen response, and the loss is -ln(that probability). Hit "Train one step" to nudge the gap up, the way a real gradient step would. Simplified: real DPO computes this over full-sequence log-probabilities across a whole response, not one scalar gap, and the step size here is fixed rather than computed from gradients.</p>
           <div class="pt-ctl">
-            <label>Temperature <input type="range" id="pt-st-temp" min="1" max="200" step="1" value="100"> <span id="pt-st-temptxt" class="mono">1.00</span></label>
-            <button type="button" class="btn" id="pt-st-sample">Sample one</button>
+            <label>Score gap <input type="range" id="pt-dpo-gap" min="-6" max="6" step="0.2" value="0"> <span id="pt-dpo-gaptxt" class="mono">0.0</span></label>
+            <button type="button" class="btn primary" id="pt-dpo-train">Train one step</button>
           </div>
-          <div id="pt-st-bars"></div>
-          <p class="lede mono" id="pt-st-readout" style="font-size:.85rem"></p>
+          <div id="pt-dpo-bars"></div>
+          <p class="lede mono" id="pt-dpo-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var scores=[4,2,1,0,-1], labels=["the","a","this","that","an"];
-          var temp=document.getElementById("pt-st-temp"), temptxt=document.getElementById("pt-st-temptxt");
-          var bars=document.getElementById("pt-st-bars"), readout=document.getElementById("pt-st-readout");
-          var sampleBtn=document.getElementById("pt-st-sample");
-          var lastProbs=[];
-          function softmax(t){
-            var m=Math.max.apply(null,scores);
-            var exps=scores.map(function(s){ return Math.exp((s-m)/t); });
-            var sum=exps.reduce(function(a,b){ return a+b; },0);
-            return exps.map(function(e){ return e/sum; });
+          var gap=document.getElementById("pt-dpo-gap"), gaptxt=document.getElementById("pt-dpo-gaptxt");
+          var bars=document.getElementById("pt-dpo-bars"), readout=document.getElementById("pt-dpo-readout");
+          var trainBtn=document.getElementById("pt-dpo-train");
+          var steps=0;
+          function sig(x){ return 1/(1+Math.exp(-x)); }
+          function row(label,p){
+            var r=document.createElement("div"); r.className="pt-row";
+            var name=document.createElement("span"); name.textContent=label;
+            var track=document.createElement("div"); track.className="pt-track";
+            var fill=document.createElement("div"); fill.className="pt-fill";
+            fill.style.width=(p*100).toFixed(1)+"%";
+            track.appendChild(fill);
+            var pct=document.createElement("span"); pct.className="mono"; pct.textContent=(p*100).toFixed(1)+"%";
+            r.appendChild(name); r.appendChild(track); r.appendChild(pct);
+            bars.appendChild(r);
           }
           function render(){
-            var t=parseInt(temp.value,10)/100;
-            temptxt.textContent=t.toFixed(2);
-            lastProbs=softmax(t);
+            var g=parseFloat(gap.value);
+            gaptxt.textContent=g.toFixed(1);
+            var p=sig(g);
             bars.innerHTML="";
-            for(var i=0;i<scores.length;i++){
-              var row=document.createElement("div"); row.className="pt-row";
-              var name=document.createElement("span"); name.textContent=labels[i];
-              var track=document.createElement("div"); track.className="pt-track";
-              var fill=document.createElement("div"); fill.className="pt-fill";
-              fill.style.width=(lastProbs[i]*100).toFixed(1)+"%";
-              track.appendChild(fill);
-              var pct=document.createElement("span"); pct.className="mono"; pct.textContent=(lastProbs[i]*100).toFixed(1)+"%";
-              row.appendChild(name); row.appendChild(track); row.appendChild(pct);
-              bars.appendChild(row);
-            }
-            readout.textContent="";
+            row("chosen response",p);
+            row("rejected response",1-p);
+            var loss=-Math.log(Math.max(p,1e-6));
+            readout.textContent="gap="+g.toFixed(2)+"  P(chosen)="+(p*100).toFixed(1)+"%  loss=-ln(p)="+loss.toFixed(3)+"  steps="+steps;
           }
-          sampleBtn.addEventListener("click", function(){
-            var r=Math.random(), acc=0, pick=labels[labels.length-1];
-            for(var i=0;i<lastProbs.length;i++){ acc+=lastProbs[i]; if(r<=acc){ pick=labels[i]; break; } }
-            readout.textContent="sampled: \""+pick+"\"";
+          trainBtn.addEventListener("click", function(){
+            var g=Math.min(6, parseFloat(gap.value)+0.4);
+            gap.value=g.toFixed(1);
+            steps++;
+            render();
           });
-          temp.addEventListener("input", render);
+          gap.addEventListener("input", render);
           render();
           })();</script>
         </div>
