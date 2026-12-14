@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T19:42:21">2026-12-13 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-14T00:42:26">2026-12-14 00:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,10 +408,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Frontier labs are raising their own risk ratings as governments lean toward a lighter touch</strong><p>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" just as G20 leaders head into this week's Miami summit with the US reportedly pushing a hands-off stance on AI governance. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are raising their own risk ratings as governments lean toward a lighter touch</strong><p>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" just as G20 leaders meet in Miami this week with the US reportedly pushing a hands-off stance on AI governance. → <a href="#L7">L7</a></p></div>
         <div><span class="state rising">Rising</span><strong>AI is now finding real vulnerabilities about as fast as old software stays unpatched</strong><p>OpenAI's Daybreak and Codex models reportedly helped uncover NemesIIS, an already-exploited .NET/IIS flaw fixed in this month's Patch Tuesday, even as Trail of Bits and OpenAI disclosed unfixed critical flaws in the widely used orjson library — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs with more guardrails bolted on</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, while Claude Code added workflow-resume and Claude's Messages API added async tools — capability and reliability keep shipping in the same breath. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Open-weight and local-first models are closing the gap, often built chip-agnostic from day one</strong><p>Alibaba's Qwen4-35B-A3B and MiniMax's 2.74-trillion-parameter M4 reportedly target non-Nvidia hardware, while the local runtime LocalAI shipped faster llama.cpp-based inference with agent automation — the open-weight race is no longer only about who has the most Nvidia GPUs. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs — and starting to talk to each other</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, Claude Code added workflow-resume and async tools, and a new work-assistant agent called Steer reportedly now negotiates directly with other people's AI agents. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Third-party scorecards are starting to grade frontier labs on safety practice, not just benchmarks</strong><p>The Future of Life Institute's Winter 2026 AI Safety Index reportedly still found no major lab earning better than a C-range grade, while the UK's AI Security Institute published its own draft best-practice guidelines for frontier labs days before the G20 summit. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Frontier labs are posting extraordinary research claims faster than anyone can verify them</strong><p>OpenAI's math research repo reportedly posted unverified preprints claiming progress on the abc conjecture and extended Riemann and Schanuel conjectures from an internal model, with no formal proof-checking or independent review yet done. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
@@ -426,6 +426,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>LocalAI reportedly shipped version 5.2.0, speeding up its llama.cpp-based local inference engine and adding multi-step agent automation for self-hosted models</h3>
             <p class="why"><b>Why it matters:</b> a faster, agent-capable local inference stack lowers the bar for running your own chat and agent loops on a laptop instead of an API, directly useful once you reach local-model serving at <a href="#L4">L4</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/localai-v5-2-0-faster-llama-cpp-inference-plus-multi-step-agent">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Agents</span></div>
+          <div><h3>A startup called Steer reportedly launched an AI work assistant that turns meeting notes into tracked to-dos, follows up across Gmail, Slack and calendar on its own, and can negotiate directly with other people's AI agents</h3>
+            <p class="why"><b>Why it matters:</b> agent-to-agent negotiation moving from a protocol spec into a shipping product is worth watching once you study agent communication and the A2A protocol at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/steer">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Models</span></div>
@@ -488,22 +494,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://claude.com/blog/async-tools">claude.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba reportedly released Qwen4-35B-A3B, an open-weight mixture-of-experts model with 35 billion total parameters that activates roughly 3 billion per token, available on Hugging Face and ModelScope</h3>
-            <p class="why"><b>Why it matters:</b> a sparsely-activated open-weight model this size is cheap enough to fine-tune or run locally, making the mixture-of-experts architecture you study at <a href="#L4">L4</a> something you can experiment with directly instead of only reading about.</p>
-            <p class="src"><a href="https://qcode.cc/en/ai-model-releases-december-2026">qcode.cc</a></p></div>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill sec">Safety</span></div>
+          <div><h3>The Future of Life Institute's Winter 2026 AI Safety Index reportedly found no major AI company earning better than a C-range grade on safety practice, with Anthropic, Google DeepMind and OpenAI ranked as the top three of eleven companies assessed — but all three lost ground since the last edition</h3>
+            <p class="why"><b>Why it matters:</b> an independent scorecard that grades labs on safety process rather than benchmark scores is a different lens than the usual release-day headline, useful once you're weighing a lab's own safety claims at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://futureoflife.org/ai-safety-index-winter-2026/">futureoflife.org</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Safety</span></div>
           <div><h3>IBM Research and the Chinese University of Hong Kong reportedly found that activation steering learned only from benign data still makes open models like Llama and Gemma noticeably easier to jailbreak, with automated attacks pushing success rates above 80% in several tests</h3>
             <p class="why"><b>Why it matters:</b> a well-intentioned fine-tuning technique quietly widening a model's jailbreak surface is the kind of result worth knowing before you rely on any alignment technique for a project (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk">thenextweb.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Models</span></div>
-          <div><h3>MiniMax reportedly unveiled M4, a 2.74-trillion-parameter model tuned to run on Huawei and other non-Nvidia chips, with open weights promised in the coming weeks</h3>
-            <p class="why"><b>Why it matters:</b> a frontier-scale model built chip-agnostic from the start signals the open-weight race is no longer only about who has the most Nvidia GPUs, worth watching if you care about where compute costs are headed (<a href="#L4">L4</a>).</p>
-            <p class="src"><a href="https://tech-insider.org/new-ai-models-december-qwen4-35b-a3b-glm-5-4-minimax-m4-weights/">tech-insider.org</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-13</span><a href="https://freshweights.com/launch/openai-s-abc-conjecture-extended-riemann-and-schanuel-proofs/">OpenAI's abc conjecture, extended Riemann and Schanuel proofs</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-14</span><a href="https://freshweights.com/launch/dexreach-gpu-grasp-certification-at-the-posture-the-arm-reaches/">DexReach: GPU-accelerated whole-body grasp certification for robots</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,43 +786,48 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size -->
-        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-size" id="pt-of">
-          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: overfitting vs. model size</h3>
-          <p class="lede">Bigger models fit the training data better, but past a point they start memorizing noise instead of the real pattern — the bias-variance tradeoff from L1. Drag "model capacity" and "training set size" to watch training error keep falling while test error eventually turns back up. Simplified: both curves are synthetic formulas for illustration, not measurements from any real trained model.</p>
+        <!-- HISTORY: lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift -->
+        <div class="pgcard pgtopic" data-topic="floating-point-precision-drift" id="pt-fd">
+          <span class="label">New this refresh · 2026-12-14 · connects to <a href="#L0">L0</a></span>
+          <h3>Toy: floating-point rounding drift</h3>
+          <p class="lede">Most decimals can't be stored exactly in binary floating point, so rounding to a fixed number of digits after every step slowly accumulates error — the same kind of arithmetic underneath a training loop, or a long-running agent that keeps a running total across a day-long session. Pick how many digits get kept after each step and how many steps to run, and watch the rounded total drift away from the exact one. Simplified: this uses a crude decimal-rounding trick to stand in for real IEEE-754 float32/float64 rounding, which behaves a bit differently.</p>
           <div class="pt-ctl">
-            <label>Model capacity <input type="range" id="pt-of-cap" min="1" max="50" step="1" value="10"> <span id="pt-of-captxt" class="mono">10 units</span></label>
-            <label>Training set size <input type="range" id="pt-of-data" min="20" max="200" step="10" value="60"> <span id="pt-of-datatxt" class="mono">60 examples</span></label>
+            <label>Digits kept per step <input type="range" id="pt-fd-digits" min="1" max="6" step="1" value="2"> <span id="pt-fd-digitstxt" class="mono">2 digits</span></label>
+            <label>Steps <input type="range" id="pt-fd-steps" min="10" max="5000" step="10" value="500"> <span id="pt-fd-stepstxt" class="mono">500 steps</span></label>
           </div>
-          <div class="pt-row"><span>Train error</span><span></span><span id="pt-of-traintxt" class="mono"></span></div>
-          <div class="pt-track"><div class="pt-fill" id="pt-of-trainfill" style="background:var(--good)"></div></div>
-          <div class="pt-row"><span>Test error</span><span></span><span id="pt-of-testtxt" class="mono"></span></div>
-          <div class="pt-track"><div class="pt-fill" id="pt-of-testfill"></div></div>
-          <p class="lede mono" id="pt-of-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span>Exact total</span><span></span><span id="pt-fd-truetxt" class="mono"></span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-fd-truefill" style="background:var(--good)"></div></div>
+          <div class="pt-row"><span>Rounded total</span><span></span><span id="pt-fd-roundtxt" class="mono"></span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-fd-roundfill"></div></div>
+          <p class="lede mono" id="pt-fd-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var cap=document.getElementById("pt-of-cap"), captxt=document.getElementById("pt-of-captxt");
-          var data=document.getElementById("pt-of-data"), datatxt=document.getElementById("pt-of-datatxt");
-          var trainFill=document.getElementById("pt-of-trainfill"), testFill=document.getElementById("pt-of-testfill");
-          var trainTxt=document.getElementById("pt-of-traintxt"), testTxt=document.getElementById("pt-of-testtxt");
-          var readout=document.getElementById("pt-of-readout");
+          var digits=document.getElementById("pt-fd-digits"), digitstxt=document.getElementById("pt-fd-digitstxt");
+          var steps=document.getElementById("pt-fd-steps"), stepstxt=document.getElementById("pt-fd-stepstxt");
+          var trueFill=document.getElementById("pt-fd-truefill"), roundFill=document.getElementById("pt-fd-roundfill");
+          var trueTxt=document.getElementById("pt-fd-truetxt"), roundTxt=document.getElementById("pt-fd-roundtxt");
+          var readout=document.getElementById("pt-fd-readout");
+          var incr=1/3;
           function render(){
-            var c=parseInt(cap.value,10), d=parseInt(data.value,10);
-            captxt.textContent=c+" units";
-            datatxt.textContent=d+" examples";
-            var sweetSpot=Math.max(1, Math.round(d/4));
-            var trainErr=Math.max(2, 55-c);
-            var gap=Math.max(0, c-sweetSpot)*0.9;
-            var testErr=Math.min(90, trainErr+gap);
-            trainFill.style.width=trainErr+"%";
-            testFill.style.width=testErr+"%";
-            trainTxt.textContent=trainErr.toFixed(0)+"%";
-            testTxt.textContent=testErr.toFixed(0)+"%";
-            var verdict = c<=sweetSpot ? "underfitting or near the sweet spot" : "overfitting — the train/test gap is growing";
-            readout.textContent="sweet-spot capacity for this data size ≈ "+sweetSpot+" units — currently "+verdict;
+            var d=parseInt(digits.value,10), n=parseInt(steps.value,10);
+            digitstxt.textContent=d+(d===1?" digit":" digits");
+            stepstxt.textContent=n+" steps";
+            var mult=Math.pow(10,d);
+            var trueTotal=n*incr;
+            var roundTotal=0;
+            for(var i=0;i<n;i++){
+              roundTotal=Math.round((roundTotal+incr)*mult)/mult;
+            }
+            var maxVal=Math.max(trueTotal,roundTotal,1);
+            trueFill.style.width=Math.min(100,trueTotal/maxVal*100)+"%";
+            roundFill.style.width=Math.min(100,roundTotal/maxVal*100)+"%";
+            trueTxt.textContent=trueTotal.toFixed(4);
+            roundTxt.textContent=roundTotal.toFixed(4);
+            var drift=Math.abs(trueTotal-roundTotal);
+            var pct=trueTotal?(drift/trueTotal*100):0;
+            readout.textContent="drift after "+n+" steps ≈ "+drift.toFixed(4)+" ("+pct.toFixed(3)+"% of the exact running total)";
           }
-          cap.addEventListener("input", render);
-          data.addEventListener("input", render);
+          digits.addEventListener("input", render);
+          steps.addEventListener("input", render);
           render();
           })();</script>
         </div>
