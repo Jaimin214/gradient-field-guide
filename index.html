@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T16:54:55">2026-12-13 16:54</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-13T19:42:21">2026-12-13 19:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,24 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier labs are raising their own risk ratings as governments lean toward a lighter touch</strong><p>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" just as G20 leaders head into this week's Miami summit with the US reportedly pushing a hands-off stance on AI governance. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>AI is now finding real vulnerabilities as fast as old software stays unpatched</strong><p>OpenAI's Daybreak and Codex models reportedly helped uncover NemesIIS, an already-exploited .NET/IIS flaw fixed in this month's Patch Tuesday, even as Trail of Bits and OpenAI disclosed unfixed critical flaws in the widely used orjson library — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs with more guardrails bolted on</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, while Claude Code added workflow-resume and Codex CLI added cloud-hosted sessions — capability and reliability keep shipping in the same breath. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Compute-constrained, non-Nvidia-first models are entering the frontier conversation</strong><p>MiniMax reportedly unveiled a 2.74-trillion-parameter M4 model tuned for Huawei and other domestic chips, while Google rolled out its layer-editing Nano Banana 3 image model — a sign the frontier race is no longer only about Nvidia GPUs or closed labs. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI-enabled attacks on public systems are turning real</strong><p>AI-powered attacks reportedly hit unemployment-benefit systems in at least 17 US states this week, with several portals taken offline — a sign agent tooling built for defense doubles as offense. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI is now finding real vulnerabilities about as fast as old software stays unpatched</strong><p>OpenAI's Daybreak and Codex models reportedly helped uncover NemesIIS, an already-exploited .NET/IIS flaw fixed in this month's Patch Tuesday, even as Trail of Bits and OpenAI disclosed unfixed critical flaws in the widely used orjson library — security pressure is building on both sides of the line. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Agents are chasing longer, more autonomous runs with more guardrails bolted on</strong><p>OpenAI's new GPT-6.3 Astra reportedly added a "persistent mode" that can work a single problem for over a day, while Claude Code added workflow-resume and Claude's Messages API added async tools — capability and reliability keep shipping in the same breath. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Open-weight and local-first models are closing the gap, often built chip-agnostic from day one</strong><p>Alibaba's Qwen4-35B-A3B and MiniMax's 2.74-trillion-parameter M4 reportedly target non-Nvidia hardware, while the local runtime LocalAI shipped faster llama.cpp-based inference with agent automation — the open-weight race is no longer only about who has the most Nvidia GPUs. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs are posting extraordinary research claims faster than anyone can verify them</strong><p>OpenAI's math research repo reportedly posted unverified preprints claiming progress on the abc conjecture and extended Riemann and Schanuel conjectures from an internal model, with no formal proof-checking or independent review yet done. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Research</span></div>
+          <div><h3>OpenAI's math research repo reportedly posted unverified preprints claiming progress on the abc conjecture and extended Riemann and Schanuel conjectures, generated by an internal model without formal proof-checking or independent mathematician review</h3>
+            <p class="why"><b>Why it matters:</b> these are unconfirmed claims, not peer-reviewed results, but labs now routinely point their own models at open problems and publish the raw output, a research style worth understanding before trusting any headline about it (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://freshweights.com/launch/openai-s-abc-conjecture-extended-riemann-and-schanuel-proofs/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Local</span></div>
+          <div><h3>LocalAI reportedly shipped version 5.2.0, speeding up its llama.cpp-based local inference engine and adding multi-step agent automation for self-hosted models</h3>
+            <p class="why"><b>Why it matters:</b> a faster, agent-capable local inference stack lowers the bar for running your own chat and agent loops on a laptop instead of an API, directly useful once you reach local-model serving at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/localai-v5-2-0-faster-llama-cpp-inference-plus-multi-step-agent">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Models</span></div>
           <div><h3>OpenAI reportedly shipped GPT-6.3 Astra, its new flagship model, adding a "persistent mode" that can stay on one problem for over a day, roughly 25% faster API responses, and tripled usage limits for Plus, Pro and Business subscribers</h3>
@@ -428,34 +440,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://thenextweb.com/news/us-g20-hands-off-ai-regulation">thenextweb.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Industry</span></div>
-          <div><h3>Time magazine reportedly named Anthropic CEO Dario Amodei its 2026 Person of the Year, citing his role pioneering frontier AI and voicing both its promise and its risks</h3>
-            <p class="why"><b>Why it matters:</b> a magazine cover doesn't change the technology, but it marks how central one lab's leadership has become to the public AI narrative you'll be asked about in interviews (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/">abc7news.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" and moved its automated AI R&amp;D risk rating to "uncertain," citing an unreleased model's capabilities and weak defenses against model-weight theft</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab publicly raising its own risk rating, and reportedly delaying its next model's training over security concerns, is a concrete look at how labs grade their own safety work (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">anthropic.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill sec">Security</span></div>
           <div><h3>Trail of Bits and OpenAI reportedly disclosed unpatched critical flaws in orjson, a Python JSON library used directly by roughly 3,000 packages, after the maintainer did not respond to a months-long private disclosure attempt</h3>
             <p class="why"><b>Why it matters:</b> a core dependency going unpatched after a serious private-disclosure effort is a reminder that software supply-chain risk (<a href="#L6">L6</a>) lives in ordinary utility libraries, not only in AI models themselves.</p>
             <p class="src"><a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">thehackernews.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Policy</span></div>
-          <div><h3>A diginomica column reportedly tallied at least 14 US states moving to restrict AI development through new state laws even as the federal government pushes to preempt them, citing roughly 48 new state AI laws enacted so far this year</h3>
-            <p class="why"><b>Why it matters:</b> which state you build or ship a product from can increasingly determine which AI compliance rules apply, so it's worth tracking state law alongside federal policy (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://diginomica.com/node/31627">diginomica.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Industry</span></div>
           <div><h3>OpenAI reportedly shut down six older API model snapshots today, including GPT-5, GPT-5 Pro and o3, six months after first warning developers who were still calling them</h3>
             <p class="why"><b>Why it matters:</b> any app hardcoded to a specific model snapshot can break overnight, so tracking a provider's deprecation page is now a basic maintenance task for anyone shipping an LLM app (<a href="#L5">L5</a>).</p>
             <p class="src"><a href="https://developers.openai.com/api/docs/deprecations">developers.openai.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" and moved its automated AI R&amp;D risk rating to "uncertain," citing an unreleased model's capabilities and weak defenses against model-weight theft</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab publicly raising its own risk rating, and reportedly delaying its next model's training over security concerns, is a concrete look at how labs grade their own safety work (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">anthropic.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-10</span><span class="pill">Coding</span></div>
@@ -468,12 +468,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>The UK's AI Security Institute reportedly published three draft technical best-practice guidelines for frontier AI safety on December 10, days ahead of a G20 summit in Miami, covering incident response, transparency about development pace, and documented risk ownership — the guidance stays voluntary for now</h3>
             <p class="why"><b>Why it matters:</b> voluntary guidelines like this often become the template regulators reach for once mandatory rules follow, so the specific asks placed on frontier labs (<a href="#L7">L7</a>) are worth reading now.</p>
             <p class="src"><a href="https://www.gov.uk/government/publications/emerging-processes-for-frontier-ai-safety">gov.uk</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
-          <div><h3>US national-security officials reportedly told Axios that frontier AI labs including Anthropic, OpenAI and Google still train their most advanced models in loosely secured offices, with one official calling the setup "reckless," and floated fixes ranging from NSA-secured facilities to federal licensing</h3>
-            <p class="why"><b>Why it matters:</b> if training environments move toward mandatory security standards, that could reshape where and how frontier model work (<a href="#L7">L7</a>) actually happens, not just what gets published.</p>
-            <p class="src"><a href="https://www.axios.com/2026/12/10/ai-nsa-safety-offices">axios.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Security</span></div>
@@ -494,16 +488,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://claude.com/blog/async-tools">claude.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Agents</span></div>
-          <div><h3>Google reportedly opened its Gemini Agent to businesses worldwide, letting administrators opt into running Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it immediately, with OpenAI's models following in preview next week</h3>
-            <p class="why"><b>Why it matters:</b> a major platform now lets one agent switch between competing frontier labs' models on demand, making cross-vendor model routing (<a href="#L6">L6</a>) a mainstream agent feature rather than a research idea.</p>
-            <p class="src"><a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees">venturebeat.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba reportedly released Qwen4-35B-A3B, an open-weight mixture-of-experts model with 35 billion total parameters that activates roughly 3 billion per token, available on Hugging Face and ModelScope</h3>
+            <p class="why"><b>Why it matters:</b> a sparsely-activated open-weight model this size is cheap enough to fine-tune or run locally, making the mixture-of-experts architecture you study at <a href="#L4">L4</a> something you can experiment with directly instead of only reading about.</p>
+            <p class="src"><a href="https://qcode.cc/en/ai-model-releases-december-2026">qcode.cc</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly rolled out Nano Banana 3, a new Gemini image model that can isolate and edit individual objects, split images into editable layers, and upscale to 8K</h3>
-            <p class="why"><b>Why it matters:</b> object-level editing and layer separation show image models catching up to the fine-grained, structured control text models already offer, worth knowing if you build multimodal features (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill sec">Safety</span></div>
+          <div><h3>IBM Research and the Chinese University of Hong Kong reportedly found that activation steering learned only from benign data still makes open models like Llama and Gemma noticeably easier to jailbreak, with automated attacks pushing success rates above 80% in several tests</h3>
+            <p class="why"><b>Why it matters:</b> a well-intentioned fine-tuning technique quietly widening a model's jailbreak surface is the kind of result worth knowing before you rely on any alignment technique for a project (<a href="#L7">L7</a>).</p>
+            <p class="src"><a href="https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk">thenextweb.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Models</span></div>
+          <div><h3>MiniMax reportedly unveiled M4, a 2.74-trillion-parameter model tuned to run on Huawei and other non-Nvidia chips, with open weights promised in the coming weeks</h3>
+            <p class="why"><b>Why it matters:</b> a frontier-scale model built chip-agnostic from the start signals the open-weight race is no longer only about who has the most Nvidia GPUs, worth watching if you care about where compute costs are headed (<a href="#L4">L4</a>).</p>
+            <p class="src"><a href="https://tech-insider.org/new-ai-models-december-qwen4-35b-a3b-glm-5-4-minimax-m4-weights/">tech-insider.org</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,42 +786,43 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: model-routing-cost-latency, softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules -->
-        <div class="pgcard pgtopic" data-topic="learning-rate-schedules" id="pt-lr">
-          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L2">L2</a></span>
-          <h3>Toy: learning-rate schedules</h3>
-          <p class="lede">Training a neural net needs the step size turned down over time, not left constant — the idea behind L2's "SGD · Adam" chip. Pick a schedule and drag the training-step slider to see how big a step the optimizer would take at each point in training. Simplified: this skips warmup, uses an arbitrary starting rate, and computes no real loss — it only shows the shape of each schedule.</p>
+        <!-- HISTORY: softmax-temperature, lora-rank-tradeoff, kv-cache-memory-calculator, beam-search-vs-greedy, quantization-error, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size -->
+        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-size" id="pt-of">
+          <span class="label">New this refresh · 2026-12-13 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: overfitting vs. model size</h3>
+          <p class="lede">Bigger models fit the training data better, but past a point they start memorizing noise instead of the real pattern — the bias-variance tradeoff from L1. Drag "model capacity" and "training set size" to watch training error keep falling while test error eventually turns back up. Simplified: both curves are synthetic formulas for illustration, not measurements from any real trained model.</p>
           <div class="pt-ctl">
-            <label>Schedule <select id="pt-lr-type" class="btn">
-              <option value="constant">Constant</option>
-              <option value="step">Step decay (halve every 25 steps)</option>
-              <option value="cosine" selected>Cosine decay to zero</option>
-            </select></label>
+            <label>Model capacity <input type="range" id="pt-of-cap" min="1" max="50" step="1" value="10"> <span id="pt-of-captxt" class="mono">10 units</span></label>
+            <label>Training set size <input type="range" id="pt-of-data" min="20" max="200" step="10" value="60"> <span id="pt-of-datatxt" class="mono">60 examples</span></label>
           </div>
-          <div class="pt-row"><span>Training step</span><input type="range" id="pt-lr-step" min="0" max="100" step="1" value="0"><span id="pt-lr-steptxt" class="mono">step 0 / 100</span></div>
-          <div class="pt-track"><div class="pt-fill" id="pt-lr-fill"></div></div>
-          <p class="lede mono" id="pt-lr-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span>Train error</span><span></span><span id="pt-of-traintxt" class="mono"></span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-of-trainfill" style="background:var(--good)"></div></div>
+          <div class="pt-row"><span>Test error</span><span></span><span id="pt-of-testtxt" class="mono"></span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-of-testfill"></div></div>
+          <p class="lede mono" id="pt-of-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var BASE=0.001, TOTAL=100;
-          var typeSel=document.getElementById("pt-lr-type");
-          var stepRange=document.getElementById("pt-lr-step"), steptxt=document.getElementById("pt-lr-steptxt");
-          var fill=document.getElementById("pt-lr-fill"), readout=document.getElementById("pt-lr-readout");
-          function lrAt(step,type){
-            if(type==="constant") return BASE;
-            if(type==="step") return BASE*Math.pow(0.5, Math.floor(step/25));
-            var t=step/TOTAL;
-            return BASE*0.5*(1+Math.cos(Math.PI*t));
-          }
+          var cap=document.getElementById("pt-of-cap"), captxt=document.getElementById("pt-of-captxt");
+          var data=document.getElementById("pt-of-data"), datatxt=document.getElementById("pt-of-datatxt");
+          var trainFill=document.getElementById("pt-of-trainfill"), testFill=document.getElementById("pt-of-testfill");
+          var trainTxt=document.getElementById("pt-of-traintxt"), testTxt=document.getElementById("pt-of-testtxt");
+          var readout=document.getElementById("pt-of-readout");
           function render(){
-            var step=parseInt(stepRange.value,10), type=typeSel.value;
-            steptxt.textContent="step "+step+" / "+TOTAL;
-            var lr=lrAt(step,type);
-            var pct=Math.max(2, Math.round((lr/BASE)*100));
-            fill.style.width=pct+"%";
-            readout.textContent="learning rate ≈ "+lr.toFixed(5)+" ("+pct+"% of the initial "+BASE+")";
+            var c=parseInt(cap.value,10), d=parseInt(data.value,10);
+            captxt.textContent=c+" units";
+            datatxt.textContent=d+" examples";
+            var sweetSpot=Math.max(1, Math.round(d/4));
+            var trainErr=Math.max(2, 55-c);
+            var gap=Math.max(0, c-sweetSpot)*0.9;
+            var testErr=Math.min(90, trainErr+gap);
+            trainFill.style.width=trainErr+"%";
+            testFill.style.width=testErr+"%";
+            trainTxt.textContent=trainErr.toFixed(0)+"%";
+            testTxt.textContent=testErr.toFixed(0)+"%";
+            var verdict = c<=sweetSpot ? "underfitting or near the sweet spot" : "overfitting — the train/test gap is growing";
+            readout.textContent="sweet-spot capacity for this data size ≈ "+sweetSpot+" units — currently "+verdict;
           }
-          typeSel.addEventListener("change", render);
-          stepRange.addEventListener("input", render);
+          cap.addEventListener("input", render);
+          data.addEventListener("input", render);
           render();
           })();</script>
         </div>
