@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-15T05:41:44">2026-12-15 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-15T10:42:33">2026-12-15 10:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent-interoperability protocols are splitting into competing camps</strong><p>Nvidia, Microsoft, OpenAI and Notion reportedly formed an "Interoperable Context" group for sharing agent data across platforms, notably without Anthropic, the creator of the rival MCP standard — a live rivalry worth tracking as you learn MCP. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Open-weight models keep closing in on frontier-scale capability</strong><p>Alibaba's Qwen4-35B-A3B, Ant Group's 560B Ling-3.2-flash and Amazon's 1.1-trillion-parameter Ergo have all reportedly shipped as downloadable, permissively licensed checkpoints in recent weeks, alongside Lento 1.0 and a faster LocalAI engine. → <a href="#L4">L4</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Governments are splitting between hands-off AI policy and new human-control mandates</strong><p>The G20's push toward light-touch AI governance is running into counter-moves, including a leaked EU Quality Jobs Act draft that would ban AI systems from deciding to fire a worker. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>AI security pressure keeps building on both ends</strong><p>Trail of Bits and OpenAI's still-unpatched orjson disclosure shows how long a serious flaw can sit unfixed in a core dependency, while Anthropic's new Workload Authorization Grant tries to replace shared API keys with short-lived, agent-specific credentials. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Computer-use and autonomous-spending agents are moving from demos to shipped products</strong><p>OpenAI's new Skydive mode reportedly lets ChatGPT see and control a Mac by voice, and a startup called Solid reportedly gives agents their own computers, accounts and budgets — both push agent autonomy past the chatbot-with-tools pattern. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier flagship models keep shipping faster and with longer-running or multimodal upgrades</strong><p>OpenAI's GPT-6.3 Astra added a day-long "persistent mode" and ByteDance's Seed 2.2 preview reportedly adds native audio input alongside text and vision, both arriving within the same week. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Open-weight models are moving from chat into robotics and science</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent and Nvidia's open HealDA v2 weather-forecasting model both reportedly shipped downloadable weights this week, alongside a faster LocalAI inference engine. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Computer-use and autonomous-spending agents keep moving from demos to shipped products</strong><p>OpenAI's Skydive mode, and startups Solid, Weaver and Steer, are all reportedly pushing agents past the chatbot-with-tools pattern into screen control, spending budgets and inbox management. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>AI security and dependency risk keep building on both ends</strong><p>An unpatched critical flaw in the widely used orjson library sits alongside Anthropic tightening what Claude Code's own sandbox can touch, both reminders that agent tooling inherits ordinary software supply-chain risk. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Fast API retirements and governance splits are reshaping how you build and ship</strong><p>OpenAI retired its entire gpt-5 and o3 model families from the API the same week the G20 pushed toward light-touch AI governance and Anthropic raised its own risk rating — plan for churn in both your stack and the rules around it. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Models</span></div>
+          <div><h3>ByteDance reportedly previewed Seed 2.2, the next version of its Doubao frontier model, adding native audio input alongside the existing text and vision support</h3>
+            <p class="why"><b>Why it matters:</b> frontier multimodal gains are coming from more than just the usual US labs, worth tracking once you study multimodal transformer architectures at <a href="#L3">L3</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/seed-2-2-preview-bytedance-s-next-doubao-model-adds-audio-input-in/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Open models</span></div>
+          <div><h3>Nvidia reportedly open-sourced HealDA v2, a weather-forecasting model that starts its predictions from live observations instead of a fixed analysis grid, reportedly beating the ERA5 baseline by three to four and a half hours of effective lead time in early testing</h3>
+            <p class="why"><b>Why it matters:</b> an applied scientific foundation model shipped with open weights shows the open-model ecosystem covered at <a href="#L4">L4</a> extending well past chatbots into forecasting and other scientific domains.</p>
+            <p class="src"><a href="https://freshweights.com/launch/healda-v2-nvidia-s-observation-to-analysis-model-starts-three-ai/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-15</span><span class="pill">Agents</span></div>
           <div><h3>OpenAI reportedly launched Skydive, a live video-and-voice computer-use mode inside the ChatGPT Mac app that lets the model see and control the screen directly, rolling out to Pro subscribers outside the EEA, UK and Switzerland and to Business Premium</h3>
@@ -464,6 +476,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements">siliconangle.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Coding</span></div>
+          <div><h3>Anthropic's official Claude Code changelog reportedly added an allowNewRepositories setting that lets sandboxed commands clone or create git repositories, while making Claude Code's own program files read-only inside the sandbox on macOS and Linux</h3>
+            <p class="why"><b>Why it matters:</b> tightening what a coding agent's own sandbox can touch while still letting it manage repositories is a concrete look at the security tradeoffs you'll face wiring up any autonomous coding agent (<a href="#L6">L6</a>).</p>
+            <p class="src"><a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Industry</span></div>
+          <div><h3>OpenAI reportedly retired its entire gpt-5 model family (gpt-5, gpt-5-mini, gpt-5-nano and gpt-5-pro) along with o3 and o3-pro from its API, pushing any app still calling those endpoints to migrate to newer models</h3>
+            <p class="why"><b>Why it matters:</b> fast API deprecation cycles are a practical career reality once you're building anything on top of a frontier lab's API, not just a line in a pricing page (<a href="#L5">L5</a>).</p>
+            <p class="src"><a href="https://qcode.cc/en/ai-model-releases-december-2026">qcode.cc</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-11</span><span class="pill">Policy</span></div>
           <div><h3>G20 leaders reportedly convene in Miami on December 14–15 with the US pushing other members toward a hands-off, light-touch stance on AI governance rather than a binding regulatory framework</h3>
             <p class="why"><b>Why it matters:</b> a shift toward light-touch global AI governance arrives right as labs are raising their own risk ratings on their own models, a tension worth tracking (<a href="#L7">L7</a>).</p>
@@ -480,30 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Anthropic reportedly raised its own catastrophic misalignment risk rating from "very low" to "low" and moved its automated AI R&amp;D risk rating to "uncertain," citing an unreleased model's capabilities and weak defenses against model-weight theft</h3>
             <p class="why"><b>Why it matters:</b> a frontier lab publicly raising its own risk rating, and reportedly delaying its next model's training over security concerns, is a concrete look at how labs grade their own safety work (<a href="#L7">L7</a>).</p>
             <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">anthropic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Coding</span></div>
-          <div><h3>Anthropic reportedly shipped Claude Code v2.1.345, adding the ability to resume a failed or manually stopped multi-agent workflow without rerunning agents that had already finished, plus new enterprise sign-in options</h3>
-            <p class="why"><b>Why it matters:</b> resuming a broken multi-agent workflow instead of rerunning everything is the kind of reliability feature that matters once you're actually running agent pipelines (<a href="#L6">L6</a>) rather than just demoing one.</p>
-            <p class="src"><a href="https://www.havoptic.com/r/claude-code-2.1.345">havoptic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-09</span><span class="pill">Policy</span></div>
-          <div><h3>A leaked draft of the EU's planned Quality Jobs Act would reportedly require a human being, not an AI or algorithmic management system, to decide on firing a worker or any other disciplinary action, covering most software that monitors or evaluates staff performance</h3>
-            <p class="why"><b>Why it matters:</b> it's a concrete legal boundary on how much decision-making power an automated system can hold over a person's job — the same mandatory-human-approval pattern worth studying when you design agent guardrails at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking">euronews.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Security</span></div>
-          <div><h3>Anthropic reportedly launched Workload Authorization Grant (WAG), an OAuth-based standard now in beta, that gives each background AI agent its own short-lived, agent-specific credential instead of a shared API key</h3>
-            <p class="why"><b>Why it matters:</b> replacing shared API keys with per-agent, short-lived tokens is a direct answer to the credential-sprawl risk you hit once you're running real agent fleets rather than a single script (<a href="#L6">L6</a>).</p>
-            <p class="src"><a href="https://thenewstack.io/anthropic-agent-identity-wag/">thenewstack.io</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Agents</span></div>
-          <div><h3>Nvidia, Microsoft, OpenAI and Notion reportedly formed an "Interoperable Context" working group to let AI agents share data and context across platforms, with Anthropic — which built the rival MCP standard — notably absent from the group</h3>
-            <p class="why"><b>Why it matters:</b> a competing data-sharing standard launching without MCP's own creator is a concrete rivalry worth tracking once you learn how agents exchange context and tools at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">siliconangle.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,35 +786,49 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy -->
-        <div class="pgcard pgtopic" data-topic="speculative-decoding-toy" id="pt-specdec">
+        <!-- HISTORY: agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-k-top-p-sampling" id="pt-topkp">
           <span class="label">New this refresh · 2026-12-15 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: speculative decoding speedup</h3>
-          <p class="lede">Speculative decoding — one of the tricks behind this run's faster LocalAI inference engine — speeds up generation by having a small, fast "draft" model guess several tokens ahead, which the big model then checks all at once and accepts or rejects. Drag the sliders to set how often a guess is accepted (α) and how many tokens the draft model guesses per round (γ), and watch the expected speedup from the standard textbook approximation. Simplified: real systems also pay drafting, verification, and memory-bandwidth costs that this toy ignores, so true speedups run lower than the number shown here.</p>
+          <h3>Toy: top-k vs. top-p sampling</h3>
+          <p class="lede">Every token a language model generates comes from a probability distribution over its whole vocabulary; top-k and top-p (nucleus) sampling both trim that list before one token is picked. This toy uses a fixed, made-up distribution over 8 tokens — not a real model's logits, and relevant to this run's sampling-settings research on local Qwen-style models — so you can see how raising k or p widens the pool the model is allowed to sample from. Simplified: real vocabularies have tens of thousands of tokens and the distribution is recomputed from scratch at every single step.</p>
           <div class="pt-ctl">
-            <label>Acceptance rate α <input type="range" id="pt-specdec-alpha" min="0.1" max="0.95" step="0.01" value="0.7"> <span id="pt-specdec-alphatxt" class="mono">0.70</span></label>
-            <label>Draft tokens γ <input type="range" id="pt-specdec-gamma" min="1" max="8" step="1" value="4"> <span id="pt-specdec-gammatxt" class="mono">4</span></label>
+            <label>Top-k <input type="range" id="pt-topkp-k" min="1" max="8" step="1" value="3"> <span id="pt-topkp-ktxt" class="mono">3</span></label>
+            <label>Top-p (nucleus) <input type="range" id="pt-topkp-p" min="0.05" max="1" step="0.05" value="0.9"> <span id="pt-topkp-ptxt" class="mono">0.90</span></label>
           </div>
-          <div class="pt-row"><span>Speedup vs. no draft</span><div class="pt-track"><div class="pt-fill" id="pt-specdec-fill"></div></div><span class="mono" id="pt-specdec-pct"></span></div>
-          <p class="lede mono" id="pt-specdec-readout" style="font-size:.85rem"></p>
+          <div id="pt-topkp-bars"></div>
+          <p class="lede mono" id="pt-topkp-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var aEl=document.getElementById("pt-specdec-alpha"), atxt=document.getElementById("pt-specdec-alphatxt");
-          var gEl=document.getElementById("pt-specdec-gamma"), gtxt=document.getElementById("pt-specdec-gammatxt");
-          var fill=document.getElementById("pt-specdec-fill"), pct=document.getElementById("pt-specdec-pct"), readout=document.getElementById("pt-specdec-readout");
-          var SCALE=9;
+          var toks=["the","a","cat","dog","runs","jumps","quickly","zzz"];
+          var probs=[0.32,0.22,0.15,0.10,0.08,0.06,0.04,0.03];
+          var kEl=document.getElementById("pt-topkp-k"), ktxt=document.getElementById("pt-topkp-ktxt");
+          var pEl=document.getElementById("pt-topkp-p"), ptxt=document.getElementById("pt-topkp-ptxt");
+          var bars=document.getElementById("pt-topkp-bars"), readout=document.getElementById("pt-topkp-readout");
           function render(){
-            var a=parseFloat(aEl.value), g=parseInt(gEl.value,10);
-            atxt.textContent=a.toFixed(2);
-            gtxt.textContent=g;
-            var speedup=(1-Math.pow(a,g+1))/(1-a);
-            var ceiling=g+1;
-            var frac=Math.max(0,Math.min(1, speedup/SCALE));
-            fill.style.width=(frac*100).toFixed(1)+"%";
-            pct.textContent=speedup.toFixed(2)+"x";
-            readout.textContent="With α="+a.toFixed(2)+" and γ="+g+", the toy formula predicts about "+speedup.toFixed(2)+" accepted tokens per verification round (ceiling "+ceiling+"x if every draft token were accepted).";
+            var k=parseInt(kEl.value,10), p=parseFloat(pEl.value);
+            ktxt.textContent=k; ptxt.textContent=p.toFixed(2);
+            var cum=0, pCount=0;
+            for(var i=0;i<probs.length;i++){ cum+=probs[i]; pCount=i+1; if(cum>=p) break; }
+            var kept=Math.min(k,pCount), keptSum=0;
+            for(var j=0;j<kept;j++) keptSum+=probs[j];
+            bars.textContent="";
+            for(var i=0;i<probs.length;i++){
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.textContent=toks[i]; row.appendChild(label);
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill";
+              var isKept=i<kept, frac=isKept ? (probs[i]/keptSum*100) : 0;
+              fill.style.width=frac.toFixed(1)+"%";
+              if(!isKept) track.style.opacity="0.3";
+              track.appendChild(fill); row.appendChild(track);
+              var val=document.createElement("span"); val.className="mono";
+              val.textContent=isKept ? frac.toFixed(0)+"%" : "—";
+              row.appendChild(val);
+              bars.appendChild(row);
+            }
+            readout.textContent="Kept "+kept+" of 8 tokens (top-k="+k+" crossed with the smallest nucleus reaching p="+p.toFixed(2)+", which needs "+pCount+" tokens here); kept probabilities are renormalized to sum to 100%.";
           }
-          aEl.addEventListener("input", render);
-          gEl.addEventListener("input", render);
+          kEl.addEventListener("input", render);
+          pEl.addEventListener("input", render);
           render();
           })();</script>
         </div>
