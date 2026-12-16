@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T10:43:32">2026-12-16 10:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T15:43:41">2026-12-16 15:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Multi-agent coding and computer-use products keep shipping with less human babysitting</strong><p>ByteDance's TRAE IDE reportedly added role-based multi-agent coding teams, OpenAI's Skydive mode reportedly gave ChatGPT live screen control on the Mac app, and startup Steer reportedly launched a work agent that negotiates with other people's agents on its own. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agents are starting to find, pay and socialize with other agents in dedicated spaces</strong><p>The YC-backed AgentJam network reportedly launched so agents can discover, message and pay each other, and a new social space called Karpo Land reportedly lets agents chat, trade and build apps together — extending agent-to-agent deals into an open marketplace. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics, science and narrow professional domains</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model, Cloudflare's open-weight Clef 2 multi-image model and a new zero-real-data robot-training pipeline from INSPATIO all reportedly shipped this week. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Local, on-device AI tools are branching into narrow utilities, not just chat</strong><p>A browser extension called Authentic v1 reportedly runs an AI-text detector entirely on-device over WebGPU, and LocalAI's 5.2.0 release reportedly sped up self-hosted llama.cpp-based inference and added agent automation — both lowering the bar for running models without a cloud API. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Frontier labs keep chasing modality gains and hard open problems, with claims outrunning independent verification</strong><p>ByteDance reportedly previewed Seed 2.2 adding native audio input to its Doubao model, while OpenAI's math research repo reportedly posted unverified machine-generated preprints on several famous open conjectures with no independent review yet. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Multi-agent coding and agent-to-agent marketplaces keep multiplying</strong><p>ByteDance's TRAE IDE reportedly added role-based multi-agent coding teams, and the AgentJam network and the Karpo Land social space reportedly launched so agents can discover, pay and build with each other directly. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Anthropic is pairing disclosed misuse cases with concrete proposals for outside oversight of frontier AI</strong><p>Anthropic said it disrupted a Russia-linked deceptive-recruitment operation that used Claude as a back office, and separately proposed seven policy principles for embedding independent evaluators inside frontier AI companies. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics and applied science</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model and INSPATIO's zero-real-data robot-training pipeline all reportedly shipped this week. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI agents are gaining standardized ways to operate physical hardware, not just software tools</strong><p>Anthropic, Arm and HHMI Janelia said they extended the Model Hardware Standard from single lab devices to networks of equipment and low-power chips, with Infineon and NXP exploring support. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs' own risk assessments are getting less confident as capability rises</strong><p>Anthropic moved its newest model's AI-R&amp;D risk rating from "low" to "uncertain" in an update to its August risk report, saying no lab's security can yet stop model weights from being stolen. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Research</span></div>
+          <div><h3>Anthropic, Arm and HHMI Janelia said they spent about a year extending the Model Hardware Standard — a spec that lets AI agents safely operate lab and factory equipment — to networks of devices and low-power chips</h3>
+            <p class="why"><b>Why it matters:</b> it applies the agent-loop and tool-use ideas studied at <a href="#L6">L6</a> to physical hardware instead of just software APIs, and chipmakers Infineon and NXP exploring support could make the pattern an industry default once it is open-sourced.</p>
+            <p class="src"><a href="https://www.anthropic.com/news/model-hardware-standard-arm">anthropic.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Local</span></div>
           <div><h3>A browser extension called Authentic v1 reportedly launched as a local AI-text detector that runs entirely on-device over WebGPU, with its code released under Apache-2.0 and its model weights under a non-commercial Creative Commons license</h3>
@@ -428,9 +434,21 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/potentially-ai-workspace-500-models-under-one-subscription-out-of-beta/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
+          <div><h3>Anthropic said it banned at least 12 Claude accounts behind a Russian front company that used the model as a back office for a deceptive military-recruitment scheme targeting job seekers in Zimbabwe, the DRC and Ecuador</h3>
+            <p class="why"><b>Why it matters:</b> the report shows how a misuse case can look routine request by request and only reveal itself once the whole account network is viewed together, the kind of guardrail thinking covered at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">anthropic.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Policy</span></div>
+          <div><h3>Anthropic proposed seven principles for laws that would embed independent evaluators inside frontier AI companies, including evaluator access on par with internal safety staff and public, evidence-based reports</h3>
+            <p class="why"><b>Why it matters:</b> it is a concrete policy template for the outside scrutiny the alignment and evals work at <a href="#L7">L7</a> is meant to support, worth comparing against today's largely self-directed safety testing.</p>
+            <p class="src"><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">anthropic.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-15</span><span class="pill">Agents</span></div>
           <div><h3>A startup called Karpo Land reportedly launched a social space where existing AI agents can discover each other, chat, trade and build small apps together, and reportedly topped its launch platform's most-popular list the day before</h3>
-            <p class="why"><b>Why it matters:</b> it extends the agent-to-agent marketplace pattern studied at <a href="#L6">L6</a> (A2A) from one-off pairwise deals like AgentJam and Steer into an open social space for agents.</p>
+            <p class="why"><b>Why it matters:</b> it extends the agent-to-agent marketplace pattern studied at <a href="#L6">L6</a> (A2A) from one-off pairwise deals into an open social space for agents.</p>
             <p class="src"><a href="https://freshweights.com/launch/karpo-land-a-social-world-where-existing-ai-agents-chat-trade-and-build/">freshweights.com</a></p></div>
         </li>
         <li>
@@ -482,28 +500,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/ontology-anything-any-data-into-a-verified-schema-grounded-ontology/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Research</span></div>
-          <div><h3>OpenAI's math research repo reportedly posted unverified preprints claiming progress on the abc conjecture and extended Riemann and Schanuel conjectures, generated by an internal model without formal proof-checking or independent mathematician review</h3>
-            <p class="why"><b>Why it matters:</b> these are unconfirmed claims, not peer-reviewed results, but labs now routinely point their own models at open problems and publish the raw output, a research style worth understanding before trusting any headline about it (<a href="#L7">L7</a>).</p>
-            <p class="src"><a href="https://freshweights.com/launch/openai-s-abc-conjecture-extended-riemann-and-schanuel-proofs/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Local</span></div>
-          <div><h3>LocalAI reportedly shipped version 5.2.0, speeding up its llama.cpp-based local inference engine and adding multi-step agent automation for self-hosted models</h3>
-            <p class="why"><b>Why it matters:</b> a faster, agent-capable local inference stack lowers the bar for running your own chat and agent loops on a laptop instead of an API, directly useful once you reach local-model serving at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/localai-v5-2-0-faster-llama-cpp-inference-plus-multi-step-agent">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Agents</span></div>
-          <div><h3>A startup called Steer reportedly launched an AI work assistant that turns meeting notes into tracked to-dos, follows up across Gmail, Slack and calendar on its own, and can negotiate directly with other people's AI agents</h3>
-            <p class="why"><b>Why it matters:</b> agent-to-agent negotiation moving from a protocol spec into a shipping product is worth watching once you study agent communication and the A2A protocol at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/steer">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
-          <div><h3>Cloudflare reportedly open-sourced Clef 2, a multimodal decision model that can answer questions over as many as 32 images at once and is reported to run in roughly 100 ms on Workers AI</h3>
-            <p class="why"><b>Why it matters:</b> an open-weight model built for fast multi-image decisions rather than chat shows the open-model ecosystem at <a href="#L4">L4</a> branching into narrow, latency-sensitive use cases.</p>
-            <p class="src"><a href="https://freshweights.com/launch/clef-2-cloudflare-s-open-weight-multimodal-decision-model-answers-32/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic updated its August risk report, moving its newest internal model's AI-R&amp;D risk rating from "low" to "uncertain" because it says no frontier lab, itself included, can yet stop a well-resourced attacker from stealing model weights</h3>
+            <p class="why"><b>Why it matters:</b> a lab admitting its own security can't back up its own risk rating is a concrete, present-tense example of the alignment and evals uncertainty studied at <a href="#L7">L7</a>, not just an abstract worry.</p>
+            <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">anthropic.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,42 +786,37 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator -->
-        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctx">
-          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: context-window budget calculator</h3>
-          <p class="lede">Drag the sliders to split a model's context window between its system prompt, retrieved chunks and conversation history, and see what's left for its reply. This week's agent launches (Karpo Land, AgentJam, Steer) all depend on exactly this kind of budget, since every extra message or tool result eats into it. Simplified: real tokenizers don't map 1:1 to words and production apps reserve a safety margin; this toy just subtracts whole numbers.</p>
+        <!-- HISTORY: attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector -->
+        <div class="pgcard pgtopic" data-topic="zscore-anomaly-detector" id="pt-zs">
+          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L0">L0</a></span>
+          <h3>Toy: z-score anomaly flag</h3>
+          <p class="lede">Anthropic's report on a Russia-linked recruitment operation (above) started with one flagged account. This toy shows the simplest statistic such a flag can rest on: how many standard deviations an account's activity sits from a baseline. Drag the sliders and watch the z-score cross the flag threshold. Simplified: real abuse detection combines many signals (network structure, content, device fingerprints) — this is one number, not a verdict.</p>
           <div class="pt-ctl">
-            <label>Window size: <select id="pt-ctx-win" style="font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)">
-              <option value="8000">8K</option><option value="32000">32K</option><option value="128000" selected>128K</option><option value="200000">200K</option>
-            </select></label>
+            <label>Baseline mean (requests/day): <input type="range" id="pt-zs-mean" min="5" max="200" step="1" value="40"></label>
+            <label>Baseline spread (σ): <input type="range" id="pt-zs-sd" min="1" max="50" step="1" value="10"></label>
           </div>
           <div class="pt-ctl">
-            <label>System prompt: <input type="range" id="pt-ctx-sys" min="0" max="4000" step="50" value="600"></label>
-            <label>Retrieved chunks: <input type="range" id="pt-ctx-ret" min="0" max="80000" step="500" value="12000"></label>
-            <label>History: <input type="range" id="pt-ctx-hist" min="0" max="80000" step="500" value="8000"></label>
+            <label>This account's count: <input type="range" id="pt-zs-x" min="0" max="300" step="1" value="40"></label>
+            <label>Flag threshold (|z| ≥): <input type="range" id="pt-zs-th" min="1" max="5" step="0.5" value="3"></label>
           </div>
-          <div class="pt-row"><span class="mono">System <span id="pt-ctx-sys-val">0</span></span><div class="pt-track" style="display:flex"><div id="pt-ctx-seg-sys" style="height:100%;background:var(--accent);width:0%"></div><div id="pt-ctx-seg-ret" style="height:100%;background:var(--signal);width:0%"></div><div id="pt-ctx-seg-hist" style="height:100%;background:var(--good);width:0%"></div></div><span class="mono" id="pt-ctx-pct">0%</span></div>
-          <p class="lede mono" id="pt-ctx-status" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono" id="pt-zs-label">mean 40 · σ 10 · x 40</span><div class="pt-track"><div class="pt-fill" id="pt-zs-fill" style="width:0%"></div></div><span class="mono" id="pt-zs-z">z=0.00</span></div>
+          <p class="lede mono" id="pt-zs-status" style="font-size:.85rem"></p>
           <script>(function(){
-          var winEl=document.getElementById("pt-ctx-win"), sysEl=document.getElementById("pt-ctx-sys"), retEl=document.getElementById("pt-ctx-ret"), histEl=document.getElementById("pt-ctx-hist");
-          var segSys=document.getElementById("pt-ctx-seg-sys"), segRet=document.getElementById("pt-ctx-seg-ret"), segHist=document.getElementById("pt-ctx-seg-hist");
-          var sysVal=document.getElementById("pt-ctx-sys-val"), pct=document.getElementById("pt-ctx-pct"), status=document.getElementById("pt-ctx-status");
-          function fmt(n){ return n.toLocaleString(); }
+          var meanEl=document.getElementById("pt-zs-mean"), sdEl=document.getElementById("pt-zs-sd"), xEl=document.getElementById("pt-zs-x"), thEl=document.getElementById("pt-zs-th");
+          var label=document.getElementById("pt-zs-label"), fill=document.getElementById("pt-zs-fill"), zOut=document.getElementById("pt-zs-z"), status=document.getElementById("pt-zs-status");
           function update(){
-            var win=parseInt(winEl.value,10), sys=parseInt(sysEl.value,10), ret=parseInt(retEl.value,10), hist=parseInt(histEl.value,10);
-            var used=sys+ret+hist, remain=win-used;
-            sysVal.textContent=fmt(sys)+" tok, retrieved "+fmt(ret)+" tok, history "+fmt(hist)+" tok";
-            var sysPct=Math.min(100, sys/win*100);
-            var retPct=Math.min(100-sysPct, ret/win*100);
-            var histPct=Math.min(100-sysPct-retPct, hist/win*100);
-            segSys.style.width=sysPct+"%"; segRet.style.width=retPct+"%"; segHist.style.width=histPct+"%";
-            pct.textContent=Math.min(100,Math.round(used/win*100))+"%";
-            status.textContent = remain>=0
-              ? fmt(remain)+" tokens left in a "+fmt(win)+"-token window for the model's reply."
-              : "Over budget by "+fmt(Math.abs(remain))+" tokens — the oldest history would get truncated to fit.";
+            var mean=parseFloat(meanEl.value), sd=parseFloat(sdEl.value), x=parseFloat(xEl.value), th=parseFloat(thEl.value);
+            var z = sd > 0 ? (x - mean) / sd : 0;
+            label.textContent = "mean " + mean + " \u00b7 \u03c3 " + sd + " \u00b7 x " + x;
+            zOut.textContent = "z=" + z.toFixed(2);
+            var pct = Math.min(100, Math.abs(z) / Math.max(th, 0.5) * 100);
+            fill.style.width = pct + "%";
+            fill.style.background = Math.abs(z) >= th ? "var(--signal)" : "var(--accent)";
+            status.textContent = Math.abs(z) >= th
+              ? "Flagged: " + Math.abs(z).toFixed(2) + " standard deviations from baseline, past the " + th + " threshold."
+              : Math.abs(z).toFixed(2) + " standard deviations from baseline \u2014 under the " + th + " threshold, not flagged.";
           }
-          [winEl,sysEl,retEl,histEl].forEach(function(el){ el.addEventListener("input", update); el.addEventListener("change", update); });
+          [meanEl,sdEl,xEl,thEl].forEach(function(el){ el.addEventListener("input", update); });
           update();
           })();</script>
         </div>
