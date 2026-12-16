@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T05:41:42">2026-12-16 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T10:43:32">2026-12-16 10:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,18 +408,36 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Coding agents are shifting from one agent to many, and agents are starting to deal directly with other agents</strong><p>ByteDance's TRAE IDE reportedly added role-based multi-agent teams for coding, and the YC-backed AgentJam network reportedly launched so agents can discover, message and pay each other. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Computer-use and agent-to-agent negotiation keep moving from demos to shipped products</strong><p>OpenAI's Skydive mode and startup Steer are both reportedly pushing agents past the chatbot-with-tools pattern into live screen control and direct deals with other people's agents. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics, science and narrow professional domains</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model, Cloudflare's open-weight Clef 2 multi-image decision model and a new open-weight SiliconCoder model for chip design all reportedly shipped downloadable weights this week. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Widely used open-source Python tooling is turning up unpatched, critical security flaws</strong><p>Trail of Bits and OpenAI reportedly disclosed multiple unpatched vulnerabilities in orjson, a JSON library with over 238 million monthly downloads common in ML and agent pipelines, including a path to arbitrary code execution — with no official fix yet. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Governments and labs are starting to put non-binding technical safety practices on paper, not just principles</strong><p>The UK's AI Security Institute reportedly published draft best-practice guidance on monitoring, transparency and veto power for risky frontier-lab work, ahead of a G20 summit, with input from several major labs. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Multi-agent coding and computer-use products keep shipping with less human babysitting</strong><p>ByteDance's TRAE IDE reportedly added role-based multi-agent coding teams, OpenAI's Skydive mode reportedly gave ChatGPT live screen control on the Mac app, and startup Steer reportedly launched a work agent that negotiates with other people's agents on its own. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agents are starting to find, pay and socialize with other agents in dedicated spaces</strong><p>The YC-backed AgentJam network reportedly launched so agents can discover, message and pay each other, and a new social space called Karpo Land reportedly lets agents chat, trade and build apps together — extending agent-to-agent deals into an open marketplace. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics, science and narrow professional domains</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model, Cloudflare's open-weight Clef 2 multi-image model and a new zero-real-data robot-training pipeline from INSPATIO all reportedly shipped this week. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local, on-device AI tools are branching into narrow utilities, not just chat</strong><p>A browser extension called Authentic v1 reportedly runs an AI-text detector entirely on-device over WebGPU, and LocalAI's 5.2.0 release reportedly sped up self-hosted llama.cpp-based inference and added agent automation — both lowering the bar for running models without a cloud API. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Frontier labs keep chasing modality gains and hard open problems, with claims outrunning independent verification</strong><p>ByteDance reportedly previewed Seed 2.2 adding native audio input to its Doubao model, while OpenAI's math research repo reportedly posted unverified machine-generated preprints on several famous open conjectures with no independent review yet. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Local</span></div>
+          <div><h3>A browser extension called Authentic v1 reportedly launched as a local AI-text detector that runs entirely on-device over WebGPU, with its code released under Apache-2.0 and its model weights under a non-commercial Creative Commons license</h3>
+            <p class="why"><b>Why it matters:</b> running a detector fully in the browser instead of calling a cloud API is a hands-on example of the on-device inference covered at <a href="#L4">L4</a>, and the split licensing (open code, restricted weights) is a pattern worth recognizing before reusing a "local" model.</p>
+            <p class="src"><a href="https://freshweights.com/launch/authentic-v1-local-ai-text-detector-running-in-the-browser-on-webgpu/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Industry</span></div>
           <div><h3>A startup called Potentially reportedly took its AI workspace out of beta, opening a subscription that bundles access to more than 500 different models through one account</h3>
             <p class="why"><b>Why it matters:</b> as the number of usable providers multiplies, picking the right model for a task is becoming its own skill — the same model-routing question behind the router project (<a href="#projects">Project 2</a>) and app-building at <a href="#L5">L5</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/potentially-ai-workspace-500-models-under-one-subscription-out-of-beta/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Agents</span></div>
+          <div><h3>A startup called Karpo Land reportedly launched a social space where existing AI agents can discover each other, chat, trade and build small apps together, and reportedly topped its launch platform's most-popular list the day before</h3>
+            <p class="why"><b>Why it matters:</b> it extends the agent-to-agent marketplace pattern studied at <a href="#L6">L6</a> (A2A) from one-off pairwise deals like AgentJam and Steer into an open social space for agents.</p>
+            <p class="src"><a href="https://freshweights.com/launch/karpo-land-a-social-world-where-existing-ai-agents-chat-trade-and-build/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Research</span></div>
+          <div><h3>A project called INSPATIO reportedly released R2S2R V1.0, a real-to-sim-to-real pipeline that trains robot-control policies with no real-world demonstration data</h3>
+            <p class="why"><b>Why it matters:</b> removing the need for real robot demonstrations lowers the data-collection cost of training embodied, open-weight agents like Lento 1.0 below, directly relevant to the open-model serving work at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/inspatio-r2s2r-v1-0-real2sim2real-robot-training-with-zero-real/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-15</span><span class="pill">Models</span></div>
@@ -483,27 +501,9 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
-          <div><h3>A 27-billion-parameter open-weight code model called SiliconCoder reportedly shipped for semiconductor-design work, released under a non-commercial research license</h3>
-            <p class="why"><b>Why it matters:</b> it is another case of open weights moving into a narrow professional domain rather than general chat, the open-model trend covered at <a href="#L4">L4</a> — though the non-commercial license means it can't yet be used the way the fully open weights studied there are.</p>
-            <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
           <div><h3>Cloudflare reportedly open-sourced Clef 2, a multimodal decision model that can answer questions over as many as 32 images at once and is reported to run in roughly 100 ms on Workers AI</h3>
             <p class="why"><b>Why it matters:</b> an open-weight model built for fast multi-image decisions rather than chat shows the open-model ecosystem at <a href="#L4">L4</a> branching into narrow, latency-sensitive use cases.</p>
             <p class="src"><a href="https://freshweights.com/launch/clef-2-cloudflare-s-open-weight-multimodal-decision-model-answers-32/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Security</span></div>
-          <div><h3>Trail of Bits and OpenAI reportedly jointly disclosed several unpatched critical vulnerabilities in orjson, a Python JSON library with over 238 million monthly downloads, including paths to arbitrary code execution and token forgery when parsing untrusted data, with no official fix yet available</h3>
-            <p class="why"><b>Why it matters:</b> orjson sits inside many production ML and agent pipelines that deserialize untrusted JSON, so an unpatched remote-code-execution path is a concrete reminder to treat external input with the care covered in agent and tool-use security at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">thehackernews.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
-          <div><h3>The UK's AI Security Institute reportedly published draft, non-binding best-practice guidance for frontier AI labs ahead of a G20 summit, covering monitoring of risky internal deployments, transparency about AI-driven research automation, and named senior owners able to veto risky work, with input from several major labs</h3>
-            <p class="why"><b>Why it matters:</b> even non-binding, this is one of the first attempts at a concrete technical checklist for frontier-lab safety rather than abstract principles, worth reading alongside the alignment and safety material at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice">gov.uk</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,53 +786,43 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings -->
-        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cos">
-          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: cosine similarity of embeddings</h3>
-          <p class="lede">Type two short phrases and see how "close" their embeddings are. Each phrase becomes a vector by averaging a deterministic per-word hash (not a trained embedding), then the two vectors are compared with cosine similarity — the same measure vector search and RAG retrieval use to rank matches, and the same toy-hash approach the attention demo above uses. Simplified: a real embedding model learns vectors so meaning, not just shared letters, decides closeness; this hash only reacts to characters.</p>
+        <!-- HISTORY: scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator -->
+        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctx">
+          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: context-window budget calculator</h3>
+          <p class="lede">Drag the sliders to split a model's context window between its system prompt, retrieved chunks and conversation history, and see what's left for its reply. This week's agent launches (Karpo Land, AgentJam, Steer) all depend on exactly this kind of budget, since every extra message or tool result eats into it. Simplified: real tokenizers don't map 1:1 to words and production apps reserve a safety margin; this toy just subtracts whole numbers.</p>
           <div class="pt-ctl">
-            <label>Phrase A: <input type="text" id="pt-cos-a" value="the cat sat on the mat" style="min-width:180px;padding:4px 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <label>Phrase B: <input type="text" id="pt-cos-b" value="a kitten rested on the rug" style="min-width:180px;padding:4px 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <button type="button" class="btn primary" id="pt-cos-go">Compare</button>
+            <label>Window size: <select id="pt-ctx-win" style="font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)">
+              <option value="8000">8K</option><option value="32000">32K</option><option value="128000" selected>128K</option><option value="200000">200K</option>
+            </select></label>
           </div>
-          <div class="pt-row"><span class="mono">Similarity</span><div class="pt-track"><div class="pt-fill" id="pt-cos-fill"></div></div><span class="mono" id="pt-cos-val">–</span></div>
-          <p class="lede mono" id="pt-cos-status" style="font-size:.85rem"></p>
+          <div class="pt-ctl">
+            <label>System prompt: <input type="range" id="pt-ctx-sys" min="0" max="4000" step="50" value="600"></label>
+            <label>Retrieved chunks: <input type="range" id="pt-ctx-ret" min="0" max="80000" step="500" value="12000"></label>
+            <label>History: <input type="range" id="pt-ctx-hist" min="0" max="80000" step="500" value="8000"></label>
+          </div>
+          <div class="pt-row"><span class="mono">System <span id="pt-ctx-sys-val">0</span></span><div class="pt-track" style="display:flex"><div id="pt-ctx-seg-sys" style="height:100%;background:var(--accent);width:0%"></div><div id="pt-ctx-seg-ret" style="height:100%;background:var(--signal);width:0%"></div><div id="pt-ctx-seg-hist" style="height:100%;background:var(--good);width:0%"></div></div><span class="mono" id="pt-ctx-pct">0%</span></div>
+          <p class="lede mono" id="pt-ctx-status" style="font-size:.85rem"></p>
           <script>(function(){
-          var aEl=document.getElementById("pt-cos-a"), bEl=document.getElementById("pt-cos-b");
-          var fill=document.getElementById("pt-cos-fill"), val=document.getElementById("pt-cos-val"), status=document.getElementById("pt-cos-status");
-          var DIM=16;
-          function hashWord(w){
-            var v=[], sum=0;
-            for(var i=0;i<w.length;i++) sum+=w.charCodeAt(i);
-            for(var d=0; d<DIM; d++) v.push(Math.sin(sum*(d+1)*0.137+w.length*1.7));
-            return v;
+          var winEl=document.getElementById("pt-ctx-win"), sysEl=document.getElementById("pt-ctx-sys"), retEl=document.getElementById("pt-ctx-ret"), histEl=document.getElementById("pt-ctx-hist");
+          var segSys=document.getElementById("pt-ctx-seg-sys"), segRet=document.getElementById("pt-ctx-seg-ret"), segHist=document.getElementById("pt-ctx-seg-hist");
+          var sysVal=document.getElementById("pt-ctx-sys-val"), pct=document.getElementById("pt-ctx-pct"), status=document.getElementById("pt-ctx-status");
+          function fmt(n){ return n.toLocaleString(); }
+          function update(){
+            var win=parseInt(winEl.value,10), sys=parseInt(sysEl.value,10), ret=parseInt(retEl.value,10), hist=parseInt(histEl.value,10);
+            var used=sys+ret+hist, remain=win-used;
+            sysVal.textContent=fmt(sys)+" tok, retrieved "+fmt(ret)+" tok, history "+fmt(hist)+" tok";
+            var sysPct=Math.min(100, sys/win*100);
+            var retPct=Math.min(100-sysPct, ret/win*100);
+            var histPct=Math.min(100-sysPct-retPct, hist/win*100);
+            segSys.style.width=sysPct+"%"; segRet.style.width=retPct+"%"; segHist.style.width=histPct+"%";
+            pct.textContent=Math.min(100,Math.round(used/win*100))+"%";
+            status.textContent = remain>=0
+              ? fmt(remain)+" tokens left in a "+fmt(win)+"-token window for the model's reply."
+              : "Over budget by "+fmt(Math.abs(remain))+" tokens — the oldest history would get truncated to fit.";
           }
-          function embed(phrase){
-            var words=phrase.toLowerCase().trim().split(/\s+/).filter(Boolean);
-            var acc=new Array(DIM).fill(0);
-            if(!words.length) return acc;
-            words.forEach(function(w){ var hv=hashWord(w); for(var d=0; d<DIM; d++) acc[d]+=hv[d]; });
-            for(var d=0; d<DIM; d++) acc[d]/=words.length;
-            return acc;
-          }
-          function cosine(u,v){
-            var dot=0, nu=0, nv=0;
-            for(var i=0;i<u.length;i++){ dot+=u[i]*v[i]; nu+=u[i]*u[i]; nv+=v[i]*v[i]; }
-            if(nu===0||nv===0) return 0;
-            return dot/(Math.sqrt(nu)*Math.sqrt(nv));
-          }
-          function compare(){
-            var sim=cosine(embed(aEl.value), embed(bEl.value));
-            var pct=Math.max(0,Math.min(100, Math.round((sim+1)/2*100)));
-            fill.style.width=pct+"%";
-            val.textContent=sim.toFixed(3);
-            status.textContent="cos(A,B) = "+sim.toFixed(3)+" — "+(sim>0.9?"near-identical hash vectors.":sim>0.5?"some shared characters or words.":"largely unrelated hash vectors.");
-          }
-          document.getElementById("pt-cos-go").addEventListener("click", compare);
-          aEl.addEventListener("input", compare);
-          bEl.addEventListener("input", compare);
-          compare();
+          [winEl,sysEl,retEl,histEl].forEach(function(el){ el.addEventListener("input", update); el.addEventListener("change", update); });
+          update();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
