@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-15T19:42:07">2026-12-15 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T00:43:28">2026-12-16 00:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,10 +409,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Coding agents are shifting from one agent to many, and agents are starting to deal directly with other agents</strong><p>ByteDance's TRAE IDE reportedly added role-based multi-agent teams for coding, and the YC-backed AgentJam network reportedly launched so agents can discover, message and pay each other. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs are mixing big flagship launches with quiet incremental checkpoint refreshes</strong><p>OpenAI's GPT-6.3 Astra flagship launch sits alongside a reportedly quiet DeepSeek-V4.1-Flash-1214 API refresh the same week, a reminder that "the model" behind an API call keeps shifting under you. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Computer-use and autonomous-spending agents keep moving from demos to shipped products</strong><p>OpenAI's Skydive mode, and startups Solid and Steer, are all reportedly pushing agents past the chatbot-with-tools pattern into screen control, spending budgets and inbox management. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics, science and narrow decision-making</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model and Cloudflare's open-weight Clef 2 multi-image decision model all reportedly shipped downloadable weights this week. → <a href="#L4">L4</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Computer-use and autonomous-spending agents keep moving from demos to shipped products</strong><p>OpenAI's Skydive mode, and startups Solid, Weaver and Steer, are all reportedly pushing agents past the chatbot-with-tools pattern into screen control, spending budgets and inbox management. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Labs are pointing their own models at unsolved research problems and publishing the raw, unverified output</strong><p>OpenAI's math research repo reportedly posted unverified model-generated preprints on long-open conjectures with no formal proof-checking — a research style worth understanding skeptically before trusting any headline about it. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Widely used open-source Python tooling is turning up unpatched, critical security flaws</strong><p>Trail of Bits and OpenAI reportedly disclosed multiple unpatched vulnerabilities in orjson, a JSON library with over 238 million monthly downloads common in ML and agent pipelines, including a path to arbitrary code execution — with no official fix yet. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Governments and labs are starting to put non-binding technical safety practices on paper, not just principles</strong><p>The UK's AI Security Institute reportedly published draft best-practice guidance on monitoring, transparency and veto power for risky frontier-lab work, ahead of a G20 summit, with input from several major labs. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -494,16 +494,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/weaver-a-proactive-ai-agent-for-email-and-messaging-that-turns-threads/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
-          <div><h3>A project called SiliconCoder reportedly released a 27-billion-parameter open-weight code model tuned specifically for chip-design tasks, publishing its weights on December 12</h3>
-            <p class="why"><b>Why it matters:</b> open-weight coding models are starting to specialize into narrow engineering niches rather than staying general-purpose chat models, a fragmentation worth watching alongside the open-model serving skills at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Security</span></div>
+          <div><h3>Trail of Bits and OpenAI reportedly jointly disclosed several unpatched critical vulnerabilities in orjson, a Python JSON library with over 238 million monthly downloads, including paths to arbitrary code execution and token forgery when parsing untrusted data, with no official fix yet available</h3>
+            <p class="why"><b>Why it matters:</b> orjson sits inside many production ML and agent pipelines that deserialize untrusted JSON, so an unpatched remote-code-execution path is a concrete reminder to treat external input with the care covered in agent and tool-use security at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">thehackernews.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Models</span></div>
-          <div><h3>OpenAI reportedly shipped GPT-6.3 Astra, its new flagship model, adding a "persistent mode" that can stay on one problem for over a day, roughly 25% faster API responses, and tripled usage limits for Plus, Pro and Business subscribers</h3>
-            <p class="why"><b>Why it matters:</b> a model built to run unsupervised for more than a day pushes the agent-loop ideas you study at L6 from a demo toward something closer to a long-running worker.</p>
-            <p class="src"><a href="https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements">siliconangle.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
+          <div><h3>The UK's AI Security Institute reportedly published draft, non-binding best-practice guidance for frontier AI labs ahead of a G20 summit, covering monitoring of risky internal deployments, transparency about AI-driven research automation, and named senior owners able to veto risky work, with input from several major labs</h3>
+            <p class="why"><b>Why it matters:</b> even non-binding, this is one of the first attempts at a concrete technical checklist for frontier-lab safety rather than abstract principles, worth reading alongside the alignment and safety material at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice">gov.uk</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,58 +786,63 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: cosine-similarity-embeddings, context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter -->
-        <div class="pgcard pgtopic" data-topic="agent-loop-step-counter" id="pt-al">
-          <span class="label">New this refresh · 2026-12-15 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: an agent loop's step budget</h3>
-          <p class="lede">An agent loop repeats observe → think → act until a goal is reached or a step budget runs out — the kind of guardrail behind this run's multi-agent coding teams and agent-to-agent marketplaces, which need some limit to stop a runaway loop. Drag the sliders, then press Step or Run to see efficiency and budget trade off. This toy fakes "progress toward goal" as one noisy number; a real agent's progress is rarely this smooth or this easy to measure.</p>
+        <!-- HISTORY: context-window-budget-calculator, bpe-tokenizer-merges, scaling-law-curve, attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing -->
+        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
+          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: mixture-of-experts routing</h3>
+          <p class="lede">A mixture-of-experts layer has many "expert" sub-networks but only runs a few per token — how models like this week's DeepSeek checkpoint stay cheap to run despite a huge total parameter count. Set the expert count and how many experts each token activates (top-k), then route tokens and watch load build up per expert. This toy picks experts with random gating scores; a real router learns which expert fits which token, and labs add a separate loss just to keep load balanced.</p>
           <div class="pt-ctl">
-            <label>Step efficiency: <span id="pt-al-eff-val">10</span>%<input type="range" id="pt-al-eff" min="2" max="25" step="1" value="10"></label>
-            <label>Step budget: <span id="pt-al-budget-val">10</span><input type="range" id="pt-al-budget" min="3" max="30" step="1" value="10"></label>
+            <label>Experts: <span id="pt-moe-n-val">6</span><input type="range" id="pt-moe-n" min="2" max="8" step="1" value="6"></label>
+            <label>Top-k per token: <span id="pt-moe-k-val">2</span><input type="range" id="pt-moe-k" min="1" max="4" step="1" value="2"></label>
           </div>
-          <div class="pt-row"><span class="mono">Goal progress</span><div class="pt-track"><div class="pt-fill" id="pt-al-fill" style="width:0%"></div></div><span class="mono" id="pt-al-pct">0%</span></div>
+          <div id="pt-moe-bars"></div>
           <div class="pt-ctl">
-            <button type="button" class="btn primary" id="pt-al-step">Step</button>
-            <button type="button" class="btn" id="pt-al-run">Run to budget</button>
-            <button type="button" class="btn" id="pt-al-reset">Reset</button>
+            <button type="button" class="btn primary" id="pt-moe-route">Route next token</button>
+            <button type="button" class="btn" id="pt-moe-reset">Reset</button>
           </div>
-          <p class="lede mono" id="pt-al-status" style="font-size:.85rem"></p>
+          <p class="lede mono" id="pt-moe-status" style="font-size:.85rem"></p>
           <script>(function(){
-          var effEl=document.getElementById("pt-al-eff"), effVal=document.getElementById("pt-al-eff-val");
-          var budEl=document.getElementById("pt-al-budget"), budVal=document.getElementById("pt-al-budget-val");
-          var fill=document.getElementById("pt-al-fill"), pct=document.getElementById("pt-al-pct");
-          var status=document.getElementById("pt-al-status");
-          var running=false, progress=0, steps=0, done=false;
+          var nEl=document.getElementById("pt-moe-n"), nVal=document.getElementById("pt-moe-n-val");
+          var kEl=document.getElementById("pt-moe-k"), kVal=document.getElementById("pt-moe-k-val");
+          var bars=document.getElementById("pt-moe-bars"), status=document.getElementById("pt-moe-status");
+          var load=[], tokens=0;
+          function clampK(){ if(Number(kEl.value)>Number(nEl.value)){ kEl.value=nEl.value; } kVal.textContent=kEl.value; }
           function render(){
-            var budget=Number(budEl.value);
-            fill.style.width=Math.min(100,progress)+"%";
-            pct.textContent=Math.min(100,Math.round(progress))+"%";
-            if(done){ status.textContent="Step "+steps+"/"+budget+" — goal reached after "+steps+" step(s)."; }
-            else if(steps>=budget){ status.textContent="Step "+steps+"/"+budget+" — stopped: step budget exceeded before the goal was reached."; }
-            else { status.textContent="Step "+steps+"/"+budget+" — in progress."; }
+            while(bars.firstChild) bars.removeChild(bars.firstChild);
+            var max=Math.max(1,load.reduce(function(a,b){return Math.max(a,b);},0));
+            for(var i=0;i<load.length;i++){
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.className="mono"; label.textContent="Expert "+(i+1);
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill"; fill.style.width=Math.round((load[i]/max)*100)+"%";
+              track.appendChild(fill);
+              var count=document.createElement("span"); count.className="mono"; count.textContent=load[i];
+              row.appendChild(label); row.appendChild(track); row.appendChild(count);
+              bars.appendChild(row);
+            }
           }
-          function step(){
-            var budget=Number(budEl.value);
-            if(done||steps>=budget) return;
-            progress+=Number(effEl.value)*(0.6+Math.random()*0.4);
-            steps++;
-            if(progress>=100){ progress=100; done=true; }
+          function reset(){
+            load=new Array(Number(nEl.value)).fill(0);
+            tokens=0;
             render();
+            status.textContent="No tokens routed yet.";
           }
-          document.getElementById("pt-al-step").addEventListener("click", step);
-          document.getElementById("pt-al-reset").addEventListener("click", function(){ progress=0; steps=0; done=false; running=false; render(); });
-          document.getElementById("pt-al-run").addEventListener("click", function(){
-            if(running) return;
-            running=true;
-            var budget=Number(budEl.value);
-            var iv=setInterval(function(){
-              step();
-              if(done||steps>=budget){ clearInterval(iv); running=false; }
-            }, 180);
-          });
-          effEl.addEventListener("input", function(){ effVal.textContent=effEl.value; });
-          budEl.addEventListener("input", function(){ budVal.textContent=budEl.value; });
-          render();
+          function route(){
+            var n=Number(nEl.value), k=Number(kEl.value);
+            var scores=[];
+            for(var i=0;i<n;i++) scores.push({i:i, s:Math.random()});
+            scores.sort(function(a,b){return b.s-a.s;});
+            var picked=[];
+            for(var j=0;j<k;j++){ load[scores[j].i]++; picked.push(scores[j].i+1); }
+            tokens++;
+            render();
+            status.textContent="Token "+tokens+" routed to expert(s): "+picked.join(", ")+".";
+          }
+          nEl.addEventListener("input", function(){ nVal.textContent=nEl.value; clampK(); reset(); });
+          kEl.addEventListener("input", clampK);
+          document.getElementById("pt-moe-route").addEventListener("click", route);
+          document.getElementById("pt-moe-reset").addEventListener("click", reset);
+          reset();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
