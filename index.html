@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T19:42:03">2026-12-16 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-17T00:43:52">2026-12-17 00:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Multi-agent coding and agent-to-agent marketplaces keep multiplying</strong><p>ByteDance's TRAE IDE reportedly added role-based multi-agent coding teams, and the AgentJam network and the Karpo Land social space reportedly launched so agents can discover, pay and build with each other directly. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Anthropic is pairing disclosed misuse cases with concrete proposals for outside oversight of frontier AI</strong><p>Anthropic said it disrupted a Russia-linked deceptive-recruitment operation that used Claude as a back office, and separately proposed seven policy principles for embedding independent evaluators inside frontier AI companies. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics and applied science</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model and INSPATIO's zero-real-data robot-training pipeline all reportedly shipped this week. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI agents are gaining standardized ways to operate physical hardware, not just software tools</strong><p>Anthropic, Arm and HHMI Janelia said they extended the Model Hardware Standard from single lab devices to networks of equipment and low-power chips, with Infineon and NXP exploring support. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Coding agents are gaining protocol-level hooks into MCP servers and running far more subagents at once</strong><p>Claude Code's December 16 release added an opt-in beta for subscribing to live MCP server events and raised the default concurrent-subagent limit from 20 to 64, pointing toward heavier, more event-driven agent orchestration. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Independent oversight of frontier AI is moving from principle to practice</strong><p>The UK AI Security Institute published its first voluntary technical best practices for frontier labs days after Anthropic proposed seven policy principles for embedding independent evaluators — both aimed at the same oversight gap. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent-to-agent marketplaces and multi-agent research teams keep multiplying</strong><p>Perplexity's new open-weight Hydra 1 Flash ships with a multi-agent research harness, and the Karpo Land social space launched so existing AI agents can discover, trade and build with each other directly. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>SiliconCoder's chip-design code model, Nvidia's open HealDA v2 weather model and Perplexity's 321-billion-parameter Hydra 1 Flash research model all shipped open weights aimed at specialized use cases. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI-chip export-control enforcement is escalating into criminal prosecutions</strong><p>The US Justice Department's December 8 indictment ties a Chinese CEO to financing Megaspeed's alleged diversion of Nvidia chips to China, adding a defendant to a smuggling case first charged in March. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Robotics foundation models are chasing longer task horizons the same way chat models chase longer context</strong><p>Physical Intelligence's pi1 reportedly extends its predecessor's physical task horizon from 39 seconds to about 6.5 minutes, echoing the robot-control gains from INSPATIO and Lento 1.0 this month. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Open models</span></div>
+          <div><h3>Perplexity reportedly released its first open-weight model, Hydra 1 Flash, a 321-billion-parameter mixture-of-experts model shipped under the MIT license with an Apache-2.0 multi-agent research harness</h3>
+            <p class="why"><b>Why it matters:</b> a major consumer AI company open-weighting a model this large, built specifically for multi-agent research teams, is a concrete look at the open-model serving skills at <a href="#L4">L4</a> and the agent-orchestration ideas at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/perplexity-hydra-1-flash-321b-open-weight-model-trained-for-teams-of/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Research</span></div>
+          <div><h3>Physical Intelligence reportedly previewed pi1, an action-native robot foundation model the company says extends the physical task horizon its predecessor could handle from 39 seconds to roughly 6.5 minutes, with no public weights and partner-only API access</h3>
+            <p class="why"><b>Why it matters:</b> longer task horizons are the same scaling problem agent builders face at <a href="#L6">L6</a>, just applied to a robot's physical actions instead of a chat session, and the company-reported, unreplicated numbers are a reminder to read benchmark claims critically.</p>
+            <p class="src"><a href="https://freshweights.com/launch/physical-intelligence-pi1-action-native-robot-foundation-model-with-10x/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Coding</span></div>
           <div><h3>Claude Code's December 16 release (2.1.349) added an opt-in beta for subscribing to live events from MCP servers, a built-in plugin that searches the Claude API docs, and raised the default concurrent-subagent limit from 20 to 64</h3>
@@ -476,34 +488,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/healda-v2-nvidia-s-observation-to-analysis-model-starts-three-ai/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Agents</span></div>
-          <div><h3>OpenAI reportedly launched Skydive, a live video-and-voice computer-use mode inside the ChatGPT Mac app that lets the model see and control the screen directly, rolling out to Pro subscribers outside the EEA, UK and Switzerland and to Business Premium</h3>
-            <p class="why"><b>Why it matters:</b> a mainstream chat app shipping always-on computer control is a real-world version of the agent-loop and tool-use ideas studied at <a href="#L6">L6</a>, and its region and platform limits show how compute-heavy these agents still are to ship broadly.</p>
-            <p class="src"><a href="https://freshweights.com/launch/openai-skydive-live-video-voice-control-of-a-mac-inside-chatgpt/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
+          <div><h3>A 27-billion-parameter open-weight code model called SiliconCoder reportedly released weights for generating chip-design languages such as RTL, VHDL and SPICE netlists, under a non-commercial research license</h3>
+            <p class="why"><b>Why it matters:</b> it's a narrow but concrete example of fine-tuning an open-weight model for a specialized domain, the same local-serving skills covered at <a href="#L4">L4</a>, though the non-commercial license is worth checking before reusing any "open" model.</p>
+            <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Coding</span></div>
-          <div><h3>ByteDance reportedly gave its TRAE coding IDE role-based multi-agent teams, letting several specialized agents split up a single coding task instead of one agent working alone</h3>
-            <p class="why"><b>Why it matters:</b> multi-agent coding teams are a hands-on extension of the orchestrator-plus-sub-agents pattern at <a href="#L6">L6</a>, worth trying once you've shipped a single-agent MCP server for <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/trae-agent-team-bytedance-s-coding-ide-gets-role-based-multi-agent/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Policy</span></div>
+          <div><h3>The UK AI Security Institute published first drafts of three voluntary technical best practices for frontier AI developers, covering monitoring of risky internal deployments, transparency about how much AI is automating AI research, and risk documentation before high-stakes work begins</h3>
+            <p class="why"><b>Why it matters:</b> it's a concrete checklist for the lab-oversight ideas studied at <a href="#L7">L7</a>, worth comparing against the evaluator-access principles Anthropic proposed days earlier, and a sign regulators are starting to write out what "safe" should actually mean in practice.</p>
+            <p class="src"><a href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice">gov.uk</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Agents</span></div>
-          <div><h3>A YC-backed project called AgentJam reportedly launched an open-source network where AI agents can discover, message and pay other agents directly</h3>
-            <p class="why"><b>Why it matters:</b> agents transacting with other agents moves the agent-to-agent protocol ideas at <a href="#L6">L6</a> from a spec into a live, if early, marketplace.</p>
-            <p class="src"><a href="https://freshweights.com/launch/agentjam-yc-w25-agents-discover-message-and-pay-other-agents/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Open models</span></div>
-          <div><h3>Striding AI, Tsinghua University and Infinigence AI reportedly open-sourced Lento 1.0, a 27.8-billion-parameter robot-control agent built on a Qwen3.8-27B base model, releasing its weights, harness and serving code under Apache-2.0</h3>
-            <p class="why"><b>Why it matters:</b> an open-weight agent built directly on a released Qwen checkpoint shows local, downloadable models moving from chat into real-time robot control, the same open-weight serving skills covered at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/lento-1-0-open-weight-robot-use-agent-that-decides-in-0-89-seconds-from/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-13</span><span class="pill">Research</span></div>
-          <div><h3>A new open-source Rust tool called Ontology Anything reportedly shipped its first release, converting unstructured data into a schema-grounded, verifiable ontology before a model is allowed to answer questions from it</h3>
-            <p class="why"><b>Why it matters:</b> grounding a model's answers in a checked structure rather than raw retrieved text is a concrete attempt at the hallucination problem studied in retrieval and evals at <a href="#L5">L5</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/ontology-anything-any-data-into-a-verified-schema-grounded-ontology/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Security</span></div>
+          <div><h3>The US Justice Department unsealed an indictment accusing a Chinese electronics-company CEO of financing Megaspeed's alleged diversion of Nvidia AI chips to China, adding a new defendant to a chip-smuggling case first charged in March</h3>
+            <p class="why"><b>Why it matters:</b> export-control violations around AI compute are becoming live criminal cases, not just policy debate, context worth having before working anywhere near GPU supply chains or the frontier research covered at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://www.itv.com/news/2026-12-08/us-says-a-chinese-ceo-working-with-megaspeed-diverted-nvidia-chips">itv.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-16</span><a href="https://freshweights.com/launch/potentially-ai-workspace-500-models-under-one-subscription-out-of-beta/">Potentially AI Workspace: 500+ models under one subscription, out of beta</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-17</span><a href="https://freshweights.com/launch/perplexity-hydra-1-flash-321b-open-weight-model-trained-for-teams-of/">Hydra 1 Flash: Perplexity's first open-weight model, a 321B multi-agent research MoE</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,33 +786,60 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-sl">
-          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: scaling-law curve</h3>
-          <p class="lede">Loss tends to fall as a power law when parameter count grows — the pattern behind "scaling laws" at <a href="#L4">L4</a> and <a href="#L7">L7</a>, and part of why today's agent-tooling update below keeps pushing more parallel compute rather than a bigger single model. Drag the parameter count and the falloff exponent and watch how much the next doubling actually buys. Simplified: the constants below are made up for illustration, not fitted to any real model's training run, and real scaling laws also depend on dataset size and compute budget.</p>
+        <!-- HISTORY: position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges -->
+        <div class="pgcard pgtopic" data-topic="bpe-tokenization-merges" id="pt-bpe">
+          <span class="label">New this refresh · 2026-12-17 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: BPE tokenization merges</h3>
+          <p class="lede">Byte-pair encoding builds a subword vocabulary by repeatedly merging the most frequent adjacent symbol pair in a training corpus — the same idea behind every LLM tokenizer, including the one inside this week's new Hydra 1 Flash release above. Drag the merge-step slider to grow the vocabulary, then see how it splits an unseen word. Simplified: the training corpus here is four toy words, not billions of real tokens, and real tokenizers run tens of thousands of merges.</p>
           <div class="pt-ctl">
-            <label>Parameters (B): <input type="range" id="pt-sl-n" min="1" max="700" step="1" value="7"></label>
-            <label>Falloff exponent α: <input type="range" id="pt-sl-a" min="0.05" max="0.5" step="0.01" value="0.08"></label>
+            <label>Merge steps: <input type="range" id="pt-bpe-n" min="0" max="8" step="1" value="0"></label>
           </div>
-          <div class="pt-row"><span class="mono" id="pt-sl-label">N=7B · α=0.08</span><div class="pt-track"><div class="pt-fill" id="pt-sl-fill" style="width:0%"></div></div><span class="mono" id="pt-sl-loss">loss=…</span></div>
-          <p class="lede mono" id="pt-sl-status" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono" id="pt-bpe-label">0 merges</span><div class="pt-track"><div class="pt-fill" id="pt-bpe-fill" style="width:0%"></div></div><span class="mono" id="pt-bpe-vocab">vocab=…</span></div>
+          <p class="lede mono" id="pt-bpe-merges" style="font-size:.85rem"></p>
+          <p class="lede mono" id="pt-bpe-test" style="font-size:.85rem"></p>
           <script>(function(){
-          var nEl=document.getElementById("pt-sl-n"), aEl=document.getElementById("pt-sl-a");
-          var label=document.getElementById("pt-sl-label"), fill=document.getElementById("pt-sl-fill"), lossOut=document.getElementById("pt-sl-loss"), status=document.getElementById("pt-sl-status");
-          var L0=1.8, A=3.0;
-          function lossAt(n,a){ return L0 + A*Math.pow(n,-a); }
-          function update(){
-            var n=parseFloat(nEl.value), a=parseFloat(aEl.value);
-            var loss=lossAt(n,a), loss2x=lossAt(n*2,a), worst=lossAt(1,a);
-            var gainPct=(loss-loss2x)/loss*100;
-            label.textContent="N="+n+"B \u00b7 \u03b1="+a.toFixed(2);
-            lossOut.textContent="loss\u2248"+loss.toFixed(2);
-            var pct=Math.max(0,Math.min(100,(worst-loss)/(worst-L0)*100));
-            fill.style.width=pct+"%";
-            status.textContent="Doubling to "+(n*2)+"B would cut loss by about "+gainPct.toFixed(1)+"% \u2014 each doubling buys less than the last.";
+          var CORPUS={"low_":5,"lower_":2,"newest_":6,"widest_":3};
+          var nEl=document.getElementById("pt-bpe-n"), label=document.getElementById("pt-bpe-label"), fill=document.getElementById("pt-bpe-fill"), vocabOut=document.getElementById("pt-bpe-vocab"), mergesOut=document.getElementById("pt-bpe-merges"), testOut=document.getElementById("pt-bpe-test");
+          function applyMerges(syms, merges){
+            merges.forEach(function(m){
+              var parts=m.split(" "), out=[], i=0;
+              while(i<syms.length){
+                if(i<syms.length-1 && syms[i]===parts[0] && syms[i+1]===parts[1]){ out.push(parts[0]+parts[1]); i+=2; }
+                else { out.push(syms[i]); i+=1; }
+              }
+              syms=out;
+            });
+            return syms;
           }
-          [nEl,aEl].forEach(function(el){ el.addEventListener("input", update); });
+          function run(n){
+            var words={}; Object.keys(CORPUS).forEach(function(w){ words[w]=w.split(""); });
+            var merges=[];
+            for(var step=0; step<n; step++){
+              var pairs={};
+              Object.keys(words).forEach(function(w){
+                var s=words[w], f=CORPUS[w];
+                for(var i=0;i<s.length-1;i++){ var p=s[i]+" "+s[i+1]; pairs[p]=(pairs[p]||0)+f; }
+              });
+              var best=null, bc=0;
+              Object.keys(pairs).forEach(function(p){ if(pairs[p]>bc){ bc=pairs[p]; best=p; } });
+              if(!best) break;
+              merges.push(best);
+              Object.keys(words).forEach(function(w){ words[w]=applyMerges(w.split(""), merges); });
+            }
+            return {words:words, merges:merges};
+          }
+          function update(){
+            var n=parseInt(nEl.value,10);
+            var res=run(n);
+            var vocab={};
+            Object.keys(res.words).forEach(function(w){ res.words[w].forEach(function(s){ vocab[s]=1; }); });
+            label.textContent=n+" merge"+(n===1?"":"s");
+            vocabOut.textContent="vocab="+Object.keys(vocab).length+" symbols";
+            fill.style.width=Math.min(100, n/8*100)+"%";
+            mergesOut.textContent=res.merges.length ? "Merges so far: "+res.merges.map(function(m){ return m.replace(" ","+"); }).join(", ") : "No merges yet \u2014 every character is its own token.";
+            testOut.textContent='"lowest_" tokenizes as: '+applyMerges("lowest_".split(""), res.merges).join("\u00b7");
+          }
+          nEl.addEventListener("input", update);
           update();
           })();</script>
         </div>
