@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T15:43:41">2026-12-16 15:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-16T19:42:03">2026-12-16 19:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -412,9 +412,15 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state rising">Rising</span><strong>Anthropic is pairing disclosed misuse cases with concrete proposals for outside oversight of frontier AI</strong><p>Anthropic said it disrupted a Russia-linked deceptive-recruitment operation that used Claude as a back office, and separately proposed seven policy principles for embedding independent evaluators inside frontier AI companies. → <a href="#L7">L7</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep moving from chat into robotics and applied science</strong><p>Striding AI's open-weight Lento 1.0 robot-control agent, Nvidia's open HealDA v2 weather model and INSPATIO's zero-real-data robot-training pipeline all reportedly shipped this week. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI agents are gaining standardized ways to operate physical hardware, not just software tools</strong><p>Anthropic, Arm and HHMI Janelia said they extended the Model Hardware Standard from single lab devices to networks of equipment and low-power chips, with Infineon and NXP exploring support. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Frontier labs' own risk assessments are getting less confident as capability rises</strong><p>Anthropic moved its newest model's AI-R&amp;D risk rating from "low" to "uncertain" in an update to its August risk report, saying no lab's security can yet stop model weights from being stolen. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Coding agents are gaining protocol-level hooks into MCP servers and running far more subagents at once</strong><p>Claude Code's December 16 release added an opt-in beta for subscribing to live MCP server events and raised the default concurrent-subagent limit from 20 to 64, pointing toward heavier, more event-driven agent orchestration. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Coding</span></div>
+          <div><h3>Claude Code's December 16 release (2.1.349) added an opt-in beta for subscribing to live events from MCP servers, a built-in plugin that searches the Claude API docs, and raised the default concurrent-subagent limit from 20 to 64</h3>
+            <p class="why"><b>Why it matters:</b> reacting to MCP server events instead of only calling their tools pushes agents closer to the event-driven loops taught at <a href="#L6">L6</a>, and the jump in how many subagents can run at once previews the orchestration tradeoffs behind the MCP server project (<a href="#projects">Project 3</a>).</p>
+            <p class="src"><a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Research</span></div>
           <div><h3>Anthropic, Arm and HHMI Janelia said they spent about a year extending the Model Hardware Standard — a spec that lets AI agents safely operate lab and factory equipment — to networks of devices and low-power chips</h3>
@@ -498,12 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A new open-source Rust tool called Ontology Anything reportedly shipped its first release, converting unstructured data into a schema-grounded, verifiable ontology before a model is allowed to answer questions from it</h3>
             <p class="why"><b>Why it matters:</b> grounding a model's answers in a checked structure rather than raw retrieved text is a concrete attempt at the hallucination problem studied in retrieval and evals at <a href="#L5">L5</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/ontology-anything-any-data-into-a-verified-schema-grounded-ontology/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic updated its August risk report, moving its newest internal model's AI-R&amp;D risk rating from "low" to "uncertain" because it says no frontier lab, itself included, can yet stop a well-resourced attacker from stealing model weights</h3>
-            <p class="why"><b>Why it matters:</b> a lab admitting its own security can't back up its own risk rating is a concrete, present-tense example of the alignment and evals uncertainty studied at <a href="#L7">L7</a>, not just an abstract worry.</p>
-            <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">anthropic.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,37 +786,33 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: attention-quadratic-cost, precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector -->
-        <div class="pgcard pgtopic" data-topic="zscore-anomaly-detector" id="pt-zs">
-          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L0">L0</a></span>
-          <h3>Toy: z-score anomaly flag</h3>
-          <p class="lede">Anthropic's report on a Russia-linked recruitment operation (above) started with one flagged account. This toy shows the simplest statistic such a flag can rest on: how many standard deviations an account's activity sits from a baseline. Drag the sliders and watch the z-score cross the flag threshold. Simplified: real abuse detection combines many signals (network structure, content, device fingerprints) — this is one number, not a verdict.</p>
+        <!-- HISTORY: precision-recall-threshold-slider, position-extrapolation-toy, chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve -->
+        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-sl">
+          <span class="label">New this refresh · 2026-12-16 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: scaling-law curve</h3>
+          <p class="lede">Loss tends to fall as a power law when parameter count grows — the pattern behind "scaling laws" at <a href="#L4">L4</a> and <a href="#L7">L7</a>, and part of why today's agent-tooling update below keeps pushing more parallel compute rather than a bigger single model. Drag the parameter count and the falloff exponent and watch how much the next doubling actually buys. Simplified: the constants below are made up for illustration, not fitted to any real model's training run, and real scaling laws also depend on dataset size and compute budget.</p>
           <div class="pt-ctl">
-            <label>Baseline mean (requests/day): <input type="range" id="pt-zs-mean" min="5" max="200" step="1" value="40"></label>
-            <label>Baseline spread (σ): <input type="range" id="pt-zs-sd" min="1" max="50" step="1" value="10"></label>
+            <label>Parameters (B): <input type="range" id="pt-sl-n" min="1" max="700" step="1" value="7"></label>
+            <label>Falloff exponent α: <input type="range" id="pt-sl-a" min="0.05" max="0.5" step="0.01" value="0.08"></label>
           </div>
-          <div class="pt-ctl">
-            <label>This account's count: <input type="range" id="pt-zs-x" min="0" max="300" step="1" value="40"></label>
-            <label>Flag threshold (|z| ≥): <input type="range" id="pt-zs-th" min="1" max="5" step="0.5" value="3"></label>
-          </div>
-          <div class="pt-row"><span class="mono" id="pt-zs-label">mean 40 · σ 10 · x 40</span><div class="pt-track"><div class="pt-fill" id="pt-zs-fill" style="width:0%"></div></div><span class="mono" id="pt-zs-z">z=0.00</span></div>
-          <p class="lede mono" id="pt-zs-status" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono" id="pt-sl-label">N=7B · α=0.08</span><div class="pt-track"><div class="pt-fill" id="pt-sl-fill" style="width:0%"></div></div><span class="mono" id="pt-sl-loss">loss=…</span></div>
+          <p class="lede mono" id="pt-sl-status" style="font-size:.85rem"></p>
           <script>(function(){
-          var meanEl=document.getElementById("pt-zs-mean"), sdEl=document.getElementById("pt-zs-sd"), xEl=document.getElementById("pt-zs-x"), thEl=document.getElementById("pt-zs-th");
-          var label=document.getElementById("pt-zs-label"), fill=document.getElementById("pt-zs-fill"), zOut=document.getElementById("pt-zs-z"), status=document.getElementById("pt-zs-status");
+          var nEl=document.getElementById("pt-sl-n"), aEl=document.getElementById("pt-sl-a");
+          var label=document.getElementById("pt-sl-label"), fill=document.getElementById("pt-sl-fill"), lossOut=document.getElementById("pt-sl-loss"), status=document.getElementById("pt-sl-status");
+          var L0=1.8, A=3.0;
+          function lossAt(n,a){ return L0 + A*Math.pow(n,-a); }
           function update(){
-            var mean=parseFloat(meanEl.value), sd=parseFloat(sdEl.value), x=parseFloat(xEl.value), th=parseFloat(thEl.value);
-            var z = sd > 0 ? (x - mean) / sd : 0;
-            label.textContent = "mean " + mean + " \u00b7 \u03c3 " + sd + " \u00b7 x " + x;
-            zOut.textContent = "z=" + z.toFixed(2);
-            var pct = Math.min(100, Math.abs(z) / Math.max(th, 0.5) * 100);
-            fill.style.width = pct + "%";
-            fill.style.background = Math.abs(z) >= th ? "var(--signal)" : "var(--accent)";
-            status.textContent = Math.abs(z) >= th
-              ? "Flagged: " + Math.abs(z).toFixed(2) + " standard deviations from baseline, past the " + th + " threshold."
-              : Math.abs(z).toFixed(2) + " standard deviations from baseline \u2014 under the " + th + " threshold, not flagged.";
+            var n=parseFloat(nEl.value), a=parseFloat(aEl.value);
+            var loss=lossAt(n,a), loss2x=lossAt(n*2,a), worst=lossAt(1,a);
+            var gainPct=(loss-loss2x)/loss*100;
+            label.textContent="N="+n+"B \u00b7 \u03b1="+a.toFixed(2);
+            lossOut.textContent="loss\u2248"+loss.toFixed(2);
+            var pct=Math.max(0,Math.min(100,(worst-loss)/(worst-L0)*100));
+            fill.style.width=pct+"%";
+            status.textContent="Doubling to "+(n*2)+"B would cut loss by about "+gainPct.toFixed(1)+"% \u2014 each doubling buys less than the last.";
           }
-          [meanEl,sdEl,xEl,thEl].forEach(function(el){ el.addEventListener("input", update); });
+          [nEl,aEl].forEach(function(el){ el.addEventListener("input", update); });
           update();
           })();</script>
         </div>
