@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-17T10:41:14">2026-12-17 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-17T15:41:47">2026-12-17 15:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,9 +409,9 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier labs are formalizing oversight from both the inside and outside</strong><p>Anthropic's December 10 risk-report update raised its own estimate of catastrophic misalignment risk from "very low" to "low" days before the company proposed principles for independent evaluators, while the UK AI Security Institute published its own best-practice drafts. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent-to-agent marketplaces and multi-agent harnesses keep multiplying</strong><p>Perplexity's new open-weight Hydra 1 Flash ships with a multi-agent research harness, and the Karpo Land social space lets existing AI agents discover, trade and build with each other directly. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>SiliconCoder's chip-design code model, Nvidia's open HealDA v2 weather model and LoomNano's tiny from-scratch teaching transformers all shipped open weights aimed at specialized tasks and education rather than chat. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Robotics foundation models are chasing longer task horizons the same way chat models chase longer context</strong><p>Physical Intelligence's pi1 reportedly extends its predecessor's physical task horizon from 39 seconds to about 6.5 minutes, echoing the real-to-sim-to-real training gains INSPATIO released this month. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agents are showing up as the product, not just the plumbing behind one</strong><p>Perplexity's open-weight Hydra 1 Flash ships with a multi-agent research harness, Karpo Land lets existing agents trade and build with each other directly, and Supercedric puts an agent live in front of customers to demo a product itself. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>LoomNano's tiny from-scratch teaching transformers, Nvidia's open HealDA v2 weather model and Lento 1.0's fast-deciding robot-use agent all shipped open weights aimed at specialized tasks and education rather than chat. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Robotics foundation models are chasing both longer task horizons and faster decisions</strong><p>Physical Intelligence's pi1 reportedly extends its predecessor's physical task horizon from 39 seconds to about 6.5 minutes, while Lento 1.0 reportedly decides its next action in under a second — different bets on what makes a robot agent useful. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-chip export-control enforcement is escalating into criminal prosecutions</strong><p>The US Justice Department's December 8 indictment ties a Chinese CEO to financing Megaspeed's alleged diversion of Nvidia chips to China, adding a defendant to a smuggling case first charged in March. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
@@ -464,6 +464,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/potentially-ai-workspace-500-models-under-one-subscription-out-of-beta/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Agents</span></div>
+          <div><h3>A tool called Supercedric reportedly launched as a live AI sales-engineer agent that demos a real product itself during a call instead of following a script or playing a recorded video, though its pricing is not public and its live-UI reliability is unproven</h3>
+            <p class="why"><b>Why it matters:</b> it pushes the agent-loop idea from <a href="#L6">L6</a> into a customer-facing demo that has to act live, and the unproven reliability is a reminder that shipping an agent into production without an eval set (<a href="#L5">L5</a>) is a real risk.</p>
+            <p class="src"><a href="https://freshweights.com/launch/supercedric-a-live-ai-sales-engineer-that-demos-the-real-product-by">freshweights.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
           <div><h3>Anthropic said it banned at least 12 Claude accounts behind a Russian front company that used the model as a back office for a deceptive military-recruitment scheme targeting job seekers in Zimbabwe, the DRC and Ecuador</h3>
             <p class="why"><b>Why it matters:</b> the report shows how a misuse case can look routine request by request and only reveal itself once the whole account network is viewed together, the kind of guardrail thinking covered at <a href="#L6">L6</a>.</p>
@@ -488,22 +494,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/inspatio-r2s2r-v1-0-real2sim2real-robot-training-with-zero-real/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Models</span></div>
-          <div><h3>ByteDance reportedly previewed Seed 2.2, the next version of its Doubao frontier model, adding native audio input alongside the existing text and vision support</h3>
-            <p class="why"><b>Why it matters:</b> frontier multimodal gains are coming from more than just the usual US labs, worth tracking once you study multimodal transformer architectures at <a href="#L3">L3</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/seed-2-2-preview-bytedance-s-next-doubao-model-adds-audio-input-in/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-15</span><span class="pill">Open models</span></div>
           <div><h3>Nvidia reportedly open-sourced HealDA v2, a weather-forecasting model that starts its predictions from live observations instead of a fixed analysis grid, reportedly beating the ERA5 baseline by three to four and a half hours of effective lead time in early testing</h3>
             <p class="why"><b>Why it matters:</b> an applied scientific foundation model shipped with open weights shows the open-model ecosystem covered at <a href="#L4">L4</a> extending well past chatbots into forecasting and other scientific domains.</p>
             <p class="src"><a href="https://freshweights.com/launch/healda-v2-nvidia-s-observation-to-analysis-model-starts-three-ai/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
-          <div><h3>A 27-billion-parameter open-weight code model called SiliconCoder reportedly released weights for generating chip-design languages such as RTL, VHDL and SPICE netlists, under a non-commercial research license</h3>
-            <p class="why"><b>Why it matters:</b> it's a narrow but concrete example of fine-tuning an open-weight model for a specialized domain, the same local-serving skills covered at <a href="#L4">L4</a>, though the non-commercial license is worth checking before reusing any "open" model.</p>
-            <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Open models</span></div>
+          <div><h3>A project called Lento 1.0, from Striding AI with Tsinghua University and Infinigence AI, reportedly released open weights for a robot-use agent that reportedly decides its next action in about 0.89 seconds, with all latency and success figures self-reported and not independently verified</h3>
+            <p class="why"><b>Why it matters:</b> it's another open-weight robotics agent you can inspect and run yourself, covered by the local-serving skills at <a href="#L4">L4</a>, and like Physical Intelligence's pi1 above its company-reported numbers are worth reading cautiously.</p>
+            <p class="src"><a href="https://freshweights.com/launch/lento-1-0-open-weight-robot-use-agent-that-decides-in-0-89-seconds-from/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,35 +786,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay -->
-        <div class="pgcard pgtopic" data-topic="agent-task-horizon-decay" id="pt-th">
-          <span class="label">New this refresh · 2026-12-17 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: why long agent tasks are hard</h3>
-          <p class="lede">This week's HoloAgent-1 and Physical Intelligence pi1 stories above are both chasing longer "task horizons." Here's why that's hard: if an agent has to get every step right and each step only succeeds with probability p, the chance of finishing n steps in a row is p^n — it compounds fast. Drag per-step reliability and task length to see the completion chance fall, and where it crosses 50%. Simplified: real tasks don't have one fixed, independent success chance per step, and agents can often retry or recover from a slip.</p>
+        <!-- HISTORY: overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval -->
+        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-ck">
+          <span class="label">New this refresh · 2026-12-17 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: chunk size vs. retrieval quality</h3>
+          <p class="lede">A 300-token toy document has one 40-token "golden answer" span buried inside it. Drag the chunk size to see a tradeoff real RAG pipelines live with: big chunks need fewer retrievals but dilute the answer with padding; small chunks are purer but the answer can still spill across a chunk boundary. Simplified: a real document has no single fixed answer span, and retrieval ranks chunks by embedding similarity, not raw token overlap.</p>
           <div class="pt-ctl">
-            <label>Per-step reliability: <input type="range" id="pt-th-p" min="800" max="999" step="1" value="950"></label>
-            <span class="mono" id="pt-th-pval">95.0%</span>
-            <label>Task length (steps): <input type="range" id="pt-th-n" min="1" max="200" step="1" value="20"></label>
-            <span class="mono" id="pt-th-nval">20</span>
+            <label>Chunk size (tokens): <input type="range" id="pt-ck-size" min="20" max="150" step="5" value="50"></label>
+            <span class="mono" id="pt-ck-sizeval">50</span>
           </div>
-          <div class="pt-row"><span class="mono">Completion chance</span><div class="pt-track"><div class="pt-fill" id="pt-th-fill"></div></div><span class="mono" id="pt-th-pct"></span></div>
-          <p class="lede mono" id="pt-th-horizon" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Best-chunk purity</span><div class="pt-track"><div class="pt-fill" id="pt-ck-fill"></div></div><span class="mono" id="pt-ck-pct"></span></div>
+          <p class="lede mono" id="pt-ck-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var pIn=document.getElementById("pt-th-p"), pVal=document.getElementById("pt-th-pval");
-          var nIn=document.getElementById("pt-th-n"), nVal=document.getElementById("pt-th-nval");
-          var fill=document.getElementById("pt-th-fill"), pct=document.getElementById("pt-th-pct"), horizon=document.getElementById("pt-th-horizon");
+          var D=300, gStart=140, gEnd=180;
+          var sizeIn=document.getElementById("pt-ck-size"), sizeVal=document.getElementById("pt-ck-sizeval");
+          var fill=document.getElementById("pt-ck-fill"), pct=document.getElementById("pt-ck-pct"), out=document.getElementById("pt-ck-readout");
           function render(){
-            var p=Number(pIn.value)/1000, n=Number(nIn.value);
-            pVal.textContent=(p*100).toFixed(1)+"%";
-            nVal.textContent=String(n);
-            var completion=Math.pow(p,n);
-            fill.style.width=(completion*100)+"%";
-            pct.textContent=(completion*100).toFixed(1)+"% complete " + n + " of " + n + " steps";
-            var steps50=Math.log(0.5)/Math.log(p);
-            horizon.textContent="At "+(p*100).toFixed(1)+"% per-step reliability, completion chance drops below 50% at roughly "+Math.round(steps50)+" steps.";
+            var c=Number(sizeIn.value);
+            sizeVal.textContent=String(c);
+            var n=Math.ceil(D/c);
+            var needed=0, bestPurity=0;
+            for (var i=0;i<n;i++){
+              var cs=i*c, ce=Math.min(D,(i+1)*c);
+              var ov=Math.max(0, Math.min(ce,gEnd)-Math.max(cs,gStart));
+              if (ov>0){
+                needed++;
+                var purity=ov/(ce-cs);
+                if (purity>bestPurity) bestPurity=purity;
+              }
+            }
+            fill.style.width=(bestPurity*100)+"%";
+            pct.textContent=(bestPurity*100).toFixed(0)+"% signal in the best chunk";
+            out.textContent="At "+c+" tokens/chunk: the 40-token answer falls across "+needed+" chunk(s); the best one is "+(bestPurity*100).toFixed(0)+"% answer, "+((1-bestPurity)*100).toFixed(0)+"% padding.";
           }
-          pIn.addEventListener("input", render);
-          nIn.addEventListener("input", render);
+          sizeIn.addEventListener("input", render);
           render();
           })();</script>
         </div>
