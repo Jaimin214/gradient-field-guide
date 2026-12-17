@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-17T05:43:13">2026-12-17 05:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-17T10:41:14">2026-12-17 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -410,11 +410,23 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier labs are formalizing oversight from both the inside and outside</strong><p>Anthropic's December 10 risk-report update raised its own estimate of catastrophic misalignment risk from "very low" to "low" days before the company proposed principles for independent evaluators, while the UK AI Security Institute published its own best-practice drafts. → <a href="#L7">L7</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent-to-agent marketplaces and multi-agent harnesses keep multiplying</strong><p>Perplexity's new open-weight Hydra 1 Flash ships with a multi-agent research harness, and the Karpo Land social space lets existing AI agents discover, trade and build with each other directly. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>SiliconCoder's chip-design code model, Nvidia's open HealDA v2 weather model and Steelman Labs' tiny Dexter-1 0.8B computer-use model all shipped open weights aimed at specialized tasks rather than chat. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>SiliconCoder's chip-design code model, Nvidia's open HealDA v2 weather model and LoomNano's tiny from-scratch teaching transformers all shipped open weights aimed at specialized tasks and education rather than chat. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>Robotics foundation models are chasing longer task horizons the same way chat models chase longer context</strong><p>Physical Intelligence's pi1 reportedly extends its predecessor's physical task horizon from 39 seconds to about 6.5 minutes, echoing the real-to-sim-to-real training gains INSPATIO released this month. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-chip export-control enforcement is escalating into criminal prosecutions</strong><p>The US Justice Department's December 8 indictment ties a Chinese CEO to financing Megaspeed's alleged diversion of Nvidia chips to China, adding a defendant to a smuggling case first charged in March. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Open models</span></div>
+          <div><h3>A project called LoomNano reportedly released three tiny Llama-style transformers (100K, 1M and 10M parameters) that can be trained from scratch on an ordinary CPU, with training code, benchmarks and an offline browser demo under an Apache-2.0 license</h3>
+            <p class="why"><b>Why it matters:</b> a transformer small enough to train from scratch on a laptop is a hands-on way to see the deep-learning fundamentals from <a href="#L2">L2</a> and the transformer internals from <a href="#L3">L3</a> instead of only reading about them.</p>
+            <p class="src"><a href="https://freshweights.com/launch/loomnano-three-tiny-transformers-trainable-from-scratch/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Agents</span></div>
+          <div><h3>Horizon Robotics reportedly previewed HoloAgent-1, a robot-use agent framework whose offline loop diagnoses failures and rewrites its own control harness rather than its model weights, reportedly raising navigation and manipulation success rates with the underlying model left untouched; its code has not been released</h3>
+            <p class="why"><b>Why it matters:</b> optimizing the scaffolding around a frozen model instead of retraining it is the same agent-harness thinking covered at <a href="#L6">L6</a>, and the self-reported, unreplicated numbers are a reminder to read such benchmark claims critically.</p>
+            <p class="src"><a href="https://freshweights.com/launch/holoagent-1-horizon-robotics-embodied-agent-that-rewrites-its-own/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-17</span><span class="pill">Open models</span></div>
           <div><h3>Perplexity reportedly released its first open-weight model, Hydra 1 Flash, a 321-billion-parameter mixture-of-experts model shipped under the MIT license with an Apache-2.0 multi-agent research harness</h3>
@@ -492,18 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A 27-billion-parameter open-weight code model called SiliconCoder reportedly released weights for generating chip-design languages such as RTL, VHDL and SPICE netlists, under a non-commercial research license</h3>
             <p class="why"><b>Why it matters:</b> it's a narrow but concrete example of fine-tuning an open-weight model for a specialized domain, the same local-serving skills covered at <a href="#L4">L4</a>, though the non-commercial license is worth checking before reusing any "open" model.</p>
             <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic raised its own estimate of catastrophic misalignment risk from "very low" to "low" and moved its rating for the risk of AI automating its own R&amp;D from "low" to "uncertain," saying it delayed pretraining its next frontier model until January as a result</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab raising its self-assessed risk tier as its own models get more capable, with no specific incident behind the change, is a concrete look at the risk-tiering and alignment-evals work covered at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">anthropic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-10</span><span class="pill">Local</span></div>
-          <div><h3>Steelman Labs reportedly released Dexter-1 0.8B, an Apache-2.0 open-weight vision-language-action model under 1 billion parameters that watches a screen and directly predicts short computer-use actions — clicks, drags and scrolls — for a larger planning model to call on</h3>
-            <p class="why"><b>Why it matters:</b> pairing a tiny, locally runnable "hands" model with a larger "planner" model is a concrete instance of the agent tool-use ideas at <a href="#L6">L6</a>, and its size keeps it well within the local-serving hardware budgets discussed at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://ai-tldr.dev/releases/steelmanlabs-dexter-1-0-8b/">ai-tldr.dev</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,45 +786,35 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: chunk-size-retrieval-tradeoff, learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider -->
-        <div class="pgcard pgtopic" data-topic="precision-recall-threshold-slider" id="pt-prt">
-          <span class="label">New this refresh · 2026-12-17 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: precision vs. recall threshold</h3>
-          <p class="lede">A detector like this week's Authentic v1 AI-text browser extension above gives every text a confidence score, then a threshold decides which scores count as "AI-written." Below, blue dots are texts that are truly AI-written and amber dots are truly human-written; drag the threshold to see precision and recall trade off against each other. Simplified: these are 16 fixed, made-up scores for illustration, not real detector output, and a real evaluation would use far more than 16 examples.</p>
+        <!-- HISTORY: learning-rate-schedules, overfitting-vs-model-size, floating-point-precision-drift, softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay -->
+        <div class="pgcard pgtopic" data-topic="agent-task-horizon-decay" id="pt-th">
+          <span class="label">New this refresh · 2026-12-17 · connects to <a href="#L6">L6</a></span>
+          <h3>Toy: why long agent tasks are hard</h3>
+          <p class="lede">This week's HoloAgent-1 and Physical Intelligence pi1 stories above are both chasing longer "task horizons." Here's why that's hard: if an agent has to get every step right and each step only succeeds with probability p, the chance of finishing n steps in a row is p^n — it compounds fast. Drag per-step reliability and task length to see the completion chance fall, and where it crosses 50%. Simplified: real tasks don't have one fixed, independent success chance per step, and agents can often retry or recover from a slip.</p>
           <div class="pt-ctl">
-            <label>Threshold: <input type="range" id="pt-prt-th" min="0" max="100" step="1" value="50"></label>
-            <span class="mono" id="pt-prt-thval">0.50</span>
+            <label>Per-step reliability: <input type="range" id="pt-th-p" min="800" max="999" step="1" value="950"></label>
+            <span class="mono" id="pt-th-pval">95.0%</span>
+            <label>Task length (steps): <input type="range" id="pt-th-n" min="1" max="200" step="1" value="20"></label>
+            <span class="mono" id="pt-th-nval">20</span>
           </div>
-          <div id="pt-prt-line" style="position:relative;height:40px;border:1px solid var(--line);border-radius:6px;background:var(--bg);margin-block:4px"></div>
-          <p class="lede mono" id="pt-prt-counts" style="font-size:.85rem"></p>
-          <p class="lede mono" id="pt-prt-metrics" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Completion chance</span><div class="pt-track"><div class="pt-fill" id="pt-th-fill"></div></div><span class="mono" id="pt-th-pct"></span></div>
+          <p class="lede mono" id="pt-th-horizon" style="font-size:.85rem"></p>
           <script>(function(){
-          var DATA=[{s:0.95,l:1},{s:0.88,l:1},{s:0.81,l:1},{s:0.74,l:1},{s:0.69,l:1},{s:0.61,l:1},{s:0.55,l:1},{s:0.47,l:1},{s:0.52,l:0},{s:0.44,l:0},{s:0.38,l:0},{s:0.33,l:0},{s:0.27,l:0},{s:0.19,l:0},{s:0.12,l:0},{s:0.05,l:0}];
-          var th=document.getElementById("pt-prt-th"), thval=document.getElementById("pt-prt-thval"), line=document.getElementById("pt-prt-line"), counts=document.getElementById("pt-prt-counts"), metrics=document.getElementById("pt-prt-metrics");
+          var pIn=document.getElementById("pt-th-p"), pVal=document.getElementById("pt-th-pval");
+          var nIn=document.getElementById("pt-th-n"), nVal=document.getElementById("pt-th-nval");
+          var fill=document.getElementById("pt-th-fill"), pct=document.getElementById("pt-th-pct"), horizon=document.getElementById("pt-th-horizon");
           function render(){
-            var t=Number(th.value)/100;
-            thval.textContent=t.toFixed(2);
-            while(line.firstChild) line.removeChild(line.firstChild);
-            var tp=0,fp=0,fn=0,tn=0;
-            DATA.forEach(function(d){
-              var pred=d.s>=t?1:0;
-              if(pred===1&&d.l===1) tp++; else if(pred===1&&d.l===0) fp++; else if(pred===0&&d.l===1) fn++; else tn++;
-              var dot=document.createElement("div");
-              dot.style.position="absolute"; dot.style.left=(d.s*100)+"%"; dot.style.top=d.l===1?"6px":"22px";
-              dot.style.width="8px"; dot.style.height="8px"; dot.style.borderRadius="50%";
-              dot.style.background=d.l===1?"var(--accent)":"var(--signal)";
-              dot.title=(d.l===1?"truly AI-written, score ":"truly human-written, score ")+d.s.toFixed(2);
-              line.appendChild(dot);
-            });
-            var marker=document.createElement("div");
-            marker.style.position="absolute"; marker.style.left=(t*100)+"%"; marker.style.top="0"; marker.style.bottom="0"; marker.style.width="2px"; marker.style.background="var(--ink)";
-            line.appendChild(marker);
-            counts.textContent="Flagged as AI-written at this threshold: "+(tp+fp)+" of 16 texts (TP="+tp+" FP="+fp+" FN="+fn+" TN="+tn+")";
-            var precision=(tp+fp)>0?tp/(tp+fp):0, recall=(tp+fn)>0?tp/(tp+fn):0;
-            var f1=(precision+recall)>0?2*precision*recall/(precision+recall):0;
-            metrics.textContent="Precision="+precision.toFixed(2)+"  Recall="+recall.toFixed(2)+"  F1="+f1.toFixed(2);
+            var p=Number(pIn.value)/1000, n=Number(nIn.value);
+            pVal.textContent=(p*100).toFixed(1)+"%";
+            nVal.textContent=String(n);
+            var completion=Math.pow(p,n);
+            fill.style.width=(completion*100)+"%";
+            pct.textContent=(completion*100).toFixed(1)+"% complete " + n + " of " + n + " steps";
+            var steps50=Math.log(0.5)/Math.log(p);
+            horizon.textContent="At "+(p*100).toFixed(1)+"% per-step reliability, completion chance drops below 50% at roughly "+Math.round(steps50)+" steps.";
           }
-          th.addEventListener("input", render);
+          pIn.addEventListener("input", render);
+          nIn.addEventListener("input", render);
           render();
           })();</script>
         </div>
