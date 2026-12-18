@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T10:41:16">2026-12-18 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T15:42:16">2026-12-18 15:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,19 +408,13 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent identity, interoperability and sheer internal scale are becoming core infrastructure questions</strong><p>The self-hosted AI-IAM project treats each agent as its own identity instead of a shared credential, Nvidia, Microsoft, OpenAI and Notion's new context-portability group wants agent context to move between platforms, and Anthropic's own research says one internal platform alone now runs about 43,000 concurrent agents. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>A new class of "decision-only" models is emerging alongside general chat models</strong><p>Google's Gemini Decision 2 returns a probability score for a fixed question instead of generating text, reportedly scoring higher and responding faster than its predecessor at the same price — a sign that not every production AI task needs a full generative model. → <a href="#L4">L4</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>LoomNano's tiny from-scratch teaching transformers, FinGPT's finance-specific preview and Perplexity's Hydra 1 Flash multi-agent research model are all shipping open weights aimed at specialized tasks rather than chat. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>In the same week, OpenAI said it will not pursue full recursive self-improvement and four state attorneys general sued OpenAI, Google, Meta, Anthropic and Chinese labs Alibaba and DeepSeek asking a federal court to appoint independent, company-funded safety monitors — the arc from a company's own promise to a potential court order, playing out in real time. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Security incidents are starting to hit the AI data-labeling supply chain, not just the model vendors</strong><p>Google reportedly paused its work with data-labeling startup Mercor after a late-November cyberattack that may also have touched Google and OpenAI's own data, a reminder that an AI pipeline's weakest link can be a shared vendor rather than the model itself. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>AI agent security is consolidating into real acquisitions, not just advisories</strong><p>F5's roughly $700 million deal to buy Zenity folds agent identity and behavior monitoring into its security platform the same month a free, self-hosted AI-IAM project tackled the same agent-identity problem from the open-source side. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI vendors themselves are turning up as breach targets, not just their vendors</strong><p>Japanese AI cloud provider Preferred Networks reportedly had a developer-system account compromised, with source code and some customer files exposed and two enterprise AI services suspended — a shift from last week's data-labeling vendor incident to a hit on an AI company's own infrastructure. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open-weight models keep scaling past a trillion parameters for coding and agent work</strong><p>Amazon's 1.1-trillion-parameter Ergo and Alibaba's multimodal, million-token-context Qwen4-35B-A3B both shipped open weights built for agentic coding rather than general chat, continuing the push toward huge mixture-of-experts models with only a few billion parameters active per token. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Attorneys general in four states are now asking a federal court to appoint independent, company-funded safety monitors over frontier AI labs — the clearest sign yet that voluntary safety pledges could be replaced by binding court oversight. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Specialized open models keep targeting narrow applied niches instead of general chat</strong><p>LoomNano's tiny from-scratch teaching transformers, FinGPT's finance-specific preview and Perplexity's first open-weight model, Hydra 1 Flash, are all shipping open weights aimed at specialized tasks and research teams rather than chat. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
-        <li>
-          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
-          <div><h3>Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire reportedly sued OpenAI, Google, Meta, Anthropic, SpaceX and Chinese labs Alibaba and DeepSeek, asking a federal court to pause development of what the suit calls "High-Risk AI" and appoint independent, company-funded safety monitors</h3>
-            <p class="why"><b>Why it matters:</b> it would turn the kind of outside safety auditing AI labs have so far only proposed voluntarily into a binding court order, a concrete test case for the evaluator and alignment-oversight ideas covered at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/">thedailyrecord.com</a></p></div>
-        </li>
         <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Coding</span></div>
           <div><h3>A YC W26 startup called Whiteboard reportedly launched a code-review tool that turns a large pull request into an interactive, RFC-style diagram instead of a flat diff, with GitHub sign-in and free use for open-source projects and teams under five people</h3>
@@ -464,6 +458,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/physical-intelligence-pi1-action-native-robot-foundation-model-with-10x/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
+          <div><h3>Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire reportedly sued OpenAI, Google, Meta, Anthropic, SpaceX and Chinese labs Alibaba and DeepSeek, asking a federal court to pause development of what the suit calls "High-Risk AI" and appoint independent, company-funded safety monitors</h3>
+            <p class="why"><b>Why it matters:</b> it would turn the kind of outside safety auditing AI labs have so far only proposed voluntarily into a binding court order, a concrete test case for the evaluator and alignment-oversight ideas covered at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/">thedailyrecord.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Coding</span></div>
           <div><h3>Claude Code's December 16 release (2.1.349) added an opt-in beta for subscribing to live events from MCP servers, a built-in plugin that searches the Claude API docs, and raised the default concurrent-subagent limit from 20 to 64</h3>
             <p class="why"><b>Why it matters:</b> reacting to MCP server events instead of only calling their tools pushes agents closer to the event-driven loops taught at <a href="#L6">L6</a>, and the jump in how many subagents can run at once previews the orchestration tradeoffs behind the MCP server project (<a href="#projects">Project 3</a>).</p>
@@ -477,33 +477,33 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
+          <div><h3>Japanese AI cloud provider Preferred Networks reportedly had a developer-system account compromised, exposing source code and some customer files and forcing it to suspend two of its enterprise AI services</h3>
+            <p class="why"><b>Why it matters:</b> a breach that hits an AI vendor's own developer systems, rather than a shared data-labeling contractor, broadens the attack surface covered at <a href="#L6">L6</a>; most reporting is still Japanese-language and the scope is not yet independently confirmed.</p>
+            <p class="src"><a href="https://futurumgroup.com/insights/pfn-breach-exposes-ai-platform-vendors-credential-security-gap/">futurumgroup.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
           <div><h3>Anthropic said it banned at least 12 Claude accounts behind a Russian front company that used the model as a back office for a deceptive military-recruitment scheme targeting job seekers in Zimbabwe, the DRC and Ecuador</h3>
             <p class="why"><b>Why it matters:</b> the report shows how a misuse case can look routine request by request and only reveal itself once the whole account network is viewed together, the kind of guardrail thinking covered at <a href="#L6">L6</a>.</p>
             <p class="src"><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">anthropic.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Agents</span></div>
-          <div><h3>Anthropic's internal research arm reported that its most-used internal agent platform ran about 43,000 AI agents at once as of October, roughly eight for every one of the company's 5,300 employees, with Claude-based agents said to now lead about a quarter of its AI research and engineering work</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab's own numbers on running tens of thousands of agents at once is a real data point for the multi-agent orchestration ideas taught at <a href="#L6">L6</a>, and a hint that a CS career ahead may mean directing fleets of agents more than writing every line solo.</p>
-            <p class="src"><a href="https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic">anthropic.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba's Qwen team released Qwen4-35B-A3B, the first open-weight model in the Qwen4 family — a natively multimodal mixture-of-experts model with about 35 billion total parameters, roughly 3 billion active per token and a 1-million-token context window, under Apache 2.0</h3>
+            <p class="why"><b>Why it matters:</b> an MoE model this size that only activates a few billion parameters per token is a runnable example of the quantization and local-serving tradeoffs covered at <a href="#L4">L4</a>, while Alibaba's flagship Qwen4-Max stays API-only.</p>
+            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Models</span></div>
-          <div><h3>Google released Gemini Decision 2, a model built only to return a probability score for a fixed question rather than generate text, reportedly scoring 13 points higher on an external decision-accuracy benchmark and responding roughly 40% faster than its predecessor at the same price</h3>
-            <p class="why"><b>Why it matters:</b> narrowing a model to score one question instead of generating open-ended text is a concrete look at the model-serving tradeoffs covered at <a href="#L4">L4</a>; the benchmark numbers are Google's own and not independently verified.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">blog.google</a></p></div>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill sec">Security</span></div>
+          <div><h3>F5 reportedly agreed to acquire AI agent security startup Zenity for about $700 million, planning to fold its agent-identity and behavior-monitoring platform into F5's broader AI Security Platform</h3>
+            <p class="why"><b>Why it matters:</b> a major infrastructure vendor paying nine figures for agent-governance tooling is a concrete sign that the least-privilege and agent-identity ideas taught at <a href="#L6">L6</a> are becoming a real product category, not just a best practice.</p>
+            <p class="src"><a href="https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/">cyberscoop.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
-          <div><h3>Google reportedly paused its work with AI data-labeling startup Mercor after a late-November cyberattack on Mercor's systems that may also have touched Google's and OpenAI's own data, with Mercor's contractor platform reportedly offline for several days</h3>
-            <p class="why"><b>Why it matters:</b> a breach at a shared data-labeling vendor rather than at the AI companies themselves shows the training and agent supply chain is part of the attack surface covered at <a href="#L6">L6</a>, and the still-unconfirmed scope is a reminder to wait for primary sources before trusting secondhand reporting.</p>
-            <p class="src"><a href="https://cryptobriefing.com/google-pauses-mercor-cyberattack/">cryptobriefing.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-14</span><span class="pill sec">Safety</span></div>
-          <div><h3>OpenAI reportedly said it will not pursue full recursive self-improvement — a closed loop where AI systems would design, train and promote their own successors without human review — and renamed its internal "RSI" research team to "Research Intelligence"</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab publicly drawing a line around autonomous AI R&amp;D loops is a concrete marker for the alignment-and-oversight questions studied at <a href="#L7">L7</a>, and it sets up a direct contrast with the court-ordered safety monitors covered above; the commitment is self-reported and not independently audited.</p>
-            <p class="src"><a href="https://cryptobriefing.com/openai-renames-rsi-team-research-intelligence/">cryptobriefing.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
+          <div><h3>Amazon released Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts model for coding and agentic work, with about 55 billion parameters active per token, a 1-million-token context window and pricing around $1 per million input tokens</h3>
+            <p class="why"><b>Why it matters:</b> Amazon's own benchmarks put it behind Kimi K3.1 Pro on most of the coding tasks it reports, a reminder to check independent comparisons rather than a vendor's own numbers — the kind of eval skepticism taught at <a href="#L5">L5</a>.</p>
+            <p class="src"><a href="https://aboutamazon.com/amazon-ergo">aboutamazon.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,60 +786,36 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature -->
-        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-tmp">
+        <!-- HISTORY: lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length -->
+        <div class="pgcard pgtopic" data-topic="attention-cost-vs-context-length" id="pt-actx">
           <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: softmax temperature and sampling</h3>
-          <p class="lede">Five made-up logits for "the weather today is ___" turn into probabilities through softmax, then the temperature knob reshapes them before you draw a sample. Drag toward 0 to watch the model get nearly deterministic; drag toward 2 to watch it flatten toward a coin flip. Simplified: these five logits are invented for this demo, not real model output, and a real LLM is choosing among tens of thousands of tokens, not five.</p>
+          <h3>Toy: why giant context windows cost so much</h3>
+          <p class="lede">Drag the slider from 1,000 to 1,000,000 tokens — the range this week's Qwen4-35B-A3B and Amazon Ergo releases advertise. The bars show standard self-attention compute scaling with the square of the context length, against a KV cache that only scales linearly. Simplified: real serving cost also depends on batch size, hardware and optimizations like FlashAttention, none of which this toy models.</p>
           <div class="pt-ctl">
-            <label>Temperature: <input type="range" id="pt-tmp-t" min="0.1" max="2" step="0.1" value="1"></label>
-            <span class="mono" id="pt-tmp-tval"></span>
-            <button type="button" class="btn" id="pt-tmp-sample">Sample a word</button>
-            <button type="button" class="btn" id="pt-tmp-reset">Reset</button>
+            <label>Context length: <input type="range" id="pt-actx-n" min="3" max="6" step="0.02" value="4"></label>
+            <span class="mono" id="pt-actx-nval"></span>
           </div>
-          <div id="pt-tmp-bars"></div>
-          <p class="lede mono" id="pt-tmp-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Attention (n&sup2;)</span><div class="pt-track"><div class="pt-fill" id="pt-actx-attnfill"></div></div><span class="mono" id="pt-actx-attnval"></span></div>
+          <div class="pt-row"><span class="mono">KV cache (n)</span><div class="pt-track"><div class="pt-fill" id="pt-actx-kvfill"></div></div><span class="mono" id="pt-actx-kvval"></span></div>
+          <p class="lede mono" id="pt-actx-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var WORDS=["sunny","cold","nice","fine","weird"], LOGITS=[2.1,1.1,0.6,0.3,-1.5];
-          var t=document.getElementById("pt-tmp-t"), tval=document.getElementById("pt-tmp-tval");
-          var bars=document.getElementById("pt-tmp-bars"), out=document.getElementById("pt-tmp-readout");
-          var rows=[];
-          WORDS.forEach(function(w){
-            var row=document.createElement("div"); row.className="pt-row";
-            var label=document.createElement("span"); label.className="mono"; label.textContent=w;
-            var track=document.createElement("div"); track.className="pt-track";
-            var fill=document.createElement("div"); fill.className="pt-fill";
-            track.appendChild(fill);
-            var val=document.createElement("span"); val.className="mono";
-            row.appendChild(label); row.appendChild(track); row.appendChild(val);
-            bars.appendChild(row);
-            rows.push({fill:fill,val:val});
-          });
-          function softmax(temp){
-            var scaled=LOGITS.map(function(l){ return l/temp; });
-            var max=Math.max.apply(null,scaled);
-            var exps=scaled.map(function(s){ return Math.exp(s-max); });
-            var sum=exps.reduce(function(a,b){ return a+b; },0);
-            return exps.map(function(e){ return e/sum; });
-          }
+          var n=document.getElementById("pt-actx-n"), nval=document.getElementById("pt-actx-nval");
+          var attnFill=document.getElementById("pt-actx-attnfill"), attnVal=document.getElementById("pt-actx-attnval");
+          var kvFill=document.getElementById("pt-actx-kvfill"), kvVal=document.getElementById("pt-actx-kvval");
+          var out=document.getElementById("pt-actx-readout");
+          var MAXN=1e6;
           function render(){
-            var temp=Number(t.value);
-            tval.textContent="T = "+temp.toFixed(1);
-            var probs=softmax(temp);
-            probs.forEach(function(p,i){
-              rows[i].fill.style.width=(p*100).toFixed(1)+"%";
-              rows[i].val.textContent=(p*100).toFixed(1)+"%";
-            });
+            var tokens=Math.pow(10, Number(n.value));
+            nval.textContent=Math.round(tokens).toLocaleString()+" tokens";
+            var attnPct=Math.min(100,(tokens*tokens)/(MAXN*MAXN)*100);
+            var kvPct=Math.min(100, tokens/MAXN*100);
+            attnFill.style.width=attnPct.toFixed(2)+"%";
+            kvFill.style.width=kvPct.toFixed(2)+"%";
+            attnVal.textContent=attnPct<0.1?"<0.1%":attnPct.toFixed(1)+"%";
+            kvVal.textContent=kvPct.toFixed(1)+"%";
+            out.textContent="Doubling this context length roughly quadruples attention compute (n\u00b2) but only doubles KV-cache memory (n) \u2014 part of why this week's 1M-token Qwen4 and Ergo releases cost far more per request than a short chat.";
           }
-          function sample(){
-            var probs=softmax(Number(t.value));
-            var r=Math.random(), c=0, pick=WORDS[WORDS.length-1];
-            for(var i=0;i<probs.length;i++){ c+=probs[i]; if(r<=c){ pick=WORDS[i]; break; } }
-            out.textContent="Sampled: \""+pick+"\" (one random draw from the current probabilities)";
-          }
-          t.addEventListener("input", render);
-          document.getElementById("pt-tmp-sample").addEventListener("click", sample);
-          document.getElementById("pt-tmp-reset").addEventListener("click", function(){ t.value=1; render(); out.textContent=""; });
+          n.addEventListener("input", render);
           render();
           })();</script>
         </div>
