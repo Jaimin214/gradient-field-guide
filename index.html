@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T05:43:55">2026-12-18 05:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T10:41:16">2026-12-18 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -411,7 +411,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state rising">Rising</span><strong>Agent identity, interoperability and sheer internal scale are becoming core infrastructure questions</strong><p>The self-hosted AI-IAM project treats each agent as its own identity instead of a shared credential, Nvidia, Microsoft, OpenAI and Notion's new context-portability group wants agent context to move between platforms, and Anthropic's own research says one internal platform alone now runs about 43,000 concurrent agents. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>A new class of "decision-only" models is emerging alongside general chat models</strong><p>Google's Gemini Decision 2 returns a probability score for a fixed question instead of generating text, reportedly scoring higher and responding faster than its predecessor at the same price — a sign that not every production AI task needs a full generative model. → <a href="#L4">L4</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>LoomNano's tiny from-scratch teaching transformers, FinGPT's finance-specific preview and Perplexity's Hydra 1 Flash multi-agent research model are all shipping open weights aimed at specialized tasks rather than chat. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Four state attorneys general reportedly sued OpenAI, Google, Meta, Anthropic and Chinese labs Alibaba and DeepSeek, asking a federal court to pause "High-Risk AI" development and appoint independent, company-funded safety monitors — turning what AI labs have mostly proposed voluntarily into a potential court order. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>In the same week, OpenAI said it will not pursue full recursive self-improvement and four state attorneys general sued OpenAI, Google, Meta, Anthropic and Chinese labs Alibaba and DeepSeek asking a federal court to appoint independent, company-funded safety monitors — the arc from a company's own promise to a potential court order, playing out in real time. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Security incidents are starting to hit the AI data-labeling supply chain, not just the model vendors</strong><p>Google reportedly paused its work with data-labeling startup Mercor after a late-November cyberattack that may also have touched Google and OpenAI's own data, a reminder that an AI pipeline's weakest link can be a shared vendor rather than the model itself. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
@@ -464,12 +464,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/physical-intelligence-pi1-action-native-robot-foundation-model-with-10x/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
-          <div><h3>A paper titled "Code as Pixels" reportedly proposed a training-free method where a coding agent edits the decoded pixels of a frozen image-diffusion model partway through generation, using written code to get exact control over text, counts and layout</h3>
-            <p class="why"><b>Why it matters:</b> letting an agent inspect and edit a frozen model's own intermediate output is the same agent-loop-around-a-frozen-model pattern from <a href="#L6">L6</a>, applied to image generation instead of text; the authors' benchmark claims are self-reported and not independently verified.</p>
-            <p class="src"><a href="https://arxiv.org/abs/2612.17346">arxiv.org</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Coding</span></div>
           <div><h3>Claude Code's December 16 release (2.1.349) added an opt-in beta for subscribing to live events from MCP servers, a built-in plugin that searches the Claude API docs, and raised the default concurrent-subagent limit from 20 to 64</h3>
             <p class="why"><b>Why it matters:</b> reacting to MCP server events instead of only calling their tools pushes agents closer to the event-driven loops taught at <a href="#L6">L6</a>, and the jump in how many subagents can run at once previews the orchestration tradeoffs behind the MCP server project (<a href="#projects">Project 3</a>).</p>
@@ -504,6 +498,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly paused its work with AI data-labeling startup Mercor after a late-November cyberattack on Mercor's systems that may also have touched Google's and OpenAI's own data, with Mercor's contractor platform reportedly offline for several days</h3>
             <p class="why"><b>Why it matters:</b> a breach at a shared data-labeling vendor rather than at the AI companies themselves shows the training and agent supply chain is part of the attack surface covered at <a href="#L6">L6</a>, and the still-unconfirmed scope is a reminder to wait for primary sources before trusting secondhand reporting.</p>
             <p class="src"><a href="https://cryptobriefing.com/google-pauses-mercor-cyberattack/">cryptobriefing.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-14</span><span class="pill sec">Safety</span></div>
+          <div><h3>OpenAI reportedly said it will not pursue full recursive self-improvement — a closed loop where AI systems would design, train and promote their own successors without human review — and renamed its internal "RSI" research team to "Research Intelligence"</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab publicly drawing a line around autonomous AI R&amp;D loops is a concrete marker for the alignment-and-oversight questions studied at <a href="#L7">L7</a>, and it sets up a direct contrast with the court-ordered safety monitors covered above; the commitment is self-reported and not independently audited.</p>
+            <p class="src"><a href="https://cryptobriefing.com/openai-renames-rsi-team-research-intelligence/">cryptobriefing.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,40 +786,60 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff -->
-        <div class="pgcard pgtopic" data-topic="agent-fanout-tradeoff" id="pt-fo">
-          <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: fanning work out across subagents</h3>
-          <p class="lede">Claude Code just raised its default concurrent-subagent limit from 20 to 64 (see the feed above). Drag the sliders to compare running N subagents one at a time versus all at once on the same job. Simplified: the "coordination overhead" here is one made-up constant that grows with the square root of the agent count, not a measurement from any real system.</p>
+        <!-- HISTORY: kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature -->
+        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-tmp">
+          <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: softmax temperature and sampling</h3>
+          <p class="lede">Five made-up logits for "the weather today is ___" turn into probabilities through softmax, then the temperature knob reshapes them before you draw a sample. Drag toward 0 to watch the model get nearly deterministic; drag toward 2 to watch it flatten toward a coin flip. Simplified: these five logits are invented for this demo, not real model output, and a real LLM is choosing among tens of thousands of tokens, not five.</p>
           <div class="pt-ctl">
-            <label>Subagents: <input type="range" id="pt-fo-n" min="1" max="64" step="1" value="8"></label>
-            <label>Per-agent time (s): <input type="range" id="pt-fo-t" min="5" max="120" step="5" value="30"></label>
-            <button type="button" class="btn" id="pt-fo-reset">Reset</button>
+            <label>Temperature: <input type="range" id="pt-tmp-t" min="0.1" max="2" step="0.1" value="1"></label>
+            <span class="mono" id="pt-tmp-tval"></span>
+            <button type="button" class="btn" id="pt-tmp-sample">Sample a word</button>
+            <button type="button" class="btn" id="pt-tmp-reset">Reset</button>
           </div>
-          <div class="pt-row"><span class="mono">Sequential</span><div class="pt-track"><div class="pt-fill" id="pt-fo-seq-fill"></div></div><span class="mono" id="pt-fo-seq-val"></span></div>
-          <div class="pt-row"><span class="mono">Parallel</span><div class="pt-track"><div class="pt-fill" id="pt-fo-par-fill" style="background:var(--signal)"></div></div><span class="mono" id="pt-fo-par-val"></span></div>
-          <p class="lede mono" id="pt-fo-readout" style="font-size:.85rem"></p>
+          <div id="pt-tmp-bars"></div>
+          <p class="lede mono" id="pt-tmp-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var n=document.getElementById("pt-fo-n"), t=document.getElementById("pt-fo-t");
-          var seqFill=document.getElementById("pt-fo-seq-fill"), parFill=document.getElementById("pt-fo-par-fill");
-          var seqVal=document.getElementById("pt-fo-seq-val"), parVal=document.getElementById("pt-fo-par-val");
-          var out=document.getElementById("pt-fo-readout");
-          function render(){
-            var N=Number(n.value), T=Number(t.value);
-            var seq=N*T;
-            var overhead=2*Math.sqrt(N);
-            var par=T+overhead;
-            var maxBar=64*120;
-            seqFill.style.width=Math.min(100, seq/maxBar*100)+"%";
-            parFill.style.width=Math.min(100, par/maxBar*100)+"%";
-            seqVal.textContent=seq.toFixed(0)+"s";
-            parVal.textContent=par.toFixed(0)+"s";
-            var speedup=(seq/par).toFixed(1);
-            out.textContent=N+" agents \u00d7 "+T+"s each \u00b7 "+speedup+"\u00d7 faster in parallel, toy coordination overhead included";
+          var WORDS=["sunny","cold","nice","fine","weird"], LOGITS=[2.1,1.1,0.6,0.3,-1.5];
+          var t=document.getElementById("pt-tmp-t"), tval=document.getElementById("pt-tmp-tval");
+          var bars=document.getElementById("pt-tmp-bars"), out=document.getElementById("pt-tmp-readout");
+          var rows=[];
+          WORDS.forEach(function(w){
+            var row=document.createElement("div"); row.className="pt-row";
+            var label=document.createElement("span"); label.className="mono"; label.textContent=w;
+            var track=document.createElement("div"); track.className="pt-track";
+            var fill=document.createElement("div"); fill.className="pt-fill";
+            track.appendChild(fill);
+            var val=document.createElement("span"); val.className="mono";
+            row.appendChild(label); row.appendChild(track); row.appendChild(val);
+            bars.appendChild(row);
+            rows.push({fill:fill,val:val});
+          });
+          function softmax(temp){
+            var scaled=LOGITS.map(function(l){ return l/temp; });
+            var max=Math.max.apply(null,scaled);
+            var exps=scaled.map(function(s){ return Math.exp(s-max); });
+            var sum=exps.reduce(function(a,b){ return a+b; },0);
+            return exps.map(function(e){ return e/sum; });
           }
-          n.addEventListener("input", render);
+          function render(){
+            var temp=Number(t.value);
+            tval.textContent="T = "+temp.toFixed(1);
+            var probs=softmax(temp);
+            probs.forEach(function(p,i){
+              rows[i].fill.style.width=(p*100).toFixed(1)+"%";
+              rows[i].val.textContent=(p*100).toFixed(1)+"%";
+            });
+          }
+          function sample(){
+            var probs=softmax(Number(t.value));
+            var r=Math.random(), c=0, pick=WORDS[WORDS.length-1];
+            for(var i=0;i<probs.length;i++){ c+=probs[i]; if(r<=c){ pick=WORDS[i]; break; } }
+            out.textContent="Sampled: \""+pick+"\" (one random draw from the current probabilities)";
+          }
           t.addEventListener("input", render);
-          document.getElementById("pt-fo-reset").addEventListener("click", function(){ n.value=8; t.value=30; render(); });
+          document.getElementById("pt-tmp-sample").addEventListener("click", sample);
+          document.getElementById("pt-tmp-reset").addEventListener("click", function(){ t.value=1; render(); out.textContent=""; });
           render();
           })();</script>
         </div>
