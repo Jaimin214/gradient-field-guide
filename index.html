@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T00:42:32">2026-12-18 00:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T05:43:55">2026-12-18 05:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent identity and context interoperability are becoming the next infrastructure fight</strong><p>Nvidia, Microsoft, OpenAI and Notion launched an Interoperable Context working group to let agents carry context between platforms — announced without Anthropic, who built the MCP ideas it builds on — while the open-source AI-IAM project pushes a related idea: giving each agent its own first-class identity. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Flagship models are stretching toward longer, more multimodal sessions</strong><p>OpenAI's GPT-6.3 Astra added native audio and video understanding plus a reported 24-hour persistent mode, and Google's Nano Banana 3 added layered, object-level image editing — both shipped within days of each other, pushing a single request closer to an open-ended agent session. → <a href="#L5">L5</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent identity, interoperability and sheer internal scale are becoming core infrastructure questions</strong><p>The self-hosted AI-IAM project treats each agent as its own identity instead of a shared credential, Nvidia, Microsoft, OpenAI and Notion's new context-portability group wants agent context to move between platforms, and Anthropic's own research says one internal platform alone now runs about 43,000 concurrent agents. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>A new class of "decision-only" models is emerging alongside general chat models</strong><p>Google's Gemini Decision 2 returns a probability score for a fixed question instead of generating text, reportedly scoring higher and responding faster than its predecessor at the same price — a sign that not every production AI task needs a full generative model. → <a href="#L4">L4</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep targeting narrow applied niches instead of general chat</strong><p>LoomNano's tiny from-scratch teaching transformers, FinGPT's finance-specific preview and Perplexity's Hydra 1 Flash multi-agent research model are all shipping open weights aimed at specialized tasks rather than chat. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Frontier models are starting to surface real internet cryptography weaknesses</strong><p>Anthropic and OpenAI jointly disclosed that testing of unreleased models turned up weaknesses in cryptography the internet relies on, reported them to the US government, and called for faster post-quantum migration while saying the findings are not an immediate threat. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Robotics foundation models are chasing both longer task horizons and faster decisions</strong><p>Physical Intelligence's pi1 reportedly extends its predecessor's physical task horizon from 39 seconds to about 6.5 minutes, while Horizon Robotics' HoloAgent-1 reportedly raises success rates by rewriting its own control harness instead of retraining the model. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Four state attorneys general reportedly sued OpenAI, Google, Meta, Anthropic and Chinese labs Alibaba and DeepSeek, asking a federal court to pause "High-Risk AI" development and appoint independent, company-funded safety monitors — turning what AI labs have mostly proposed voluntarily into a potential court order. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Security incidents are starting to hit the AI data-labeling supply chain, not just the model vendors</strong><p>Google reportedly paused its work with data-labeling startup Mercor after a late-November cyberattack that may also have touched Google and OpenAI's own data, a reminder that an AI pipeline's weakest link can be a shared vendor rather than the model itself. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
+          <div><h3>Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire reportedly sued OpenAI, Google, Meta, Anthropic, SpaceX and Chinese labs Alibaba and DeepSeek, asking a federal court to pause development of what the suit calls "High-Risk AI" and appoint independent, company-funded safety monitors</h3>
+            <p class="why"><b>Why it matters:</b> it would turn the kind of outside safety auditing AI labs have so far only proposed voluntarily into a binding court order, a concrete test case for the evaluator and alignment-oversight ideas covered at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/">thedailyrecord.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Coding</span></div>
           <div><h3>A YC W26 startup called Whiteboard reportedly launched a code-review tool that turns a large pull request into an interactive, RFC-style diagram instead of a flat diff, with GitHub sign-in and free use for open-source projects and teams under five people</h3>
@@ -482,28 +488,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">anthropic.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Policy</span></div>
-          <div><h3>Anthropic proposed seven principles for laws that would embed independent evaluators inside frontier AI companies, including evaluator access on par with internal safety staff and public, evidence-based reports</h3>
-            <p class="why"><b>Why it matters:</b> it is a concrete policy template for the outside scrutiny the alignment and evals work at <a href="#L7">L7</a> is meant to support, worth comparing against today's largely self-directed safety testing.</p>
-            <p class="src"><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">anthropic.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Agents</span></div>
+          <div><h3>Anthropic's internal research arm reported that its most-used internal agent platform ran about 43,000 AI agents at once as of October, roughly eight for every one of the company's 5,300 employees, with Claude-based agents said to now lead about a quarter of its AI research and engineering work</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab's own numbers on running tens of thousands of agents at once is a real data point for the multi-agent orchestration ideas taught at <a href="#L6">L6</a>, and a hint that a CS career ahead may mean directing fleets of agents more than writing every line solo.</p>
+            <p class="src"><a href="https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic">anthropic.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Models</span></div>
-          <div><h3>OpenAI released GPT-6.3 Astra, a flagship update adding native audio and video understanding and a reported persistent mode that can keep working on one request for up to 24 hours, rolling out across ChatGPT, Codex and the API</h3>
-            <p class="why"><b>Why it matters:</b> a chat model built to stay on one task for a full day blurs the line between a single reply and the long-running agent loops taught at <a href="#L6">L6</a>, and an early third-party benchmark put it just behind Claude — a reminder to check independent evals before trusting any single ranking (<a href="#L5">L5</a>).</p>
-            <p class="src"><a href="https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">venturebeat.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill">Models</span></div>
+          <div><h3>Google released Gemini Decision 2, a model built only to return a probability score for a fixed question rather than generate text, reportedly scoring 13 points higher on an external decision-accuracy benchmark and responding roughly 40% faster than its predecessor at the same price</h3>
+            <p class="why"><b>Why it matters:</b> narrowing a model to score one question instead of generating open-ended text is a concrete look at the model-serving tradeoffs covered at <a href="#L4">L4</a>; the benchmark numbers are Google's own and not independently verified.</p>
+            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">blog.google</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill">Models</span></div>
-          <div><h3>Google released Nano Banana 3, a new image-generation and editing model in the Gemini app with object-level edits, layered output and transparent backgrounds, available only on paid tiers</h3>
-            <p class="why"><b>Why it matters:</b> precise, layered image edits are the generation half of the multimodal skills covered at <a href="#L4">L4</a>, and every image still carries a SynthID watermark — a concrete example of the provenance tagging discussed in the safety material at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">blog.google</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-05</span><span class="pill sec">Security</span></div>
-          <div><h3>Anthropic and OpenAI issued a rare joint statement saying researchers at each company separately found weaknesses in cryptography the internet relies on while testing unreleased models, reported the findings to the US government, and called for faster post-quantum migration</h3>
-            <p class="why"><b>Why it matters:</b> a frontier model surfacing a real cryptographic weakness as a side effect of ordinary testing is a concrete case for the model-security and red-teaming ideas at <a href="#L6">L6</a>, even though both companies say the flaws are not an immediate threat.</p>
-            <p class="src"><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">techcrunch.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
+          <div><h3>Google reportedly paused its work with AI data-labeling startup Mercor after a late-November cyberattack on Mercor's systems that may also have touched Google's and OpenAI's own data, with Mercor's contractor platform reportedly offline for several days</h3>
+            <p class="why"><b>Why it matters:</b> a breach at a shared data-labeling vendor rather than at the AI companies themselves shows the training and agent supply chain is part of the attack surface covered at <a href="#L6">L6</a>, and the still-unconfirmed scope is a reminder to wait for primary sources before trusting secondhand reporting.</p>
+            <p class="src"><a href="https://cryptobriefing.com/google-pauses-mercor-cyberattack/">cryptobriefing.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,40 +786,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: softmax-temperature, dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size -->
-        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-size" id="pt-of">
-          <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: overfitting vs. model capacity</h3>
-          <p class="lede">Drag the capacity slider to grow a toy model. Training error keeps falling as capacity rises, but test error dips and then rises again once the model starts memorizing noise instead of the pattern — the classic bias-variance trade-off. Simplified: both curves come from a hand-picked formula, not a real training run, so the "sweet spot" here is illustrative, not a benchmarked number.</p>
+        <!-- HISTORY: dpo-preference-margin, kv-cache-memory-calculator, lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff -->
+        <div class="pgcard pgtopic" data-topic="agent-fanout-tradeoff" id="pt-fo">
+          <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L6">L6</a></span>
+          <h3>Toy: fanning work out across subagents</h3>
+          <p class="lede">Claude Code just raised its default concurrent-subagent limit from 20 to 64 (see the feed above). Drag the sliders to compare running N subagents one at a time versus all at once on the same job. Simplified: the "coordination overhead" here is one made-up constant that grows with the square root of the agent count, not a measurement from any real system.</p>
           <div class="pt-ctl">
-            <label>Model capacity: <input type="range" id="pt-of-capacity" min="1" max="20" step="1" value="2"></label>
-            <button type="button" class="btn" id="pt-of-reset">Reset</button>
+            <label>Subagents: <input type="range" id="pt-fo-n" min="1" max="64" step="1" value="8"></label>
+            <label>Per-agent time (s): <input type="range" id="pt-fo-t" min="5" max="120" step="5" value="30"></label>
+            <button type="button" class="btn" id="pt-fo-reset">Reset</button>
           </div>
-          <div class="pt-row"><span class="mono">Train error</span><div class="pt-track"><div class="pt-fill" id="pt-of-train-fill"></div></div><span class="mono" id="pt-of-train-pct"></span></div>
-          <div class="pt-row"><span class="mono">Test error</span><div class="pt-track"><div class="pt-fill" id="pt-of-test-fill" style="background:var(--signal)"></div></div><span class="mono" id="pt-of-test-pct"></span></div>
-          <p class="lede mono" id="pt-of-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Sequential</span><div class="pt-track"><div class="pt-fill" id="pt-fo-seq-fill"></div></div><span class="mono" id="pt-fo-seq-val"></span></div>
+          <div class="pt-row"><span class="mono">Parallel</span><div class="pt-track"><div class="pt-fill" id="pt-fo-par-fill" style="background:var(--signal)"></div></div><span class="mono" id="pt-fo-par-val"></span></div>
+          <p class="lede mono" id="pt-fo-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var cap=document.getElementById("pt-of-capacity");
-          var trainFill=document.getElementById("pt-of-train-fill"), testFill=document.getElementById("pt-of-test-fill");
-          var trainPct=document.getElementById("pt-of-train-pct"), testPct=document.getElementById("pt-of-test-pct");
-          var out=document.getElementById("pt-of-readout");
+          var n=document.getElementById("pt-fo-n"), t=document.getElementById("pt-fo-t");
+          var seqFill=document.getElementById("pt-fo-seq-fill"), parFill=document.getElementById("pt-fo-par-fill");
+          var seqVal=document.getElementById("pt-fo-seq-val"), parVal=document.getElementById("pt-fo-par-val");
+          var out=document.getElementById("pt-fo-readout");
           function render(){
-            var c=Number(cap.value);
-            var train=1/(1+0.3*c), test=train+0.0007*c*c;
-            trainFill.style.width=Math.min(100,train*100)+"%";
-            testFill.style.width=Math.min(100,test*100)+"%";
-            trainPct.textContent=train.toFixed(2);
-            testPct.textContent=test.toFixed(2);
-            var bestC=1, bestErr=Infinity;
-            for (var k=1;k<=20;k++){ var e=1/(1+0.3*k)+0.0007*k*k; if (e<bestErr){ bestErr=e; bestC=k; } }
-            var verdict;
-            if (Math.abs(c-bestC)<=1) verdict="near the sweet spot (lowest test error is around capacity "+bestC+")";
-            else if (c<bestC) verdict="underfitting: more capacity would still help";
-            else verdict="overfitting: training error keeps falling but test error is rising";
-            out.textContent="Capacity "+c+"/20 \u00b7 "+verdict;
+            var N=Number(n.value), T=Number(t.value);
+            var seq=N*T;
+            var overhead=2*Math.sqrt(N);
+            var par=T+overhead;
+            var maxBar=64*120;
+            seqFill.style.width=Math.min(100, seq/maxBar*100)+"%";
+            parFill.style.width=Math.min(100, par/maxBar*100)+"%";
+            seqVal.textContent=seq.toFixed(0)+"s";
+            parVal.textContent=par.toFixed(0)+"s";
+            var speedup=(seq/par).toFixed(1);
+            out.textContent=N+" agents \u00d7 "+T+"s each \u00b7 "+speedup+"\u00d7 faster in parallel, toy coordination overhead included";
           }
-          cap.addEventListener("input", render);
-          document.getElementById("pt-of-reset").addEventListener("click", function(){ cap.value=2; render(); });
+          n.addEventListener("input", render);
+          t.addEventListener("input", render);
+          document.getElementById("pt-fo-reset").addEventListener("click", function(){ n.value=8; t.value=30; render(); });
           render();
           })();</script>
         </div>
