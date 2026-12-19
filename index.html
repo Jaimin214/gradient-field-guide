@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T19:42:36">2026-12-18 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-19T00:42:59">2026-12-19 00:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -420,6 +420,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A YC W26 startup called Whiteboard reportedly launched a code-review tool that turns a large pull request into an interactive, RFC-style diagram instead of a flat diff, with GitHub sign-in and free use for open-source projects and teams under five people</h3>
             <p class="why"><b>Why it matters:</b> turning a sprawling diff into a navigable diagram instead of a wall of changed lines is the same large-scale code-review problem that coding agents run into at <a href="#L6">L6</a>, though the tool's own source release and self-hosting are still pending.</p>
             <p class="src"><a href="https://freshweights.com/launch/whiteboard-yc-w26-code-review-for-the-10k-line-pr-as-interactive-rfcs">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
+          <div><h3>A research group called PolyU-VCLab reportedly released StreamDuo, a pair of open-weight 4-billion and 8-billion-parameter models that caption live video continuously as it plays rather than waiting for a clip to finish</h3>
+            <p class="why"><b>Why it matters:</b> captioning a growing video stream incrementally, frame by frame, is the same kind of online, context-growing processing that real-time agent perception needs, a hands-on look at the serving tradeoffs from <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/streamduo-4b-8b-streaming-video-models-that-caption-the-past-and-watch/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-17</span><span class="pill sec">Security</span></div>
@@ -499,12 +505,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="why"><b>Why it matters:</b> a frontier lab's own computer-use agent getting an order-of-magnitude speed claim is a concrete data point for the agent-loop and tool-use ideas at <a href="#L6">L6</a>, though the 17x figure is OpenAI's own and not independently verified.</p>
             <p class="src"><a href="https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/">unite.ai</a></p></div>
         </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
-          <div><h3>A project called SiliconCoder reportedly released a 27-billion-parameter open-weight code model aimed at chip-design tasks</h3>
-            <p class="why"><b>Why it matters:</b> a domain-specific open coding model built for chip design rather than general programming is another example of the specialized open-model trend covered at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
-        </li>
       </ol>
 <!-- TRENDS:END -->
     </section>
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-18</span><a href="https://freshweights.com/launch/whiteboard-yc-w26-code-review-for-the-10k-line-pr-as-interactive-rfcs">Whiteboard (YC W26): turns a 10,000-line PR into interactive RFC diagrams for code review</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-18</span><a href="https://freshweights.com/launch/streamduo-4b-8b-streaming-video-models-that-caption-the-past-and-watch/">StreamDuo-4B/8B: open streaming video models that caption live video as it plays</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,44 +786,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator -->
-        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
-          <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: weights vs. KV-cache memory</h3>
-          <p class="lede">Drag the sliders to see how a model's size, precision and context length split its memory budget between the weights (fixed, loaded once) and the KV cache (grows with every token generated). Simplified: the weights bar uses this page's own "~0.6 GB per billion params at 4-bit" rule of thumb from <a href="#L4">L4</a>; the KV-cache bar uses an illustrative, order-of-magnitude constant rather than a real model's exact layer count and head dimensions.</p>
+        <!-- HISTORY: speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency -->
+        <div class="pgcard pgtopic" data-topic="mcp-push-vs-poll-latency" id="pt-mcp">
+          <span class="label">New this refresh · 2026-12-19 · connects to <a href="#L6">L6</a></span>
+          <h3>Toy: polling vs. push latency for MCP events</h3>
+          <p class="lede">A tool-calling agent can learn about a change on an MCP server two ways: ask repeatedly ("polling") or get notified the moment it happens ("push"). Drag the poll interval and the moment the event actually fires to see the worst-case polling delay. Simplified: push latency here is a fixed small constant rather than something measured over a real network, and there is no queuing, retries or jitter.</p>
           <div class="pt-ctl">
-            <label>Model size: <input type="range" id="pt-kv-params" min="1" max="700" step="1" value="70"></label>
-            <span class="mono" id="pt-kv-paramsval"></span>
-            <label>Context: <input type="range" id="pt-kv-ctx" min="1" max="128" step="1" value="32"></label>
-            <span class="mono" id="pt-kv-ctxval"></span>
-            <label>Precision: <select id="pt-kv-bits"><option value="4">4-bit</option><option value="8">8-bit</option><option value="16" selected>16-bit</option></select></label>
+            <label>Poll interval: <input type="range" id="pt-mcp-poll" min="1" max="30" step="1" value="10"></label>
+            <span class="mono" id="pt-mcp-pollval"></span>
+            <label>Event fires at: <input type="range" id="pt-mcp-fire" min="0" max="30" step="1" value="7"></label>
+            <span class="mono" id="pt-mcp-fireval"></span>
           </div>
-          <div class="pt-row"><span class="mono">Weights</span><div class="pt-track"><div class="pt-fill" id="pt-kv-wfill"></div></div><span class="mono" id="pt-kv-wval"></span></div>
-          <div class="pt-row"><span class="mono">KV cache</span><div class="pt-track"><div class="pt-fill" id="pt-kv-kfill"></div></div><span class="mono" id="pt-kv-kval"></span></div>
-          <p class="lede mono" id="pt-kv-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Polling</span><div class="pt-track"><div class="pt-fill" id="pt-mcp-pollfill"></div></div><span class="mono" id="pt-mcp-pollwait"></span></div>
+          <div class="pt-row"><span class="mono">Push</span><div class="pt-track"><div class="pt-fill" id="pt-mcp-pushfill"></div></div><span class="mono" id="pt-mcp-pushwait"></span></div>
+          <p class="lede mono" id="pt-mcp-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var p=document.getElementById("pt-kv-params"), pv=document.getElementById("pt-kv-paramsval");
-          var c=document.getElementById("pt-kv-ctx"), cv=document.getElementById("pt-kv-ctxval");
-          var b=document.getElementById("pt-kv-bits");
-          var wfill=document.getElementById("pt-kv-wfill"), wval=document.getElementById("pt-kv-wval");
-          var kfill=document.getElementById("pt-kv-kfill"), kval=document.getElementById("pt-kv-kval");
-          var out=document.getElementById("pt-kv-readout");
-          var MAXGB=400;
+          var poll=document.getElementById("pt-mcp-poll"), pollv=document.getElementById("pt-mcp-pollval");
+          var fire=document.getElementById("pt-mcp-fire"), firev=document.getElementById("pt-mcp-fireval");
+          var pollFill=document.getElementById("pt-mcp-pollfill"), pollWaitEl=document.getElementById("pt-mcp-pollwait");
+          var pushFill=document.getElementById("pt-mcp-pushfill"), pushWaitEl=document.getElementById("pt-mcp-pushwait");
+          var out=document.getElementById("pt-mcp-readout");
+          var MAXS=30, PUSHWAIT=0.05;
           function render(){
-            var paramsB=Number(p.value), ctxK=Number(c.value), bits=Number(b.value);
-            pv.textContent=paramsB+"B params";
-            cv.textContent=ctxK+"K tokens";
-            var weightsGB=paramsB*0.6*(bits/4);
-            var kvGB=paramsB*ctxK*0.0005*(bits/4);
-            wval.textContent=weightsGB.toFixed(1)+" GB";
-            kval.textContent=kvGB.toFixed(1)+" GB";
-            wfill.style.width=Math.min(100, weightsGB/MAXGB*100).toFixed(1)+"%";
-            kfill.style.width=Math.min(100, kvGB/MAXGB*100).toFixed(1)+"%";
-            out.textContent="At "+bits+"-bit, this "+paramsB+"B model's fixed weights are roughly "+weightsGB.toFixed(1)+" GB, while "+ctxK+"K tokens of KV cache add about "+kvGB.toFixed(1)+" GB \u2014 part of why serving a long-context computer-use agent like this week's Skydive costs far more memory per request than the weights alone suggest.";
+            var pollS=Number(poll.value), fireS=Number(fire.value);
+            pollv.textContent=pollS+"s interval";
+            firev.textContent="event at t="+fireS+"s";
+            var wait=pollS-(fireS%pollS);
+            pollWaitEl.textContent=wait.toFixed(1)+"s wait";
+            pushWaitEl.textContent="~"+PUSHWAIT.toFixed(2)+"s (simplified)";
+            pollFill.style.width=Math.min(100, wait/MAXS*100).toFixed(1)+"%";
+            pushFill.style.width=Math.min(100, PUSHWAIT/MAXS*100).toFixed(1)+"%";
+            out.textContent="If an MCP server event fires "+fireS+"s into a "+pollS+"s poll cycle, a polling agent notices it only after "+wait.toFixed(1)+"s, while a push-subscribed agent is simplified here to notice almost immediately \u2014 the gap this month's MCP event-subscription betas are meant to close.";
           }
-          p.addEventListener("input", render);
-          c.addEventListener("input", render);
-          b.addEventListener("change", render);
+          poll.addEventListener("input", render);
+          fire.addEventListener("input", render);
           render();
           })();</script>
         </div>
