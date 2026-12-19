@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-19T10:38:40">2026-12-19 10:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-19T15:41:21">2026-12-19 15:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -411,7 +411,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state rising">Rising</span><strong>Dedicated cyber-defense models are moving from assistants to zero-day hunters</strong><p>Google DeepMind's new Gemini Titanium is built specifically for cyber defense, with partner researchers reportedly finding over 100 zero-day vulnerabilities in 48 hours — a narrower, sharper use of a frontier model than general chat. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>MCP is becoming the default way enterprises wire agents into coding tools</strong><p>Decagon's new MCP server lets teams build and test customer-support agents directly inside Codex or Claude Code, the same pattern Claude Code's December 16 release leaned into with a beta for subscribing to live MCP server events. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep scaling past a trillion parameters for coding and agent work</strong><p>Amazon's 1.1-trillion-parameter Ergo and Alibaba's multimodal, million-token-context Qwen4-35B-A3B both shipped open weights built for agentic coding rather than general chat, continuing the push toward huge mixture-of-experts models with only a few billion parameters active per token. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Attorneys general in four states are now asking a federal court to appoint independent, company-funded safety monitors over frontier AI labs — the clearest sign yet that voluntary safety pledges could be replaced by binding court oversight. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Attorneys general in four states are asking a federal court to appoint company-funded safety monitors over frontier AI labs, and Google's $1 billion FTC settlement now forces it to let K-12 schools and parents turn off AI features by default — voluntary safety pledges are increasingly becoming binding legal terms. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Early open checkpoints are testing alternatives to narrating every reasoning step</strong><p>A community checkpoint called MiniCPM5-1B-StepJEPA reportedly swaps a model's step-by-step chain-of-thought text for a JEPA-style latent prediction process — a small, early test of whether models can reason well without writing out every step in words. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
@@ -452,12 +452,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/ai-iam-self-hosted-identity-and-gateway-governance-for-humans-and-agents/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Models</span></div>
-          <div><h3>A project called FinGPT reportedly previewed FinGPT v3 Flash, a 125-billion-parameter financial foundation model built for end-to-end finance tasks, with open weights not expected to ship until mid-January 2027</h3>
-            <p class="why"><b>Why it matters:</b> a large foundation model purpose-built for finance rather than chat is a concrete look at the domain-specialized open-model trend covered at <a href="#L4">L4</a>, though the delayed weights release means it can't be run or inspected locally yet.</p>
-            <p class="src"><a href="https://freshweights.com/launch/fingpt-v3-flash-preview-125b-financial-foundation-model-for-end-to-end/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-17</span><span class="pill">Open models</span></div>
           <div><h3>A project called LoomNano reportedly released three tiny Llama-style transformers (100K, 1M and 10M parameters) that can be trained from scratch on an ordinary CPU, with training code, benchmarks and an offline browser demo under an Apache-2.0 license</h3>
             <p class="why"><b>Why it matters:</b> a transformer small enough to train from scratch on a laptop is a hands-on way to see the deep-learning fundamentals from <a href="#L2">L2</a> and the transformer internals from <a href="#L3">L3</a> instead of only reading about them.</p>
@@ -492,6 +486,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Customer-service AI platform Decagon launched Decagon MCP, an MCP server that lets enterprise teams build, test and iterate on their support agents directly inside Codex, Claude Code or another coding tool, governed by a company's existing sign-in and code-review process</h3>
             <p class="why"><b>Why it matters:</b> wiring agent-building straight into the coding tools developers already use is the same MCP tool-integration pattern taught at <a href="#L6">L6</a>, and a real-world example of the dev-tools MCP server built in <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://decagon.ai/blog/decagon-mcp">decagon.ai</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
+          <div><h3>Google reportedly agreed to pay $1 billion to settle FTC claims that it rolled out its Gemini chatbot to under-13 users without parental consent, and will let K-12 schools and parents turn off AI Overviews, AI Mode and Gemini in Search by default</h3>
+            <p class="why"><b>Why it matters:</b> a regulator treating an AI feature's default-on setting as a child-privacy violation is a concrete look at the product-safety and policy questions covered at <a href="#L7">L7</a>, and a reminder that eval and consent defaults matter for consumer products, not only frontier research.</p>
+            <p class="src"><a href="https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/">chalkbeat.org</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
@@ -786,46 +786,57 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote -->
-        <div class="pgcard pgtopic" data-topic="self-consistency-majority-vote" id="pt-vote">
-          <span class="label">New this refresh · 2026-12-19 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: does voting across samples help?</h3>
-          <p class="lede">Some reasoning techniques sample a model many times and take the majority answer, hoping errors cancel out — relevant as this week's news covers early attempts to replace written-out reasoning steps entirely. Set how often one sample is correct and how many samples you take to see the majority-vote accuracy. Simplified: this assumes every sample is independently right or wrong with the same fixed probability; real model samples often share blind spots, so real gains are usually smaller than shown here.</p>
+        <!-- HISTORY: agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-k-top-p-sampling" id="pt-samp">
+          <span class="label">New this refresh · 2026-12-19 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: top-k and top-p (nucleus) sampling</h3>
+          <p class="lede">A fixed, made-up probability distribution over 8 toy tokens stands in for what softmax produces over a real vocabulary. Top-k keeps only the k highest-probability tokens; top-p (nucleus) then keeps the smallest prefix of those whose probabilities add up to at least p, and the survivors are renormalized. Move the sliders to see which tokens get cut. Simplified: real vocabularies have tens of thousands of tokens and the distribution changes every step; this toy freezes one made-up distribution so the mechanics are easy to see.</p>
           <div class="pt-ctl">
-            <label>Per-sample accuracy: <input type="range" id="pt-vote-p" min="0.5" max="0.95" step="0.01" value="0.6"></label>
-            <span class="mono" id="pt-vote-pout"></span>
-            <label>Samples (N): <input type="range" id="pt-vote-n" min="1" max="25" step="1" value="7"></label>
-            <span class="mono" id="pt-vote-nout"></span>
+            <label>Top-k: <input type="range" id="pt-samp-k" min="1" max="8" step="1" value="8"></label>
+            <span class="mono" id="pt-samp-kout"></span>
+            <label>Top-p: <input type="range" id="pt-samp-p" min="0.1" max="1" step="0.05" value="1"></label>
+            <span class="mono" id="pt-samp-pout"></span>
           </div>
-          <div class="pt-row"><span class="mono">1 sample</span><div class="pt-track"><div class="pt-fill" id="pt-vote-fill1"></div></div><span class="mono" id="pt-vote-val1"></span></div>
-          <div class="pt-row"><span class="mono">Majority of N</span><div class="pt-track"><div class="pt-fill" id="pt-vote-filln"></div></div><span class="mono" id="pt-vote-valn"></span></div>
-          <p class="lede mono" id="pt-vote-readout" style="font-size:.85rem"></p>
+          <div id="pt-samp-rows"></div>
+          <p class="lede mono" id="pt-samp-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var pEl=document.getElementById("pt-vote-p"), pOut=document.getElementById("pt-vote-pout");
-          var nEl=document.getElementById("pt-vote-n"), nOut=document.getElementById("pt-vote-nout");
-          var fill1=document.getElementById("pt-vote-fill1"), val1=document.getElementById("pt-vote-val1");
-          var filln=document.getElementById("pt-vote-filln"), valn=document.getElementById("pt-vote-valn");
-          var out=document.getElementById("pt-vote-readout");
-          function choose(n,k){ var r=1; for(var i=0;i<k;i++){ r=r*(n-i)/(i+1); } return r; }
-          function majorityProb(p,n){
-            var need=Math.floor(n/2)+1, total=0;
-            for(var k=need;k<=n;k++){ total += choose(n,k)*Math.pow(p,k)*Math.pow(1-p,n-k); }
-            return total;
-          }
+          var TOKENS=["the","of","and","model","a","to","data","is"];
+          var PROBS=[0.32,0.21,0.14,0.10,0.08,0.06,0.05,0.04];
+          var kEl=document.getElementById("pt-samp-k"), kOut=document.getElementById("pt-samp-kout");
+          var pEl=document.getElementById("pt-samp-p"), pOut=document.getElementById("pt-samp-pout");
+          var rows=document.getElementById("pt-samp-rows"), out=document.getElementById("pt-samp-readout");
           function pct(x){ return (x*100).toFixed(0)+"%"; }
           function render(){
-            var p=Number(pEl.value), n=Number(nEl.value);
-            var maj=majorityProb(p,n);
-            pOut.textContent=pct(p);
-            nOut.textContent=n;
-            fill1.style.width=pct(p);
-            filln.style.width=pct(maj);
-            val1.textContent=pct(p);
-            valn.textContent=pct(maj);
-            out.textContent="With "+n+" independent samples at "+pct(p)+" accuracy each, the majority answer is right "+pct(maj)+" of the time \u2014 "+(maj>p?"voting helps, in this idealized model.":"voting barely helps at this accuracy and N.");
+            var k=Number(kEl.value), p=Number(pEl.value);
+            kOut.textContent=k; pOut.textContent=p.toFixed(2);
+            var topk=PROBS.slice(0,k);
+            var cum=0, nucleusCount=topk.length;
+            for (var i=0;i<topk.length;i++){
+              cum += topk[i];
+              if (cum >= p){ nucleusCount=i+1; break; }
+            }
+            var kept=topk.slice(0,nucleusCount);
+            var keptSum=kept.reduce(function(a,b){return a+b;},0);
+            rows.innerHTML="";
+            for (var j=0;j<TOKENS.length;j++){
+              var isKept = j < nucleusCount;
+              var row=document.createElement("div");
+              row.className="pt-row";
+              var label=document.createElement("span"); label.className="mono"; label.textContent=TOKENS[j];
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill";
+              fill.style.width=pct(PROBS[j]);
+              if (!isKept) fill.style.opacity="0.25";
+              track.appendChild(fill);
+              var val=document.createElement("span"); val.className="mono";
+              val.textContent = isKept ? pct(PROBS[j]/keptSum) : "\u2014";
+              row.appendChild(label); row.appendChild(track); row.appendChild(val);
+              rows.appendChild(row);
+            }
+            out.textContent = nucleusCount+" of 8 toy tokens survive top-k="+k+" then top-p="+p.toFixed(2)+", holding "+pct(keptSum)+" of the truncated mass before renormalizing.";
           }
+          kEl.addEventListener("input", render);
           pEl.addEventListener("input", render);
-          nEl.addEventListener("input", render);
           render();
           })();</script>
         </div>
