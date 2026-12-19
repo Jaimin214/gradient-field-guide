@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-19T05:43:00">2026-12-19 05:43</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-19T10:38:40">2026-12-19 10:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -412,7 +412,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state rising">Rising</span><strong>MCP is becoming the default way enterprises wire agents into coding tools</strong><p>Decagon's new MCP server lets teams build and test customer-support agents directly inside Codex or Claude Code, the same pattern Claude Code's December 16 release leaned into with a beta for subscribing to live MCP server events. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep scaling past a trillion parameters for coding and agent work</strong><p>Amazon's 1.1-trillion-parameter Ergo and Alibaba's multimodal, million-token-context Qwen4-35B-A3B both shipped open weights built for agentic coding rather than general chat, continuing the push toward huge mixture-of-experts models with only a few billion parameters active per token. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Attorneys general in four states are now asking a federal court to appoint independent, company-funded safety monitors over frontier AI labs — the clearest sign yet that voluntary safety pledges could be replaced by binding court oversight. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI vendors themselves are turning up as breach targets, not just their vendors</strong><p>Japanese AI cloud provider Preferred Networks reportedly had a developer-system account compromised, with source code and some customer files exposed and two enterprise AI services suspended — a shift from a data-labeling vendor incident to a hit on an AI company's own infrastructure. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Early open checkpoints are testing alternatives to narrating every reasoning step</strong><p>A community checkpoint called MiniCPM5-1B-StepJEPA reportedly swaps a model's step-by-step chain-of-thought text for a JEPA-style latent prediction process — a small, early test of whether models can reason well without writing out every step in words. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -432,6 +432,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A research group called PolyU-VCLab reportedly released StreamDuo, a pair of open-weight 4-billion and 8-billion-parameter models that caption live video continuously as it plays rather than waiting for a clip to finish</h3>
             <p class="why"><b>Why it matters:</b> captioning a growing video stream incrementally, frame by frame, is the same kind of online, context-growing processing that real-time agent perception needs, a hands-on look at the serving tradeoffs from <a href="#L4">L4</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/streamduo-4b-8b-streaming-video-models-that-caption-the-past-and-watch/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
+          <div><h3>A tool called Neural Canvas reportedly launched on Product Hunt, generating and narrating an interactive 3D scene live while it explains a concept rather than only describing it in text</h3>
+            <p class="why"><b>Why it matters:</b> pairing live 3D generation with spoken explanation is the same real-time multimodal territory as this week's streaming-video models, a concrete look at the generation techniques covered at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/neural-canvas-ai-that-draws-an-interactive-3d-scene-while-it-explains/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
+          <div><h3>A community checkpoint called MiniCPM5-1B-StepJEPA reportedly became the first open release to replace a model's step-by-step chain-of-thought text with a JEPA-style latent prediction process</h3>
+            <p class="why"><b>Why it matters:</b> trading written-out reasoning steps for a learned latent process is a direct, inspectable test of the transformer internals from <a href="#L3">L3</a>, and this run's playground toy looks at a related idea — whether sampling multiple reasoning attempts and voting actually helps.</p>
+            <p class="src"><a href="https://freshweights.com/launch/minicpm5-1b-stepjepa-first-open-stepjepa-checkpoint-replaces-chain-of/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-17</span><span class="pill sec">Security</span></div>
@@ -492,18 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Claude Code's December 16 release (2.1.349) added an opt-in beta for subscribing to live events from MCP servers, a built-in plugin that searches the Claude API docs, and raised the default concurrent-subagent limit from 20 to 64</h3>
             <p class="why"><b>Why it matters:</b> reacting to MCP server events instead of only calling their tools pushes agents closer to the event-driven loops taught at <a href="#L6">L6</a>, and the jump in how many subagents can run at once previews the orchestration tradeoffs behind the MCP server project (<a href="#projects">Project 3</a>).</p>
             <p class="src"><a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Research</span></div>
-          <div><h3>Anthropic, Arm and HHMI Janelia said they spent about a year extending the Model Hardware Standard — a spec that lets AI agents safely operate lab and factory equipment — to networks of devices and low-power chips</h3>
-            <p class="why"><b>Why it matters:</b> it applies the agent-loop and tool-use ideas studied at <a href="#L6">L6</a> to physical hardware instead of just software APIs, and chipmakers Infineon and NXP exploring support could make the pattern an industry default once it is open-sourced.</p>
-            <p class="src"><a href="https://www.anthropic.com/news/model-hardware-standard-arm">anthropic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-15</span><span class="pill sec">Security</span></div>
-          <div><h3>Japanese AI cloud provider Preferred Networks reportedly had a developer-system account compromised, exposing source code and some customer files and forcing it to suspend two of its enterprise AI services</h3>
-            <p class="why"><b>Why it matters:</b> a breach that hits an AI vendor's own developer systems, rather than a shared data-labeling contractor, broadens the attack surface covered at <a href="#L6">L6</a>; most reporting is still Japanese-language and the scope is not yet independently confirmed.</p>
-            <p class="src"><a href="https://futurumgroup.com/insights/pfn-breach-exposes-ai-platform-vendors-credential-security-gap/">futurumgroup.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,43 +786,46 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error -->
-        <div class="pgcard pgtopic" data-topic="quantization-rounding-error" id="pt-quant">
-          <span class="label">New this refresh · 2026-12-19 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: quantization rounding error</h3>
-          <p class="lede">Quantization stores each weight in fewer bits to save memory — the same idea behind the Q4 GGUF files run at <a href="#L4">L4</a>. Fewer bits means fewer representable levels, so each weight gets rounded to its nearest one. Drag the weight's value and the bit-width to see the stored value and rounding error change. Simplified: this toy quantizes one value alone over a fixed range; real quantizers pack many weights per block and often rescale each block separately.</p>
+        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote -->
+        <div class="pgcard pgtopic" data-topic="self-consistency-majority-vote" id="pt-vote">
+          <span class="label">New this refresh · 2026-12-19 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: does voting across samples help?</h3>
+          <p class="lede">Some reasoning techniques sample a model many times and take the majority answer, hoping errors cancel out — relevant as this week's news covers early attempts to replace written-out reasoning steps entirely. Set how often one sample is correct and how many samples you take to see the majority-vote accuracy. Simplified: this assumes every sample is independently right or wrong with the same fixed probability; real model samples often share blind spots, so real gains are usually smaller than shown here.</p>
           <div class="pt-ctl">
-            <label>Weight value: <input type="range" id="pt-quant-val" min="-1" max="1" step="0.001" value="0.37"></label>
-            <span class="mono" id="pt-quant-valout"></span>
-            <label>Bits per weight: <input type="range" id="pt-quant-bits" min="2" max="8" step="1" value="4"></label>
-            <span class="mono" id="pt-quant-bitsout"></span>
+            <label>Per-sample accuracy: <input type="range" id="pt-vote-p" min="0.5" max="0.95" step="0.01" value="0.6"></label>
+            <span class="mono" id="pt-vote-pout"></span>
+            <label>Samples (N): <input type="range" id="pt-vote-n" min="1" max="25" step="1" value="7"></label>
+            <span class="mono" id="pt-vote-nout"></span>
           </div>
-          <div class="pt-row"><span class="mono">True value</span><div class="pt-track"><div class="pt-fill" id="pt-quant-truefill"></div></div><span class="mono" id="pt-quant-trueval"></span></div>
-          <div class="pt-row"><span class="mono">Stored value</span><div class="pt-track"><div class="pt-fill" id="pt-quant-storedfill"></div></div><span class="mono" id="pt-quant-storedval"></span></div>
-          <p class="lede mono" id="pt-quant-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">1 sample</span><div class="pt-track"><div class="pt-fill" id="pt-vote-fill1"></div></div><span class="mono" id="pt-vote-val1"></span></div>
+          <div class="pt-row"><span class="mono">Majority of N</span><div class="pt-track"><div class="pt-fill" id="pt-vote-filln"></div></div><span class="mono" id="pt-vote-valn"></span></div>
+          <p class="lede mono" id="pt-vote-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var val=document.getElementById("pt-quant-val"), valout=document.getElementById("pt-quant-valout");
-          var bits=document.getElementById("pt-quant-bits"), bitsout=document.getElementById("pt-quant-bitsout");
-          var trueFill=document.getElementById("pt-quant-truefill"), trueVal=document.getElementById("pt-quant-trueval");
-          var storedFill=document.getElementById("pt-quant-storedfill"), storedVal=document.getElementById("pt-quant-storedval");
-          var out=document.getElementById("pt-quant-readout");
-          function pct(x){ return ((x+1)/2*100).toFixed(1)+"%"; }
-          function render(){
-            var v=Number(val.value), b=Number(bits.value);
-            var levels=Math.pow(2,b);
-            var step=2/(levels-1);
-            var q=Math.max(-1,Math.min(1, Math.round(v/step)*step));
-            var err=Math.abs(v-q);
-            valout.textContent=v.toFixed(3);
-            bitsout.textContent=b+"-bit ("+levels+" levels)";
-            trueFill.style.width=pct(v);
-            storedFill.style.width=pct(q);
-            trueVal.textContent=v.toFixed(3);
-            storedVal.textContent=q.toFixed(3);
-            out.textContent="At "+b+" bits, weights round to one of "+levels+" levels spaced "+step.toFixed(4)+" apart. This weight's rounding error is "+err.toFixed(4)+" \u2014 "+(b<=4?"large enough to matter at the low bit-widths formats like Q4 use.":"small, the precision higher bit-widths buy back at a memory cost.");
+          var pEl=document.getElementById("pt-vote-p"), pOut=document.getElementById("pt-vote-pout");
+          var nEl=document.getElementById("pt-vote-n"), nOut=document.getElementById("pt-vote-nout");
+          var fill1=document.getElementById("pt-vote-fill1"), val1=document.getElementById("pt-vote-val1");
+          var filln=document.getElementById("pt-vote-filln"), valn=document.getElementById("pt-vote-valn");
+          var out=document.getElementById("pt-vote-readout");
+          function choose(n,k){ var r=1; for(var i=0;i<k;i++){ r=r*(n-i)/(i+1); } return r; }
+          function majorityProb(p,n){
+            var need=Math.floor(n/2)+1, total=0;
+            for(var k=need;k<=n;k++){ total += choose(n,k)*Math.pow(p,k)*Math.pow(1-p,n-k); }
+            return total;
           }
-          val.addEventListener("input", render);
-          bits.addEventListener("input", render);
+          function pct(x){ return (x*100).toFixed(0)+"%"; }
+          function render(){
+            var p=Number(pEl.value), n=Number(nEl.value);
+            var maj=majorityProb(p,n);
+            pOut.textContent=pct(p);
+            nOut.textContent=n;
+            fill1.style.width=pct(p);
+            filln.style.width=pct(maj);
+            val1.textContent=pct(p);
+            valn.textContent=pct(maj);
+            out.textContent="With "+n+" independent samples at "+pct(p)+" accuracy each, the majority answer is right "+pct(maj)+" of the time \u2014 "+(maj>p?"voting helps, in this idealized model.":"voting barely helps at this accuracy and N.");
+          }
+          pEl.addEventListener("input", render);
+          nEl.addEventListener("input", render);
           render();
           })();</script>
         </div>
