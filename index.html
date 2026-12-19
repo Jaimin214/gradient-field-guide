@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T15:42:16">2026-12-18 15:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-18T19:42:36">2026-12-18 19:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,11 +408,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI agent security is consolidating into real acquisitions, not just advisories</strong><p>F5's roughly $700 million deal to buy Zenity folds agent identity and behavior monitoring into its security platform the same month a free, self-hosted AI-IAM project tackled the same agent-identity problem from the open-source side. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI vendors themselves are turning up as breach targets, not just their vendors</strong><p>Japanese AI cloud provider Preferred Networks reportedly had a developer-system account compromised, with source code and some customer files exposed and two enterprise AI services suspended — a shift from last week's data-labeling vendor incident to a hit on an AI company's own infrastructure. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Computer-use agents just got a large, lab-backed speed claim</strong><p>OpenAI's new Skydive mode watches a Mac's live screen instead of screenshots and lets ChatGPT drive it by voice or text, with OpenAI claiming roughly a 17x response-time speedup over its earlier computer-use feature on one benchmark. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>MCP is becoming the default way enterprises wire agents into coding tools</strong><p>Decagon's new MCP server lets teams build and test customer-support agents directly inside Codex or Claude Code, the same pattern Claude Code's December 16 release leaned into with a beta for subscribing to live MCP server events. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Open-weight models keep scaling past a trillion parameters for coding and agent work</strong><p>Amazon's 1.1-trillion-parameter Ergo and Alibaba's multimodal, million-token-context Qwen4-35B-A3B both shipped open weights built for agentic coding rather than general chat, continuing the push toward huge mixture-of-experts models with only a few billion parameters active per token. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Independent safety oversight is moving from pledges to legal demands</strong><p>Attorneys general in four states are now asking a federal court to appoint independent, company-funded safety monitors over frontier AI labs — the clearest sign yet that voluntary safety pledges could be replaced by binding court oversight. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Specialized open models keep targeting narrow applied niches instead of general chat</strong><p>LoomNano's tiny from-scratch teaching transformers, FinGPT's finance-specific preview and Perplexity's first open-weight model, Hydra 1 Flash, are all shipping open weights aimed at specialized tasks and research teams rather than chat. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI vendors themselves are turning up as breach targets, not just their vendors</strong><p>Japanese AI cloud provider Preferred Networks reportedly had a developer-system account compromised, with source code and some customer files exposed and two enterprise AI services suspended — a shift from a data-labeling vendor incident to a hit on an AI company's own infrastructure. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -458,6 +458,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/physical-intelligence-pi1-action-native-robot-foundation-model-with-10x/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Agents</span></div>
+          <div><h3>Customer-service AI platform Decagon launched Decagon MCP, an MCP server that lets enterprise teams build, test and iterate on their support agents directly inside Codex, Claude Code or another coding tool, governed by a company's existing sign-in and code-review process</h3>
+            <p class="why"><b>Why it matters:</b> wiring agent-building straight into the coding tools developers already use is the same MCP tool-integration pattern taught at <a href="#L6">L6</a>, and a real-world example of the dev-tools MCP server built in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://decagon.ai/blog/decagon-mcp">decagon.ai</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
           <div><h3>Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire reportedly sued OpenAI, Google, Meta, Anthropic, SpaceX and Chinese labs Alibaba and DeepSeek, asking a federal court to pause development of what the suit calls "High-Risk AI" and appoint independent, company-funded safety monitors</h3>
             <p class="why"><b>Why it matters:</b> it would turn the kind of outside safety auditing AI labs have so far only proposed voluntarily into a binding court order, a concrete test case for the evaluator and alignment-oversight ideas covered at <a href="#L7">L7</a>.</p>
@@ -488,22 +494,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">anthropic.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba's Qwen team released Qwen4-35B-A3B, the first open-weight model in the Qwen4 family — a natively multimodal mixture-of-experts model with about 35 billion total parameters, roughly 3 billion active per token and a 1-million-token context window, under Apache 2.0</h3>
-            <p class="why"><b>Why it matters:</b> an MoE model this size that only activates a few billion parameters per token is a runnable example of the quantization and local-serving tradeoffs covered at <a href="#L4">L4</a>, while Alibaba's flagship Qwen4-Max stays API-only.</p>
-            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Agents</span></div>
+          <div><h3>OpenAI launched Skydive, a computer-use mode in the ChatGPT Mac app that watches the live screen instead of taking screenshots and lets you drive the Mac by voice or text, with OpenAI claiming roughly a 17x faster response time than its earlier computer-use feature on one benchmark</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab's own computer-use agent getting an order-of-magnitude speed claim is a concrete data point for the agent-loop and tool-use ideas at <a href="#L6">L6</a>, though the 17x figure is OpenAI's own and not independently verified.</p>
+            <p class="src"><a href="https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/">unite.ai</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-03</span><span class="pill sec">Security</span></div>
-          <div><h3>F5 reportedly agreed to acquire AI agent security startup Zenity for about $700 million, planning to fold its agent-identity and behavior-monitoring platform into F5's broader AI Security Platform</h3>
-            <p class="why"><b>Why it matters:</b> a major infrastructure vendor paying nine figures for agent-governance tooling is a concrete sign that the least-privilege and agent-identity ideas taught at <a href="#L6">L6</a> are becoming a real product category, not just a best practice.</p>
-            <p class="src"><a href="https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/">cyberscoop.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Open models</span></div>
-          <div><h3>Amazon released Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts model for coding and agentic work, with about 55 billion parameters active per token, a 1-million-token context window and pricing around $1 per million input tokens</h3>
-            <p class="why"><b>Why it matters:</b> Amazon's own benchmarks put it behind Kimi K3.1 Pro on most of the coding tasks it reports, a reminder to check independent comparisons rather than a vendor's own numbers — the kind of eval skepticism taught at <a href="#L5">L5</a>.</p>
-            <p class="src"><a href="https://aboutamazon.com/amazon-ergo">aboutamazon.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-12</span><span class="pill">Open models</span></div>
+          <div><h3>A project called SiliconCoder reportedly released a 27-billion-parameter open-weight code model aimed at chip-design tasks</h3>
+            <p class="why"><b>Why it matters:</b> a domain-specific open coding model built for chip design rather than general programming is another example of the specialized open-model trend covered at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/siliconcoder/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -551,7 +551,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To get better at using AI</span>
           <h3><a href="https://ruben.substack.com/">How to AI by Ruben Hassid</a></h3>
           <p>Practical, copy-along guides to using AI at work, with the prompts, workflows and screen-by-screen steps included, posted twice a week. Pairs with <a href="#L5">L5</a>.</p>
-          <p class="latest" data-source="how-to-ai"><span class="label">Latest post · 2026-12-14</span><a href="https://ruben.substack.com/p/the-prompt-to-catch-the-apps-recording">The prompt to catch apps recording your screen without permission</a></p>
+          <p class="latest" data-source="how-to-ai"><span class="label">Latest post · 2026-12-18</span><a href="https://ruben.substack.com/p/skydive">Dive. — OpenAI's Skydive lets ChatGPT control your Mac via live screen view</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of a lightbulb rising out of an envelope">
@@ -786,36 +786,44 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: lora-rank-parameter-calculator, quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length -->
-        <div class="pgcard pgtopic" data-topic="attention-cost-vs-context-length" id="pt-actx">
+        <!-- HISTORY: quantization-error-toy, speculative-decoding-toy, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, mixture-of-experts-routing, cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator -->
+        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
           <span class="label">New this refresh · 2026-12-18 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: why giant context windows cost so much</h3>
-          <p class="lede">Drag the slider from 1,000 to 1,000,000 tokens — the range this week's Qwen4-35B-A3B and Amazon Ergo releases advertise. The bars show standard self-attention compute scaling with the square of the context length, against a KV cache that only scales linearly. Simplified: real serving cost also depends on batch size, hardware and optimizations like FlashAttention, none of which this toy models.</p>
+          <h3>Toy: weights vs. KV-cache memory</h3>
+          <p class="lede">Drag the sliders to see how a model's size, precision and context length split its memory budget between the weights (fixed, loaded once) and the KV cache (grows with every token generated). Simplified: the weights bar uses this page's own "~0.6 GB per billion params at 4-bit" rule of thumb from <a href="#L4">L4</a>; the KV-cache bar uses an illustrative, order-of-magnitude constant rather than a real model's exact layer count and head dimensions.</p>
           <div class="pt-ctl">
-            <label>Context length: <input type="range" id="pt-actx-n" min="3" max="6" step="0.02" value="4"></label>
-            <span class="mono" id="pt-actx-nval"></span>
+            <label>Model size: <input type="range" id="pt-kv-params" min="1" max="700" step="1" value="70"></label>
+            <span class="mono" id="pt-kv-paramsval"></span>
+            <label>Context: <input type="range" id="pt-kv-ctx" min="1" max="128" step="1" value="32"></label>
+            <span class="mono" id="pt-kv-ctxval"></span>
+            <label>Precision: <select id="pt-kv-bits"><option value="4">4-bit</option><option value="8">8-bit</option><option value="16" selected>16-bit</option></select></label>
           </div>
-          <div class="pt-row"><span class="mono">Attention (n&sup2;)</span><div class="pt-track"><div class="pt-fill" id="pt-actx-attnfill"></div></div><span class="mono" id="pt-actx-attnval"></span></div>
-          <div class="pt-row"><span class="mono">KV cache (n)</span><div class="pt-track"><div class="pt-fill" id="pt-actx-kvfill"></div></div><span class="mono" id="pt-actx-kvval"></span></div>
-          <p class="lede mono" id="pt-actx-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Weights</span><div class="pt-track"><div class="pt-fill" id="pt-kv-wfill"></div></div><span class="mono" id="pt-kv-wval"></span></div>
+          <div class="pt-row"><span class="mono">KV cache</span><div class="pt-track"><div class="pt-fill" id="pt-kv-kfill"></div></div><span class="mono" id="pt-kv-kval"></span></div>
+          <p class="lede mono" id="pt-kv-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var n=document.getElementById("pt-actx-n"), nval=document.getElementById("pt-actx-nval");
-          var attnFill=document.getElementById("pt-actx-attnfill"), attnVal=document.getElementById("pt-actx-attnval");
-          var kvFill=document.getElementById("pt-actx-kvfill"), kvVal=document.getElementById("pt-actx-kvval");
-          var out=document.getElementById("pt-actx-readout");
-          var MAXN=1e6;
+          var p=document.getElementById("pt-kv-params"), pv=document.getElementById("pt-kv-paramsval");
+          var c=document.getElementById("pt-kv-ctx"), cv=document.getElementById("pt-kv-ctxval");
+          var b=document.getElementById("pt-kv-bits");
+          var wfill=document.getElementById("pt-kv-wfill"), wval=document.getElementById("pt-kv-wval");
+          var kfill=document.getElementById("pt-kv-kfill"), kval=document.getElementById("pt-kv-kval");
+          var out=document.getElementById("pt-kv-readout");
+          var MAXGB=400;
           function render(){
-            var tokens=Math.pow(10, Number(n.value));
-            nval.textContent=Math.round(tokens).toLocaleString()+" tokens";
-            var attnPct=Math.min(100,(tokens*tokens)/(MAXN*MAXN)*100);
-            var kvPct=Math.min(100, tokens/MAXN*100);
-            attnFill.style.width=attnPct.toFixed(2)+"%";
-            kvFill.style.width=kvPct.toFixed(2)+"%";
-            attnVal.textContent=attnPct<0.1?"<0.1%":attnPct.toFixed(1)+"%";
-            kvVal.textContent=kvPct.toFixed(1)+"%";
-            out.textContent="Doubling this context length roughly quadruples attention compute (n\u00b2) but only doubles KV-cache memory (n) \u2014 part of why this week's 1M-token Qwen4 and Ergo releases cost far more per request than a short chat.";
+            var paramsB=Number(p.value), ctxK=Number(c.value), bits=Number(b.value);
+            pv.textContent=paramsB+"B params";
+            cv.textContent=ctxK+"K tokens";
+            var weightsGB=paramsB*0.6*(bits/4);
+            var kvGB=paramsB*ctxK*0.0005*(bits/4);
+            wval.textContent=weightsGB.toFixed(1)+" GB";
+            kval.textContent=kvGB.toFixed(1)+" GB";
+            wfill.style.width=Math.min(100, weightsGB/MAXGB*100).toFixed(1)+"%";
+            kfill.style.width=Math.min(100, kvGB/MAXGB*100).toFixed(1)+"%";
+            out.textContent="At "+bits+"-bit, this "+paramsB+"B model's fixed weights are roughly "+weightsGB.toFixed(1)+" GB, while "+ctxK+"K tokens of KV cache add about "+kvGB.toFixed(1)+" GB \u2014 part of why serving a long-context computer-use agent like this week's Skydive costs far more memory per request than the weights alone suggest.";
           }
-          n.addEventListener("input", render);
+          p.addEventListener("input", render);
+          c.addEventListener("input", render);
+          b.addEventListener("change", render);
           render();
           })();</script>
         </div>
