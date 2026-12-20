@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-20T00:40:50">2026-12-20 00:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-20T05:42:30">2026-12-20 05:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,24 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Coding agents are moving off the terminal and into everyday apps</strong><p>An Obsidian plugin called Claudian embeds Claude Code and Codex sessions inside a notes vault, days after Vesper let you drive a headless Mac's Claude Code or Codex session from a phone — both put an agentic coding session inside a tool you already use. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Giant open mixture-of-experts models keep shipping for agent workloads, not chat</strong><p>Japan's government-backed Noetra program opened its 110B and 226B-A20B FRONTia models the same week Prime Intellect's 284B INTELLECT-4 and Meta's 30B Muse Glimmer 1.5 landed, all sized and licensed for agents rather than chatbots. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Giant open mixture-of-experts models keep shipping for agent and coding workloads, not chat</strong><p>Japan's Noetra program, Prime Intellect's 284B INTELLECT-4 and Meta's 30B Muse Glimmer 1.5 were joined this week by NVIDIA's Nemotron-Labs Cascade-3, another open MoE checkpoint sized for coding agents rather than chatbots. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent-security tooling is becoming its own product category</strong><p>A honeypot product called Armorer Decoy plants fake credentials and endpoints to trap an AI agent that's been hijacked or is attacking a system — an active-defense counterpart to the identity-governance tools agent builders have been shipping. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>"Live" multimodal models that watch and talk in real time are becoming their own product category</strong><p>OpenAI's GPT-Live-1.2 now takes live video and screen input on top of voice, arriving days after Xmax X2.2 showed a model editing a live camera feed in real time. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Agent orchestration is scaling to fleets, not single sessions</strong><p>Capy's new "Swarms" feature lets one captain agent run hundreds of cloud VMs under hard spend and task limits, pushing the orchestrator-plus-sub-agents pattern well past a single session. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local inference is catching up to frontier-size models</strong><p>A beta C inference engine called ds4 (DwarfStar) for running DeepSeek, GLM, Qwen and Mistral on a single machine, and Inworld's 58ms open speech-to-text model for voice agents, both landed this week — pushing what a laptop or workstation can run and listen to in real time. → <a href="#L4">L4</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
+          <div><h3>Inworld reportedly released Realtime STT-1.5, an open speech-to-text model it says transcribes voice in about 58 milliseconds for roughly $0.10 an hour, bundled with an Apache-2.0-licensed turn detector for voice agents</h3>
+            <p class="why"><b>Why it matters:</b> a speech-to-text model built for live voice agents rather than batch transcription is a concrete look at the local-model serving tradeoffs from <a href="#L4">L4</a>, and a direct swap-in for the Whisper step in <a href="#projects">Project 5</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/inworld-realtime-stt-1-5-58ms-speech-to-text-at-0-10-hour-with-open/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
+          <div><h3>A developer going by antirez reportedly released ds4 (DwarfStar), a small beta C inference engine for running large open models such as DeepSeek, GLM, Qwen and Mistral locally on Metal, CUDA or ROCm hardware</h3>
+            <p class="why"><b>Why it matters:</b> a fast-moving alternative to Ollama and llama.cpp for serving big open models on your own GPU is a hands-on way to compare local-runtime tradeoffs at <a href="#L4">L4</a>, though it's beta and the largest models still need 64–96GB or more of memory.</p>
+            <p class="src"><a href="https://freshweights.com/launch/ds4-dwarfstar-native-local-inference-for-deepseek-glm-qwen-and-mistral/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-19</span><span class="pill">Coding</span></div>
           <div><h3>An Obsidian plugin called Claudian reportedly started trending again after embedding Claude Code and Codex coding-agent sessions directly inside a notes vault, with its latest release shipped on December 16</h3>
@@ -432,6 +444,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Xmax AI reportedly launched Xmax X2.2, a real-time model that edits a live camera feed — swapping outfits, backgrounds and faces with virtual try-on and lip sync — priced around $6/hour at 1080p</h3>
             <p class="why"><b>Why it matters:</b> editing a live video stream in real time rather than a finished clip is the same real-time multimodal territory covered at <a href="#L7">L7</a>, alongside this week's streaming-video captioning models.</p>
             <p class="src"><a href="https://freshweights.com/launch/xmax-x2-2-real-time-video-model-that-edits-a-live-camera-feed-in-about/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
+          <div><h3>NVIDIA reportedly open-weighted Nemotron-Labs Cascade-3, a 30-billion-parameter mixture-of-experts coding model with about 3 billion active parameters per token, a 1-million-token context window and an OpenMDW-1.1 license</h3>
+            <p class="why"><b>Why it matters:</b> an open MoE model built specifically for coding agents, with only a fraction of its parameters active per token, is a concrete, inspectable example of the routing idea in this run's playground toy and the mixture-of-experts chip at <a href="#L7">L7</a> — though its strong coding benchmark numbers are NVIDIA's own until outside labs reproduce them.</p>
+            <p class="src"><a href="https://freshweights.com/launch/nemotron-labs-cascade-3-30b-a3b-nvidia-open-coder-trained-on-nearly-a/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
@@ -476,28 +494,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/gpt-live-1-2-openai-voice-model-gains-full-duplex-live-video-and-screen/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Agents</span></div>
-          <div><h3>A project called Hebbian RUA reportedly launched as an open-source, MIT-licensed toolkit that lets an AI agent control a low-cost robot arm</h3>
-            <p class="why"><b>Why it matters:</b> a cheap, open way to let an agent call tools that move a physical arm is a tangible, low-stakes place to practice the tool-use and agent-loop ideas at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/hebbian-rua-open-source-toolkit-for-agents-controlling-a-low-cost-robot/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Coding</span></div>
           <div><h3>A YC W26 startup called Whiteboard reportedly launched a code-review tool that turns a large pull request into an interactive, RFC-style diagram instead of a flat diff, with GitHub sign-in and free use for open-source projects and teams under five people</h3>
             <p class="why"><b>Why it matters:</b> turning a sprawling diff into a navigable diagram instead of a wall of changed lines is the same large-scale code-review problem that coding agents run into at <a href="#L6">L6</a>, though the tool's own source release and self-hosting are still pending.</p>
             <p class="src"><a href="https://freshweights.com/launch/whiteboard-yc-w26-code-review-for-the-10k-line-pr-as-interactive-rfcs">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
-          <div><h3>A research group called PolyU-VCLab reportedly released StreamDuo, a pair of open-weight 4-billion and 8-billion-parameter models that caption live video continuously as it plays rather than waiting for a clip to finish</h3>
-            <p class="why"><b>Why it matters:</b> captioning a growing video stream incrementally, frame by frame, is the same kind of online, context-growing processing that real-time agent perception needs, a hands-on look at the serving tradeoffs from <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/streamduo-4b-8b-streaming-video-models-that-caption-the-past-and-watch/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>A tool called Neural Canvas reportedly launched on Product Hunt, generating and narrating an interactive 3D scene live while it explains a concept rather than only describing it in text</h3>
-            <p class="why"><b>Why it matters:</b> pairing live 3D generation with spoken explanation is the same real-time multimodal territory as this week's streaming-video models, a concrete look at the generation techniques covered at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/neural-canvas-ai-that-draws-an-interactive-3d-scene-while-it-explains/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-19</span><a href="https://freshweights.com/launch/xmax-x2-2-real-time-video-model-that-edits-a-live-camera-feed-in-about/">Xmax X2.2: real-time model that edits a live camera feed</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-20</span><a href="https://freshweights.com/launch/inworld-realtime-stt-1-5-58ms-speech-to-text-at-0-10-hour-with-open/">Inworld Realtime STT-1.5: 58ms open speech-to-text for voice agents</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,46 +786,54 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: cosine-similarity-embeddings, context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter -->
-        <div class="pgcard pgtopic" data-topic="agent-loop-step-counter" id="pt-als">
-          <span class="label">New this refresh · 2026-12-20 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: an agent loop running out of steps</h3>
-          <p class="lede">An agent loop keeps cycling — think, act, observe — until the task is done or it hits a step budget. Set the budget and the task's difficulty, then run it: each step has a chance of making progress, and if the budget runs out first the toy halts and hands off, echoing this week's approval-gated agent-fleet launches (Capy Swarms, Armorer Decoy). Simplified: a real step has no fixed "progress chance" — it depends on the model, the tools and the task; this toy uses one flat probability per step instead.</p>
+        <!-- HISTORY: context-window-budget-calculator, zscore-anomaly-detector, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing -->
+        <div class="pgcard pgtopic" data-topic="moe-expert-routing" id="pt-moe">
+          <span class="label">New this refresh · 2026-12-20 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: mixture-of-experts token routing</h3>
+          <p class="lede">Models like this week's Nemotron-Labs Cascade-3 (30B total, ~3B active) and INTELLECT-4 route each token to only a few "expert" sub-networks instead of running the whole model. Pick a number of experts and a top-k, then route a short sentence to see which experts each word picks and how much of the model's parameters are actually active. Simplified: real routing learns a gate from training data; this toy picks experts with a hash function instead, and skips the shared, always-on expert many real MoE models keep.</p>
           <div class="pt-ctl">
-            <label class="mono">Step budget: <span id="pt-als-budget-val">12</span> <input type="range" id="pt-als-budget" min="2" max="40" step="1" value="12"></label>
-            <label class="mono">Task difficulty: <span id="pt-als-diff-val">5</span> <input type="range" id="pt-als-diff" min="1" max="10" step="1" value="5"></label>
-            <button type="button" class="btn primary" id="pt-als-run">Run agent loop</button>
+            <label class="mono">Experts (N): <span id="pt-moe-n-val">8</span> <input type="range" id="pt-moe-n" min="4" max="16" step="1" value="8"></label>
+            <label class="mono">Top-k per token: <span id="pt-moe-k-val">2</span> <input type="range" id="pt-moe-k" min="1" max="4" step="1" value="2"></label>
+            <label class="mono">Total params (B): <span id="pt-moe-p-val">30</span> <input type="range" id="pt-moe-p" min="7" max="300" step="1" value="30"></label>
+            <button type="button" class="btn primary" id="pt-moe-route">Route a sentence</button>
           </div>
-          <div class="pt-row"><span class="mono">Steps used</span><div class="pt-track"><div class="pt-fill" id="pt-als-fill"></div></div><span class="mono" id="pt-als-pct"></span></div>
-          <p class="lede mono" id="pt-als-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">Active / total</span><div class="pt-track"><div class="pt-fill" id="pt-moe-fill"></div></div><span class="mono" id="pt-moe-pct"></span></div>
+          <p class="lede mono" id="pt-moe-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var budget=document.getElementById("pt-als-budget");
-          var diff=document.getElementById("pt-als-diff");
-          var budgetVal=document.getElementById("pt-als-budget-val");
-          var diffVal=document.getElementById("pt-als-diff-val");
-          var fill=document.getElementById("pt-als-fill");
-          var pct=document.getElementById("pt-als-pct");
-          var out=document.getElementById("pt-als-readout");
-          var runBtn=document.getElementById("pt-als-run");
-          function run(){
-            var b=Number(budget.value), d=Number(diff.value);
-            var progressChance=Math.max(0.05, 0.55 - d*0.045);
-            var progress=0, step=0;
-            while(step<b && progress<1){
-              step++;
-              if (Math.random()<progressChance) progress += 1/Math.ceil(2+d/2);
-            }
-            var used=step/b;
-            fill.style.width=(used*100).toFixed(0)+"%";
-            pct.textContent=step+" / "+b+" steps";
-            out.textContent = progress>=1
-              ? "Task completed in "+step+" of "+b+" steps."
-              : "Step budget exhausted after "+step+" steps \u2014 the loop halts and hands off for human review, the same pattern this week's approval-gated agent launches use.";
+          var nR=document.getElementById("pt-moe-n"), kR=document.getElementById("pt-moe-k"), pR=document.getElementById("pt-moe-p");
+          var nVal=document.getElementById("pt-moe-n-val"), kVal=document.getElementById("pt-moe-k-val"), pVal=document.getElementById("pt-moe-p-val");
+          var fill=document.getElementById("pt-moe-fill"), pct=document.getElementById("pt-moe-pct"), out=document.getElementById("pt-moe-readout");
+          var btn=document.getElementById("pt-moe-route");
+          var words=["the","quick","brown","fox","jumps","over","a","lazy","dog"];
+          function hash(s){
+            var h=0;
+            for (var i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))>>>0; }
+            return h;
           }
-          budget.addEventListener("input", function(){ budgetVal.textContent=budget.value; });
-          diff.addEventListener("input", function(){ diffVal.textContent=diff.value; });
-          runBtn.addEventListener("click", run);
-          run();
+          function update(){
+            var n=Number(nR.value), k=Math.min(Number(kR.value), n);
+            var frac=k/n;
+            fill.style.width=(frac*100).toFixed(0)+"%";
+            pct.textContent=(Number(pR.value)*frac).toFixed(1)+"B / "+pR.value+"B active";
+          }
+          function route(){
+            update();
+            var n=Number(nR.value), k=Math.min(Number(kR.value), n);
+            var lines=[];
+            words.forEach(function(w){
+              var scores=[];
+              for (var e=0;e<n;e++) scores.push({e:e, s: hash(w+":"+e) % 1000});
+              scores.sort(function(a,b){ return b.s-a.s; });
+              var chosen=scores.slice(0,k).map(function(x){ return "E"+x.e; }).join(",");
+              lines.push(w+"\u2192"+chosen);
+            });
+            out.textContent=lines.join("  ");
+          }
+          nR.addEventListener("input", function(){ nVal.textContent=nR.value; update(); });
+          kR.addEventListener("input", function(){ kVal.textContent=kR.value; update(); });
+          pR.addEventListener("input", function(){ pVal.textContent=pR.value; update(); });
+          btn.addEventListener("click", route);
+          update(); route();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
