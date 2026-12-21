@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-21T05:41:59">2026-12-21 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-21T10:41:48">2026-12-21 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,11 +408,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Coding agents are getting screens and phones, not just terminals</strong><p>OpenAI's Skydive reportedly lets ChatGPT click around a live view of a Mac screen, arriving the same week Claudian embeds Claude Code and Codex sessions inside an Obsidian vault and Vesper lets you drive a headless Mac's coding-agent session from a phone. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3 and Meta's 30B Muse Glimmer 1.5 both trade total parameter count for speed on agentic coding tasks rather than chasing chatbot benchmarks. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Serving ultra-long contexts is turning into its own research race</strong><p>A technique called Latent Sparse Attention reportedly speeds up serving at 10-million-token context lengths the same week Nemotron-Labs Cascade-3 shipped with a 1-million-token window — cheaper long-context serving, not just bigger training runs, is the fight right now. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Coding agents are getting screens and phones, not just terminals</strong><p>OpenAI's Skydive reportedly lets ChatGPT click around a live view of a Mac screen, arriving the same week an open project called MiniSkydive shipped a full-duplex voice desktop agent, Claudian embeds Claude Code and Codex sessions inside an Obsidian vault, and Vesper drives a headless Mac's coding-agent session from a phone. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3, Meta's 30B Muse Glimmer 1.5 and a newly reported Japanese entrant, Noetra 110B/226B-A20B, all trade total parameter count for speed on agentic coding tasks rather than chasing chatbot benchmarks. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent and voice security are both getting more specialized defenses</strong><p>A honeypot product called Armorer Decoy plants fake credentials to trap a hijacked agent, while a speech deepfake detector called AASIST4 reportedly cut pooled error across 15 benchmarks to about 4%, down from roughly 16% for the prior best open detector. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Foundation-model techniques are spreading into tabular data and embodied robotics</strong><p>HKUST's TabXLLM reportedly predicts on spreadsheet-style tables with zero labeled examples the same week CAS and the Wuhan AI Research Institute open-weighted ZDTaichu5.1-4B, a small embodied model that plans tasks and writes robot-control code — classic ML problems and physical robots are both being folded into the pretrain-then-prompt playbook. → <a href="#L1">L1</a></p></div>
+        <div><span class="state new">Watch</span><strong>AI reasoning and AI policy are both reaching further than before</strong><p>OpenAI reportedly posted an unverified AI-generated proof of Beal's conjecture, a math problem open since 1993, the same week a government-and-industry task force published its first formal attempt to track how AI is reshaping jobs. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -426,6 +426,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Researchers from the Chinese Academy of Sciences and the Wuhan AI Research Institute reportedly open-weighted ZDTaichu5.1-4B, a 4-billion-parameter embodied model that plans tasks and writes robot-control code, releasing its training code, task datasets and four simulation eval suites</h3>
             <p class="why"><b>Why it matters:</b> a small, fully open embodied model with a published training recipe is a concrete way to see the planning-plus-code-generation pattern from <a href="#L7">L7</a>'s frontier research applied to physical robots, alongside the agent-loop ideas at <a href="#L6">L6</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/zdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Agents</span></div>
+          <div><h3>An open-source project called MiniSkydive reportedly launched a full-duplex voice desktop agent, an open alternative to the screen-watching pattern behind OpenAI's closed Skydive feature from the same week</h3>
+            <p class="why"><b>Why it matters:</b> a fully open voice-and-screen agent appearing days after a closed lab shipped a similar feature shows how fast the computer-use pattern taught at <a href="#L6">L6</a> spreads once one lab proves it out.</p>
+            <p class="src"><a href="https://freshweights.com/launch/miniskydive-open-full-duplex-voice-desktop-agent/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Open models</span></div>
+          <div><h3>Developers reportedly open-weighted Noetra, a pair of Japanese sovereign language models at 110-billion and 226-billion-parameter mixture-of-experts (226B-A20B) scale, aimed at reducing reliance on US and Chinese model providers</h3>
+            <p class="why"><b>Why it matters:</b> a national open-weight effort at mixture-of-experts scale is a fresh data point for the local-serving tradeoffs taught at <a href="#L4">L4</a>, alongside this week's Cascade-3 and Muse Glimmer releases.</p>
+            <p class="src"><a href="https://freshweights.com/launch/noetra-110b-and-226b-a20b-japan-s-frontia-sovereign-models-open-to/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
@@ -458,12 +470,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://ruben.substack.com/p/skydive">ruben.substack.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Models</span></div>
-          <div><h3>Xmax AI reportedly launched Xmax X2.2, a real-time model that edits a live camera feed — swapping outfits, backgrounds and faces with virtual try-on and lip sync — priced around $6/hour at 1080p</h3>
-            <p class="why"><b>Why it matters:</b> editing a live video stream in real time rather than a finished clip is the same real-time multimodal territory covered at <a href="#L7">L7</a>, alongside this week's streaming-video captioning models.</p>
-            <p class="src"><a href="https://freshweights.com/launch/xmax-x2-2-real-time-video-model-that-edits-a-live-camera-feed-in-about/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
           <div><h3>NVIDIA reportedly open-weighted Nemotron-Labs Cascade-3, a 30-billion-parameter mixture-of-experts coding model with about 3 billion active parameters per token, a 1-million-token context window and an OpenMDW-1.1 license</h3>
             <p class="why"><b>Why it matters:</b> an open MoE model built specifically for coding agents, with only a fraction of its parameters active per token, is a concrete, inspectable example of the routing idea in this run's playground toy and the mixture-of-experts chip at <a href="#L7">L7</a> — though its strong coding benchmark numbers are NVIDIA's own until outside labs reproduce them.</p>
@@ -482,28 +488,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/armorer-decoy-honeypot-decoys-that-trap-and-detect-ai-attackers/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Coding</span></div>
-          <div><h3>An open-source, Apache-2.0-licensed tool called OpenQodex reportedly launched on Product Hunt, using a fresh agent with no memory of the original author to review an existing codebase's pull requests</h3>
-            <p class="why"><b>Why it matters:</b> a reviewer agent deliberately kept separate from the coding agent that wrote the change is a concrete example of the least-privilege, separation-of-duties thinking from <a href="#L6">L6</a>, applied to code review instead of tool access.</p>
-            <p class="src"><a href="https://freshweights.com/launch/openqodex-open-source-code-review-by-a-fresh-agent-on-an-existing/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
           <div><h3>Meta reportedly released Muse Glimmer 1.5, a 30-billion-parameter open-weight model under an Apache-2.0 license aimed at local agentic coding, with benchmark gains reported mainly by Meta itself</h3>
             <p class="why"><b>Why it matters:</b> a major lab open-weighting a model sized for a single GPU, built specifically for coding agents, is a direct option for the local-model serving skills at <a href="#L4">L4</a> and the hybrid local+Claude routing in <a href="#projects">Project 2</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/muse-glimmer-1-5-meta-s-30b-apache-2-0-model-for-local-agentic-coding/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly rolled out Gemini Helium, a faster high-volume model in the Gemini API and AI Studio that replaces the prior "Hydrogen" tier at the same price while using fewer output tokens per answer</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab swapping in a cheaper default tier by cutting tokens rather than raising prices is the same latency-and-cost tradeoff taught at <a href="#L5">L5</a> — worth checking against your own eval set before switching.</p>
-            <p class="src"><a href="https://freshweights.com/launch/gemini-helium-google-s-fast-high-volume-model-replaces-hydrogen-at-the/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Research</span></div>
+          <div><h3>OpenAI reportedly published a 45-page paper claiming an unreleased internal model produced a proof of Beal's conjecture, a number-theory problem open since 1993, with an accompanying Lean formalization that checks mechanically but has not yet been reviewed by outside mathematicians</h3>
+            <p class="why"><b>Why it matters:</b> test-time reasoning pushing into genuinely unsolved mathematics, not just benchmark problems, is the frontier research covered at <a href="#L7">L7</a> — treat the claim as unverified until mathematicians confirm the formal statement matches the real conjecture.</p>
+            <p class="src"><a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">unite.ai</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
-          <div><h3>Researchers from Prefrontal AI and ETH Zurich reportedly published Latent Sparse Attention, which clusters keys by content instead of position and reported up to a 9x time-to-first-token speedup serving 10-million-token contexts in their own benchmarks</h3>
-            <p class="why"><b>Why it matters:</b> cheaper ultra-long-context serving is the attention-cost tradeoff taught at <a href="#L4">L4</a>, and an earlier playground toy here turned the same tradeoff into a context-budget calculator.</p>
-            <p class="src"><a href="https://freshweights.com/launch/latent-sparse-attention-clustered-keys-for-10m-token-serving/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
+          <div><h3>A task force co-led by NVIDIA and the Special Competitive Studies Project reportedly released its final report on AI and the workforce, making 19 recommendations and concluding AI has not caused mass unemployment so far but is starting to reshape tasks within jobs</h3>
+            <p class="why"><b>Why it matters:</b> a formal, bipartisan attempt to track how AI changes hiring and tasks is the kind of career-relevant signal worth following at <a href="#habits">Staying sharp</a> alongside the technical levels.</p>
+            <p class="src"><a href="https://www.unite.ai/scsp-nvidia-task-force-issues-19-ai-workforce-recommendations/">unite.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,35 +786,57 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scaling">
-          <span class="label">New this refresh · 2026-12-21 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: a scaling-law curve</h3>
-          <p class="lede">This week's open-model wave spans a 4B embodied model (ZDTaichu5.1-4B) up to a 30B mixture-of-experts coder (Nemotron-Labs Cascade-3) — a real range to see a scaling law on. Drag the slider to pick a parameter count and watch a toy pretraining-loss curve fall, plus how much of the next doubling's gain is already spent. Simplified: only model size varies here (training data is held fixed), using the rough order-of-magnitude constants from the model-size term of the Chinchilla scaling-law paper — no number shown is a measured benchmark result.</p>
-          <div class="pt-ctl"><label class="mono">Parameters: <input type="range" id="pt-sl-n" min="8" max="12" value="9.3" step="0.05"><span class="mono" id="pt-sl-nval"></span></label></div>
-          <div class="pt-row"><span class="mono">Toy loss</span><div class="pt-track"><div class="pt-fill" id="pt-sl-lossfill"></div></div><span class="mono" id="pt-sl-lossval"></span></div>
-          <p class="lede mono" id="pt-sl-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges -->
+        <div class="pgcard pgtopic" data-topic="tokenization-bpe-merges" id="pt-bpe">
+          <span class="label">New this refresh · 2026-12-21 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: byte-pair encoding merges</h3>
+          <p class="lede">Every tokenizer behind the models in this week's feed starts from characters and greedily merges the most frequent adjacent pair, over and over, to build a vocabulary of subword chunks. Drag the slider to run that many real BPE merge steps on the classic four-word toy corpus below (low×5, lower×2, newest×6, widest×3) and watch the tokens shrink. Simplified: a real tokenizer trains on billions of words over thousands of merge steps, not four words and up to eight.</p>
+          <div class="pt-ctl"><label class="mono">Merge steps: <input type="range" id="pt-bpe-n" min="0" max="8" value="0" step="1"><span class="mono" id="pt-bpe-nval">0</span></label></div>
+          <div id="pt-bpe-words" class="mono" style="display:flex;flex-direction:column;gap:4px;font-size:.85rem"></div>
+          <p class="lede mono" id="pt-bpe-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var slider = document.getElementById("pt-sl-n"), nval = document.getElementById("pt-sl-nval");
-          var fill = document.getElementById("pt-sl-lossfill"), lossVal = document.getElementById("pt-sl-lossval");
-          var out = document.getElementById("pt-sl-readout");
-          var A = 406.4, ALPHA = 0.34, C = 1.69;
-          function fmtN(log10n){
-            var n = Math.pow(10, log10n);
-            if (n >= 1e9) return (n/1e9).toFixed(1) + "B";
-            return (n/1e6).toFixed(0) + "M";
+          var CORPUS = [["l","o","w"],["l","o","w","e","r"],["n","e","w","e","s","t"],["w","i","d","e","s","t"]];
+          var FREQ = [5,2,6,3], LABELS = ["low","lower","newest","widest"];
+          var slider = document.getElementById("pt-bpe-n"), nval = document.getElementById("pt-bpe-nval");
+          var wordsEl = document.getElementById("pt-bpe-words"), out = document.getElementById("pt-bpe-readout");
+          function runMerges(n){
+            var words = CORPUS.map(function(w){ return w.slice(); });
+            var merges = [];
+            for (var step=0; step<n; step++){
+              var counts = {};
+              words.forEach(function(w,i){
+                for (var j=0;j<w.length-1;j++){
+                  var pair = w[j]+"\u00b7"+w[j+1];
+                  counts[pair] = (counts[pair]||0) + FREQ[i];
+                }
+              });
+              var best = null, bestCount = 0;
+              for (var p in counts){ if (counts[p] > bestCount){ bestCount = counts[p]; best = p; } }
+              if (!best) break;
+              var parts = best.split("\u00b7");
+              merges.push(parts[0] + "+" + parts[1] + " (" + bestCount + ")");
+              words = words.map(function(w){
+                var merged = [];
+                for (var k=0;k<w.length;k++){
+                  if (k < w.length-1 && w[k]===parts[0] && w[k+1]===parts[1]){ merged.push(parts[0]+parts[1]); k++; }
+                  else merged.push(w[k]);
+                }
+                return merged;
+              });
+            }
+            return {words: words, merges: merges};
           }
-          function loss(log10n){ var n = Math.pow(10, log10n); return C + A / Math.pow(n, ALPHA); }
-          var LMIN = loss(12), LMAX = loss(8);
           function update(){
-            var lg = parseFloat(slider.value);
-            nval.textContent = fmtN(lg);
-            var L = loss(lg);
-            var pct = Math.max(0, Math.min(100, (LMAX - L) / (LMAX - LMIN) * 100));
-            fill.style.width = pct.toFixed(0) + "%";
-            lossVal.textContent = L.toFixed(2);
-            var gained = L - loss(Math.min(12, lg + Math.log10(2)));
-            out.textContent = "Doubling parameters from here would only cut toy loss by about " + gained.toFixed(3) + " more \u2014 each doubling buys less than the last, the diminishing-returns shape behind real scaling laws.";
+            var n = parseInt(slider.value,10);
+            nval.textContent = n;
+            var r = runMerges(n);
+            wordsEl.textContent = "";
+            r.words.forEach(function(w,i){
+              var row = document.createElement("div");
+              row.textContent = LABELS[i] + ": " + w.join(" \u00b7 ");
+              wordsEl.appendChild(row);
+            });
+            out.textContent = r.merges.length ? "Merges so far: " + r.merges.join(", ") : "No merges yet \u2014 every word is still split into single characters.";
           }
           slider.addEventListener("input", update);
           slider.addEventListener("change", update);
