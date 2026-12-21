@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-20T15:42:16">2026-12-20 15:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-20T19:42:20">2026-12-20 19:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,11 +408,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Coding agents are moving off the terminal and into everyday apps</strong><p>An Obsidian plugin called Claudian embeds Claude Code and Codex sessions inside a notes vault, while a separate app called Vesper lets you drive a headless Mac's Claude Code or Codex session from a phone — both put an agentic coding session inside a tool you already use. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Giant open mixture-of-experts models and small local ones keep shipping for agent and coding workloads, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3, Meta's 30B Muse Glimmer 1.5, DeepSeek's refreshed V4.1-Flash-1214 checkpoint and a reported local voice assistant called LiquidLilly1 each trade total parameter count or VRAM for speed rather than chasing chatbot benchmarks. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Coding agents are getting screens and phones, not just terminals</strong><p>OpenAI's Skydive reportedly lets ChatGPT click around a live view of a Mac screen, arriving the same week Claudian embeds Claude Code and Codex sessions inside an Obsidian vault and Vesper lets you drive a headless Mac's coding-agent session from a phone. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models and squeezed-down local runtimes keep shipping for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3, Meta's 30B Muse Glimmer 1.5 and a local-inference tool called Hypura that reportedly fits oversized GGUF models onto 24GB of Apple Silicon all trade total size or VRAM for speed rather than chasing chatbot benchmarks. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>Serving ultra-long contexts is turning into its own research race</strong><p>A technique called Latent Sparse Attention reportedly speeds up serving at 10-million-token context lengths the same week Nemotron-Labs Cascade-3 shipped with a 1-million-token window — cheaper long-context serving, not just bigger training runs, is the fight right now. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent and voice security are both getting more specialized defenses</strong><p>A honeypot product called Armorer Decoy plants fake credentials to trap a hijacked agent, while a speech deepfake detector called AASIST4 reportedly cut pooled error across 15 benchmarks to about 4%, down from roughly 16% for the prior best open detector. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>"Live" multimodal models that watch and talk in real time are becoming their own product category</strong><p>OpenAI's GPT-Live-1.2 now takes live video and screen input on top of voice, arriving days after Xmax X2.2 showed a model editing a live camera feed in real time. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>The cost and routing layer around models is becoming its own market</strong><p>Google's Gemini Helium reportedly replaces its high-volume Gemini tier at the same price while using fewer output tokens, the same week a single-key gateway called n1n AI Gateway launched to route calls across roughly 500 models with automatic failover. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -440,6 +440,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/vesper-remote-desktop-for-a-headless-mac-with-claude-code-and-codex/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Agents</span></div>
+          <div><h3>OpenAI reportedly launched Skydive, a ChatGPT feature that can see and click around a live view of a Mac screen, with OpenAI's own measurement reportedly showing it reacting roughly 17 times faster than a typical ChatGPT reply</h3>
+            <p class="why"><b>Why it matters:</b> a screen-control feature shipping inside a mainstream chat app, not just a developer API, is the same computer-use and agent-loop territory taught at <a href="#L6">L6</a> and the approval-gated tool design in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://ruben.substack.com/p/skydive">ruben.substack.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-19</span><span class="pill">Models</span></div>
           <div><h3>Xmax AI reportedly launched Xmax X2.2, a real-time model that edits a live camera feed — swapping outfits, backgrounds and faces with virtual try-on and lip sync — priced around $6/hour at 1080p</h3>
             <p class="why"><b>Why it matters:</b> editing a live video stream in real time rather than a finished clip is the same real-time multimodal territory covered at <a href="#L7">L7</a>, alongside this week's streaming-video captioning models.</p>
@@ -460,7 +466,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill sec">Security</span></div>
           <div><h3>A project called Armorer Decoy reportedly launched honeypot credentials and fake endpoints designed to trap and detect AI agents that have been hijacked or are attacking a system</h3>
-            <p class="why"><b>Why it matters:</b> baiting a compromised agent into revealing itself is a defensive complement to the sandboxing and approval-gate ideas at <a href="#L6">L6</a>, and pairs with this run's playground toy on an agent loop that halts and hands off once it exhausts its step budget.</p>
+            <p class="why"><b>Why it matters:</b> baiting a compromised agent into revealing itself is a defensive complement to the sandboxing and approval-gate ideas at <a href="#L6">L6</a>, and pairs with this run's playground toy on a model-router confidence threshold.</p>
             <p class="src"><a href="https://freshweights.com/launch/armorer-decoy-honeypot-decoys-that-trap-and-detect-ai-attackers/">freshweights.com</a></p></div>
         </li>
         <li>
@@ -477,33 +483,27 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>OpenAI reportedly upgraded its voice model to GPT-Live-1.2, adding full-duplex live video and screen input on top of its existing voice conversation ability</h3>
-            <p class="why"><b>Why it matters:</b> a voice model that also watches a live screen is the same real-time multimodal territory covered at <a href="#L7">L7</a>, alongside this week's live-camera-editing and streaming-video models.</p>
-            <p class="src"><a href="https://freshweights.com/launch/gpt-live-1-2-openai-voice-model-gains-full-duplex-live-video-and-screen/">freshweights.com</a></p></div>
+          <div><h3>Google reportedly rolled out Gemini Helium, a faster high-volume model in the Gemini API and AI Studio that replaces the prior "Hydrogen" tier at the same price while using fewer output tokens per answer</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab swapping in a cheaper default tier by cutting tokens rather than raising prices is the same latency-and-cost tradeoff taught at <a href="#L5">L5</a> — worth checking against your own eval set before switching.</p>
+            <p class="src"><a href="https://freshweights.com/launch/gemini-helium-google-s-fast-high-volume-model-replaces-hydrogen-at-the/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
           <div><h3>Researchers from Prefrontal AI and ETH Zurich reportedly published Latent Sparse Attention, which clusters keys by content instead of position and reported up to a 9x time-to-first-token speedup serving 10-million-token contexts in their own benchmarks</h3>
-            <p class="why"><b>Why it matters:</b> cheaper ultra-long-context serving is the attention-cost tradeoff taught at <a href="#L4">L4</a>, and this run's playground toy turns the same tradeoff into a quick context-budget calculator.</p>
+            <p class="why"><b>Why it matters:</b> cheaper ultra-long-context serving is the attention-cost tradeoff taught at <a href="#L4">L4</a>, and an earlier playground toy here turned the same tradeoff into a context-budget calculator.</p>
             <p class="src"><a href="https://freshweights.com/launch/latent-sparse-attention-clustered-keys-for-10m-token-serving/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
-          <div><h3>A local AI project called LiquidLilly1 reportedly launched as a full-duplex speech-to-speech voice assistant that runs in roughly 5.2GB of VRAM</h3>
-            <p class="why"><b>Why it matters:</b> one local model handling both ends of a voice conversation, instead of chaining separate speech-to-text and text-to-speech models, is a smaller-footprint option for the local-serving tradeoffs at <a href="#L4">L4</a> and the voice pipeline in <a href="#projects">Project 5</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/liquidlilly1-full-duplex-speech-to-speech-assistant-in-5-2gb-vram/">freshweights.com</a></p></div>
+          <div><h3>A local-inference tool called Hypura reportedly reached version 0.3.4, letting GGUF models too large for a normal consumer GPU run on just 24GB of Apple Silicon memory</h3>
+            <p class="why"><b>Why it matters:</b> squeezing a bigger local model onto consumer Apple Silicon is a hands-on example of the quantization and memory tradeoffs at <a href="#L4">L4</a>, useful for the private-notes build in <a href="#projects">Project 1</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/hypura-0-3-4-run-oversized-gguf-models-on-24gb-apple-silicon">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Open models</span></div>
-          <div><h3>DeepSeek reportedly refreshed its cheap Flash model to V4.1-Flash-1214, adding better long-horizon agent behavior and computer-use skills behind the same API name and price, though reports differ on whether open weights shipped alongside the update</h3>
-            <p class="why"><b>Why it matters:</b> a small, frequently-refreshed open-weight-adjacent model built for long agent runs and screen control is a direct option for the local-serving tradeoffs at <a href="#L4">L4</a> and the hybrid local+Claude routing in <a href="#projects">Project 2</a>.</p>
-            <p class="src"><a href="https://venturebeat.com/ai/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control/">venturebeat.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Industry</span></div>
-          <div><h3>Outplacement firm Challenger, Gray &amp; Christmas reportedly tied AI to 28% of the 75,321 US job cuts announced in November, up sharply from October, by counting any cut where a company's own announcement mentioned AI as a factor</h3>
-            <p class="why"><b>Why it matters:</b> Challenger's method only requires AI to be named as a reason, so the number is a weaker signal of which jobs vanish than of which skills employers are retooling around — worth weighing against the project-building path here (<a href="#habits">Staying sharp</a>).</p>
-            <p class="src"><a href="https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/">cfodive.com</a></p></div>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Agents</span></div>
+          <div><h3>A tool called n1n AI Gateway reportedly launched as a single API key that routes calls across roughly 500 models, with automatic failover when one provider is down or rate-limited</h3>
+            <p class="why"><b>Why it matters:</b> a gateway that routes and fails over across hundreds of models automatically is a ready-made example of the routing policies taught at <a href="#L5">L5</a> and the model-router project here, <a href="#projects">Project 2</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/n1n-ai-gateway-single-key-access-to-500-models-with-failover-routing/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,42 +786,37 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator -->
-        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctx">
-          <span class="label">New this refresh · 2026-12-20 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: context-window budget calculator</h3>
-          <p class="lede">This run's Latent Sparse Attention story and Nemotron Cascade-3's 1-million-token window are both about the same budget: a model's context window has to fit the system prompt, the conversation so far and the reply all at once. Pick a window size and drag the sliders to see what's left for the reply. Simplified: token counts here are a rough estimate of one token per four characters, not a real tokenizer, and real serving cost also depends on the attention algorithm and KV-cache memory, not just the token count.</p>
-          <div class="pt-ctl">
-            <label class="mono">Context window: <select id="pt-ctx-size">
-              <option value="8000">8K (small local model)</option>
-              <option value="32000">32K (typical chat)</option>
-              <option value="128000" selected>128K (modern frontier default)</option>
-              <option value="1000000">1M (Cascade-3-class)</option>
-            </select></label>
-          </div>
-          <div class="pt-row"><span class="mono">System prompt</span><input type="range" id="pt-ctx-sys" min="0" max="20000" value="1500" step="100"><span class="mono" id="pt-ctx-sys-val"></span></div>
-          <div class="pt-row"><span class="mono">Conversation so far</span><input type="range" id="pt-ctx-hist" min="0" max="500000" value="20000" step="500"><span class="mono" id="pt-ctx-hist-val"></span></div>
-          <div class="pt-row"><span class="mono">Reply budget</span><input type="range" id="pt-ctx-out" min="0" max="64000" value="4000" step="100"><span class="mono" id="pt-ctx-out-val"></span></div>
-          <div class="pt-row"><span class="mono">Window used</span><div class="pt-track"><div class="pt-fill" id="pt-ctx-fill"></div></div><span class="mono" id="pt-ctx-pct"></span></div>
-          <p class="lede mono" id="pt-ctx-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: bpe-tokenization-merges, precision-recall-threshold-slider, agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold -->
+        <div class="pgcard pgtopic" data-topic="router-confidence-threshold" id="pt-router">
+          <span class="label">New this refresh · 2026-12-20 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: model-router confidence threshold</h3>
+          <p class="lede">This run's n1n AI Gateway and Gemini Helium stories are both about sending a request to the cheapest model that can still handle it. Drag the threshold to see how many of 12 fixed sample requests would route to a free local model versus a paid frontier call, and the resulting toy cost. Simplified: the 12 confidence scores and the two per-call prices below are made up for illustration, not measured from a real router or model.</p>
+          <div class="pt-ctl"><label class="mono">Confidence threshold: <input type="range" id="pt-rt-th" min="0" max="100" value="50" step="5"><span class="mono" id="pt-rt-th-val"></span></label></div>
+          <div class="pt-row"><span class="mono">Routed to local</span><div class="pt-track"><div class="pt-fill" id="pt-rt-localfill"></div></div><span class="mono" id="pt-rt-localval"></span></div>
+          <div class="pt-row"><span class="mono">Routed to Claude</span><div class="pt-track"><div class="pt-fill" id="pt-rt-claudefill" style="background:var(--signal)"></div></div><span class="mono" id="pt-rt-claudeval"></span></div>
+          <p class="lede mono" id="pt-rt-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var sizeEl = document.getElementById("pt-ctx-size");
-          var sysEl = document.getElementById("pt-ctx-sys"), histEl = document.getElementById("pt-ctx-hist"), outEl = document.getElementById("pt-ctx-out");
-          var sysVal = document.getElementById("pt-ctx-sys-val"), histVal = document.getElementById("pt-ctx-hist-val"), outVal = document.getElementById("pt-ctx-out-val");
-          var fill = document.getElementById("pt-ctx-fill"), pct = document.getElementById("pt-ctx-pct"), out = document.getElementById("pt-ctx-readout");
-          function fmt(n){ return n>=1000 ? (n/1000).toFixed(n%1000===0?0:1)+"k" : String(n); }
+          var scores = [92,88,81,76,69,63,58,51,44,37,28,15];
+          var th = document.getElementById("pt-rt-th"), thVal = document.getElementById("pt-rt-th-val");
+          var localFill = document.getElementById("pt-rt-localfill"), claudeFill = document.getElementById("pt-rt-claudefill");
+          var localVal = document.getElementById("pt-rt-localval"), claudeVal = document.getElementById("pt-rt-claudeval");
+          var out = document.getElementById("pt-rt-readout");
+          var LOCAL_COST = 0.001, CLAUDE_COST = 0.02;
           function update(){
-            var size = parseInt(sizeEl.value,10);
-            var sys = parseInt(sysEl.value,10), hist = parseInt(histEl.value,10), reply = parseInt(outEl.value,10);
-            sysVal.textContent = fmt(sys)+" tok"; histVal.textContent = fmt(hist)+" tok"; outVal.textContent = fmt(reply)+" tok";
-            var used = sys + hist + reply;
-            var ratio = Math.max(0, Math.min(1, used/size));
-            fill.style.width = (ratio*100).toFixed(0)+"%";
-            fill.style.background = used > size ? "var(--signal)" : "var(--accent)";
-            pct.textContent = fmt(used)+" / "+fmt(size);
-            out.textContent = used > size ? "Over budget by "+fmt(used-size)+" tokens \u2014 the reply would get truncated or the call would be rejected." : "Fits, with "+fmt(size-used)+" tokens of headroom left for the reply.";
+            var t = parseInt(th.value,10);
+            thVal.textContent = t;
+            var local = 0, claude = 0;
+            scores.forEach(function(s){ if (s >= t) local++; else claude++; });
+            var n = scores.length;
+            localFill.style.width = (local/n*100).toFixed(0)+"%";
+            claudeFill.style.width = (claude/n*100).toFixed(0)+"%";
+            localVal.textContent = local + " / " + n;
+            claudeVal.textContent = claude + " / " + n;
+            var cost = (local*LOCAL_COST + claude*CLAUDE_COST).toFixed(3);
+            out.textContent = "Toy cost for these 12 requests: $" + cost + ". Raise the threshold and more go to Claude \u2014 pricier, but it catches cases the local model is less sure about.";
           }
-          [sizeEl, sysEl, histEl, outEl].forEach(function(el){ el.addEventListener("input", update); el.addEventListener("change", update); });
+          th.addEventListener("input", update);
+          th.addEventListener("change", update);
           update();
           })();</script>
         </div>
