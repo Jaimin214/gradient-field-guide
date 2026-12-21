@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-21T10:41:48">2026-12-21 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-21T15:41:39">2026-12-21 15:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,10 +409,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Coding agents are getting screens and phones, not just terminals</strong><p>OpenAI's Skydive reportedly lets ChatGPT click around a live view of a Mac screen, arriving the same week an open project called MiniSkydive shipped a full-duplex voice desktop agent, Claudian embeds Claude Code and Codex sessions inside an Obsidian vault, and Vesper drives a headless Mac's coding-agent session from a phone. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3, Meta's 30B Muse Glimmer 1.5 and a newly reported Japanese entrant, Noetra 110B/226B-A20B, all trade total parameter count for speed on agentic coding tasks rather than chasing chatbot benchmarks. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3, Meta's 30B Muse Glimmer 1.5, Alibaba's first open Qwen4-35B-A3B and a newly reported Japanese entrant, Noetra 110B/226B-A20B, all trade total parameter count for speed on agentic coding tasks rather than chasing chatbot benchmarks. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent and voice security are both getting more specialized defenses</strong><p>A honeypot product called Armorer Decoy plants fake credentials to trap a hijacked agent, while a speech deepfake detector called AASIST4 reportedly cut pooled error across 15 benchmarks to about 4%, down from roughly 16% for the prior best open detector. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Foundation-model techniques are spreading into tabular data and embodied robotics</strong><p>HKUST's TabXLLM reportedly predicts on spreadsheet-style tables with zero labeled examples the same week CAS and the Wuhan AI Research Institute open-weighted ZDTaichu5.1-4B, a small embodied model that plans tasks and writes robot-control code — classic ML problems and physical robots are both being folded into the pretrain-then-prompt playbook. → <a href="#L1">L1</a></p></div>
-        <div><span class="state new">Watch</span><strong>AI reasoning and AI policy are both reaching further than before</strong><p>OpenAI reportedly posted an unverified AI-generated proof of Beal's conjecture, a math problem open since 1993, the same week a government-and-industry task force published its first formal attempt to track how AI is reshaping jobs. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Test-time reasoning claims are reaching into genuinely unsolved mathematics</strong><p>OpenAI reportedly posted an AI-generated proof of Beal's conjecture, a number-theory problem open since 1993, with a Lean formalization that checks mechanically but has not yet been reviewed by outside mathematicians — a live test of how fast such claims get independently verified. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -500,10 +500,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">unite.ai</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-02</span><span class="pill">Policy</span></div>
-          <div><h3>A task force co-led by NVIDIA and the Special Competitive Studies Project reportedly released its final report on AI and the workforce, making 19 recommendations and concluding AI has not caused mass unemployment so far but is starting to reshape tasks within jobs</h3>
-            <p class="why"><b>Why it matters:</b> a formal, bipartisan attempt to track how AI changes hiring and tasks is the kind of career-relevant signal worth following at <a href="#habits">Staying sharp</a> alongside the technical levels.</p>
-            <p class="src"><a href="https://www.unite.ai/scsp-nvidia-task-force-issues-19-ai-workforce-recommendations/">unite.ai</a></p></div>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba reportedly open-weighted Qwen4-35B-A3B, the first open-weight model in its Qwen4 family: a 35-billion-parameter multimodal mixture-of-experts model with about 3 billion active parameters per token, a native 1-million-token context window and day-0 support in transformers, llama.cpp, vLLM and MLX, released under Apache 2.0</h3>
+            <p class="why"><b>Why it matters:</b> a single-GPU-sized open MoE from a major lab, arriving weeks after Alibaba's closed Qwen4-Max, is a direct option for the local-model serving skills at <a href="#L4">L4</a> alongside this run's Cascade-3, Muse Glimmer and Noetra releases — its benchmark numbers are from Qwen's own model card until reproduced elsewhere.</p>
+            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,57 +786,37 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: agent-task-horizon-decay, chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges -->
-        <div class="pgcard pgtopic" data-topic="tokenization-bpe-merges" id="pt-bpe">
-          <span class="label">New this refresh · 2026-12-21 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: byte-pair encoding merges</h3>
-          <p class="lede">Every tokenizer behind the models in this week's feed starts from characters and greedily merges the most frequent adjacent pair, over and over, to build a vocabulary of subword chunks. Drag the slider to run that many real BPE merge steps on the classic four-word toy corpus below (low×5, lower×2, newest×6, widest×3) and watch the tokens shrink. Simplified: a real tokenizer trains on billions of words over thousands of merge steps, not four words and up to eight.</p>
-          <div class="pt-ctl"><label class="mono">Merge steps: <input type="range" id="pt-bpe-n" min="0" max="8" value="0" step="1"><span class="mono" id="pt-bpe-nval">0</span></label></div>
-          <div id="pt-bpe-words" class="mono" style="display:flex;flex-direction:column;gap:4px;font-size:.85rem"></div>
-          <p class="lede mono" id="pt-bpe-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold -->
+        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-pr">
+          <span class="label">New this refresh · 2026-12-21 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: precision/recall threshold slider</h3>
+          <p class="lede">This run's feed covers AASIST4, a deepfake detector reporting one pooled error rate — but any real/fake classifier actually trades off two different mistakes. Drag the threshold to see 20 fixed toy detector scores split into true/false positives and negatives, and watch precision and recall move in opposite directions as the threshold rises. Simplified: the 20 scores below are made up for this demo, not AASIST4's real output.</p>
+          <div class="pt-ctl"><label class="mono">Threshold: <input type="range" id="pt-pr-t" min="0" max="100" value="50" step="1"><span class="mono" id="pt-pr-tval">0.50</span></label></div>
+          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-pr-pfill"></div></div><span class="mono" id="pt-pr-pval">—</span></div>
+          <div class="pt-row"><span class="mono">Recall</span><div class="pt-track"><div class="pt-fill" id="pt-pr-rfill"></div></div><span class="mono" id="pt-pr-rval">—</span></div>
+          <p class="lede mono" id="pt-pr-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var CORPUS = [["l","o","w"],["l","o","w","e","r"],["n","e","w","e","s","t"],["w","i","d","e","s","t"]];
-          var FREQ = [5,2,6,3], LABELS = ["low","lower","newest","widest"];
-          var slider = document.getElementById("pt-bpe-n"), nval = document.getElementById("pt-bpe-nval");
-          var wordsEl = document.getElementById("pt-bpe-words"), out = document.getElementById("pt-bpe-readout");
-          function runMerges(n){
-            var words = CORPUS.map(function(w){ return w.slice(); });
-            var merges = [];
-            for (var step=0; step<n; step++){
-              var counts = {};
-              words.forEach(function(w,i){
-                for (var j=0;j<w.length-1;j++){
-                  var pair = w[j]+"\u00b7"+w[j+1];
-                  counts[pair] = (counts[pair]||0) + FREQ[i];
-                }
-              });
-              var best = null, bestCount = 0;
-              for (var p in counts){ if (counts[p] > bestCount){ bestCount = counts[p]; best = p; } }
-              if (!best) break;
-              var parts = best.split("\u00b7");
-              merges.push(parts[0] + "+" + parts[1] + " (" + bestCount + ")");
-              words = words.map(function(w){
-                var merged = [];
-                for (var k=0;k<w.length;k++){
-                  if (k < w.length-1 && w[k]===parts[0] && w[k+1]===parts[1]){ merged.push(parts[0]+parts[1]); k++; }
-                  else merged.push(w[k]);
-                }
-                return merged;
-              });
-            }
-            return {words: words, merges: merges};
-          }
+          var POS=[0.92,0.88,0.81,0.77,0.69,0.61,0.54,0.47,0.38,0.22];
+          var NEG=[0.78,0.65,0.58,0.49,0.41,0.33,0.27,0.19,0.12,0.05];
+          var slider=document.getElementById("pt-pr-t"), tval=document.getElementById("pt-pr-tval");
+          var pfill=document.getElementById("pt-pr-pfill"), rfill=document.getElementById("pt-pr-rfill");
+          var pval=document.getElementById("pt-pr-pval"), rval=document.getElementById("pt-pr-rval");
+          var out=document.getElementById("pt-pr-readout");
           function update(){
-            var n = parseInt(slider.value,10);
-            nval.textContent = n;
-            var r = runMerges(n);
-            wordsEl.textContent = "";
-            r.words.forEach(function(w,i){
-              var row = document.createElement("div");
-              row.textContent = LABELS[i] + ": " + w.join(" \u00b7 ");
-              wordsEl.appendChild(row);
-            });
-            out.textContent = r.merges.length ? "Merges so far: " + r.merges.join(", ") : "No merges yet \u2014 every word is still split into single characters.";
+            var t=parseInt(slider.value,10)/100;
+            tval.textContent=t.toFixed(2);
+            var tp=0,fn=0,fp=0,tn=0;
+            POS.forEach(function(s){ if(s>=t) tp++; else fn++; });
+            NEG.forEach(function(s){ if(s>=t) fp++; else tn++; });
+            var p=(tp+fp)>0 ? tp/(tp+fp) : 0;
+            var r=(tp+fn)>0 ? tp/(tp+fn) : 0;
+            var f1=(p+r)>0 ? 2*p*r/(p+r) : 0;
+            pfill.style.width=(p*100)+"%";
+            rfill.style.width=(r*100)+"%";
+            pval.textContent=p.toFixed(2);
+            rval.textContent=r.toFixed(2);
+            var note = t<0.3 ? " (low threshold: catches more fakes, more false alarms)" : t>0.7 ? " (high threshold: fewer false alarms, misses more fakes)" : "";
+            out.textContent="TP="+tp+" FP="+fp+" FN="+fn+" TN="+tn+" \u2014 F1="+f1.toFixed(2)+note;
           }
           slider.addEventListener("input", update);
           slider.addEventListener("change", update);
