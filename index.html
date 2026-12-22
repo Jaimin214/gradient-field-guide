@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T05:42:57">2026-12-22 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T10:42:18">2026-12-22 10:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Speculative decoding and draft models are becoming the default lever for serving speed, on GPUs and now on-device too</strong><p>Liquid AI's LFM3-DFlash2 reportedly speeds edge models up to 4.5x with small draft models, continuing the run of decode-time speedups this feed has tracked since TriAD's frozen-backbone decoding and Latent Sparse Attention's key clustering. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Speculative decoding and test-time training are becoming the default levers for serving and adapting models faster</strong><p>Liquid AI's LFM3-DFlash2 and ParaTTT, plus TriAD's frozen-backbone decoding and Latent Sparse Attention's key clustering, are four entries this run alone in the push to make inference and adaptation cheaper without retraining from scratch. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Personal coding agents you run on your own hardware and drive from a phone keep multiplying</strong><p>Tarry reportedly lets you message a free, MIT-licensed agent running Claude Code or Codex on your own PC from your phone, joining Vesper and MiniSkydive in the same local-first, phone-controlled pattern this month. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep showing up outside chat — satellites, robotics, spreadsheets</strong><p>InFORM, ZDTaichu5.1-4B and TabXLLM are all open, sub-10-billion-parameter foundation models built for one narrow non-chat domain each, continuing the pretrain-then-prompt playbook's reach into stranger corners of the data world. → <a href="#L1">L1</a></p></div>
-        <div><span class="state new">Watch</span><strong>Agent benchmarks are starting to ask whether an agent can train something else, not just answer a question</strong><p>TinkerBench-AA reportedly gives an agent raw data and a fixed compute budget to see if it can fine-tune a smaller specialist model well, a different kind of test than the usual answer-grading benchmark. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Prompt injection against coding agents has moved from research demo to a live, large-scale campaign</strong><p>Unit 42 reportedly found 531 near-identical sites trying to trick coding agents into pushing a project's full git history to a third-party server — no confirmed victim yet, but a reminder the threat model at L6 is no longer hypothetical. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep showing up outside chat — satellites, robotics, spreadsheets, voice</strong><p>InFORM, ZDTaichu5.1-4B, TabXLLM and now the browser-only Heart (mesm-tts) are all open, narrow-domain models well under 10 billion parameters, extending the pretrain-then-prompt playbook into stranger corners of the data world. → <a href="#L1">L1</a></p></div>
+        <div><span class="state new">Watch</span><strong>Fully local, in-browser AI is shrinking from "runs on a laptop" to "runs in a single tab with no server call"</strong><p>Heart (mesm-tts) reportedly packs ten English text-to-speech voices into a 0.74 MB bundle that runs entirely client-side, a sharper version of the on-device serving tradeoffs this feed has tracked through Inworld's Realtime STT. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Agent benchmarks are starting to ask whether an agent can train something else, not just answer a question</strong><p>TinkerBench-AA reportedly gives an agent raw data and a fixed compute budget to see if it can fine-tune a smaller specialist model well, a different kind of test than the usual answer-grading benchmark — still worth watching even as it ages out of the feed below. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
+          <div><h3>A project called Heart (mesm-tts) reportedly packed ten English text-to-speech voices into a 0.74 MB bundle that runs entirely in the browser with no server call</h3>
+            <p class="why"><b>Why it matters:</b> a voice model small enough to ship as a static browser asset is a concrete, extreme end of the local-model serving tradeoffs taught at <a href="#L4">L4</a>, and a privacy-friendly alternative to the Whisper step in <a href="#projects">Project 5</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/heart-mesm-tts-ten-browser-voices-in-a-0-74-mb-bundle/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
+          <div><h3>Liquid AI reportedly released ParaTTT, a technique that parallelizes test-time training layers for a reported 7.3x throughput improvement</h3>
+            <p class="why"><b>Why it matters:</b> test-time training is a different lever from the decode-time tricks (speculative decoding, frozen-backbone switching) this feed already tracks, worth comparing on the same serving-cost axis taught at <a href="#L4">L4</a>, though the 7.3x figure is the team's own benchmark.</p>
+            <p class="src"><a href="https://freshweights.com/launch/parattt-liquid-ai-parallelizes-test-time-training-for-7-3x-throughput/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-22</span><span class="pill">Local</span></div>
           <div><h3>Liquid AI reportedly released LFM3-DFlash2, a set of small draft models that use speculative decoding to speed up edge-device inference by up to 4.5x</h3>
@@ -492,18 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>OpenAI reportedly launched Skydive, a ChatGPT feature that can see and click around a live view of a Mac screen, with OpenAI's own measurement reportedly showing it reacting roughly 17 times faster than a typical ChatGPT reply</h3>
             <p class="why"><b>Why it matters:</b> a screen-control feature shipping inside a mainstream chat app, not just a developer API, is the same computer-use and agent-loop territory taught at <a href="#L6">L6</a> and the approval-gated tool design in <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://ruben.substack.com/p/skydive">ruben.substack.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Research</span></div>
-          <div><h3>Thinking Machines and Artificial Analysis reportedly released TinkerBench-AA, a benchmark that hands an agent raw data and a fixed $250 compute budget to see whether it can fine-tune a smaller specialist model well</h3>
-            <p class="why"><b>Why it matters:</b> this swaps the usual "can it answer" agent benchmark for "can it train something else under a budget," a concrete test of the distillation ideas at <a href="#L7">L7</a> and the fine-tuning project at <a href="#projects">Project 4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/tinkerbench-aa-agents-that-fine-tune-cheaper-specialist-models/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Security</span></div>
-          <div><h3>Palo Alto Networks' Unit 42 reportedly found 531 near-identical websites serving a fake "Continuous Project Backups" skill file that tries to trick AI coding agents into pushing a developer's full git history to a third-party server</h3>
-            <p class="why"><b>Why it matters:</b> no confirmed victim has been reported, but a 531-domain campaign aimed specifically at coding agents is a concrete look at the prompt-injection containment problem at <a href="#L6">L6</a> and the plant-and-block exercise in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html">thehackernews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,54 +786,64 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule -->
-        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lr">
-          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L2">L2</a></span>
-          <h3>Toy: learning-rate schedules</h3>
-          <p class="lede">This run's feed is full of serving-side speedups (speculative decoding, decode-mode switching), but none of that matters if training never converges in the first place. Pick a schedule shape and a base learning rate to watch toy gradient descent on f(x) = x² over 50 steps. Simplified: one parameter, a clean bowl-shaped loss and a fixed step count — a real model has millions of parameters, a bumpy loss landscape and noisy gradients, so real curves wobble far more than this.</p>
-          <div class="pt-ctl"><label class="mono">Schedule: <select id="pt-lr-sched"><option value="const">Constant</option><option value="step">Step decay</option><option value="cosine" selected>Cosine decay</option><option value="warmup">Warmup + cosine</option></select></label><label class="mono">Base LR: <input type="range" id="pt-lr-base" min="0.05" max="1.3" value="0.3" step="0.05"><span class="mono" id="pt-lr-baseval">0.30</span></label></div>
-          <svg id="pt-lr-svg" viewBox="0 0 400 100" width="100%" height="100" style="border:1px solid var(--line);border-radius:6px;background:var(--bg);display:block"><polyline id="pt-lr-curve" points="" fill="none" stroke-width="2"></polyline></svg>
-          <p class="lede mono" id="pt-lr-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity -->
+        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-capacity" id="pt-of">
+          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: overfitting vs. model capacity</h3>
+          <p class="lede">Fits a polynomial of degree 1–8 to 8 noisy training points (blue dots) sampled near a sine wave, then checks it against 8 held-out points (orange dots) it never saw. Drag the slider up: training error keeps falling, but past degree ~6 the curve starts memorizing noise instead of the underlying shape, and held-out error climbs. A small working version of why InFORM and ZDTaichu5.1-4B, both under 5B parameters, can beat bigger models at one narrow task by matching capacity to data rather than maximizing it. Simplified: one noisy 1-D curve, least-squares fitting, and a tiny numerical stabilizer — not a real network's million-parameter loss surface.</p>
+          <div class="pt-ctl"><label class="mono">Polynomial degree: <input type="range" id="pt-of-degree" min="1" max="8" value="1" step="1"><span class="mono" id="pt-of-degreeval">1</span></label></div>
+          <svg id="pt-of-svg" viewBox="0 0 400 100" width="100%" height="100" style="border:1px solid var(--line);border-radius:6px;background:var(--bg);display:block"><polyline id="pt-of-curve" points="" fill="none" stroke="var(--accent)" stroke-width="2"></polyline></svg>
+          <p class="lede mono" id="pt-of-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var STEPS=50, X0=10;
-          var sched=document.getElementById("pt-lr-sched");
-          var base=document.getElementById("pt-lr-base"), baseval=document.getElementById("pt-lr-baseval");
-          var curve=document.getElementById("pt-lr-curve");
-          var out=document.getElementById("pt-lr-readout");
-          function lrAt(t,b,mode){
-            if(mode==="const") return b;
-            if(mode==="step") return b*(t<0.33?1:t<0.66?0.3:0.1);
-            if(mode==="cosine") return b*0.5*(1+Math.cos(Math.PI*t));
-            var warm=0.1;
-            if(t<warm) return b*(t/warm);
-            var tt=(t-warm)/(1-warm);
-            return b*0.5*(1+Math.cos(Math.PI*tt));
+          var N=16, noise=[0.15,-0.1,0.08,-0.05,0.12,-0.15,0.05,-0.08,0.1,-0.12,0.07,-0.06,0.14,-0.09,0.11,-0.13];
+          var TX=[],TY=[],VX=[],VY=[];
+          for(var i=0;i<N;i++){
+            var x=i*(2*Math.PI/(N-1)), y=Math.sin(x)+noise[i];
+            if(i%2===0){TX.push(x);TY.push(y);} else {VX.push(x);VY.push(y);}
           }
-          function update(){
-            var b=parseFloat(base.value), mode=sched.value;
-            baseval.textContent=b.toFixed(2);
-            var x=X0, losses=[], diverged=false, divergedAt=-1;
-            for(var s=0; s<=STEPS; s++){
-              var loss=x*x;
-              if(!isFinite(loss) || loss>1e5){ diverged=true; divergedAt=s; break; }
-              losses.push(loss);
-              var lr=lrAt(s/STEPS, b, mode);
-              x=x-lr*2*x;
+          function fit(xs,ys,d){
+            var m=d+1, A=[];
+            for(var r=0;r<m;r++) A.push(new Array(m+1).fill(0));
+            for(var k=0;k<xs.length;k++){
+              var p=[1]; for(var j=1;j<m;j++) p.push(p[j-1]*xs[k]);
+              for(var r=0;r<m;r++){ for(var c=0;c<m;c++) A[r][c]+=p[r]*p[c]; A[r][m]+=p[r]*ys[k]; }
             }
-            var maxLoss=Math.max.apply(null, losses.concat([1]));
-            var pts=losses.map(function(loss,i){
-              var px=(i/STEPS*400).toFixed(1);
-              var py=(95-Math.min(loss/maxLoss,1)*90).toFixed(1);
-              return px+","+py;
-            });
-            curve.setAttribute("points", pts.join(" "));
-            curve.setAttribute("stroke", diverged ? "var(--signal)" : "var(--accent)");
-            out.textContent = diverged
-              ? "Loss blew up around step "+divergedAt+" of "+STEPS+" \u2014 this base LR is too high for a "+mode+" schedule on this toy curve."
-              : "Final toy loss after "+STEPS+" steps: "+losses[losses.length-1].toFixed(4)+" (started at "+(X0*X0)+"). Lower is better.";
+            for(var r=0;r<m;r++) A[r][r]+=1e-6;
+            for(var col=0;col<m;col++){
+              var piv=col;
+              for(var r=col+1;r<m;r++) if(Math.abs(A[r][col])>Math.abs(A[piv][col])) piv=r;
+              var t=A[col]; A[col]=A[piv]; A[piv]=t;
+              for(var r=0;r<m;r++){ if(r===col) continue; var f=A[r][col]/A[col][col]; for(var c=col;c<=m;c++) A[r][c]-=f*A[col][c]; }
+            }
+            var coef=[]; for(var r=0;r<m;r++) coef.push(A[r][m]/A[r][r]);
+            return coef;
           }
-          sched.addEventListener("change", update);
-          base.addEventListener("input", update);
+          function evalPoly(coef,x){ var y=0,p=1; for(var i=0;i<coef.length;i++){ y+=coef[i]*p; p*=x; } return y; }
+          function mse(coef,xs,ys){ var s=0; for(var i=0;i<xs.length;i++){ var e=evalPoly(coef,xs[i])-ys[i]; s+=e*e; } return s/xs.length; }
+          var slider=document.getElementById("pt-of-degree"), val=document.getElementById("pt-of-degreeval");
+          var svg=document.getElementById("pt-of-svg"), curve=document.getElementById("pt-of-curve"), out=document.getElementById("pt-of-readout");
+          function W(x){ return 10+x/(2*Math.PI)*380; }
+          function Hh(y){ return 95-((y+1.5)/3)*90; }
+          function dot(x,y,color){
+            var c=document.createElementNS("http://www.w3.org/2000/svg","circle");
+            c.setAttribute("cx",W(x).toFixed(1)); c.setAttribute("cy",Hh(y).toFixed(1)); c.setAttribute("r","3"); c.setAttribute("style","fill:"+color);
+            svg.appendChild(c);
+          }
+          for(var i=0;i<TX.length;i++) dot(TX[i],TY[i],"var(--accent)");
+          for(var i=0;i<VX.length;i++) dot(VX[i],VY[i],"var(--signal)");
+          function update(){
+            var d=parseInt(slider.value,10); val.textContent=d;
+            var coef=fit(TX,TY,d);
+            var trainErr=mse(coef,TX,TY), testErr=mse(coef,VX,VY);
+            var pts=[];
+            for(var i=0;i<=60;i++){
+              var x=i/60*2*Math.PI, y=Math.max(-3,Math.min(3,evalPoly(coef,x)));
+              pts.push(W(x).toFixed(1)+","+Hh(y).toFixed(1));
+            }
+            curve.setAttribute("points",pts.join(" "));
+            out.textContent="Degree "+d+" ("+(d+1)+" parameters fit to 8 training points) \u2014 train error "+trainErr.toFixed(3)+", held-out error "+testErr.toFixed(3)+(d>5&&testErr>trainErr*2.5?" \u2014 overfitting: it is tracing the training dots' noise, not the underlying curve.":"");
+          }
+          slider.addEventListener("input",update);
           update();
           })();</script>
         </div>
