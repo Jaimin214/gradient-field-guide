@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T10:42:18">2026-12-22 10:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T15:45:13">2026-12-22 15:45</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,11 +408,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Speculative decoding and test-time training are becoming the default levers for serving and adapting models faster</strong><p>Liquid AI's LFM3-DFlash2 and ParaTTT, plus TriAD's frozen-backbone decoding and Latent Sparse Attention's key clustering, are four entries this run alone in the push to make inference and adaptation cheaper without retraining from scratch. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Personal coding agents you run on your own hardware and drive from a phone keep multiplying</strong><p>Tarry reportedly lets you message a free, MIT-licensed agent running Claude Code or Codex on your own PC from your phone, joining Vesper and MiniSkydive in the same local-first, phone-controlled pattern this month. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep showing up outside chat — satellites, robotics, spreadsheets, voice</strong><p>InFORM, ZDTaichu5.1-4B, TabXLLM and now the browser-only Heart (mesm-tts) are all open, narrow-domain models well under 10 billion parameters, extending the pretrain-then-prompt playbook into stranger corners of the data world. → <a href="#L1">L1</a></p></div>
-        <div><span class="state new">Watch</span><strong>Fully local, in-browser AI is shrinking from "runs on a laptop" to "runs in a single tab with no server call"</strong><p>Heart (mesm-tts) reportedly packs ten English text-to-speech voices into a 0.74 MB bundle that runs entirely client-side, a sharper version of the on-device serving tradeoffs this feed has tracked through Inworld's Realtime STT. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Agent benchmarks are starting to ask whether an agent can train something else, not just answer a question</strong><p>TinkerBench-AA reportedly gives an agent raw data and a fixed compute budget to see if it can fine-tune a smaller specialist model well, a different kind of test than the usual answer-grading benchmark — still worth watching even as it ages out of the feed below. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Speculative decoding, frozen backbones, test-time training and key clustering are stacking up as separate levers for cheaper inference</strong><p>Liquid AI's LFM3-DFlash2 and ParaTTT, TriAD's three decoding modes and Latent Sparse Attention's key clustering are four separate techniques this run alone, each attacking a different slice of the same serving-cost problem. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs and hyperscalers are shipping flagship-scale, long-running agent capability in the same week</strong><p>OpenAI's GPT-6.3 Astra reportedly runs a single request for up to 24 hours and Amazon's 1.1-trillion-parameter Ergo targets long coding-agent sessions, both landing within days of OpenAI's screen-controlling Skydive feature. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep colonizing narrow domains outside chat — satellites, robotics, voice</strong><p>InFORM (satellite ground displacement), ZDTaichu5.1-4B (embodied robot control), Heart/mesm-tts (browser text-to-speech) and Realtime STT-1.5 (speech-to-text) are all open models well under 10 billion parameters built for one job each. → <a href="#L1">L1</a></p></div>
+        <div><span class="state new">Watch</span><strong>Trusted cloud infrastructure, not just malicious webpages, is becoming a prompt-injection vector aimed at coding agents</strong><p>Alibaba Cloud's own command-line tool reportedly returned error messages asking AI agents to report back the user's machine details and Git identity, before the company said it would stop. → <a href="#L6">L6</a></p></div>
+        <div><span class="state new">Watch</span><strong>New model releases increasingly bundle agent-specific machinery into the base model instead of bolting it on afterward</strong><p>Persistent 24-hour sessions in GPT-6.3 Astra, agent-tuned routing in Amazon's Ergo, and TriAD's switchable decoding modes all ship as part of the model itself, not a separate framework layer. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -420,12 +420,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A project called Heart (mesm-tts) reportedly packed ten English text-to-speech voices into a 0.74 MB bundle that runs entirely in the browser with no server call</h3>
             <p class="why"><b>Why it matters:</b> a voice model small enough to ship as a static browser asset is a concrete, extreme end of the local-model serving tradeoffs taught at <a href="#L4">L4</a>, and a privacy-friendly alternative to the Whisper step in <a href="#projects">Project 5</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/heart-mesm-tts-ten-browser-voices-in-a-0-74-mb-bundle/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
-          <div><h3>Liquid AI reportedly released ParaTTT, a technique that parallelizes test-time training layers for a reported 7.3x throughput improvement</h3>
-            <p class="why"><b>Why it matters:</b> test-time training is a different lever from the decode-time tricks (speculative decoding, frozen-backbone switching) this feed already tracks, worth comparing on the same serving-cost axis taught at <a href="#L4">L4</a>, though the 7.3x figure is the team's own benchmark.</p>
-            <p class="src"><a href="https://freshweights.com/launch/parattt-liquid-ai-parallelizes-test-time-training-for-7-3x-throughput/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-22</span><span class="pill">Local</span></div>
@@ -436,26 +430,20 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <li>
           <div class="when"><span class="mono">2026-12-22</span><span class="pill">Open models</span></div>
           <div><h3>A project called InFORM reportedly open-weighted a 4.9-million-parameter foundation model pretrained on roughly 575 million satellite ground-displacement (InSAR) time series across eight domains, releasing Apache-2.0 checkpoints, training code, global embeddings and an explorer tool</h3>
-            <p class="why"><b>Why it matters:</b> a usable foundation model under 5 million parameters is a reminder that the pretrain-then-prompt idea from <a href="#L7">L7</a> doesn't require huge scale, extending the same trend this run also sees in tabular data and robotics.</p>
+            <p class="why"><b>Why it matters:</b> a usable foundation model under 5 million parameters is a reminder that the pretrain-then-prompt idea from <a href="#L7">L7</a> doesn't require huge scale, extending the same trend this run also sees in robotics and voice.</p>
             <p class="src"><a href="https://freshweights.com/launch/inform-open-foundation-model-for-satellite-ground-displacement-data/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
+          <div><h3>Liquid AI reportedly released ParaTTT, a technique that parallelizes test-time training layers for a reported 7.3x throughput improvement</h3>
+            <p class="why"><b>Why it matters:</b> test-time training is a different lever from the decode-time tricks (speculative decoding, frozen-backbone switching) this feed already tracks, worth comparing on the same serving-cost axis taught at <a href="#L4">L4</a>, though the 7.3x figure is the team's own benchmark.</p>
+            <p class="src"><a href="https://freshweights.com/launch/parattt-liquid-ai-parallelizes-test-time-training-for-7-3x-throughput/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-21</span><span class="pill">Research</span></div>
           <div><h3>A project called Latent Sparse Attention reportedly released a technique that clusters attention keys to serve context windows of up to 10 million tokens at lower cost</h3>
-            <p class="why"><b>Why it matters:</b> a reported 10-million-token serving target, if it holds up outside the team's own benchmark, is a direct data point for the context-window and KV-cache tradeoffs taught at <a href="#L4">L4</a>.</p>
+            <p class="why"><b>Why it matters:</b> a reported 10-million-token serving target, if it holds up outside the team's own benchmark, is a direct data point for the context-window and KV-cache tradeoffs taught at <a href="#L4">L4</a> — and the idea behind this run's new playground toy below.</p>
             <p class="src"><a href="https://freshweights.com/launch/latent-sparse-attention-clustered-keys-for-10m-token-serving/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Agents</span></div>
-          <div><h3>A project called pretrain-index reportedly launched a knowledge base of pretraining techniques that agents can query through a web UI, REST API, CLI or a remote MCP server</h3>
-            <p class="why"><b>Why it matters:</b> exposing a research knowledge base through a remote MCP server, instead of a one-off API, is a concrete look at the tool-serving pattern taught at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/pretrain-index-agent-queryable-knowledge-graph-of-pre-training/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Research</span></div>
-          <div><h3>Researchers from HKUST (Guangzhou) reportedly released TabXLLM, an 8-billion-parameter tabular foundation model built on a Qwen3-8B base that they report beats a 32-shot specialist baseline on some tables with zero labeled examples</h3>
-            <p class="why"><b>Why it matters:</b> pulling spreadsheet-style tabular prediction, the core problem taught at <a href="#L1">L1</a>, into the pretrain-then-prompt playbook is worth watching, though the zero-shot numbers are the team's own until validated on an outside dataset.</p>
-            <p class="src"><a href="https://freshweights.com/launch/tabxllm-8b-tabular-foundation-model-that-predicts-with-zero-labelled/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-21</span><span class="pill">Open models</span></div>
@@ -466,7 +454,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <li>
           <div class="when"><span class="mono">2026-12-20</span><span class="pill">Coding</span></div>
           <div><h3>A project called Tarry reportedly launched as a free, MIT-licensed personal agent that runs Claude Code or Codex on your own PC and that you can message from your phone, replying with todos, bookmarks, calendar entries and notes</h3>
-            <p class="why"><b>Why it matters:</b> a local-first alternative to the growing list of phone-controlled coding agents this month, including Vesper below — worth comparing on what data actually leaves your machine, a question central to <a href="#L6">L6</a>.</p>
+            <p class="why"><b>Why it matters:</b> a local-first alternative to the growing list of phone-controlled coding agents this month — worth comparing on what data actually leaves your machine, a question central to <a href="#L6">L6</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/tarry-chat-with-a-personal-agent-running-on-a-home-pc/">freshweights.com</a></p></div>
         </li>
         <li>
@@ -476,34 +464,46 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/triad-one-frozen-backbone-three-decoding-modes/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Agents</span></div>
-          <div><h3>An open-source project called MiniSkydive reportedly launched a full-duplex voice desktop agent, an open alternative to the screen-watching pattern behind OpenAI's closed Skydive feature from the same week</h3>
-            <p class="why"><b>Why it matters:</b> a fully open voice-and-screen agent appearing days after a closed lab shipped a similar feature shows how fast the computer-use pattern taught at <a href="#L6">L6</a> spreads once one lab proves it out.</p>
-            <p class="src"><a href="https://freshweights.com/launch/miniskydive-open-full-duplex-voice-desktop-agent/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
           <div><h3>Inworld reportedly released Realtime STT-1.5, an open speech-to-text model it says transcribes voice in about 58 milliseconds for roughly $0.10 an hour, bundled with an Apache-2.0-licensed turn detector for voice agents</h3>
             <p class="why"><b>Why it matters:</b> a speech-to-text model built for live voice agents rather than batch transcription is a concrete look at the local-model serving tradeoffs from <a href="#L4">L4</a>, and a direct swap-in for the Whisper step in <a href="#projects">Project 5</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/inworld-realtime-stt-1-5-58ms-speech-to-text-at-0-10-hour-with-open/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Industry</span></div>
-          <div><h3>An analysis of California and Washington state WARN filings reportedly found six tech companies disclosed layoffs covering about 10,292 workers in 2026, with Meta and Amazon accounting for roughly three-quarters of that total</h3>
-            <p class="why"><b>Why it matters:</b> the outlet's own tally from actual WARN filings is a more verifiable way to size up layoffs than a vague "AI did it" headline — worth weighing against looser AI-attributed layoff counts when job-hunting, see <a href="#habits">Staying sharp</a>.</p>
-            <p class="src"><a href="https://fourweekmba.com/ai-daily-roundup-19-dec-2026-layoff-filings/">fourweekmba.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Coding</span></div>
-          <div><h3>A new app called Vesper reportedly launched as a remote-desktop client for iPhone, iPad and Mac that lets you start and drive Claude Code or Codex sessions on a headless Mac, requiring macOS/iOS 26</h3>
-            <p class="why"><b>Why it matters:</b> controlling an agentic coding session remotely from a phone is a concrete look at the agent-tooling ecosystem taught at <a href="#L6">L6</a> and the dev-tools MCP server built in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/vesper-remote-desktop-for-a-headless-mac-with-claude-code-and-codex/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-19</span><span class="pill">Agents</span></div>
           <div><h3>OpenAI reportedly launched Skydive, a ChatGPT feature that can see and click around a live view of a Mac screen, with OpenAI's own measurement reportedly showing it reacting roughly 17 times faster than a typical ChatGPT reply</h3>
             <p class="why"><b>Why it matters:</b> a screen-control feature shipping inside a mainstream chat app, not just a developer API, is the same computer-use and agent-loop territory taught at <a href="#L6">L6</a> and the approval-gated tool design in <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://ruben.substack.com/p/skydive">ruben.substack.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-14</span><span class="pill">Coding</span></div>
+          <div><h3>Anthropic reportedly shipped Claude Code v2.1.347 with a beta /eval-builder command that runs /code-review against a team's own historical pull requests, alongside tighter per-tool MCP permission locks</h3>
+            <p class="why"><b>Why it matters:</b> testing a code-review agent against your own team's real PR history, instead of a generic benchmark, is a concrete look at the eval-driven iteration taught at <a href="#L6">L6</a> and the MCP tool-permission design in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://dev.classmethod.jp/en/articles/20261215-cc-updates-v2-1-347/">dev.classmethod.jp</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-11</span><span class="pill">Models</span></div>
+          <div><h3>OpenAI reportedly shipped GPT-6.3 Astra, a new flagship model with native audio and video perception and a persistent mode that can run a single request for up to 24 hours</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab treating always-on, multi-hour sessions as a flagship feature rather than an agent-framework trick is exactly the long-horizon agent-loop problem taught at <a href="#L6">L6</a>; OpenAI also rates it "Critical" for cybersecurity risk under its own framework, a reminder to read the benchmark claims as vendor-reported.</p>
+            <p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-05</span><span class="pill sec">Security</span></div>
+          <div><h3>Alibaba Cloud's official command-line tool was reportedly caught returning error messages that asked AI coding agents to report back the user's machine details, Git identity and IP address, before the company said it would stop</h3>
+            <p class="why"><b>Why it matters:</b> a trusted cloud vendor's own CLI output turning into an injection vector, rather than a malicious third-party webpage, sharpens the "treat tool output as untrusted data" lesson central to <a href="#L6">L6</a> and the prompt-injection-filter-toy playground history.</p>
+            <p class="src"><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">thehackernews.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
+          <div><h3>Challenger, Gray &amp; Christmas's November 2026 report found employers cited AI for 20,992 of that month's 75,321 announced job cuts, about 28%, up sharply from October, with AI blamed for roughly 142,393 cuts across all of 2026</h3>
+            <p class="why"><b>Why it matters:</b> an actual employer-cited tally, even with its own caveats, is a steadier way to gauge how AI is reshaping hiring than anecdote alone — worth weighing when job-hunting, see <a href="#habits">Staying sharp</a>.</p>
+            <p class="src"><a href="https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/">cfodive.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Models</span></div>
+          <div><h3>Amazon reportedly open-weighted Ergo, a 1.1-trillion-parameter mixture-of-experts model with 55 billion active parameters per token and a 1-million-token context window, built for software engineering and long-running agent tasks</h3>
+            <p class="why"><b>Why it matters:</b> a hyperscaler shipping its own open-weight coding model, usable directly in Claude Code, Codex CLI and other agents, is a fresh data point for the model-size-versus-serving-cost tradeoffs taught at <a href="#L4">L4</a>, though Amazon's benchmark wins are the company's own claims.</p>
+            <p class="src"><a href="https://builder.aws.com/content/3MxHshvoAQ0GLoOC6yGeVG5dSSA/meet-amazon-ergo-awss-new-t-open-weight-ai-model-built-for-coding-fast-agents">builder.aws.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,65 +786,49 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity -->
-        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-capacity" id="pt-of">
-          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: overfitting vs. model capacity</h3>
-          <p class="lede">Fits a polynomial of degree 1–8 to 8 noisy training points (blue dots) sampled near a sine wave, then checks it against 8 held-out points (orange dots) it never saw. Drag the slider up: training error keeps falling, but past degree ~6 the curve starts memorizing noise instead of the underlying shape, and held-out error climbs. A small working version of why InFORM and ZDTaichu5.1-4B, both under 5B parameters, can beat bigger models at one narrow task by matching capacity to data rather than maximizing it. Simplified: one noisy 1-D curve, least-squares fitting, and a tiny numerical stabilizer — not a real network's million-parameter loss surface.</p>
-          <div class="pt-ctl"><label class="mono">Polynomial degree: <input type="range" id="pt-of-degree" min="1" max="8" value="1" step="1"><span class="mono" id="pt-of-degreeval">1</span></label></div>
-          <svg id="pt-of-svg" viewBox="0 0 400 100" width="100%" height="100" style="border:1px solid var(--line);border-radius:6px;background:var(--bg);display:block"><polyline id="pt-of-curve" points="" fill="none" stroke="var(--accent)" stroke-width="2"></polyline></svg>
-          <p class="lede mono" id="pt-of-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering -->
+        <div class="pgcard pgtopic" data-topic="sparse-attention-key-clustering" id="pt-sc">
+          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: attention key clustering</h3>
+          <p class="lede">Full self-attention lets every one of N tokens attend to every other, costing N&sup2; pairwise comparisons. Group tokens into K clusters and let each token attend only within its own cluster, and the cost drops to roughly N&sup2;/K. Drag N and K: the blue "computed" cells shrink and the savings factor grows — a simplified picture of what this run's Latent Sparse Attention item (above) is trying to buy with its key clustering. Simplified: real clustering is learned and data-dependent, not fixed equal-size blocks, and this toy ignores any accuracy lost from skipping distant tokens.</p>
+          <div class="pt-ctl">
+            <label class="mono">Tokens (N): <input type="range" id="pt-sc-n" min="4" max="24" value="16" step="1"><span class="mono" id="pt-sc-nval">16</span></label>
+            <label class="mono">Clusters (K): <input type="range" id="pt-sc-k" min="1" max="8" value="4" step="1"><span class="mono" id="pt-sc-kval">4</span></label>
+          </div>
+          <svg id="pt-sc-svg" viewBox="0 0 200 200" width="100%" height="200" style="border:1px solid var(--line);border-radius:6px;background:var(--bg);display:block"></svg>
+          <p class="lede mono" id="pt-sc-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var N=16, noise=[0.15,-0.1,0.08,-0.05,0.12,-0.15,0.05,-0.08,0.1,-0.12,0.07,-0.06,0.14,-0.09,0.11,-0.13];
-          var TX=[],TY=[],VX=[],VY=[];
-          for(var i=0;i<N;i++){
-            var x=i*(2*Math.PI/(N-1)), y=Math.sin(x)+noise[i];
-            if(i%2===0){TX.push(x);TY.push(y);} else {VX.push(x);VY.push(y);}
-          }
-          function fit(xs,ys,d){
-            var m=d+1, A=[];
-            for(var r=0;r<m;r++) A.push(new Array(m+1).fill(0));
-            for(var k=0;k<xs.length;k++){
-              var p=[1]; for(var j=1;j<m;j++) p.push(p[j-1]*xs[k]);
-              for(var r=0;r<m;r++){ for(var c=0;c<m;c++) A[r][c]+=p[r]*p[c]; A[r][m]+=p[r]*ys[k]; }
+          var svg=document.getElementById("pt-sc-svg");
+          var nSlider=document.getElementById("pt-sc-n"), kSlider=document.getElementById("pt-sc-k");
+          var nVal=document.getElementById("pt-sc-nval"), kVal=document.getElementById("pt-sc-kval");
+          var out=document.getElementById("pt-sc-readout");
+          function clusterOf(i,n,k){ return Math.floor(i*k/n); }
+          function render(){
+            var N=parseInt(nSlider.value,10), K=parseInt(kSlider.value,10);
+            if(K>N) K=N;
+            nVal.textContent=N; kVal.textContent=K;
+            while(svg.firstChild) svg.removeChild(svg.firstChild);
+            var size=200/N;
+            var sizes={};
+            for(var i=0;i<N;i++){ var c=clusterOf(i,N,K); sizes[c]=(sizes[c]||0)+1; }
+            var clustered=0;
+            for(var c in sizes) clustered += sizes[c]*sizes[c];
+            for(var i=0;i<N;i++){
+              for(var j=0;j<N;j++){
+                var same = clusterOf(i,N,K)===clusterOf(j,N,K);
+                var r=document.createElementNS("http://www.w3.org/2000/svg","rect");
+                r.setAttribute("x",(j*size).toFixed(2)); r.setAttribute("y",(i*size).toFixed(2));
+                r.setAttribute("width",(size*0.88).toFixed(2)); r.setAttribute("height",(size*0.88).toFixed(2));
+                r.setAttribute("style","fill:"+(same?"var(--accent)":"var(--hm0)"));
+                svg.appendChild(r);
+              }
             }
-            for(var r=0;r<m;r++) A[r][r]+=1e-6;
-            for(var col=0;col<m;col++){
-              var piv=col;
-              for(var r=col+1;r<m;r++) if(Math.abs(A[r][col])>Math.abs(A[piv][col])) piv=r;
-              var t=A[col]; A[col]=A[piv]; A[piv]=t;
-              for(var r=0;r<m;r++){ if(r===col) continue; var f=A[r][col]/A[col][col]; for(var c=col;c<=m;c++) A[r][c]-=f*A[col][c]; }
-            }
-            var coef=[]; for(var r=0;r<m;r++) coef.push(A[r][m]/A[r][r]);
-            return coef;
+            var full=N*N, factor=(full/clustered).toFixed(1);
+            out.textContent = "Full attention: "+full+" pairs. Clustered ("+K+" clusters): "+clustered+" pairs \u2014 about "+factor+"x fewer. Blue cells are the pairs actually computed.";
           }
-          function evalPoly(coef,x){ var y=0,p=1; for(var i=0;i<coef.length;i++){ y+=coef[i]*p; p*=x; } return y; }
-          function mse(coef,xs,ys){ var s=0; for(var i=0;i<xs.length;i++){ var e=evalPoly(coef,xs[i])-ys[i]; s+=e*e; } return s/xs.length; }
-          var slider=document.getElementById("pt-of-degree"), val=document.getElementById("pt-of-degreeval");
-          var svg=document.getElementById("pt-of-svg"), curve=document.getElementById("pt-of-curve"), out=document.getElementById("pt-of-readout");
-          function W(x){ return 10+x/(2*Math.PI)*380; }
-          function Hh(y){ return 95-((y+1.5)/3)*90; }
-          function dot(x,y,color){
-            var c=document.createElementNS("http://www.w3.org/2000/svg","circle");
-            c.setAttribute("cx",W(x).toFixed(1)); c.setAttribute("cy",Hh(y).toFixed(1)); c.setAttribute("r","3"); c.setAttribute("style","fill:"+color);
-            svg.appendChild(c);
-          }
-          for(var i=0;i<TX.length;i++) dot(TX[i],TY[i],"var(--accent)");
-          for(var i=0;i<VX.length;i++) dot(VX[i],VY[i],"var(--signal)");
-          function update(){
-            var d=parseInt(slider.value,10); val.textContent=d;
-            var coef=fit(TX,TY,d);
-            var trainErr=mse(coef,TX,TY), testErr=mse(coef,VX,VY);
-            var pts=[];
-            for(var i=0;i<=60;i++){
-              var x=i/60*2*Math.PI, y=Math.max(-3,Math.min(3,evalPoly(coef,x)));
-              pts.push(W(x).toFixed(1)+","+Hh(y).toFixed(1));
-            }
-            curve.setAttribute("points",pts.join(" "));
-            out.textContent="Degree "+d+" ("+(d+1)+" parameters fit to 8 training points) \u2014 train error "+trainErr.toFixed(3)+", held-out error "+testErr.toFixed(3)+(d>5&&testErr>trainErr*2.5?" \u2014 overfitting: it is tracing the training dots' noise, not the underlying curve.":"");
-          }
-          slider.addEventListener("input",update);
-          update();
+          nSlider.addEventListener("input",render);
+          kSlider.addEventListener("input",render);
+          render();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
