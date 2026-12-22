@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T00:38:00">2026-12-22 00:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T05:42:57">2026-12-22 05:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Big labs are splitting one planner model from cheap sub-agent models that do the execution</strong><p>Google's Gemini Helium reportedly still runs as a fast, lower-cost sub-agent under a larger planner such as Gemini Neon, the same pattern visible in agent-facing tool infrastructure like the pretrain-index MCP server. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Screen- and video-watching agents are becoming mainstream chat features, not just research demos</strong><p>OpenAI's Skydive and GPT-Live-1.2 let ChatGPT watch a shared screen or camera, and within days the open MiniSkydive project, Claudian embedding coding-agent sessions in an Obsidian vault, and Vesper driving a headless Mac's coding session from a phone all showed up doing something similar. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3 and Alibaba's newly reported Qwen4-35B-A3B both trade total parameter count for speed on agentic coding tasks, continuing a run of similar single-GPU-sized open releases this month. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Inference-serving speedups are coming from how models decode and attend, not just how big they are</strong><p>TriAD reportedly gets a 5.47x average decode speedup on a single GPU by switching decoding modes on one frozen backbone, while a newly reported project called Latent Sparse Attention claims it can serve up to 10 million tokens of context by clustering attention keys. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Foundation-model techniques are spreading into tabular data, embodied robotics and now satellite science</strong><p>HKUST's TabXLLM predicts on spreadsheet-style tables with zero labeled examples, CAS and the Wuhan AI Research Institute open-weighted a small embodied model called ZDTaichu5.1-4B, and a newly reported project called InFORM pretrains a 4.9-million-parameter model on satellite ground-displacement data — the pretrain-then-prompt playbook keeps reaching further from chat. → <a href="#L1">L1</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Speculative decoding and draft models are becoming the default lever for serving speed, on GPUs and now on-device too</strong><p>Liquid AI's LFM3-DFlash2 reportedly speeds edge models up to 4.5x with small draft models, continuing the run of decode-time speedups this feed has tracked since TriAD's frozen-backbone decoding and Latent Sparse Attention's key clustering. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Personal coding agents you run on your own hardware and drive from a phone keep multiplying</strong><p>Tarry reportedly lets you message a free, MIT-licensed agent running Claude Code or Codex on your own PC from your phone, joining Vesper and MiniSkydive in the same local-first, phone-controlled pattern this month. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep showing up outside chat — satellites, robotics, spreadsheets</strong><p>InFORM, ZDTaichu5.1-4B and TabXLLM are all open, sub-10-billion-parameter foundation models built for one narrow non-chat domain each, continuing the pretrain-then-prompt playbook's reach into stranger corners of the data world. → <a href="#L1">L1</a></p></div>
+        <div><span class="state new">Watch</span><strong>Agent benchmarks are starting to ask whether an agent can train something else, not just answer a question</strong><p>TinkerBench-AA reportedly gives an agent raw data and a fixed compute budget to see if it can fine-tune a smaller specialist model well, a different kind of test than the usual answer-grading benchmark. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Prompt injection against coding agents has moved from research demo to a live, large-scale campaign</strong><p>Unit 42 reportedly found 531 near-identical sites trying to trick coding agents into pushing a project's full git history to a third-party server — no confirmed victim yet, but a reminder the threat model at L6 is no longer hypothetical. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-22</span><span class="pill">Local</span></div>
+          <div><h3>Liquid AI reportedly released LFM3-DFlash2, a set of small draft models that use speculative decoding to speed up edge-device inference by up to 4.5x</h3>
+            <p class="why"><b>Why it matters:</b> another entry in this run's string of decode-time speedups, this time aimed at on-device models rather than datacenter GPUs, worth comparing against the KV-cache and quantization tradeoffs at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/lfm3-dflash2-drafters-speculative-decoding-speeds-edge-models-up-to-4-5x/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-22</span><span class="pill">Open models</span></div>
           <div><h3>A project called InFORM reportedly open-weighted a 4.9-million-parameter foundation model pretrained on roughly 575 million satellite ground-displacement (InSAR) time series across eight domains, releasing Apache-2.0 checkpoints, training code, global embeddings and an explorer tool</h3>
@@ -446,6 +452,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/zdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Coding</span></div>
+          <div><h3>A project called Tarry reportedly launched as a free, MIT-licensed personal agent that runs Claude Code or Codex on your own PC and that you can message from your phone, replying with todos, bookmarks, calendar entries and notes</h3>
+            <p class="why"><b>Why it matters:</b> a local-first alternative to the growing list of phone-controlled coding agents this month, including Vesper below — worth comparing on what data actually leaves your machine, a question central to <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/tarry-chat-with-a-personal-agent-running-on-a-home-pc/">freshweights.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-20</span><span class="pill">Research</span></div>
           <div><h3>A project called TriAD reportedly released a technique that keeps one frozen transformer backbone and switches between three decoding modes, reporting a 5.47x average decode speedup on Qwen3-8B on a single H200 GPU</h3>
             <p class="why"><b>Why it matters:</b> a reported 5x decode speedup from changing only how a model generates tokens, not its weights, is a hands-on look at the serving tradeoffs taught at <a href="#L4">L4</a>, though the figure is the authors' own benchmark on one GPU.</p>
@@ -464,10 +476,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/inworld-realtime-stt-1-5-58ms-speech-to-text-at-0-10-hour-with-open/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
-          <div><h3>A developer going by antirez reportedly released ds4 (DwarfStar), a small beta C inference engine for running large open models such as DeepSeek, GLM, Qwen and Mistral locally on Metal, CUDA or ROCm hardware</h3>
-            <p class="why"><b>Why it matters:</b> a fast-moving alternative to Ollama and llama.cpp for serving big open models on your own GPU is a hands-on way to compare local-runtime tradeoffs at <a href="#L4">L4</a>, though it's beta and the largest models still need 64–96GB or more of memory.</p>
-            <p class="src"><a href="https://freshweights.com/launch/ds4-dwarfstar-native-local-inference-for-deepseek-glm-qwen-and-mistral/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Industry</span></div>
+          <div><h3>An analysis of California and Washington state WARN filings reportedly found six tech companies disclosed layoffs covering about 10,292 workers in 2026, with Meta and Amazon accounting for roughly three-quarters of that total</h3>
+            <p class="why"><b>Why it matters:</b> the outlet's own tally from actual WARN filings is a more verifiable way to size up layoffs than a vague "AI did it" headline — worth weighing against looser AI-attributed layoff counts when job-hunting, see <a href="#habits">Staying sharp</a>.</p>
+            <p class="src"><a href="https://fourweekmba.com/ai-daily-roundup-19-dec-2026-layoff-filings/">fourweekmba.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-19</span><span class="pill">Coding</span></div>
@@ -482,28 +494,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://ruben.substack.com/p/skydive">ruben.substack.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly launched Gemini Helium, a mid-tier model built to run as a fast, lower-cost sub-agent under a larger planning model such as Gemini Neon, replacing Gemini Hydrogen in the Gemini app at the same price</h3>
-            <p class="why"><b>Why it matters:</b> a major lab explicitly splitting a large planner model from cheaper sub-agent models for execution is the orchestration pattern taught at <a href="#L6">L6</a>, worth comparing against this run's local open-MoE releases for the same job — Google's own speed and token-use figures are self-reported.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a></p></div>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Research</span></div>
+          <div><h3>Thinking Machines and Artificial Analysis reportedly released TinkerBench-AA, a benchmark that hands an agent raw data and a fixed $250 compute budget to see whether it can fine-tune a smaller specialist model well</h3>
+            <p class="why"><b>Why it matters:</b> this swaps the usual "can it answer" agent benchmark for "can it train something else under a budget," a concrete test of the distillation ideas at <a href="#L7">L7</a> and the fine-tuning project at <a href="#projects">Project 4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/tinkerbench-aa-agents-that-fine-tune-cheaper-specialist-models/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
-          <div><h3>NVIDIA reportedly open-weighted Nemotron-Labs Cascade-3, a 30-billion-parameter mixture-of-experts coding model with about 3 billion active parameters per token, a 1-million-token context window and an OpenMDW-1.1 license</h3>
-            <p class="why"><b>Why it matters:</b> an open MoE model built specifically for coding agents, with only a fraction of its parameters active per token, is a concrete, inspectable example of the mixture-of-experts idea at <a href="#L7">L7</a> — though its strong coding benchmark numbers are NVIDIA's own until outside labs reproduce them.</p>
-            <p class="src"><a href="https://freshweights.com/launch/nemotron-labs-cascade-3-30b-a3b-nvidia-open-coder-trained-on-nearly-a/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill sec">Security</span></div>
-          <div><h3>Researchers reportedly released AASIST4, a speech deepfake detector trained on 26,000 hours of audio across 40 languages that cut pooled error to about 4% across 15 public benchmarks, down from roughly 16% for the prior best open detector</h3>
-            <p class="why"><b>Why it matters:</b> as voice cloning gets cheaper, a detector pulling this far ahead of the previous best is a reminder that agent and account security now has to cover audio, not just text, at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/aasist4-speech-deepfake-detector-trained-on-26k-hours-40-languages/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Industry</span></div>
-          <div><h3>A tracker reportedly counted more than 113,000 US tech job cuts across 2026 with AI often cited by employers as a reason, while no federal law yet requires a company to confirm AI actually caused a given layoff</h3>
-            <p class="why"><b>Why it matters:</b> "AI did it" is becoming a default explanation for layoffs with little verification behind it, so job-hunting CS grads should weigh those claims skeptically and lean on demonstrable project work from <a href="#habits">Staying sharp</a> instead.</p>
-            <p class="src"><a href="https://aiweekly.co/alerts/113000-us-tech-jobs-cut-in-2026-with-no-ai-disclosure-law">aiweekly.co</a></p></div>
+          <div class="when"><span class="mono">2026-12-08</span><span class="pill sec">Security</span></div>
+          <div><h3>Palo Alto Networks' Unit 42 reportedly found 531 near-identical websites serving a fake "Continuous Project Backups" skill file that tries to trick AI coding agents into pushing a developer's full git history to a third-party server</h3>
+            <p class="why"><b>Why it matters:</b> no confirmed victim has been reported, but a 531-domain campaign aimed specifically at coding agents is a concrete look at the prompt-injection containment problem at <a href="#L6">L6</a> and the plant-and-block exercise in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html">thehackernews.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-22</span><a href="https://freshweights.com/launch/inform-open-foundation-model-for-satellite-ground-displacement-data/">InFORM: open foundation model for satellite ground-displacement data</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-22</span><a href="https://freshweights.com/launch/lfm3-dflash2-drafters-speculative-decoding-speeds-edge-models-up-to-4-5x/">LFM3-DFlash2 drafters: speculative decoding speeds edge models up to 4.5x</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,41 +786,54 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval -->
-        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-ck">
-          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: chunk size vs. retrieval precision</h3>
-          <p class="lede">This run's feed includes Latent Sparse Attention, a technique aimed at serving up to 10 million tokens of context — which raises the question of whether chunking for retrieval still matters once context windows get huge. Drag chunk size, overlap and how many chunks you retrieve to see the tradeoff on a fixed 3,000-token toy document with one 40-token fact hidden in it. Simplified: assumes exactly one relevant passage at a fixed spot and says nothing about embedding quality — a bigger context window changes the cost/precision tradeoff shown here, it doesn't fix bad retrieval.</p>
-          <div class="pt-ctl"><label class="mono">Chunk size (tokens): <input type="range" id="pt-ck-size" min="100" max="1000" value="400" step="50"><span class="mono" id="pt-ck-sizeval">400</span></label><label class="mono">Overlap: <input type="range" id="pt-ck-ov" min="0" max="50" value="10" step="5"><span class="mono" id="pt-ck-ovval">10%</span></label><label class="mono">Top-k retrieved: <input type="range" id="pt-ck-k" min="1" max="10" value="3" step="1"><span class="mono" id="pt-ck-kval">3</span></label></div>
-          <div class="pt-row"><span class="mono">Tokens sent</span><div class="pt-track"><div class="pt-fill" id="pt-ck-nfill"></div></div><span class="mono" id="pt-ck-nval">—</span></div>
-          <div class="pt-row"><span class="mono">Answer vs. padding</span><div class="pt-track"><div class="pt-fill" id="pt-ck-pfill"></div></div><span class="mono" id="pt-ck-pval">—</span></div>
-          <p class="lede mono" id="pt-ck-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule -->
+        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lr">
+          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L2">L2</a></span>
+          <h3>Toy: learning-rate schedules</h3>
+          <p class="lede">This run's feed is full of serving-side speedups (speculative decoding, decode-mode switching), but none of that matters if training never converges in the first place. Pick a schedule shape and a base learning rate to watch toy gradient descent on f(x) = x² over 50 steps. Simplified: one parameter, a clean bowl-shaped loss and a fixed step count — a real model has millions of parameters, a bumpy loss landscape and noisy gradients, so real curves wobble far more than this.</p>
+          <div class="pt-ctl"><label class="mono">Schedule: <select id="pt-lr-sched"><option value="const">Constant</option><option value="step">Step decay</option><option value="cosine" selected>Cosine decay</option><option value="warmup">Warmup + cosine</option></select></label><label class="mono">Base LR: <input type="range" id="pt-lr-base" min="0.05" max="1.3" value="0.3" step="0.05"><span class="mono" id="pt-lr-baseval">0.30</span></label></div>
+          <svg id="pt-lr-svg" viewBox="0 0 400 100" width="100%" height="100" style="border:1px solid var(--line);border-radius:6px;background:var(--bg);display:block"><polyline id="pt-lr-curve" points="" fill="none" stroke-width="2"></polyline></svg>
+          <p class="lede mono" id="pt-lr-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var DOC=3000, FACT=40;
-          var cs=document.getElementById("pt-ck-size"), csv=document.getElementById("pt-ck-sizeval");
-          var ov=document.getElementById("pt-ck-ov"), ovv=document.getElementById("pt-ck-ovval");
-          var tk=document.getElementById("pt-ck-k"), tkv=document.getElementById("pt-ck-kval");
-          var nfill=document.getElementById("pt-ck-nfill"), nval=document.getElementById("pt-ck-nval");
-          var pfill=document.getElementById("pt-ck-pfill"), pval=document.getElementById("pt-ck-pval");
-          var out=document.getElementById("pt-ck-readout");
-          function update(){
-            var c=parseInt(cs.value,10), o=parseInt(ov.value,10)/100, k=parseInt(tk.value,10);
-            csv.textContent=c; ovv.textContent=Math.round(o*100)+"%"; tkv.textContent=k;
-            var stride=Math.max(1, Math.round(c*(1-o)));
-            var chunks=Math.ceil(DOC/stride);
-            var tokensSent=Math.min(k*c, chunks*c);
-            nval.textContent=tokensSent+" of "+DOC;
-            nfill.style.width=(Math.min(tokensSent/DOC,1)*100)+"%";
-            var precision=Math.min(FACT/c,1);
-            pval.textContent=Math.round(precision*100)+"% answer";
-            pfill.style.width=(precision*100)+"%";
-            var overlapTokens=c*o;
-            var risk = overlapTokens<FACT ? " \u2014 overlap is smaller than the 40-token fact: it could split across a chunk boundary and get missed" : " \u2014 overlap is large enough to keep the fact inside at least one full chunk";
-            out.textContent=chunks+" chunks of "+c+" tokens, top-"+k+" retrieved \u2192 "+tokensSent+" tokens sent to the model"+risk;
+          var STEPS=50, X0=10;
+          var sched=document.getElementById("pt-lr-sched");
+          var base=document.getElementById("pt-lr-base"), baseval=document.getElementById("pt-lr-baseval");
+          var curve=document.getElementById("pt-lr-curve");
+          var out=document.getElementById("pt-lr-readout");
+          function lrAt(t,b,mode){
+            if(mode==="const") return b;
+            if(mode==="step") return b*(t<0.33?1:t<0.66?0.3:0.1);
+            if(mode==="cosine") return b*0.5*(1+Math.cos(Math.PI*t));
+            var warm=0.1;
+            if(t<warm) return b*(t/warm);
+            var tt=(t-warm)/(1-warm);
+            return b*0.5*(1+Math.cos(Math.PI*tt));
           }
-          cs.addEventListener("input", update);
-          ov.addEventListener("input", update);
-          tk.addEventListener("input", update);
+          function update(){
+            var b=parseFloat(base.value), mode=sched.value;
+            baseval.textContent=b.toFixed(2);
+            var x=X0, losses=[], diverged=false, divergedAt=-1;
+            for(var s=0; s<=STEPS; s++){
+              var loss=x*x;
+              if(!isFinite(loss) || loss>1e5){ diverged=true; divergedAt=s; break; }
+              losses.push(loss);
+              var lr=lrAt(s/STEPS, b, mode);
+              x=x-lr*2*x;
+            }
+            var maxLoss=Math.max.apply(null, losses.concat([1]));
+            var pts=losses.map(function(loss,i){
+              var px=(i/STEPS*400).toFixed(1);
+              var py=(95-Math.min(loss/maxLoss,1)*90).toFixed(1);
+              return px+","+py;
+            });
+            curve.setAttribute("points", pts.join(" "));
+            curve.setAttribute("stroke", diverged ? "var(--signal)" : "var(--accent)");
+            out.textContent = diverged
+              ? "Loss blew up around step "+divergedAt+" of "+STEPS+" \u2014 this base LR is too high for a "+mode+" schedule on this toy curve."
+              : "Final toy loss after "+STEPS+" steps: "+losses[losses.length-1].toFixed(4)+" (started at "+(X0*X0)+"). Lower is better.";
+          }
+          sched.addEventListener("change", update);
+          base.addEventListener("input", update);
           update();
           })();</script>
         </div>
