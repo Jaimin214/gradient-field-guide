@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-21T19:42:42">2026-12-21 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T00:38:00">2026-12-22 00:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Big labs are splitting one planner model from cheap sub-agent models that do the execution</strong><p>Google's new Gemini Helium reportedly runs as a fast, lower-cost sub-agent under a larger planning model such as Gemini Neon, the same week a knowledge-base project called pretrain-index exposed its data to agents through a remote MCP server rather than a one-off API. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Screen- and video-watching agents are becoming mainstream chat features, not just research demos</strong><p>OpenAI's GPT-Live-1.2 reportedly lets ChatGPT listen, speak and watch a shared screen at once, arriving days after OpenAI's own Skydive, the open MiniSkydive project, Claudian embedding coding-agent sessions in an Obsidian vault, and Vesper driving a headless Mac's coding session from a phone. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3 and a newly reported Japanese entrant, Noetra 110B/226B-A20B, both trade total parameter count for speed on agentic coding tasks, continuing a run of similar single-GPU-sized releases from Meta and Alibaba earlier this month. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Inference-serving speedups are coming from how models decode, not just how big they are</strong><p>A technique called TriAD reportedly reports a 5.47x average decode speedup on a single GPU by switching decoding modes on one frozen backbone, while a separate project claims a serving boost for 10-million-token context using clustered attention keys. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Foundation-model techniques are spreading into tabular data and embodied robotics</strong><p>HKUST's TabXLLM reportedly predicts on spreadsheet-style tables with zero labeled examples the same week CAS and the Wuhan AI Research Institute open-weighted ZDTaichu5.1-4B, a small embodied model that plans tasks and writes robot-control code — classic ML problems and physical robots are both being folded into the pretrain-then-prompt playbook. → <a href="#L1">L1</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Big labs are splitting one planner model from cheap sub-agent models that do the execution</strong><p>Google's Gemini Helium reportedly still runs as a fast, lower-cost sub-agent under a larger planner such as Gemini Neon, the same pattern visible in agent-facing tool infrastructure like the pretrain-index MCP server. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Screen- and video-watching agents are becoming mainstream chat features, not just research demos</strong><p>OpenAI's Skydive and GPT-Live-1.2 let ChatGPT watch a shared screen or camera, and within days the open MiniSkydive project, Claudian embedding coding-agent sessions in an Obsidian vault, and Vesper driving a headless Mac's coding session from a phone all showed up doing something similar. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Open mixture-of-experts models keep shipping sized for a single GPU, built for agent and coding work, not chat</strong><p>NVIDIA's Nemotron-Labs Cascade-3 and Alibaba's newly reported Qwen4-35B-A3B both trade total parameter count for speed on agentic coding tasks, continuing a run of similar single-GPU-sized open releases this month. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Inference-serving speedups are coming from how models decode and attend, not just how big they are</strong><p>TriAD reportedly gets a 5.47x average decode speedup on a single GPU by switching decoding modes on one frozen backbone, while a newly reported project called Latent Sparse Attention claims it can serve up to 10 million tokens of context by clustering attention keys. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Foundation-model techniques are spreading into tabular data, embodied robotics and now satellite science</strong><p>HKUST's TabXLLM predicts on spreadsheet-style tables with zero labeled examples, CAS and the Wuhan AI Research Institute open-weighted a small embodied model called ZDTaichu5.1-4B, and a newly reported project called InFORM pretrains a 4.9-million-parameter model on satellite ground-displacement data — the pretrain-then-prompt playbook keeps reaching further from chat. → <a href="#L1">L1</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-22</span><span class="pill">Open models</span></div>
+          <div><h3>A project called InFORM reportedly open-weighted a 4.9-million-parameter foundation model pretrained on roughly 575 million satellite ground-displacement (InSAR) time series across eight domains, releasing Apache-2.0 checkpoints, training code, global embeddings and an explorer tool</h3>
+            <p class="why"><b>Why it matters:</b> a usable foundation model under 5 million parameters is a reminder that the pretrain-then-prompt idea from <a href="#L7">L7</a> doesn't require huge scale, extending the same trend this run also sees in tabular data and robotics.</p>
+            <p class="src"><a href="https://freshweights.com/launch/inform-open-foundation-model-for-satellite-ground-displacement-data/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Research</span></div>
+          <div><h3>A project called Latent Sparse Attention reportedly released a technique that clusters attention keys to serve context windows of up to 10 million tokens at lower cost</h3>
+            <p class="why"><b>Why it matters:</b> a reported 10-million-token serving target, if it holds up outside the team's own benchmark, is a direct data point for the context-window and KV-cache tradeoffs taught at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/latent-sparse-attention-clustered-keys-for-10m-token-serving/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-21</span><span class="pill">Agents</span></div>
           <div><h3>A project called pretrain-index reportedly launched a knowledge base of pretraining techniques that agents can query through a web UI, REST API, CLI or a remote MCP server</h3>
@@ -446,12 +458,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/miniskydive-open-full-duplex-voice-desktop-agent/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Open models</span></div>
-          <div><h3>Developers reportedly open-weighted Noetra, a pair of Japanese sovereign language models at 110-billion and 226-billion-parameter mixture-of-experts (226B-A20B) scale, aimed at reducing reliance on US and Chinese model providers</h3>
-            <p class="why"><b>Why it matters:</b> a national open-weight effort at mixture-of-experts scale is a fresh data point for the local-serving tradeoffs taught at <a href="#L4">L4</a>, alongside this week's Cascade-3 release.</p>
-            <p class="src"><a href="https://freshweights.com/launch/noetra-110b-and-226b-a20b-japan-s-frontia-sovereign-models-open-to/">freshweights.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
           <div><h3>Inworld reportedly released Realtime STT-1.5, an open speech-to-text model it says transcribes voice in about 58 milliseconds for roughly $0.10 an hour, bundled with an Apache-2.0-licensed turn detector for voice agents</h3>
             <p class="why"><b>Why it matters:</b> a speech-to-text model built for live voice agents rather than batch transcription is a concrete look at the local-model serving tradeoffs from <a href="#L4">L4</a>, and a direct swap-in for the Whisper step in <a href="#projects">Project 5</a>.</p>
@@ -462,12 +468,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A developer going by antirez reportedly released ds4 (DwarfStar), a small beta C inference engine for running large open models such as DeepSeek, GLM, Qwen and Mistral locally on Metal, CUDA or ROCm hardware</h3>
             <p class="why"><b>Why it matters:</b> a fast-moving alternative to Ollama and llama.cpp for serving big open models on your own GPU is a hands-on way to compare local-runtime tradeoffs at <a href="#L4">L4</a>, though it's beta and the largest models still need 64–96GB or more of memory.</p>
             <p class="src"><a href="https://freshweights.com/launch/ds4-dwarfstar-native-local-inference-for-deepseek-glm-qwen-and-mistral/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Coding</span></div>
-          <div><h3>An Obsidian plugin called Claudian reportedly started trending again after embedding Claude Code and Codex coding-agent sessions directly inside a notes vault, with its latest release shipped on December 16</h3>
-            <p class="why"><b>Why it matters:</b> running a coding agent's CLI session inside an everyday notes app, instead of a separate terminal, is the same agent-tooling integration pattern taught at <a href="#L6">L6</a> and built in the dev-tools MCP server of <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/claudian-coding-agents-embedded-inside-an-obsidian-vault/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-19</span><span class="pill">Coding</span></div>
@@ -488,12 +488,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>OpenAI reportedly launched GPT-Live-1.2, a ChatGPT voice-model update that adds live video and screen sharing so it can listen, speak and watch a phone camera or shared screen at once, with a lighter "Quip" variant for Free and Go users</h3>
-            <p class="why"><b>Why it matters:</b> another major lab shipping live screen-watching as a mainstream chat feature, days after OpenAI's own Skydive, reinforces the computer-use pattern at <a href="#L6">L6</a> and is worth trying alongside the approval-gated tool design in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video.md">testingcatalog.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
           <div><h3>NVIDIA reportedly open-weighted Nemotron-Labs Cascade-3, a 30-billion-parameter mixture-of-experts coding model with about 3 billion active parameters per token, a 1-million-token context window and an OpenMDW-1.1 license</h3>
             <p class="why"><b>Why it matters:</b> an open MoE model built specifically for coding agents, with only a fraction of its parameters active per token, is a concrete, inspectable example of the mixture-of-experts idea at <a href="#L7">L7</a> — though its strong coding benchmark numbers are NVIDIA's own until outside labs reproduce them.</p>
@@ -504,6 +498,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Researchers reportedly released AASIST4, a speech deepfake detector trained on 26,000 hours of audio across 40 languages that cut pooled error to about 4% across 15 public benchmarks, down from roughly 16% for the prior best open detector</h3>
             <p class="why"><b>Why it matters:</b> as voice cloning gets cheaper, a detector pulling this far ahead of the previous best is a reminder that agent and account security now has to cover audio, not just text, at <a href="#L6">L6</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/aasist4-speech-deepfake-detector-trained-on-26k-hours-40-languages/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Industry</span></div>
+          <div><h3>A tracker reportedly counted more than 113,000 US tech job cuts across 2026 with AI often cited by employers as a reason, while no federal law yet requires a company to confirm AI actually caused a given layoff</h3>
+            <p class="why"><b>Why it matters:</b> "AI did it" is becoming a default explanation for layoffs with little verification behind it, so job-hunting CS grads should weigh those claims skeptically and lean on demonstrable project work from <a href="#habits">Staying sharp</a> instead.</p>
+            <p class="src"><a href="https://aiweekly.co/alerts/113000-us-tech-jobs-cut-in-2026-with-no-ai-disclosure-law">aiweekly.co</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-21</span><a href="https://freshweights.com/launch/zdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and/">ZDTaichu5.1-4B: open embodied model that plans and writes robot code</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-22</span><a href="https://freshweights.com/launch/inform-open-foundation-model-for-satellite-ground-displacement-data/">InFORM: open foundation model for satellite ground-displacement data</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,36 +786,41 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: learning-rate-schedules, overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance -->
-        <div class="pgcard pgtopic" data-topic="speculative-decoding-acceptance" id="pt-sd">
-          <span class="label">New this refresh · 2026-12-21 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: speculative decoding speedup</h3>
-          <p class="lede">This run's feed covers TriAD, which reports a big decode speedup from changing only how tokens are generated. Speculative decoding is a related real technique: a small draft model guesses several tokens ahead, and the big model checks them all in one pass, keeping only the ones it agrees with. Drag the acceptance rate and draft length to see the expected speedup. Simplified: assumes the draft model's own cost is free and every token has the same acceptance chance, which is never quite true.</p>
-          <div class="pt-ctl"><label class="mono">Draft acceptance rate: <input type="range" id="pt-sd-p" min="0" max="99" value="70" step="1"><span class="mono" id="pt-sd-pval">70%</span></label><label class="mono">Draft tokens per step: <input type="range" id="pt-sd-g" min="1" max="8" value="4" step="1"><span class="mono" id="pt-sd-gval">4</span></label></div>
-          <div class="pt-row"><span class="mono">Tokens/step</span><div class="pt-track"><div class="pt-fill" id="pt-sd-tfill"></div></div><span class="mono" id="pt-sd-tval">—</span></div>
-          <div class="pt-row"><span class="mono">Speedup</span><div class="pt-track"><div class="pt-fill" id="pt-sd-sfill"></div></div><span class="mono" id="pt-sd-sval">—</span></div>
-          <p class="lede mono" id="pt-sd-readout" style="font-size:.85rem"></p>
+        <!-- HISTORY: overfitting-vs-model-size, agent-fanout-tradeoff, softmax-temperature, attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval -->
+        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-ck">
+          <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: chunk size vs. retrieval precision</h3>
+          <p class="lede">This run's feed includes Latent Sparse Attention, a technique aimed at serving up to 10 million tokens of context — which raises the question of whether chunking for retrieval still matters once context windows get huge. Drag chunk size, overlap and how many chunks you retrieve to see the tradeoff on a fixed 3,000-token toy document with one 40-token fact hidden in it. Simplified: assumes exactly one relevant passage at a fixed spot and says nothing about embedding quality — a bigger context window changes the cost/precision tradeoff shown here, it doesn't fix bad retrieval.</p>
+          <div class="pt-ctl"><label class="mono">Chunk size (tokens): <input type="range" id="pt-ck-size" min="100" max="1000" value="400" step="50"><span class="mono" id="pt-ck-sizeval">400</span></label><label class="mono">Overlap: <input type="range" id="pt-ck-ov" min="0" max="50" value="10" step="5"><span class="mono" id="pt-ck-ovval">10%</span></label><label class="mono">Top-k retrieved: <input type="range" id="pt-ck-k" min="1" max="10" value="3" step="1"><span class="mono" id="pt-ck-kval">3</span></label></div>
+          <div class="pt-row"><span class="mono">Tokens sent</span><div class="pt-track"><div class="pt-fill" id="pt-ck-nfill"></div></div><span class="mono" id="pt-ck-nval">—</span></div>
+          <div class="pt-row"><span class="mono">Answer vs. padding</span><div class="pt-track"><div class="pt-fill" id="pt-ck-pfill"></div></div><span class="mono" id="pt-ck-pval">—</span></div>
+          <p class="lede mono" id="pt-ck-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var ps=document.getElementById("pt-sd-p"), pv=document.getElementById("pt-sd-pval");
-          var gs=document.getElementById("pt-sd-g"), gv=document.getElementById("pt-sd-gval");
-          var tfill=document.getElementById("pt-sd-tfill"), sfill=document.getElementById("pt-sd-sfill");
-          var tval=document.getElementById("pt-sd-tval"), sval=document.getElementById("pt-sd-sval");
-          var out=document.getElementById("pt-sd-readout");
+          var DOC=3000, FACT=40;
+          var cs=document.getElementById("pt-ck-size"), csv=document.getElementById("pt-ck-sizeval");
+          var ov=document.getElementById("pt-ck-ov"), ovv=document.getElementById("pt-ck-ovval");
+          var tk=document.getElementById("pt-ck-k"), tkv=document.getElementById("pt-ck-kval");
+          var nfill=document.getElementById("pt-ck-nfill"), nval=document.getElementById("pt-ck-nval");
+          var pfill=document.getElementById("pt-ck-pfill"), pval=document.getElementById("pt-ck-pval");
+          var out=document.getElementById("pt-ck-readout");
           function update(){
-            var p=parseInt(ps.value,10)/100;
-            var g=parseInt(gs.value,10);
-            pv.textContent=Math.round(p*100)+"%";
-            gv.textContent=g;
-            var expected = p>=0.999 ? (g+1) : (1-Math.pow(p,g+1))/(1-p);
-            tval.textContent=expected.toFixed(2);
-            sval.textContent=expected.toFixed(2)+"x";
-            tfill.style.width=(Math.min(expected/(g+1),1)*100)+"%";
-            sfill.style.width=(Math.min(expected/(g+1),1)*100)+"%";
-            var note = p<0.4 ? " (low acceptance: the draft model rarely helps)" : p>0.85 ? " (high acceptance: close to the best case of "+(g+1)+"x)" : "";
-            out.textContent="p="+p.toFixed(2)+" draft tokens="+g+" \u2014 expected "+expected.toFixed(2)+" tokens per big-model step"+note;
+            var c=parseInt(cs.value,10), o=parseInt(ov.value,10)/100, k=parseInt(tk.value,10);
+            csv.textContent=c; ovv.textContent=Math.round(o*100)+"%"; tkv.textContent=k;
+            var stride=Math.max(1, Math.round(c*(1-o)));
+            var chunks=Math.ceil(DOC/stride);
+            var tokensSent=Math.min(k*c, chunks*c);
+            nval.textContent=tokensSent+" of "+DOC;
+            nfill.style.width=(Math.min(tokensSent/DOC,1)*100)+"%";
+            var precision=Math.min(FACT/c,1);
+            pval.textContent=Math.round(precision*100)+"% answer";
+            pfill.style.width=(precision*100)+"%";
+            var overlapTokens=c*o;
+            var risk = overlapTokens<FACT ? " \u2014 overlap is smaller than the 40-token fact: it could split across a chunk boundary and get missed" : " \u2014 overlap is large enough to keep the fact inside at least one full chunk";
+            out.textContent=chunks+" chunks of "+c+" tokens, top-"+k+" retrieved \u2192 "+tokensSent+" tokens sent to the model"+risk;
           }
-          ps.addEventListener("input", update);
-          gs.addEventListener("input", update);
+          cs.addEventListener("input", update);
+          ov.addEventListener("input", update);
+          tk.addEventListener("input", update);
           update();
           })();</script>
         </div>
