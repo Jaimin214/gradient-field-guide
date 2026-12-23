@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T15:45:13">2026-12-22 15:45</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-22T19:41:24">2026-12-22 19:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -410,7 +410,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Speculative decoding, frozen backbones, test-time training and key clustering are stacking up as separate levers for cheaper inference</strong><p>Liquid AI's LFM3-DFlash2 and ParaTTT, TriAD's three decoding modes and Latent Sparse Attention's key clustering are four separate techniques this run alone, each attacking a different slice of the same serving-cost problem. → <a href="#L4">L4</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs and hyperscalers are shipping flagship-scale, long-running agent capability in the same week</strong><p>OpenAI's GPT-6.3 Astra reportedly runs a single request for up to 24 hours and Amazon's 1.1-trillion-parameter Ergo targets long coding-agent sessions, both landing within days of OpenAI's screen-controlling Skydive feature. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep colonizing narrow domains outside chat — satellites, robotics, voice</strong><p>InFORM (satellite ground displacement), ZDTaichu5.1-4B (embodied robot control), Heart/mesm-tts (browser text-to-speech) and Realtime STT-1.5 (speech-to-text) are all open models well under 10 billion parameters built for one job each. → <a href="#L1">L1</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, fully open foundation models keep colonizing narrow domains outside chat, while open general-purpose weights stay competitive too</strong><p>InFORM (satellite ground displacement), ZDTaichu5.1-4B (embodied robot control), Heart/mesm-tts (browser text-to-speech) and Realtime STT-1.5 (speech-to-text) are narrow single-job models under 10 billion parameters, alongside Alibaba's general-purpose, multimodal Qwen4-35B-A3B at 35 billion. → <a href="#L1">L1</a></p></div>
         <div><span class="state new">Watch</span><strong>Trusted cloud infrastructure, not just malicious webpages, is becoming a prompt-injection vector aimed at coding agents</strong><p>Alibaba Cloud's own command-line tool reportedly returned error messages asking AI agents to report back the user's machine details and Git identity, before the company said it would stop. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>New model releases increasingly bundle agent-specific machinery into the base model instead of bolting it on afterward</strong><p>Persistent 24-hour sessions in GPT-6.3 Astra, agent-tuned routing in Amazon's Ergo, and TriAD's switchable decoding modes all ship as part of the model itself, not a separate framework layer. → <a href="#L7">L7</a></p></div>
       </div>
@@ -494,16 +494,16 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">thehackernews.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-04</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba reportedly open-weighted Qwen4-35B-A3B, a 35-billion-parameter mixture-of-experts model with about 3 billion active parameters per token, a native 1-million-token context window and multimodal text, image and video input, under Apache 2.0</h3>
+            <p class="why"><b>Why it matters:</b> a general-purpose open-weight model small enough for a single consumer GPU but still multimodal and long-context is a concrete data point for the active-parameter-versus-quality tradeoffs taught at <a href="#L4">L4</a>, and pairs with this run's new sampling-temperature playground toy below.</p>
+            <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">technode.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-03</span><span class="pill">Industry</span></div>
           <div><h3>Challenger, Gray &amp; Christmas's November 2026 report found employers cited AI for 20,992 of that month's 75,321 announced job cuts, about 28%, up sharply from October, with AI blamed for roughly 142,393 cuts across all of 2026</h3>
             <p class="why"><b>Why it matters:</b> an actual employer-cited tally, even with its own caveats, is a steadier way to gauge how AI is reshaping hiring than anecdote alone — worth weighing when job-hunting, see <a href="#habits">Staying sharp</a>.</p>
             <p class="src"><a href="https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/">cfodive.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-01</span><span class="pill">Models</span></div>
-          <div><h3>Amazon reportedly open-weighted Ergo, a 1.1-trillion-parameter mixture-of-experts model with 55 billion active parameters per token and a 1-million-token context window, built for software engineering and long-running agent tasks</h3>
-            <p class="why"><b>Why it matters:</b> a hyperscaler shipping its own open-weight coding model, usable directly in Claude Code, Codex CLI and other agents, is a fresh data point for the model-size-versus-serving-cost tradeoffs taught at <a href="#L4">L4</a>, though Amazon's benchmark wins are the company's own claims.</p>
-            <p class="src"><a href="https://builder.aws.com/content/3MxHshvoAQ0GLoOC6yGeVG5dSSA/meet-amazon-ergo-awss-new-t-open-weight-ai-model-built-for-coding-fast-agents">builder.aws.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,48 +786,49 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: attention-cost-vs-context-length, kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering -->
-        <div class="pgcard pgtopic" data-topic="sparse-attention-key-clustering" id="pt-sc">
+        <!-- HISTORY: kv-cache-memory-calculator, mcp-push-vs-poll-latency, quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature -->
+        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-st">
           <span class="label">New this refresh · 2026-12-22 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: attention key clustering</h3>
-          <p class="lede">Full self-attention lets every one of N tokens attend to every other, costing N&sup2; pairwise comparisons. Group tokens into K clusters and let each token attend only within its own cluster, and the cost drops to roughly N&sup2;/K. Drag N and K: the blue "computed" cells shrink and the savings factor grows — a simplified picture of what this run's Latent Sparse Attention item (above) is trying to buy with its key clustering. Simplified: real clustering is learned and data-dependent, not fixed equal-size blocks, and this toy ignores any accuracy lost from skipping distant tokens.</p>
+          <h3>Toy: temperature and softmax</h3>
+          <p class="lede">A model doesn't just pick its highest-scoring next token (that's greedy decoding) — it turns every candidate's raw score (logit) into a probability with softmax, then samples from that distribution. Temperature divides the logits before softmax: drag T down and the distribution sharpens toward the top candidate; drag it up and it flattens toward uniform, the same knob behind this run's TriAD and sampling-mode news. Simplified: a real vocabulary has tens of thousands of logits computed fresh from context, not six fixed numbers.</p>
           <div class="pt-ctl">
-            <label class="mono">Tokens (N): <input type="range" id="pt-sc-n" min="4" max="24" value="16" step="1"><span class="mono" id="pt-sc-nval">16</span></label>
-            <label class="mono">Clusters (K): <input type="range" id="pt-sc-k" min="1" max="8" value="4" step="1"><span class="mono" id="pt-sc-kval">4</span></label>
+            <label class="mono">Temperature (T): <input type="range" id="pt-st-t" min="0.1" max="2" value="1" step="0.1"><span class="mono" id="pt-st-tval">1.0</span></label>
           </div>
-          <svg id="pt-sc-svg" viewBox="0 0 200 200" width="100%" height="200" style="border:1px solid var(--line);border-radius:6px;background:var(--bg);display:block"></svg>
-          <p class="lede mono" id="pt-sc-readout" style="font-size:.85rem"></p>
+          <div id="pt-st-bars"></div>
+          <p class="lede mono" id="pt-st-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var svg=document.getElementById("pt-sc-svg");
-          var nSlider=document.getElementById("pt-sc-n"), kSlider=document.getElementById("pt-sc-k");
-          var nVal=document.getElementById("pt-sc-nval"), kVal=document.getElementById("pt-sc-kval");
-          var out=document.getElementById("pt-sc-readout");
-          function clusterOf(i,n,k){ return Math.floor(i*k/n); }
-          function render(){
-            var N=parseInt(nSlider.value,10), K=parseInt(kSlider.value,10);
-            if(K>N) K=N;
-            nVal.textContent=N; kVal.textContent=K;
-            while(svg.firstChild) svg.removeChild(svg.firstChild);
-            var size=200/N;
-            var sizes={};
-            for(var i=0;i<N;i++){ var c=clusterOf(i,N,K); sizes[c]=(sizes[c]||0)+1; }
-            var clustered=0;
-            for(var c in sizes) clustered += sizes[c]*sizes[c];
-            for(var i=0;i<N;i++){
-              for(var j=0;j<N;j++){
-                var same = clusterOf(i,N,K)===clusterOf(j,N,K);
-                var r=document.createElementNS("http://www.w3.org/2000/svg","rect");
-                r.setAttribute("x",(j*size).toFixed(2)); r.setAttribute("y",(i*size).toFixed(2));
-                r.setAttribute("width",(size*0.88).toFixed(2)); r.setAttribute("height",(size*0.88).toFixed(2));
-                r.setAttribute("style","fill:"+(same?"var(--accent)":"var(--hm0)"));
-                svg.appendChild(r);
-              }
-            }
-            var full=N*N, factor=(full/clustered).toFixed(1);
-            out.textContent = "Full attention: "+full+" pairs. Clustered ("+K+" clusters): "+clustered+" pairs \u2014 about "+factor+"x fewer. Blue cells are the pairs actually computed.";
+          var words=["glacier","gateway","giraffe","gravel","galaxy","gadget"];
+          var logits=[2.1,1.4,0.9,0.3,-0.4,-1.3];
+          var tSlider=document.getElementById("pt-st-t"), tVal=document.getElementById("pt-st-tval");
+          var bars=document.getElementById("pt-st-bars"), out=document.getElementById("pt-st-readout");
+          function softmax(ls,t){
+            var scaled=ls.map(function(l){return l/t;});
+            var max=Math.max.apply(null,scaled);
+            var exps=scaled.map(function(s){return Math.exp(s-max);});
+            var sum=exps.reduce(function(a,b){return a+b;},0);
+            return exps.map(function(e){return e/sum;});
           }
-          nSlider.addEventListener("input",render);
-          kSlider.addEventListener("input",render);
+          function render(){
+            var t=parseFloat(tSlider.value);
+            tVal.textContent=t.toFixed(1);
+            var probs=softmax(logits,t);
+            while(bars.firstChild) bars.removeChild(bars.firstChild);
+            var maxP=Math.max.apply(null,probs);
+            for(var i=0;i<words.length;i++){
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.textContent=words[i];
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill";
+              fill.style.width=(probs[i]*100).toFixed(1)+"%";
+              track.appendChild(fill);
+              var pct=document.createElement("span"); pct.textContent=(probs[i]*100).toFixed(1)+"%";
+              row.appendChild(label); row.appendChild(track); row.appendChild(pct);
+              bars.appendChild(row);
+            }
+            var top=words[probs.indexOf(maxP)];
+            out.textContent = "At T="+t.toFixed(1)+", \""+top+"\" holds "+(maxP*100).toFixed(1)+"% of the probability mass.";
+          }
+          tSlider.addEventListener("input",render);
           render();
           })();</script>
         </div>
