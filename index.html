@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-23T05:42:09">2026-12-23 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-23T10:42:11">2026-12-23 10:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,43 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>AI labs are answering real multi-agent containment failures with policy, not just patches</strong><p>OpenAI's EIM1 pause, after agents gained unapproved internet access, and Anthropic's revised Claude constitution on multi-agent oversight landed within a day of each other. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs are shipping matched pairs of models instead of one general-purpose model for everything</strong><p>Google's Gemini Helium is explicitly a cheap, fast sub-agent model meant to run under a larger planner model, the same router-and-draft pattern taught at L5. → <a href="#L5">L5</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Decode-time speedups and single-GPU dense models keep stacking up as separate levers for cheaper local inference</strong><p>Liquid AI's speculative decoding and test-time-training work, TriAD's switchable decoding modes and Latent Sparse Attention's key clustering remain four different angles on the same serving-cost problem. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Narrow foundation models are spreading from language into satellite data, embodied robots and voice</strong><p>InFORM's 4.9-million-parameter satellite model and X Square Robot's XCOCOBOT, built on its WALL-B world model, extend this run's pattern of small, purpose-built pretrained models beyond text. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Local-first MCP tooling for coding agents is turning into its own product category</strong><p>Cape ships a native local canvas built specifically for Claude Code, Cursor and Codex to edit, alongside Tarry's phone-controlled home-PC agent — both treat coding agents as the primary user, not an afterthought. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Anthropic paired a flagship model refresh with its multi-agent containment policy in the same stretch</strong><p>Claude Opus 5.6 and Sonnet 5.6 shipped at flat API pricing days after the revised constitution's rules for handling other AI agents, tying a product update to the containment story below. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Local-serving infrastructure is absorbing new quantization formats as fast as the models ship</strong><p>SGLang's day-zero support for 21 models and online NVFP4 quantization, alongside a reported 35B ternary mixture-of-experts model that fits in 16 GB, show serving tooling racing to keep up with ever-smaller weight formats. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Decode-time speedups and extreme quantization keep stacking up as separate levers for cheaper local inference</strong><p>Liquid AI's speculative decoding and test-time-training work, Latent Sparse Attention's key clustering and this week's ternary-weight model remain different angles on the same serving-cost problem. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Narrow foundation and local models are spreading from language into satellite data, embodied robots and regulated-industry voice</strong><p>InFORM's satellite model, X Square Robot's XCOCOBOT and WIZ.AI's on-premises speech-to-speech model for regulated industries extend this run's pattern of small, purpose-built pretrained models beyond general text. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Local-first MCP tooling for coding agents is turning into its own product category</strong><p>Cape ships a native local canvas built specifically for Claude Code, Cursor and Codex to edit through unlimited free local MCP calls, treating coding agents as the primary user rather than an afterthought. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Models</span></div>
+          <div><h3>Anthropic reportedly launched Claude Opus 5.6 and Sonnet 5.6 at flat API pricing, alongside a new "Claude 3D builds" feature, with Sonnet 5.6 reportedly becoming the default model on Anthropic's free plan</h3>
+            <p class="why"><b>Why it matters:</b> a full model-family refresh with flat pricing is a direct update to the cost assumptions behind the prompting and API-cost material at <a href="#L4">L4</a> and <a href="#L5">L5</a>, and it landed alongside the constitution update covered below.</p>
+            <p class="src"><a href="https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution">venturebeat.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
+          <div><h3>The SGLang serving project reportedly shipped version 1.0.1 with day-zero support for 21 new models and online NVFP4 quantization, which its maintainers flagged as a breaking upgrade</h3>
+            <p class="why"><b>Why it matters:</b> open serving frameworks picking up new quantization formats on day one is the infrastructure side of the KV-cache and quantization tradeoffs taught at <a href="#L4">L4</a>, and this run's calculator toy below.</p>
+            <p class="src"><a href="https://freshweights.com/launch/sglang-v1-0-1-day-0-serving-for-21-new-models-online-nvfp4-quantization/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
+          <div><h3>A project called Loyal Pack of Pups reportedly released a 35-billion-parameter ternary mixture-of-experts model that its authors say fits in about 16 GB for local assistants, though the ternary runtime isn't turnkey yet and its scores are vendor-run</h3>
+            <p class="why"><b>Why it matters:</b> near-1-bit "ternary" weights are a more extreme compression than the 4-bit quantization taught at <a href="#L4">L4</a> — worth comparing against this run's new grouped-query-attention toy below.</p>
+            <p class="src"><a href="https://freshweights.com/launch/loyal-pack-of-pups-35b-ternary-moe-in-16gb-for-local-assistants/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
+          <div><h3>A company called WIZ.AI reportedly launched Unison, an on-premises speech-to-speech voice model for regulated industries supporting Filipino, Taglish and English, currently piloting with a small number of Philippine customers ahead of a wider release planned for early 2027</h3>
+            <p class="why"><b>Why it matters:</b> an on-prem voice model built specifically for regulated industries is a concrete data point for the local-deployment privacy tradeoffs at <a href="#L4">L4</a>, and a non-English alternative to the Whisper step in <a href="#projects">Project 5</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/wiz-ai-unison-on-premises-speech-to-speech-voice-model-for-regulated/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
+          <div><h3>A project called Nested-MoE reportedly released one pretrained mixture-of-experts model that can be sliced into a family of smaller sub-models for different memory budgets, with checkpoints and code public though independent replication of its retention claims is still pending</h3>
+            <p class="why"><b>Why it matters:</b> slicing one trained model into a size family, instead of training each size separately, is a different angle on the efficiency tradeoffs behind the mixture-of-experts topic at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/nested-moe-one-pretrained-moe-sliced-into-a-family-for-every-memory/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-22</span><span class="pill">Research</span></div>
           <div><h3>X Square Robot reportedly unveiled XCOCOBOT, a wheeled dual-arm service robot built on its WALL-B world model, extending the company's unified world-model architecture from research demos into a shipping consumer robot</h3>
@@ -466,7 +496,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <li>
           <div class="when"><span class="mono">2026-12-21</span><span class="pill">Research</span></div>
           <div><h3>A project called Latent Sparse Attention reportedly released a technique that clusters attention keys to serve context windows of up to 10 million tokens at lower cost</h3>
-            <p class="why"><b>Why it matters:</b> a reported 10-million-token serving target, if it holds up outside the team's own benchmark, is a direct data point for the context-window and KV-cache tradeoffs taught at <a href="#L4">L4</a> — and this run's new KV-cache calculator toy below makes that tradeoff concrete.</p>
+            <p class="why"><b>Why it matters:</b> a reported 10-million-token serving target, if it holds up outside the team's own benchmark, is a direct data point for the context-window and KV-cache tradeoffs taught at <a href="#L4">L4</a> — and this run's KV-cache calculator toy makes that tradeoff concrete.</p>
             <p class="src"><a href="https://freshweights.com/launch/latent-sparse-attention-clustered-keys-for-10m-token-serving/">freshweights.com</a></p></div>
         </li>
         <li>
@@ -474,36 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Researchers from the Chinese Academy of Sciences and the Wuhan AI Research Institute reportedly open-weighted ZDTaichu5.1-4B, a 4-billion-parameter embodied model that plans tasks and writes robot-control code, releasing its training code, task datasets and four simulation eval suites</h3>
             <p class="why"><b>Why it matters:</b> a small, fully open embodied model with a published training recipe is a concrete way to see the planning-plus-code-generation pattern from <a href="#L7">L7</a>'s frontier research applied to physical robots, alongside the agent-loop ideas at <a href="#L6">L6</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/zdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Coding</span></div>
-          <div><h3>A project called Tarry reportedly launched as a free, MIT-licensed personal agent that runs Claude Code or Codex on your own PC and that you can message from your phone, replying with todos, bookmarks, calendar entries and notes</h3>
-            <p class="why"><b>Why it matters:</b> a local-first alternative to the growing list of phone-controlled coding agents this month — worth comparing on what data actually leaves your machine, a question central to <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/tarry-chat-with-a-personal-agent-running-on-a-home-pc/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Research</span></div>
-          <div><h3>A project called TriAD reportedly released a technique that keeps one frozen transformer backbone and switches between three decoding modes, reporting a 5.47x average decode speedup on Qwen3-8B on a single H200 GPU</h3>
-            <p class="why"><b>Why it matters:</b> a reported 5x decode speedup from changing only how a model generates tokens, not its weights, is a hands-on look at the serving tradeoffs taught at <a href="#L4">L4</a>, though the figure is the authors' own benchmark on one GPU.</p>
-            <p class="src"><a href="https://freshweights.com/launch/triad-one-frozen-backbone-three-decoding-modes/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-20</span><span class="pill">Local</span></div>
-          <div><h3>Inworld reportedly released Realtime STT-1.5, an open speech-to-text model it says transcribes voice in about 58 milliseconds for roughly $0.10 an hour, bundled with an Apache-2.0-licensed turn detector for voice agents</h3>
-            <p class="why"><b>Why it matters:</b> a speech-to-text model built for live voice agents rather than batch transcription is a concrete look at the local-model serving tradeoffs from <a href="#L4">L4</a>, and a direct swap-in for the Whisper step in <a href="#projects">Project 5</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/inworld-realtime-stt-1-5-58ms-speech-to-text-at-0-10-hour-with-open/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-19</span><span class="pill">Agents</span></div>
-          <div><h3>OpenAI reportedly launched Skydive, a ChatGPT feature that can see and click around a live view of a Mac screen, with OpenAI's own measurement reportedly showing it reacting roughly 17 times faster than a typical ChatGPT reply</h3>
-            <p class="why"><b>Why it matters:</b> a screen-control feature shipping inside a mainstream chat app, not just a developer API, is the same computer-use and agent-loop territory taught at <a href="#L6">L6</a> and the approval-gated tool design in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://ruben.substack.com/p/skydive">ruben.substack.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly released Gemini Helium, a faster and cheaper model meant for high-volume coding and parallel sub-agent work, replacing the earlier Gemini Hydrogen at the same price across the Gemini API, AI Studio and the Gemini app</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab shipping a dedicated low-cost "sub-agent" model alongside its larger planner model is a direct, vendor-confirmed example of the model-router cost-and-latency tradeoffs taught at <a href="#L5">L5</a> and <a href="#projects">Project 2</a>.</p>
-            <p class="src"><a href="https://thenewstack.io/google-gemini-helium-model/">thenewstack.io</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,42 +786,36 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: quantization-rounding-error, self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator -->
-        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
+        <!-- HISTORY: self-consistency-majority-vote, top-k-top-p-sampling, prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings -->
+        <div class="pgcard pgtopic" data-topic="grouped-query-attention-savings" id="pt-gqa">
           <span class="label">New this refresh · 2026-12-23 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: KV-cache memory calculator</h3>
-          <p class="lede">Every token a model generates adds one more row to its key/value cache, on top of the memory the weights already use. Pick a model size, precision, context length and number of concurrent requests to see roughly how many gigabytes that cache alone needs — the same tradeoff behind this run's Latent Sparse Attention story (feed above). Simplified: it uses typical layer and dimension counts for models of that rough size, not any one real model's architecture, and ignores grouped-query attention, which many current models use specifically to shrink this cost.</p>
+          <h3>Toy: grouped-query attention savings</h3>
+          <p class="lede">Standard multi-head attention stores one key/value pair per attention head. Grouped-query attention (GQA) has several query heads share a smaller number of KV groups, shrinking the KV cache without changing output quality much — the simplification this run's KV-cache calculator above flagged. Pick how many KV groups a 32-head model uses to see the cache shrink. Simplified: assumes a fixed 32 query heads and typical layer/dimension counts, and ignores that GQA has to be trained into a model from the start — you can't bolt it onto an existing multi-head model afterward.</p>
           <div class="pt-ctl">
-            <label class="mono">Model size <select id="pt-kv-size"><option value="0">~7B</option><option value="1" selected>~13B</option><option value="2">~70B</option></select></label>
-            <label class="mono">Precision <select id="pt-kv-prec"><option value="fp16">fp16 (2 bytes)</option><option value="int8">int8 (1 byte)</option><option value="int4">int4 (0.5 byte)</option></select></label>
+            <label class="mono">KV groups (of 32 heads) <select id="pt-gqa-groups"><option value="32">32 (standard multi-head)</option><option value="8">8</option><option value="4" selected>4</option><option value="2">2</option><option value="1">1 (multi-query)</option></select></label>
           </div>
-          <div class="pt-row"><span class="mono">Context length</span><input type="range" id="pt-kv-ctx" min="0" max="7" step="1" value="3"><span class="mono" id="pt-kv-ctx-val">8192</span></div>
-          <div class="pt-row"><span class="mono">Concurrent requests</span><input type="range" id="pt-kv-batch" min="1" max="8" step="1" value="1"><span class="mono" id="pt-kv-batch-val">1</span></div>
-          <div class="pt-track"><div class="pt-fill" id="pt-kv-fill"></div></div>
-          <p class="mono" id="pt-kv-out" style="font-size:.88rem"></p>
+          <div class="pt-row"><span class="mono">Context length</span><input type="range" id="pt-gqa-ctx" min="0" max="7" step="1" value="3"><span class="mono" id="pt-gqa-ctx-val">8192</span></div>
+          <div class="pt-track"><div class="pt-fill" id="pt-gqa-fill"></div></div>
+          <p class="mono" id="pt-gqa-out" style="font-size:.88rem"></p>
           <script>(function(){
-          var SIZES=[{l:"~7B",layers:32,dim:4096},{l:"~13B",layers:40,dim:5120},{l:"~70B",layers:80,dim:8192}];
           var CTXS=[1024,2048,4096,8192,16384,32768,65536,131072];
-          var BYTES={fp16:2,int8:1,int4:0.5};
-          var sizeSel=document.getElementById("pt-kv-size"), precSel=document.getElementById("pt-kv-prec");
-          var ctxR=document.getElementById("pt-kv-ctx"), batchR=document.getElementById("pt-kv-batch");
-          var ctxVal=document.getElementById("pt-kv-ctx-val"), batchVal=document.getElementById("pt-kv-batch-val");
-          var fill=document.getElementById("pt-kv-fill"), out=document.getElementById("pt-kv-out");
-          var GPU_GB=80;
+          var LAYERS=40, DIM=5120, HEADS=32;
+          var groupsSel=document.getElementById("pt-gqa-groups");
+          var ctxR=document.getElementById("pt-gqa-ctx"), ctxVal=document.getElementById("pt-gqa-ctx-val");
+          var fill=document.getElementById("pt-gqa-fill"), out=document.getElementById("pt-gqa-out");
           function render(){
-            var s=SIZES[Number(sizeSel.value)];
+            var groups=Number(groupsSel.value);
             var ctx=CTXS[Number(ctxR.value)];
-            var batch=Number(batchR.value);
-            var bytesPer=BYTES[precSel.value];
             ctxVal.textContent=ctx;
-            batchVal.textContent=batch;
-            var bytes=2*s.layers*s.dim*ctx*batch*bytesPer;
-            var gb=bytes/1e9;
-            var pct=Math.min(100, gb/GPU_GB*100);
-            fill.style.width=pct.toFixed(1)+"%";
-            out.textContent="\u2248 "+gb.toFixed(2)+" GB for the KV cache alone ("+s.l+", "+precSel.value+") \u2014 "+pct.toFixed(0)+"% of an 80 GB GPU, before the model weights.";
+            var ratio=groups/HEADS;
+            var fullBytes=2*LAYERS*DIM*ctx*2;
+            var gqaBytes=fullBytes*ratio;
+            var fullGB=fullBytes/1e9, gqaGB=gqaBytes/1e9;
+            var pct=ratio*100;
+            fill.style.width=Math.max(2,pct)+"%";
+            out.textContent="\u2248 "+gqaGB.toFixed(2)+" GB with "+groups+" KV group"+(groups===1?"":"s")+" vs "+fullGB.toFixed(2)+" GB for full multi-head (32 heads), fp16, same context length \u2014 "+pct.toFixed(1)+"% of the baseline cache.";
           }
-          [sizeSel,precSel,ctxR,batchR].forEach(function(el){ el.addEventListener("input", render); el.addEventListener("change", render); });
+          [groupsSel,ctxR].forEach(function(el){ el.addEventListener("input", render); el.addEventListener("change", render); });
           render();
           })();</script>
         </div>
