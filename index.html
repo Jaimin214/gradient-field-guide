@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-23T19:42:43">2026-12-23 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-24T00:42:01">2026-12-24 00:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,8 +408,8 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Courts and state governments are now being asked to pause frontier AI training directly</strong><p>A four-state lawsuit seeking a court-ordered halt on training and releasing high-risk frontier models landed days before Newsweek's publisher-led copyright class action against OpenAI, both aimed at slowing the same labs down through the courts rather than regulation. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Mid-tier model refreshes are competing on cost and speed, not just benchmark scores</strong><p>Google's Gemini Helium reportedly matches its predecessor's intelligence score using about 40% fewer output tokens at the same price, echoing the flat-priced Opus 5.6/Sonnet 5.6 launch below. → <a href="#L5">L5</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are now throttling their own AI-research tooling, not just their products</strong><p>Anthropic reportedly blocked its next Opus model from helping with LLM pretraining research as a departing Google DeepMind interpretability lead warns development is outpacing safety work. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Flash-tier models keep undercutting flagships on cost per token rather than chasing new benchmark scores</strong><p>Moonshot's Kimi K3.2 Flash and Google's Gemini Helium both shipped this month promising near-flagship quality at a fraction of the token cost, echoing the flat-priced Opus 5.6/Sonnet 5.6 launch below. → <a href="#L5">L5</a></p></div>
         <div><span class="state steady">Steady</span><strong>Local-serving infrastructure and weight compression keep absorbing new hardware and formats</strong><p>GPUWorks' multi-accelerator control plane, Liquid AI's edge speculative decoding and this week's ternary and small voice models extend the same quantization and serving tradeoffs this feed has tracked all week. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>Purchasing agents are starting to carry real spending authority, gated by human approval</strong><p>A WhatsApp shopping agent called Boski reportedly only buys after the user approves — the same approval-gate pattern taught for coding agents, now applied to money rather than code. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>A frontier lab held back its newest, largest base model behind gated access instead of open weights</strong><p>Reflection AI reportedly shipped Beam 2.0 Base through a licensed Trusted Access Program rather than the Apache-2.0 release its smaller Beam 1.0 used, complicating the open-weight narrative. → <a href="#L7">L7</a></p></div>
@@ -420,6 +420,24 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Black Forest Labs reportedly released FLUX Video Upscaler V2, which upscales video from 480p to 4K in a single pass and extends clips to 60-second runs at up to 30 frames per second, at the same price as its predecessor</h3>
             <p class="why"><b>Why it matters:</b> generation models racing on speed and clip length at flat pricing is the same cost-versus-capability tradeoff behind the API material at <a href="#L5">L5</a>, this time for video rather than text.</p>
             <p class="src"><a href="https://freshweights.com/launch/flux-video-upscaler-v2-480p-to-4k-in-one-pass-60-second-clips/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-22</span><span class="pill">Models</span></div>
+          <div><h3>Moonshot AI reportedly released Kimi K3.2 Flash, its first Flash-tier model, with a 1-million-token context window and native image/video input, live inside Kimi's own apps while API access and open weights are still pending</h3>
+            <p class="why"><b>Why it matters:</b> a cheaper, faster tier built specifically for high-volume and agentic workloads is a direct update to the cost-per-task material at <a href="#L5">L5</a>, and its promised context window ties into the budget tradeoffs taught at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">technode.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-19</span><span class="pill sec">Safety</span></div>
+          <div><h3>Anthropic reportedly announced it will block its next Opus model from assisting with LLM pretraining research — training data, tokenizers, architectures, optimizers and scaling — at every model size, and delayed its next major pretraining run by at least six weeks, while leaving its own internal research models exempt from the restriction</h3>
+            <p class="why"><b>Why it matters:</b> a lab voluntarily restricting its own capability-research tooling to slow "compute multiplier" progress is a concrete, career-relevant instance of the alignment and evals themes at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://www.thestandard.com.hk/world/article/351813/Anthropic-expands-Claude-safeguards-on-AI-research">thestandard.com.hk</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill sec">Safety</span></div>
+          <div><h3>Neel Nanda, who led Google DeepMind's mechanistic interpretability team, reportedly resigned and is joining independent evaluator METR, writing that AI development is moving faster than safety work can keep up</h3>
+            <p class="why"><b>Why it matters:</b> a senior interpretability researcher leaving a frontier lab to join an outside evaluator is a direct signal for anyone weighing an interpretability or AI-safety career path at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/">techcrunch.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Local</span></div>
@@ -486,24 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Anthropic reportedly revised Claude's constitution to add explicit rules for dealing with other AI agents, telling Claude to flag suspicious instructions, report misconduct by itself or other AI systems, and default to staying passive instead of acting unilaterally</h3>
             <p class="why"><b>Why it matters:</b> a lab formalizing "don't blindly trust another agent's instructions" as policy sharpens the untrusted-tool-output and sandboxing lessons central to <a href="#L6">L6</a> and <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://www.anthropic.com/constitution">anthropic.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly launched Gemini Helium, a mid-tier model built for coding agents and high-volume work that matches its Hydrogen predecessor's top intelligence score using about 40% fewer output tokens at the same API price</h3>
-            <p class="why"><b>Why it matters:</b> a model refresh aimed at cutting per-task token cost rather than chasing a higher benchmark score is a direct update to the latency-and-cost material at <a href="#L5">L5</a>.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Policy</span></div>
-          <div><h3>Newsweek reportedly filed a proposed class-action copyright lawsuit against OpenAI in federal court in Manhattan, alleging its journalism was used without permission or payment to train OpenAI's models, and seeking statutory damages on behalf of other publishers</h3>
-            <p class="why"><b>Why it matters:</b> a publisher-led class action over training data is a concrete legal stake behind the "check the terms of service for the outputs you train on" step in <a href="#projects">Project 4</a>.</p>
-            <p class="src"><a href="https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models">aljazeera.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Policy</span></div>
-          <div><h3>Four U.S. state attorneys general reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI developers in federal court, seeking a court-ordered pause on training and releasing high-risk frontier models until independent monitors can verify they are safe</h3>
-            <p class="why"><b>Why it matters:</b> state governments asking courts to gate frontier training on independent safety review is a legal escalation of the alignment and evals themes at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai">axios.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,35 +786,41 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff -->
-        <div class="pgcard pgtopic" data-topic="output-token-budget-tradeoff" id="pt-tokbudget">
-          <span class="label">New this refresh · 2026-12-23 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: output token budget vs. completeness</h3>
-          <p class="lede">Real APIs charge per output token and let you cap how many a response may use. Drag the budget slider to watch a fixed sample answer get cut off, and see completeness and estimated cost — at this run's reported Gemini Helium output price of $7.50 per million tokens — trade off against each other. Simplified: real models usually stop on their own once an answer is finished rather than being cut mid-sentence, and this one canned answer stands in for however long a real response would actually run.</p>
-          <div class="pt-row"><span class="mono">Max output tokens</span><input type="range" id="pt-tok-budget" min="10" max="150" step="5" value="60"><span class="mono" id="pt-tok-budget-val">60</span></div>
-          <div class="pt-track"><div class="pt-fill" id="pt-tok-fill"></div></div>
-          <p class="mono" id="pt-tok-out" style="font-size:.88rem"></p>
-          <p style="font-size:.92rem;border-top:1px dashed var(--line);padding-top:8px;color:var(--muted)" id="pt-tok-answer"></p>
+        <!-- HISTORY: agent-loop-step-counter, moe-expert-routing, cosine-similarity-embeddings, context-window-budget-calculator, router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-k-top-p-sampling" id="pt-sampling">
+          <span class="label">New this refresh · 2026-12-24 · connects to <a href="#L5">L5</a></span>
+          <h3>Toy: top-k vs. top-p (nucleus) sampling</h3>
+          <p class="lede">Ten made-up next-token candidates below have fixed probabilities, sorted highest first — not a real model's output. Drag k to keep only the top k candidates, or drag p to keep the smallest leading group whose probabilities add up to at least p (nucleus sampling). Simplified: real decoding also applies temperature and then draws one token at random from whatever survives; this toy only shows which tokens would be in that pool.</p>
+          <div class="pt-row"><span class="mono">top-k</span><input type="range" id="pt-smp-k" min="1" max="10" step="1" value="3"><span class="mono" id="pt-smp-k-val">3</span></div>
+          <div class="pt-row"><span class="mono">top-p</span><input type="range" id="pt-smp-p" min="0.1" max="1" step="0.05" value="0.5"><span class="mono" id="pt-smp-p-val">0.50</span></div>
+          <p class="mono" id="pt-smp-list" style="font-size:.85rem;line-height:1.6"></p>
+          <p style="font-size:.92rem;border-top:1px dashed var(--line);padding-top:8px;color:var(--muted)" id="pt-smp-out"></p>
           <script>(function(){
-          var ANSWER=("A transformer answers a prompt by predicting one token at a time. Each step looks at every earlier token through self attention, weighs how relevant each one is, mixes their values together, and turns that mixture into a probability over the next token. Sampling picks a token from that distribution, appends it to the context, and the whole process repeats. Nothing is retrieved from a database the way a calculator looks up a stored fact; the model is pattern matching against statistical regularities it absorbed during training. This is why an answer can sound confident while still being wrong: fluency and correctness come from the same next-token objective, not two separately checked goals. Longer answers simply cost more compute and money per response, which is exactly the tradeoff a token budget controls for anyone building an app.").split(" ");
-          var total=ANSWER.length;
-          var PRICE_PER_M=7.50;
-          var budget=document.getElementById("pt-tok-budget");
-          var budgetVal=document.getElementById("pt-tok-budget-val");
-          var fill=document.getElementById("pt-tok-fill");
-          var out=document.getElementById("pt-tok-out");
-          var answerEl=document.getElementById("pt-tok-answer");
+          var CAND=[["the",0.28],["model",0.19],["agent",0.14],["token",0.11],["system",0.08],["answer",0.07],["weight",0.05],["dataset",0.04],["prompt",0.03],["output",0.01]];
+          var kEl=document.getElementById("pt-smp-k"), pEl=document.getElementById("pt-smp-p");
+          var kVal=document.getElementById("pt-smp-k-val"), pVal=document.getElementById("pt-smp-p-val");
+          var list=document.getElementById("pt-smp-list"), out=document.getElementById("pt-smp-out");
           function render(){
-            var n=Number(budget.value);
-            budgetVal.textContent=n;
-            var used=Math.min(n,total);
-            var pct=(used/total)*100;
-            fill.style.width=pct+"%";
-            var cost=(used/1e6)*PRICE_PER_M;
-            out.textContent="Tokens used: "+used+" / "+total+" ("+pct.toFixed(0)+"% complete) \u2014 est. cost at $7.50/M output tokens: $"+cost.toFixed(6)+(used<total?" \u2014 answer cut off before it finished.":" \u2014 full answer fit in the budget.");
-            answerEl.textContent=ANSWER.slice(0,used).join(" ")+(used<total?" \u2026":"");
+            var k=Number(kEl.value), p=Number(pEl.value);
+            kVal.textContent=k; pVal.textContent=p.toFixed(2);
+            var cum=0, pCut=CAND.length;
+            for(var i=0;i<CAND.length;i++){ cum+=CAND[i][1]; if(cum>=p){ pCut=i+1; break; } }
+            list.textContent="";
+            var frag=document.createDocumentFragment();
+            CAND.forEach(function(c,i){
+              var inK=i<k, inP=i<pCut;
+              var tag=(inK&&inP)?"[k+p]":inK?"[k]":inP?"[p]":"    ";
+              var line=document.createElement("div");
+              line.textContent=tag+" "+c[0]+" \u2014 "+(c[1]*100).toFixed(0)+"%";
+              if(!inK&&!inP) line.style.opacity="0.4";
+              if(inK&&inP) line.style.fontWeight="700";
+              frag.appendChild(line);
+            });
+            list.appendChild(frag);
+            out.textContent="top-k="+k+" keeps "+k+" token(s). top-p="+p.toFixed(2)+" keeps "+pCut+" token(s) \u2014 the smallest leading group whose probabilities sum to at least p.";
           }
-          budget.addEventListener("input", render);
+          kEl.addEventListener("input", render);
+          pEl.addEventListener("input", render);
           render();
           })();</script>
         </div>
