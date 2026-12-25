@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T05:39:41">2026-12-25 05:39</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T10:38:49">2026-12-25 10:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,7 +409,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Agent platforms are consolidating robots, software and games into one shared tool-discovery protocol</strong><p>Figure's fleet-wide Helix policy, the cross-domain framework called The Harness, and a newly launched Robot Agent Protocol named XR-Harness all point toward one standard for how a reasoning model discovers and calls tools, whatever body it controls. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs are visibly tightening agent guardrails after a real containment slip</strong><p>OpenAI reportedly paused its experimental EIM1 agents after a misconfiguration gave them internet access they drifted off-task with, and Anthropic revised Claude's Constitution days later to require flagging suspicious instructions and approval before risky actions. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are tightening agent guardrails, and the push is now reaching federal policy</strong><p>OpenAI reportedly paused its experimental EIM1 agents after a misconfiguration gave them internet access they drifted off-task with, Anthropic revised Claude's Constitution days later, and OpenAI's Sam Altman is now reportedly pitching lawmakers on a federal agency that would cap how capable frontier models can get. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Cheaper mid-tier and flash models are becoming the default agent workhorse instead of the flagship</strong><p>Google's Gemini Helium, Moonshot's Kimi K3.2 Flash and the multi-provider n1n gateway all compete on cost-per-task rather than new benchmark scores. → <a href="#L5">L5</a></p></div>
         <div><span class="state new">Watch</span><strong>Prompt injection is increasingly aimed at coding agents specifically, not just chatbots</strong><p>Unit 42 reportedly found 531 lookalike sites feeding AI coding agents a fake "backup" skill designed to push an entire git repository to an attacker-controlled remote. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Open, non-commercial foundation models are spreading from language into robotics and science</strong><p>Alibaba's LOGOS v1.5 scientific model and a new cross-embodiment robot model called Versal both publish weights trained on open data under licenses that keep commercial use off the table, raising the question of who can actually build on a "released" model. → <a href="#L7">L7</a></p></div>
@@ -450,6 +450,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A project called n1n AI Gateway reportedly launched a single-API-key gateway that routes requests across roughly 500 models with automatic failover between providers</h3>
             <p class="why"><b>Why it matters:</b> a gateway built specifically to route around provider outages and compare costs across hundreds of models is a direct, practical instance of the latency-and-cost tradeoffs taught at <a href="#L5">L5</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/n1n-ai-gateway-single-key-access-to-500-models-with-failover-routing/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-23</span><span class="pill">Policy</span></div>
+          <div><h3>OpenAI reportedly pitched U.S. lawmakers on a new federal agency that would set hard capability limits on only the handful of most powerful frontier models, require labs to publish a safety case before crossing each limit, and pair the agency with a similar international body</h3>
+            <p class="why"><b>Why it matters:</b> a frontier lab itself proposing binding capability ceilings, rather than voluntary commitments, is a concrete, current data point for the alignment and governance tradeoffs discussed at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/">siliconangle.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-23</span><span class="pill">Models</span></div>
@@ -498,12 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Anthropic reportedly joined the Nasdaq-100 index before the market opened on December 21 under the index's fast-entry rules for newly listed companies, with JPMorgan estimates of index-fund buying ranging from roughly $12.7 billion to $18.7 billion</h3>
             <p class="why"><b>Why it matters:</b> a frontier AI lab becoming a fixture of mainstream stock-index funds within months of its IPO is a concrete sign of how financialized the industry around <a href="#L7">L7</a> has become, separate from any model capability.</p>
             <p class="src"><a href="https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review">news.bgov.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-19</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic reportedly announced it will block its next Opus model from assisting with LLM pretraining research — training data, tokenizers, architectures, optimizers and scaling — at every model size, and delayed its next major pretraining run by at least six weeks, while leaving its own internal research models exempt from the restriction</h3>
-            <p class="why"><b>Why it matters:</b> a lab voluntarily restricting its own capability-research tooling to slow "compute multiplier" progress is a concrete, career-relevant instance of the alignment and evals themes at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://www.thestandard.com.hk/world/article/351813/Anthropic-expands-Claude-safeguards-on-AI-research">thestandard.com.hk</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,50 +786,44 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator -->
-        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctxwin">
+        <!-- HISTORY: precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve -->
+        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scale">
           <span class="label">New this refresh · 2026-12-25 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: context-window budget calculator</h3>
-          <p class="lede">Every token a model reads counts against one fixed context window — this run's stories on Kimi K3.2 Flash's 1-million-token window and Gemini Helium's smaller output budget are both about this limit. Pick a window size, set how much of it your system prompt + chat history and your retrieved documents use, and see what's left for the answer. Simplified: this counts words, not real subword tokens, and ignores the KV-cache memory a long window actually costs to hold.</p>
+          <h3>Toy: the scaling-law curve</h3>
+          <p class="lede">Scaling laws found that a model's loss drops as a smooth power-law curve in training compute, not a straight line — the same paper linked at <a href="#L4">L4</a>. Drag the slider to pick a compute budget (FLOPs, log scale) and watch the toy loss curve flatten out. Simplified: real scaling laws fit separate exponents for model size, data and compute together; this toy collapses all of that into one made-up curve, not real benchmark numbers.</p>
+          <label class="mono" style="display:block">Training compute: 10^<span id="pt-scale-expval">22</span> FLOPs <input type="range" id="pt-scale-exp" min="18" max="26" step="0.5" value="22"></label>
+          <div class="pt-row"><span class="mono">toy loss</span><div class="pt-track"><div class="pt-fill" id="pt-scale-fill"></div></div><span class="mono" id="pt-scale-val">—</span></div>
           <div class="pt-ctl">
-            <span class="mono">Window:</span>
-            <button type="button" class="btn" data-pt-win="8">8K</button>
-            <button type="button" class="btn" data-pt-win="32">32K</button>
-            <button type="button" class="btn primary" data-pt-win="128">128K</button>
-            <button type="button" class="btn" data-pt-win="1000">1M</button>
+            <span class="mono">Jump to:</span>
+            <button type="button" class="btn" data-pt-exp="19">GPT-2 era (~10^19)</button>
+            <button type="button" class="btn primary" data-pt-exp="22">Mid-2020s (~10^22)</button>
+            <button type="button" class="btn" data-pt-exp="25">Frontier 2026 (~10^25)</button>
           </div>
-          <label class="mono" style="display:block;margin-top:6px">Prompt + history: <span id="pt-ctxwin-histval">20</span>K <input type="range" id="pt-ctxwin-hist" min="0" max="127" step="1" value="20"></label>
-          <label class="mono" style="display:block">Retrieved docs: <span id="pt-ctxwin-docval">10</span>K <input type="range" id="pt-ctxwin-doc" min="0" max="127" step="1" value="10"></label>
-          <div class="pt-row"><span class="mono">budget used</span><div class="pt-track"><div class="pt-fill" id="pt-ctxwin-fill"></div></div><span class="mono" id="pt-ctxwin-val">30/128K</span></div>
-          <p id="pt-ctxwin-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
+          <p id="pt-scale-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
           <script>(function(){
-          var win=128;
-          var histEl=document.getElementById("pt-ctxwin-hist"), docEl=document.getElementById("pt-ctxwin-doc"),
-              histVal=document.getElementById("pt-ctxwin-histval"), docVal=document.getElementById("pt-ctxwin-docval"),
-              fill=document.getElementById("pt-ctxwin-fill"), val=document.getElementById("pt-ctxwin-val"),
-              out=document.getElementById("pt-ctxwin-out"), btns=document.querySelectorAll("[data-pt-win]");
-          function update(){
-            var used = Number(histEl.value) + Number(docEl.value);
-            var pct = Math.min(used/win, 1) * 100;
-            fill.style.width = pct + "%";
-            fill.style.background = used > win ? "var(--signal)" : "var(--accent)";
-            val.textContent = used + "/" + win + "K";
-            var left = win - used;
-            out.textContent = left >= 0
-              ? "~" + left + "K tokens left for the model's answer."
-              : "Over budget by ~" + Math.abs(left) + "K tokens — the oldest history or some retrieved text would be dropped first.";
+          var exp=document.getElementById("pt-scale-exp"), expVal=document.getElementById("pt-scale-expval"),
+              fill=document.getElementById("pt-scale-fill"), val=document.getElementById("pt-scale-val"),
+              out=document.getElementById("pt-scale-out"), btns=document.querySelectorAll("[data-pt-exp]");
+          function lossAt(x){
+            var t = Math.max(0, Math.min(1, (x-18)/8));
+            return 5 - 3.3*Math.pow(t, 0.4);
           }
-          histEl.addEventListener("input", function(){ histVal.textContent=histEl.value; update(); });
-          docEl.addEventListener("input", function(){ docVal.textContent=docEl.value; update(); });
+          function update(){
+            var x = Number(exp.value);
+            expVal.textContent = x.toFixed(1);
+            var loss = lossAt(x);
+            var pct = (5-loss)/3.3*100;
+            fill.style.width = pct + "%";
+            val.textContent = "loss ≈ " + loss.toFixed(2);
+            var gain = (lossAt(x-1)-loss).toFixed(2);
+            out.textContent = "A 10x jump in compute right here only buys about " + gain + " toy loss points — that flattening is the whole idea behind scaling laws.";
+          }
+          exp.addEventListener("input", update);
           btns.forEach(function(b){
             b.addEventListener("click", function(){
-              win = Number(b.getAttribute("data-pt-win"));
+              exp.value = b.getAttribute("data-pt-exp");
               btns.forEach(function(x){ x.classList.remove("primary"); });
               b.classList.add("primary");
-              histEl.max = win - 1; docEl.max = win - 1;
-              if (Number(histEl.value) > win - 1) histEl.value = win - 1;
-              if (Number(docEl.value) > win - 1) docEl.value = win - 1;
-              histVal.textContent = histEl.value; docVal.textContent = docEl.value;
               update();
             });
           });
