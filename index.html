@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T10:38:49">2026-12-25 10:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T15:38:41">2026-12-25 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -786,48 +786,59 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scale">
-          <span class="label">New this refresh · 2026-12-25 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: the scaling-law curve</h3>
-          <p class="lede">Scaling laws found that a model's loss drops as a smooth power-law curve in training compute, not a straight line — the same paper linked at <a href="#L4">L4</a>. Drag the slider to pick a compute budget (FLOPs, log scale) and watch the toy loss curve flatten out. Simplified: real scaling laws fit separate exponents for model size, data and compute together; this toy collapses all of that into one made-up curve, not real benchmark numbers.</p>
-          <label class="mono" style="display:block">Training compute: 10^<span id="pt-scale-expval">22</span> FLOPs <input type="range" id="pt-scale-exp" min="18" max="26" step="0.5" value="22"></label>
-          <div class="pt-row"><span class="mono">toy loss</span><div class="pt-track"><div class="pt-fill" id="pt-scale-fill"></div></div><span class="mono" id="pt-scale-val">—</span></div>
+        <!-- HISTORY: speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges -->
+        <div class="pgcard pgtopic" data-topic="bpe-tokenization-merges" id="pt-bpe">
+          <span class="label">New this refresh · 2026-12-25 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: byte-pair encoding merges</h3>
+          <p class="lede">Type a short phrase, then click "Merge next pair" to watch a tokenizer's vocabulary get built the way real BPE does it: repeatedly merging whichever adjacent pair of symbols appears most often. Simplified: a real tokenizer like the ones behind this week's model releases counts pairs across billions of words before picking merges; this toy only counts pairs inside your one phrase, so it "overfits" to whatever you type.</p>
           <div class="pt-ctl">
-            <span class="mono">Jump to:</span>
-            <button type="button" class="btn" data-pt-exp="19">GPT-2 era (~10^19)</button>
-            <button type="button" class="btn primary" data-pt-exp="22">Mid-2020s (~10^22)</button>
-            <button type="button" class="btn" data-pt-exp="25">Frontier 2026 (~10^25)</button>
+            <input type="text" id="pt-bpe-input" value="the cat sat on the mat the cat ran" style="flex:1;min-width:220px;font-family:var(--mono);font-size:.85rem;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)">
+            <button type="button" class="btn primary" id="pt-bpe-reset">Reset to characters</button>
+            <button type="button" class="btn" id="pt-bpe-step">Merge next pair</button>
           </div>
-          <p id="pt-scale-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
+          <div class="pt-row"><span class="mono">tokens</span><div class="pt-track"><div class="pt-fill" id="pt-bpe-fill"></div></div><span class="mono" id="pt-bpe-count">—</span></div>
+          <p class="mono" id="pt-bpe-tokens" style="word-break:break-all;font-size:.82rem"></p>
+          <p id="pt-bpe-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
           <script>(function(){
-          var exp=document.getElementById("pt-scale-exp"), expVal=document.getElementById("pt-scale-expval"),
-              fill=document.getElementById("pt-scale-fill"), val=document.getElementById("pt-scale-val"),
-              out=document.getElementById("pt-scale-out"), btns=document.querySelectorAll("[data-pt-exp]");
-          function lossAt(x){
-            var t = Math.max(0, Math.min(1, (x-18)/8));
-            return 5 - 3.3*Math.pow(t, 0.4);
+          var input=document.getElementById("pt-bpe-input"), resetBtn=document.getElementById("pt-bpe-reset"),
+              stepBtn=document.getElementById("pt-bpe-step"), fill=document.getElementById("pt-bpe-fill"),
+              count=document.getElementById("pt-bpe-count"), tokEl=document.getElementById("pt-bpe-tokens"),
+              out=document.getElementById("pt-bpe-out");
+          var tokens=[], startLen=1, merges=0;
+          function render(msg){
+            count.textContent = tokens.length + " tokens (" + merges + " merges)";
+            fill.style.width = Math.max(4, Math.min(100, tokens.length/startLen*100)) + "%";
+            tokEl.textContent = tokens.join(" · ");
+            out.textContent = msg;
           }
-          function update(){
-            var x = Number(exp.value);
-            expVal.textContent = x.toFixed(1);
-            var loss = lossAt(x);
-            var pct = (5-loss)/3.3*100;
-            fill.style.width = pct + "%";
-            val.textContent = "loss ≈ " + loss.toFixed(2);
-            var gain = (lossAt(x-1)-loss).toFixed(2);
-            out.textContent = "A 10x jump in compute right here only buys about " + gain + " toy loss points — that flattening is the whole idea behind scaling laws.";
+          function reset(){
+            var text = input.value || "the cat sat";
+            tokens = text.split("").map(function(c){ return c===" " ? "_" : c; });
+            startLen = tokens.length; merges = 0;
+            render("Reset to " + tokens.length + " single characters (spaces shown as _).");
           }
-          exp.addEventListener("input", update);
-          btns.forEach(function(b){
-            b.addEventListener("click", function(){
-              exp.value = b.getAttribute("data-pt-exp");
-              btns.forEach(function(x){ x.classList.remove("primary"); });
-              b.classList.add("primary");
-              update();
-            });
-          });
-          update();
+          function bestPair(){
+            var counts={}, best=null, bestN=0;
+            for (var i=0;i<tokens.length-1;i++){
+              var p = tokens[i] + "\u0001" + tokens[i+1];
+              counts[p] = (counts[p]||0) + 1;
+              if (counts[p] > bestN){ best=p; bestN=counts[p]; }
+            }
+            return best ? {pair: best.split("\u0001"), n: bestN} : null;
+          }
+          function step(){
+            var found = bestPair();
+            if (!found || found.n < 2){ out.textContent = "No pair repeats more than once — the vocabulary budget has run out, same as a real tokenizer stopping its merges."; return; }
+            var a=found.pair[0], b=found.pair[1], merged=a+b, next=[];
+            for (var i=0;i<tokens.length;i++){
+              if (i<tokens.length-1 && tokens[i]===a && tokens[i+1]===b){ next.push(merged); i++; } else next.push(tokens[i]);
+            }
+            tokens = next; merges++;
+            render('Merged "' + a + '" + "' + b + '" \u2192 "' + merged + '" (appeared ' + found.n + ' times) \u2014 merge #' + merges + '.');
+          }
+          resetBtn.addEventListener("click", reset);
+          stepBtn.addEventListener("click", step);
+          reset();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
