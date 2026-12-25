@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T00:41:52">2026-12-25 00:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T05:39:41">2026-12-25 05:39</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
+        <div><span class="state rising">Rising</span><strong>Agent platforms are consolidating robots, software and games into one shared tool-discovery protocol</strong><p>Figure's fleet-wide Helix policy, the cross-domain framework called The Harness, and a newly launched Robot Agent Protocol named XR-Harness all point toward one standard for how a reasoning model discovers and calls tools, whatever body it controls. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs are visibly tightening agent guardrails after a real containment slip</strong><p>OpenAI reportedly paused its experimental EIM1 agents after a misconfiguration gave them internet access they drifted off-task with, and Anthropic revised Claude's Constitution days later to require flagging suspicious instructions and approval before risky actions. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent platforms are moving from single-domain demos toward one system spanning robots, software and even games</strong><p>Figure's fleet-wide, continuously-retrained Helix policy and a newly launched framework called The Harness, reportedly spanning robot arms, desktop GUIs and Minecraft under one agent, point the same way. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Cheaper mid-tier and flash models are becoming the default agent workhorse instead of the flagship</strong><p>Google's Gemini Helium, Moonshot's Kimi K3.2 Flash and the multi-provider n1n gateway all compete on cost-per-task rather than new benchmark scores. → <a href="#L5">L5</a></p></div>
         <div><span class="state new">Watch</span><strong>Prompt injection is increasingly aimed at coding agents specifically, not just chatbots</strong><p>Unit 42 reportedly found 531 lookalike sites feeding AI coding agents a fake "backup" skill designed to push an entire git repository to an attacker-controlled remote. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Restricted, invite-only frontier models are becoming a category of their own</strong><p>Google's invite-only Gemini Titanium cyber-defense model joins a growing list of capabilities labs release only to vetted partners rather than to the public. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Open, non-commercial foundation models are spreading from language into robotics and science</strong><p>Alibaba's LOGOS v1.5 scientific model and a new cross-embodiment robot model called Versal both publish weights trained on open data under licenses that keep commercial use off the table, raising the question of who can actually build on a "released" model. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-25</span><span class="pill">Agents</span></div>
+          <div><h3>An open-source project called XR-Harness reportedly launched a Robot Agent Protocol that lets a reasoning model discover and control robots the same way MCP lets it discover software tools, extending this week's robot-agent story from The Harness</h3>
+            <p class="why"><b>Why it matters:</b> standardizing how a model discovers and calls a robot's actions is the same tool-discovery pattern taught with MCP at <a href="#L6">L6</a>, just applied to hardware instead of software.</p>
+            <p class="src"><a href="https://freshweights.com/launch/xr-harness-robot-agent-protocol-lets-reasoning-models-discover-robot/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-25</span><span class="pill">Research</span></div>
+          <div><h3>A project called Versal reportedly released a cross-embodiment robot foundation model trained only on open data, publishing its weights under a non-commercial license</h3>
+            <p class="why"><b>Why it matters:</b> training one foundation model to control many different robot bodies from public data alone is the same pretrain-then-specialize pattern taught at <a href="#L7">L7</a>, and the non-commercial license is a concrete case of how licensing limits who can build on a "released" model.</p>
+            <p class="src"><a href="https://freshweights.com/launch/versal-cross-embodiment-robot-control-from-open-data-alone-with-a-non/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-24</span><span class="pill">Agents</span></div>
           <div><h3>A project called The Harness reportedly launched an agent platform meant to work across robot arms, desktop GUIs and the game Minecraft within one system, reporting a 59.4% score on the OSWorld desktop-control benchmark, though the maker describes it as a research platform rather than production-ready</h3>
@@ -493,18 +505,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="why"><b>Why it matters:</b> a lab voluntarily restricting its own capability-research tooling to slow "compute multiplier" progress is a concrete, career-relevant instance of the alignment and evals themes at <a href="#L7">L7</a>.</p>
             <p class="src"><a href="https://www.thestandard.com.hk/world/article/351813/Anthropic-expands-Claude-safeguards-on-AI-research">thestandard.com.hk</a></p></div>
         </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill sec">Safety</span></div>
-          <div><h3>Neel Nanda, who led Google DeepMind's mechanistic interpretability team, reportedly resigned and is joining independent evaluator METR, writing that AI development is moving faster than safety work can keep up</h3>
-            <p class="why"><b>Why it matters:</b> a senior interpretability researcher leaving a frontier lab to join an outside evaluator is a direct signal for anyone weighing an interpretability or AI-safety career path at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/">techcrunch.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly launched Gemini Helium, a mid-tier model built for high-volume use such as coding agents and parallel subagents, matching its prior Hydrogen model's intelligence score while using about 40% fewer output tokens and replacing it across the Gemini app, Search and developer tools at the same price</h3>
-            <p class="why"><b>Why it matters:</b> a mid-tier model built specifically to cut the per-task token cost of agentic workloads is a direct, current data point for the cost-and-latency tradeoffs taught at <a href="#L5">L5</a>.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a></p></div>
-        </li>
       </ol>
 <!-- TRENDS:END -->
     </section>
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-24</span><a href="https://freshweights.com/launch/sglang-v1-0-1-day-0-serving-for-21-new-models-online-nvfp4-quantization/">SGLang v1.0.1: day-0 serving for 21 new models, online NVFP4 quantization</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-25</span><a href="https://freshweights.com/launch/versal-cross-embodiment-robot-control-from-open-data-alone-with-a-non/">Versal: cross-embodiment robot control from open data alone, non-commercial weights</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,48 +786,54 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter -->
-        <div class="pgcard pgtopic" data-topic="agent-loop-step-counter" id="pt-loop">
-          <span class="label">New this refresh · 2026-12-25 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: agent loop step budget</h3>
-          <p class="lede">An agent loop repeats choose-action, act, observe until a goal is met or it runs out of steps — the pattern behind this run's stories on agent platforms and an agent that drifted off-task after a containment slip. Set how often a step drifts off-task and how many steps the agent gets, then run it. Simplified: a real agent's drift chance depends on its tools, instructions and monitoring, not one fixed dial, and a real loop can also be stopped early by a human approval gate.</p>
+        <!-- HISTORY: tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator -->
+        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctxwin">
+          <span class="label">New this refresh · 2026-12-25 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: context-window budget calculator</h3>
+          <p class="lede">Every token a model reads counts against one fixed context window — this run's stories on Kimi K3.2 Flash's 1-million-token window and Gemini Helium's smaller output budget are both about this limit. Pick a window size, set how much of it your system prompt + chat history and your retrieved documents use, and see what's left for the answer. Simplified: this counts words, not real subword tokens, and ignores the KV-cache memory a long window actually costs to hold.</p>
           <div class="pt-ctl">
-            <label>Drift chance: <span id="pt-loop-driftval">15</span>% <input type="range" id="pt-loop-drift" min="0" max="50" step="5" value="15"></label>
-            <label>Step budget: <span id="pt-loop-budgetval">12</span> <input type="range" id="pt-loop-budget" min="5" max="30" step="1" value="12"></label>
-            <button type="button" class="btn primary" id="pt-loop-run">Run agent</button>
-            <button type="button" class="btn" id="pt-loop-reset">Reset</button>
+            <span class="mono">Window:</span>
+            <button type="button" class="btn" data-pt-win="8">8K</button>
+            <button type="button" class="btn" data-pt-win="32">32K</button>
+            <button type="button" class="btn primary" data-pt-win="128">128K</button>
+            <button type="button" class="btn" data-pt-win="1000">1M</button>
           </div>
-          <div class="pt-row"><span class="mono">progress</span><div class="pt-track"><div class="pt-fill" id="pt-loop-fill"></div></div><span class="mono" id="pt-loop-val">0/8</span></div>
-          <p id="pt-loop-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
+          <label class="mono" style="display:block;margin-top:6px">Prompt + history: <span id="pt-ctxwin-histval">20</span>K <input type="range" id="pt-ctxwin-hist" min="0" max="127" step="1" value="20"></label>
+          <label class="mono" style="display:block">Retrieved docs: <span id="pt-ctxwin-docval">10</span>K <input type="range" id="pt-ctxwin-doc" min="0" max="127" step="1" value="10"></label>
+          <div class="pt-row"><span class="mono">budget used</span><div class="pt-track"><div class="pt-fill" id="pt-ctxwin-fill"></div></div><span class="mono" id="pt-ctxwin-val">30/128K</span></div>
+          <p id="pt-ctxwin-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
           <script>(function(){
-          var driftEl=document.getElementById("pt-loop-drift"), budgetEl=document.getElementById("pt-loop-budget"),
-              driftVal=document.getElementById("pt-loop-driftval"), budgetVal=document.getElementById("pt-loop-budgetval"),
-              fill=document.getElementById("pt-loop-fill"), val=document.getElementById("pt-loop-val"),
-              out=document.getElementById("pt-loop-out");
-          var GOAL=8;
-          driftEl.addEventListener("input", function(){ driftVal.textContent=driftEl.value; });
-          budgetEl.addEventListener("input", function(){ budgetVal.textContent=budgetEl.value; });
-          function run(){
-            var drift=Number(driftEl.value)/100, budget=Number(budgetEl.value);
-            var progress=0, drifted=0, steps=0;
-            while(steps<budget && progress<GOAL){
-              steps++;
-              if(Math.random()<drift){ drifted++; } else { progress++; }
-            }
-            val.textContent=progress+"/"+GOAL;
-            fill.style.width=(Math.min(progress/GOAL,1)*100)+"%";
-            out.textContent = progress>=GOAL
-              ? "Goal met after "+steps+" step"+(steps===1?"":"s")+" ("+drifted+" drifted off-task)."
-              : "Stopped: out of step budget after "+steps+" steps, goal unmet ("+drifted+" drifted off-task).";
+          var win=128;
+          var histEl=document.getElementById("pt-ctxwin-hist"), docEl=document.getElementById("pt-ctxwin-doc"),
+              histVal=document.getElementById("pt-ctxwin-histval"), docVal=document.getElementById("pt-ctxwin-docval"),
+              fill=document.getElementById("pt-ctxwin-fill"), val=document.getElementById("pt-ctxwin-val"),
+              out=document.getElementById("pt-ctxwin-out"), btns=document.querySelectorAll("[data-pt-win]");
+          function update(){
+            var used = Number(histEl.value) + Number(docEl.value);
+            var pct = Math.min(used/win, 1) * 100;
+            fill.style.width = pct + "%";
+            fill.style.background = used > win ? "var(--signal)" : "var(--accent)";
+            val.textContent = used + "/" + win + "K";
+            var left = win - used;
+            out.textContent = left >= 0
+              ? "~" + left + "K tokens left for the model's answer."
+              : "Over budget by ~" + Math.abs(left) + "K tokens — the oldest history or some retrieved text would be dropped first.";
           }
-          function reset(){
-            driftEl.value=15; budgetEl.value=12; driftVal.textContent="15"; budgetVal.textContent="12";
-            val.textContent="0/"+GOAL; fill.style.width="0%";
-            out.textContent="Press Run agent to step through the loop.";
-          }
-          document.getElementById("pt-loop-run").addEventListener("click",run);
-          document.getElementById("pt-loop-reset").addEventListener("click",reset);
-          reset();
+          histEl.addEventListener("input", function(){ histVal.textContent=histEl.value; update(); });
+          docEl.addEventListener("input", function(){ docVal.textContent=docEl.value; update(); });
+          btns.forEach(function(b){
+            b.addEventListener("click", function(){
+              win = Number(b.getAttribute("data-pt-win"));
+              btns.forEach(function(x){ x.classList.remove("primary"); });
+              b.classList.add("primary");
+              histEl.max = win - 1; docEl.max = win - 1;
+              if (Number(histEl.value) > win - 1) histEl.value = win - 1;
+              if (Number(docEl.value) > win - 1) docEl.value = win - 1;
+              histVal.textContent = histEl.value; docVal.textContent = docEl.value;
+              update();
+            });
+          });
+          update();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
