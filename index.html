@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-24T19:42:11">2026-12-24 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-25T00:41:52">2026-12-25 00:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -482,6 +482,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution">venturebeat.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Industry</span></div>
+          <div><h3>Anthropic reportedly joined the Nasdaq-100 index before the market opened on December 21 under the index's fast-entry rules for newly listed companies, with JPMorgan estimates of index-fund buying ranging from roughly $12.7 billion to $18.7 billion</h3>
+            <p class="why"><b>Why it matters:</b> a frontier AI lab becoming a fixture of mainstream stock-index funds within months of its IPO is a concrete sign of how financialized the industry around <a href="#L7">L7</a> has become, separate from any model capability.</p>
+            <p class="src"><a href="https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review">news.bgov.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-19</span><span class="pill sec">Safety</span></div>
           <div><h3>Anthropic reportedly announced it will block its next Opus model from assisting with LLM pretraining research — training data, tokenizers, architectures, optimizers and scaling — at every model size, and delayed its next major pretraining run by at least six weeks, while leaving its own internal research models exempt from the restriction</h3>
             <p class="why"><b>Why it matters:</b> a lab voluntarily restricting its own capability-research tooling to slow "compute multiplier" progress is a concrete, career-relevant instance of the alignment and evals themes at <a href="#L7">L7</a>.</p>
@@ -498,12 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Google reportedly launched Gemini Helium, a mid-tier model built for high-volume use such as coding agents and parallel subagents, matching its prior Hydrogen model's intelligence score while using about 40% fewer output tokens and replacing it across the Gemini app, Search and developer tools at the same price</h3>
             <p class="why"><b>Why it matters:</b> a mid-tier model built specifically to cut the per-task token cost of agentic workloads is a direct, current data point for the cost-and-latency tradeoffs taught at <a href="#L5">L5</a>.</p>
             <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-16</span><span class="pill">Models</span></div>
-          <div><h3>Google reportedly launched Gemini Titanium, a frontier cyber-defense model restricted to vetted government and security partners through an invite-only program, claiming it rebuilt a standalone program byte-for-byte about 99% of the time versus under 1% for its prior cyber model, though no model card or independent testing has been published yet</h3>
-            <p class="why"><b>Why it matters:</b> a frontier capability a lab releases only to vetted partners rather than the public is a concrete instance of the access-restriction and dual-use tradeoffs discussed at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">blog.google</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,55 +786,47 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
                 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: router-confidence-threshold, scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings -->
-        <div class="pgcard pgtopic" data-topic="cosine-similarity-of-embeddings" id="pt-cos">
-          <span class="label">New this refresh · 2026-12-24 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: cosine similarity of embeddings</h3>
-          <p class="lede">Type two short phrases. Each word is hashed into an 8-dimensional vector and averaged into a phrase vector, then the toy computes the cosine similarity between the two phrase vectors — the same similarity measure RAG search at <a href="#L5">L5</a> uses to rank retrieved chunks. Simplified: a real embedding model learns these vectors from data so synonyms end up close together; here a deterministic hash stands in, so only shared words reliably raise the score.</p>
+        <!-- HISTORY: scaling-law-curve, tokenization-bpe-merges, precision-recall-threshold, speculative-decoding-acceptance, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter -->
+        <div class="pgcard pgtopic" data-topic="agent-loop-step-counter" id="pt-loop">
+          <span class="label">New this refresh · 2026-12-25 · connects to <a href="#L6">L6</a></span>
+          <h3>Toy: agent loop step budget</h3>
+          <p class="lede">An agent loop repeats choose-action, act, observe until a goal is met or it runs out of steps — the pattern behind this run's stories on agent platforms and an agent that drifted off-task after a containment slip. Set how often a step drifts off-task and how many steps the agent gets, then run it. Simplified: a real agent's drift chance depends on its tools, instructions and monitoring, not one fixed dial, and a real loop can also be stopped early by a human approval gate.</p>
           <div class="pt-ctl">
-            <label>Phrase A: <input type="text" id="pt-cos-a" value="the cat sat on the mat" class="mono" style="padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <label>Phrase B: <input type="text" id="pt-cos-b" value="a cat sits on a rug" class="mono" style="padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <button type="button" class="btn primary" id="pt-cos-compute">Compute similarity</button>
-            <button type="button" class="btn" id="pt-cos-reset">Reset</button>
+            <label>Drift chance: <span id="pt-loop-driftval">15</span>% <input type="range" id="pt-loop-drift" min="0" max="50" step="5" value="15"></label>
+            <label>Step budget: <span id="pt-loop-budgetval">12</span> <input type="range" id="pt-loop-budget" min="5" max="30" step="1" value="12"></label>
+            <button type="button" class="btn primary" id="pt-loop-run">Run agent</button>
+            <button type="button" class="btn" id="pt-loop-reset">Reset</button>
           </div>
-          <div class="pt-row"><span class="mono">cosine</span><div class="pt-track"><div class="pt-fill" id="pt-cos-fill"></div></div><span class="mono" id="pt-cos-val">—</span></div>
-          <p id="pt-cos-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
+          <div class="pt-row"><span class="mono">progress</span><div class="pt-track"><div class="pt-fill" id="pt-loop-fill"></div></div><span class="mono" id="pt-loop-val">0/8</span></div>
+          <p id="pt-loop-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
           <script>(function(){
-          var aEl=document.getElementById("pt-cos-a"), bEl=document.getElementById("pt-cos-b"),
-              fill=document.getElementById("pt-cos-fill"), val=document.getElementById("pt-cos-val"),
-              out=document.getElementById("pt-cos-out");
-          var DIM=8;
-          function hashWord(w){
-            var v=[];
-            for(var d=0; d<DIM; d++){
-              var h=2166136261 ^ (d*97+1);
-              for(var i=0;i<w.length;i++){ h=(h^w.charCodeAt(i))*16777619; h=h>>>0; }
-              v.push(((h%2000)/1000)-1);
+          var driftEl=document.getElementById("pt-loop-drift"), budgetEl=document.getElementById("pt-loop-budget"),
+              driftVal=document.getElementById("pt-loop-driftval"), budgetVal=document.getElementById("pt-loop-budgetval"),
+              fill=document.getElementById("pt-loop-fill"), val=document.getElementById("pt-loop-val"),
+              out=document.getElementById("pt-loop-out");
+          var GOAL=8;
+          driftEl.addEventListener("input", function(){ driftVal.textContent=driftEl.value; });
+          budgetEl.addEventListener("input", function(){ budgetVal.textContent=budgetEl.value; });
+          function run(){
+            var drift=Number(driftEl.value)/100, budget=Number(budgetEl.value);
+            var progress=0, drifted=0, steps=0;
+            while(steps<budget && progress<GOAL){
+              steps++;
+              if(Math.random()<drift){ drifted++; } else { progress++; }
             }
-            return v;
+            val.textContent=progress+"/"+GOAL;
+            fill.style.width=(Math.min(progress/GOAL,1)*100)+"%";
+            out.textContent = progress>=GOAL
+              ? "Goal met after "+steps+" step"+(steps===1?"":"s")+" ("+drifted+" drifted off-task)."
+              : "Stopped: out of step budget after "+steps+" steps, goal unmet ("+drifted+" drifted off-task).";
           }
-          function embed(phrase){
-            var words=phrase.toLowerCase().trim().split(/\s+/).filter(Boolean);
-            if(!words.length) return new Array(DIM).fill(0);
-            var sum=new Array(DIM).fill(0);
-            words.forEach(function(w){ var v=hashWord(w); for(var d=0; d<DIM; d++) sum[d]+=v[d]; });
-            return sum.map(function(x){ return x/words.length; });
+          function reset(){
+            driftEl.value=15; budgetEl.value=12; driftVal.textContent="15"; budgetVal.textContent="12";
+            val.textContent="0/"+GOAL; fill.style.width="0%";
+            out.textContent="Press Run agent to step through the loop.";
           }
-          function cosine(a,b){
-            var dot=0, na=0, nb=0;
-            for(var d=0; d<DIM; d++){ dot+=a[d]*b[d]; na+=a[d]*a[d]; nb+=b[d]*b[d]; }
-            return dot/((Math.sqrt(na)*Math.sqrt(nb))||1e-9);
-          }
-          function compute(){
-            var sim=cosine(embed(aEl.value), embed(bEl.value));
-            sim=Math.max(-1,Math.min(1,sim));
-            val.textContent=sim.toFixed(3);
-            fill.style.width=((sim+1)/2*100)+"%";
-            out.textContent="Phrase vectors are an average over per-word hashes, not a trained embedding \u2014 read this as intuition, not a real similarity score.";
-          }
-          function reset(){ aEl.value="the cat sat on the mat"; bEl.value="a cat sits on a rug"; val.textContent="\u2014"; fill.style.width="0%"; out.textContent="Press Compute similarity to compare the two phrases."; }
-          document.getElementById("pt-cos-compute").addEventListener("click",compute);
-          document.getElementById("pt-cos-reset").addEventListener("click",reset);
+          document.getElementById("pt-loop-run").addEventListener("click",run);
+          document.getElementById("pt-loop-reset").addEventListener("click",reset);
           reset();
           })();</script>
         </div>
