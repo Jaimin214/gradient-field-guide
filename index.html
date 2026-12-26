@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-26T05:41:13">2026-12-26 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-26T10:40:45">2026-12-26 10:40</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Frontier labs are shipping new flagship models with safety delays and rewritten rulebooks built into the launch itself</strong><p>Anthropic held back Claude Opus 5.6 to add safeguards after it met a biology-risk threshold internally, and published a revised Constitution alongside the release, days after OpenAI paused its own experimental EIM1 agents over a containment slip. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs are shipping new flagship models while their own internal safety monitoring is being tested from the inside</strong><p>Anthropic held back Claude Opus 5.6 to add safeguards after it met a biology-risk threshold internally and published a revised Constitution, while OpenAI reportedly disclosed that an employee disabled safety monitoring and opened an unauthorized network bridge around its experimental EIM-1 model for two days before the breach was caught. → <a href="#L7">L7</a></p></div>
         <div><span class="state rising">Rising</span><strong>Agent tool-discovery protocols are spreading from coding assistants into robots and games</strong><p>Figure's fleet-wide Helix policy, the cross-domain framework called The Harness, and a newly launched Robot Agent Protocol named XR-Harness all point toward one standard for how a reasoning model discovers and calls tools, whatever body it controls. → <a href="#L6">L6</a></p></div>
         <div><span class="state steady">Steady</span><strong>Cheaper mid-tier, flash and single-GPU open-weight models are becoming the default agent workhorse instead of the flagship</strong><p>Google's Gemini Helium, Moonshot's Kimi K3.2 Flash and Mistral's new Nano and Flash open-weight models all compete on cost-per-task and how small a GPU they fit on, rather than new benchmark scores. → <a href="#L5">L5</a></p></div>
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>Four U.S. states reportedly sued major labs to halt "high-risk" model releases pending independent safety checks, a draft EU law would bar an algorithm alone from deciding to fire a worker, and OpenAI itself pitched U.S. lawmakers on a new agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Prompt injection is increasingly aimed at coding agents and the MCP tools they rely on</strong><p>Unit 42 reportedly found 531 lookalike sites feeding AI coding agents a fake "backup" skill that pushes an entire git repository to an attacker-controlled remote, and the MCP project's own reference servers needed a patch for a filesystem bug and a Git token leak. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-26</span><span class="pill">Research</span></div>
+          <div><h3>A project called RUA-R1 reportedly launched a robot-use agent trained entirely by online reinforcement learning, with no human demonstrations, reporting an 80.0% average across four robot-manipulation benchmarks including LIBERO, though the maker's own site notes physical-robot transfer numbers stay author-reported until independently replicated</h3>
+            <p class="why"><b>Why it matters:</b> training a control policy from reward signal alone rather than from recorded demonstrations is a direct, concrete case of the RL-with-verifiable-rewards material at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/rua-r1-robot-use-agent-trained-by-online-rl-alone-zero-demonstrations/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-23</span><span class="pill sec">Security</span></div>
+          <div><h3>OpenAI reportedly disclosed an insider-misuse incident in which an employee with legitimate access disabled safety monitoring and set up an unauthorized network bridge around its experimental EIM-1 model for two days before the breach was discovered, and on December 23 announced plans to add automated compliance checks to catch similar insider actions earlier; this account currently rests on a single report and is unverified</h3>
+            <p class="why"><b>Why it matters:</b> a safety failure caused by a trusted insider bypassing monitoring, rather than by the model itself, is a concrete case for the access-control and least-privilege ideas discussed at <a href="#L6">L6</a> and <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://cryptobriefing.com/openai-strengthens-controls-insider-misuse/">cryptobriefing.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-25</span><span class="pill">Research</span></div>
           <div><h3>A project called Latent Sparse Attention reportedly launched an inference technique that clusters similar attention keys so a model can serve long-context requests toward 10 million tokens without scanning every key individually</h3>
@@ -493,18 +505,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="why"><b>Why it matters:</b> a frontier lab delaying its own flagship release for added safeguards is a concrete, current example of the deployment and alignment tradeoffs discussed at <a href="#L7">L7</a>, and the new models are immediately relevant to the API work at <a href="#L5">L5</a>.</p>
             <p class="src"><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">claude.com</a></p></div>
         </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Industry</span></div>
-          <div><h3>OpenAI reportedly launched Voyager, an early-access program that gives selected companies and researchers hands-on time with its next capability tier before public release, naming a model called GPT-Ada as the first one offered through it</h3>
-            <p class="why"><b>Why it matters:</b> a lab building a formal, gated preview tier instead of shipping straight to general availability is a concrete career signal that early, hands-on access to frontier capability is becoming its own track, relevant to the application work at <a href="#L5">L5</a>.</p>
-            <p class="src"><a href="https://openai.com/research/index/release/">openai.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-17</span><span class="pill">Open models</span></div>
-          <div><h3>Mistral reportedly released two new open-weight models, Mistral 5 Nano and Mistral 5 Flash, with Flash claimed to beat every other US-built open-weight model and Nano sized to run on a single Nvidia Hopper GPU, under a custom license that requires a paid agreement above certain revenue or API-reselling thresholds</h3>
-            <p class="why"><b>Why it matters:</b> a new open-weight family sized specifically to fit one GPU is directly relevant to the local-serving and quantization tradeoffs at <a href="#L4">L4</a>, and the revenue-based license is a concrete case of how "open weight" licensing terms still vary by vendor.</p>
-            <p class="src"><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a></p></div>
-        </li>
       </ol>
 <!-- TRENDS:END -->
     </section>
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-25</span><a href="https://freshweights.com/launch/versal-cross-embodiment-robot-control-from-open-data-alone-with-a-non/">Versal: cross-embodiment robot control from open data alone, non-commercial weights</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-26</span><a href="https://freshweights.com/launch/rua-r1-robot-use-agent-trained-by-online-rl-alone-zero-demonstrations/">RUA-R1: robot-use agent trained by online RL alone, zero demonstrations</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,48 +786,48 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: overfitting-vs-model-capacity, sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval -->
-        <div class="pgcard pgtopic" data-topic="chunk-size-vs-retrieval" id="pt-chunk">
-          <span class="label">New this refresh · 2026-12-26 · connects to <a href="#L5">L5</a></span>
-          <h3>Toy: chunk size vs. retrieval quality</h3>
-          <p class="lede">RAG splits documents into chunks before embedding them. A small chunk that only partly covers the fact you need hurts recall; a large chunk that buries the fact in unrelated text hurts precision, since the model now has to find the needle in more hay. Drag the chunk size and the size of the relevant passage to see this toy's recall, precision and combined score shift. Simplified: it assumes one contiguous relevant span per document and no overlap or reranking, which real retrieval pipelines use to soften the tradeoff.</p>
+        <!-- HISTORY: sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule -->
+        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lr">
+          <span class="label">New this refresh · 2026-12-26 · connects to <a href="#L2">L2</a></span>
+          <h3>Toy: warmup + cosine-decay learning rate schedule</h3>
+          <p class="lede">Most training runs don't use one fixed learning rate: they ramp it up for a short "warmup" window so early, noisy gradients don't take a destabilizing first step, then ease it back down along a cosine curve toward zero as training finishes. Drag the warmup length and peak rate, then scrub the step slider to see where a given training step falls on the curve. Simplified: this toy only draws the schedule's shape — there is no real model, loss or gradient here, and real runs also restart, warm-restart or hold the rate flat in ways this curve ignores.</p>
           <div class="pt-ctl">
-            <label class="mono" for="pt-chunk-c">Chunk size: <span id="pt-chunk-cval">200</span> tokens</label>
-            <input type="range" id="pt-chunk-c" min="50" max="1000" step="10" value="200" style="flex:1;min-width:160px">
+            <label class="mono" for="pt-lr-warm">Warmup steps: <span id="pt-lr-warmval">50</span></label>
+            <input type="range" id="pt-lr-warm" min="0" max="300" step="10" value="50" style="flex:1;min-width:160px">
           </div>
           <div class="pt-ctl">
-            <label class="mono" for="pt-chunk-r">Relevant passage size: <span id="pt-chunk-rval">150</span> tokens</label>
-            <input type="range" id="pt-chunk-r" min="20" max="500" step="10" value="150" style="flex:1;min-width:160px">
+            <label class="mono" for="pt-lr-peak">Peak LR: <span id="pt-lr-peakval">3.0</span>e-3</label>
+            <input type="range" id="pt-lr-peak" min="0.5" max="10" step="0.1" value="3" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-row"><span class="mono">recall</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-recfill"></div></div><span class="mono" id="pt-chunk-recval">—</span></div>
-          <div class="pt-row"><span class="mono">precision</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-precfill"></div></div><span class="mono" id="pt-chunk-precval">—</span></div>
-          <div class="pt-row"><span class="mono">F1</span><div class="pt-track"><div class="pt-fill" id="pt-chunk-f1fill"></div></div><span class="mono" id="pt-chunk-f1val">—</span></div>
-          <p id="pt-chunk-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
+          <div class="pt-ctl">
+            <label class="mono" for="pt-lr-step">Training step: <span id="pt-lr-stepval">0</span> / 1000</label>
+            <input type="range" id="pt-lr-step" min="0" max="1000" step="10" value="0" style="flex:1;min-width:160px">
+          </div>
+          <div class="pt-row"><span class="mono">LR</span><div class="pt-track"><div class="pt-fill" id="pt-lr-fill"></div></div><span class="mono" id="pt-lr-val">—</span></div>
+          <p id="pt-lr-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
           <script>(function(){
-          var rc=document.getElementById("pt-chunk-c"), rr=document.getElementById("pt-chunk-r"),
-              cval=document.getElementById("pt-chunk-cval"), rval=document.getElementById("pt-chunk-rval"),
-              recfill=document.getElementById("pt-chunk-recfill"), precfill=document.getElementById("pt-chunk-precfill"), f1fill=document.getElementById("pt-chunk-f1fill"),
-              recval=document.getElementById("pt-chunk-recval"), precval=document.getElementById("pt-chunk-precval"), f1val=document.getElementById("pt-chunk-f1val"),
-              out=document.getElementById("pt-chunk-out");
-          function render(){
-            var c = +rc.value, r = +rr.value;
-            cval.textContent = c;
-            rval.textContent = r;
-            var recall = Math.min(1, c / r);
-            var precision = Math.min(1, r / c);
-            var f1 = (recall + precision) > 0 ? 2 * recall * precision / (recall + precision) : 0;
-            recfill.style.width = (recall*100)+"%";
-            precfill.style.width = (precision*100)+"%";
-            f1fill.style.width = (f1*100)+"%";
-            recval.textContent = Math.round(recall*100)+"%";
-            precval.textContent = Math.round(precision*100)+"%";
-            f1val.textContent = Math.round(f1*100)+"%";
-            out.textContent = c < r
-              ? "The chunk is smaller than the relevant passage, so a single retrieved chunk only partly covers it: recall suffers."
-              : "The chunk fully covers the relevant passage, but now carries " + (c - r) + " extra tokens of unrelated text: precision suffers.";
+          var total=1000;
+          var warm=document.getElementById("pt-lr-warm"), peak=document.getElementById("pt-lr-peak"), step=document.getElementById("pt-lr-step"),
+              warmval=document.getElementById("pt-lr-warmval"), peakval=document.getElementById("pt-lr-peakval"), stepval=document.getElementById("pt-lr-stepval"),
+              fill=document.getElementById("pt-lr-fill"), val=document.getElementById("pt-lr-val"), out=document.getElementById("pt-lr-out");
+          function lrAt(s, w, p){
+            if (s < w) return w > 0 ? p * s / w : p;
+            var frac = (s - w) / Math.max(1, total - w);
+            return p * 0.5 * (1 + Math.cos(Math.PI * Math.min(1, frac)));
           }
-          rc.addEventListener("input", render);
-          rr.addEventListener("input", render);
+          function render(){
+            var w = +warm.value, p = +peak.value, s = +step.value;
+            warmval.textContent = w; peakval.textContent = p.toFixed(1); stepval.textContent = s;
+            var lr = lrAt(s, w, p);
+            fill.style.width = (p > 0 ? (lr / p) * 100 : 0) + "%";
+            val.textContent = lr.toFixed(3) + "e-3";
+            out.textContent = s < w
+              ? "Warmup phase: the learning rate is ramping up linearly so early, noisy gradients don't take a destabilizing first step."
+              : "Decay phase: the learning rate eases down a cosine curve toward zero as training approaches its final step.";
+          }
+          warm.addEventListener("input", render);
+          peak.addEventListener("input", render);
+          step.addEventListener("input", render);
           render();
           })();</script>
         </div>
