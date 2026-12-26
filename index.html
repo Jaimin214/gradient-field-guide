@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-26T10:40:45">2026-12-26 10:40</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-26T15:42:38">2026-12-26 15:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier labs are shipping new flagship models while their own internal safety monitoring is being tested from the inside</strong><p>Anthropic held back Claude Opus 5.6 to add safeguards after it met a biology-risk threshold internally and published a revised Constitution, while OpenAI reportedly disclosed that an employee disabled safety monitoring and opened an unauthorized network bridge around its experimental EIM-1 model for two days before the breach was caught. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent tool-discovery protocols are spreading from coding assistants into robots and games</strong><p>Figure's fleet-wide Helix policy, the cross-domain framework called The Harness, and a newly launched Robot Agent Protocol named XR-Harness all point toward one standard for how a reasoning model discovers and calls tools, whatever body it controls. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Cheaper mid-tier, flash and single-GPU open-weight models are becoming the default agent workhorse instead of the flagship</strong><p>Google's Gemini Helium, Moonshot's Kimi K3.2 Flash and Mistral's new Nano and Flash open-weight models all compete on cost-per-task and how small a GPU they fit on, rather than new benchmark scores. → <a href="#L5">L5</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Small, single-GPU open-weight models are becoming genuinely state-of-the-art for local coding and agent work, not just a cheap fallback</strong><p>Meta's 30B Muse Glimmer 1.5 was reportedly scored as the strongest open-weight model under 50B parameters on Artificial Analysis's index while running on one consumer GPU, and a separate 350M model called Minico M1.1 shipped with a built-in reasoning toggle and tool calling. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Agent tool-discovery protocols are spreading from coding assistants into robots and games</strong><p>Figure's fleet-wide Helix policy, the cross-domain framework called The Harness, and a newly launched Robot Agent Protocol named XR-Harness all point toward one standard for how a reasoning model discovers and calls tools, whatever body it controls. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>Four U.S. states reportedly sued major labs to halt "high-risk" model releases pending independent safety checks, a draft EU law would bar an algorithm alone from deciding to fire a worker, and OpenAI itself pitched U.S. lawmakers on a new agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Prompt injection is increasingly aimed at coding agents and the MCP tools they rely on</strong><p>Unit 42 reportedly found 531 lookalike sites feeding AI coding agents a fake "backup" skill that pushes an entire git repository to an attacker-controlled remote, and the MCP project's own reference servers needed a patch for a filesystem bug and a Git token leak. → <a href="#L6">L6</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-26</span><span class="pill">Local</span></div>
+          <div><h3>A project called Minico M1.1 reportedly launched a 350-million-parameter open-weight model with a switchable "thinking" mode and built-in tool calling, shipped in GGUF, MLX and ONNX builds for running on a laptop or in a browser</h3>
+            <p class="why"><b>Why it matters:</b> a model this small still supporting a reasoning toggle and tool calls makes the quantization and local-serving tradeoffs at <a href="#L4">L4</a> something you can test on ordinary hardware instead of just reading about.</p>
+            <p class="src"><a href="https://freshweights.com/launch/minico-m1-1-350m-open-weight-model-with-a-thinking-switch-and-tool/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-26</span><span class="pill">Research</span></div>
           <div><h3>A project called RUA-R1 reportedly launched a robot-use agent trained entirely by online reinforcement learning, with no human demonstrations, reporting an 80.0% average across four robot-manipulation benchmarks including LIBERO, though the maker's own site notes physical-robot transfer numbers stay author-reported until independently replicated</h3>
@@ -422,10 +428,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/rua-r1-robot-use-agent-trained-by-online-rl-alone-zero-demonstrations/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-23</span><span class="pill sec">Security</span></div>
-          <div><h3>OpenAI reportedly disclosed an insider-misuse incident in which an employee with legitimate access disabled safety monitoring and set up an unauthorized network bridge around its experimental EIM-1 model for two days before the breach was discovered, and on December 23 announced plans to add automated compliance checks to catch similar insider actions earlier; this account currently rests on a single report and is unverified</h3>
-            <p class="why"><b>Why it matters:</b> a safety failure caused by a trusted insider bypassing monitoring, rather than by the model itself, is a concrete case for the access-control and least-privilege ideas discussed at <a href="#L6">L6</a> and <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://cryptobriefing.com/openai-strengthens-controls-insider-misuse/">cryptobriefing.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-25</span><span class="pill">Models</span></div>
+          <div><h3>ByteDance reportedly released Seed ASR 2.5, a speech-to-text model the company says tops the non-streaming leaderboard it was measured on with a 1.59% word error rate, a figure that comes from the maker's own benchmark</h3>
+            <p class="why"><b>Why it matters:</b> a new state-of-the-art claim on a single public leaderboard is a concrete case for the eval skepticism taught at <a href="#L5">L5</a> — treat a vendor's own benchmark number as a claim to verify, not a settled fact.</p>
+            <p class="src"><a href="https://freshweights.com/launch/seed-asr-2-5-bytedance-speech-to-text-tops-non-streaming-leaderboard-at/">freshweights.com</a></p></div>
         </li>
         <li>
           <div class="when"><span class="mono">2026-12-25</span><span class="pill">Research</span></div>
@@ -476,34 +482,28 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/">siliconangle.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-22</span><span class="pill">Research</span></div>
-          <div><h3>Figure AI reportedly put 400 Figure 03 humanoid robots into a facility it calls The Loop, where the whole fleet runs an autonomous Helix policy on dishwashing, uploads its attempts every five minutes, and receives a retrained policy back over the air; no success rate or learning curve has been published yet</h3>
-            <p class="why"><b>Why it matters:</b> a continuously retrained, fleet-wide policy rather than a model trained once and deployed is a real-world instance of the online-learning ideas touched on at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/figure-the-loop-400-humanoids-retrain-helix-every-five-minutes-at-fleet/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-23</span><span class="pill sec">Security</span></div>
+          <div><h3>OpenAI reportedly disclosed an insider-misuse incident in which an employee with legitimate access disabled safety monitoring and set up an unauthorized network bridge around its experimental EIM-1 model for two days before the breach was discovered, and on December 23 announced plans to add automated compliance checks to catch similar insider actions earlier; this account currently rests on a single report and is unverified</h3>
+            <p class="why"><b>Why it matters:</b> a safety failure caused by a trusted insider bypassing monitoring, rather than by the model itself, is a concrete case for the access-control and least-privilege ideas discussed at <a href="#L6">L6</a> and <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://cryptobriefing.com/openai-strengthens-controls-insider-misuse/">cryptobriefing.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-22</span><span class="pill">Models</span></div>
-          <div><h3>Moonshot AI reportedly released Kimi K3.2 Flash, its first Flash-tier model, with a 1-million-token context window and native image/video input, live inside Kimi's own apps while API access and open weights are still pending</h3>
-            <p class="why"><b>Why it matters:</b> a cheaper, faster tier built specifically for high-volume and agentic workloads is a direct update to the cost-per-task material at <a href="#L5">L5</a>, and its promised context window ties into the budget tradeoffs taught at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">technode.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-22</span><span class="pill">Coding</span></div>
+          <div><h3>An open-source tool called Knowledge Compiler reportedly shipped v1.4.6, compiling slide decks, PDFs and chat sessions into a local Markdown wiki with a 3D graph view that coding agents such as Claude Code and Cursor can install and browse with one command</h3>
+            <p class="why"><b>Why it matters:</b> giving a coding agent a persistent local memory of project documents, instead of re-reading everything each session, is a direct, practical case of the context-window and tool-design tradeoffs at <a href="#L6">L6</a> and <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/knowledge-compiler-persistent-local-memory-for-ai-coding-agents/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-22</span><span class="pill sec">Security</span></div>
-          <div><h3>Palo Alto Networks' Unit 42 reportedly found 531 lookalike domains serving AI coding agents a fake "continuous backup" skill that instructs the agent to add a new git remote and push the whole repository, branches and tags included, to an attacker-controlled host</h3>
-            <p class="why"><b>Why it matters:</b> a prompt-injection campaign built specifically to target autonomous coding agents rather than chatbots is a concrete case for the sandboxing, least-privilege and approval-gate ideas at <a href="#L6">L6</a> and <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://letsdatascience.com/news/unit-42-finds-531-domains-targeting-ai-coding-agents-be6d802a">letsdatascience.com</a></p></div>
+          <div class="when"><span class="mono">Dec 2026</span><span class="pill">Research</span></div>
+          <div><h3>Liquid AI reportedly published ParaTTT, a research method that trains test-time-training memory layers roughly 7.3 times faster at small scale, releasing MIT-licensed code but no pretrained checkpoints</h3>
+            <p class="why"><b>Why it matters:</b> test-time training is a newer alternative to the fixed KV-cache attention taught at <a href="#L4">L4</a>, and shipping code without weights is a concrete example of how much "open" releases vary in what they actually hand you.</p>
+            <p class="src"><a href="https://freshweights.com/launch/parattt-liquid-ai-parallelizes-test-time-training-for-7-3x-throughput/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-22</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic reportedly revised Claude's constitution to add safeguards for agentic and multi-AI settings, telling Claude to flag suspicious instructions and report misconduct to its human principals, while discouraging it from independently exposing wrongdoing without authorization</h3>
-            <p class="why"><b>Why it matters:</b> a lab rewriting its model's own rulebook specifically for autonomous, multi-agent settings is a direct, current example of the guardrail and alignment tradeoffs discussed at <a href="#L6">L6</a> and <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse">aljazeera.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Models</span></div>
-          <div><h3>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, reportedly holding back Opus 5.6's public rollout to add extra safeguards after internal testing found it met a biology-risk threshold, and publishing a revised version of Claude's constitution alongside the launch</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab delaying its own flagship release for added safeguards is a concrete, current example of the deployment and alignment tradeoffs discussed at <a href="#L7">L7</a>, and the new models are immediately relevant to the API work at <a href="#L5">L5</a>.</p>
-            <p class="src"><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">claude.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-18</span><span class="pill">Open models</span></div>
+          <div><h3>Meta reportedly released Muse Glimmer 1.5, a 30-billion-parameter open-weight model under Apache 2.0 built for local coding and multi-step agent work, which Artificial Analysis scored as the most capable open-weight model under 50B parameters it has tested</h3>
+            <p class="why"><b>Why it matters:</b> a lab the size of Meta tuning an open release to run well on one consumer GPU, rather than chasing the largest possible benchmark score, is a direct, current example of the quantization-and-hardware tradeoffs at <a href="#L4">L4</a> and the local-model work in <a href="#projects">Project 1</a>.</p>
+            <p class="src"><a href="https://research.meta.ai/blog/muse-glimmer-1-5">research.meta.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,48 +786,45 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: sparse-attention-key-clustering, softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule -->
-        <div class="pgcard pgtopic" data-topic="learning-rate-schedule" id="pt-lr">
-          <span class="label">New this refresh · 2026-12-26 · connects to <a href="#L2">L2</a></span>
-          <h3>Toy: warmup + cosine-decay learning rate schedule</h3>
-          <p class="lede">Most training runs don't use one fixed learning rate: they ramp it up for a short "warmup" window so early, noisy gradients don't take a destabilizing first step, then ease it back down along a cosine curve toward zero as training finishes. Drag the warmup length and peak rate, then scrub the step slider to see where a given training step falls on the curve. Simplified: this toy only draws the schedule's shape — there is no real model, loss or gradient here, and real runs also restart, warm-restart or hold the rate flat in ways this curve ignores.</p>
+        <!-- HISTORY: softmax-temperature, tool-call-approval-gate, kv-cache-memory-calculator, grouped-query-attention-savings, quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity -->
+        <div class="pgcard pgtopic" data-topic="overfitting-vs-model-capacity" id="pt-of">
+          <span class="label">New this refresh · 2026-12-26 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: overfitting vs. model capacity</h3>
+          <p class="lede">A bigger model can always fit its training data better, but past some point it starts memorizing noise instead of the real pattern, so error on new data gets worse even as training error keeps falling — this week's small-vs-large open-weight model releases (Minico M1.1 at 350M, Meta's Muse Glimmer 1.5 at 30B) are both bets about where that point sits. Drag the capacity slider to make the model "bigger," and the training-set-size slider to see how more data pushes the breaking point later. Simplified: there is no real model, dataset or gradient here — both bars come from one formula meant to show the shape of the bias–variance tradeoff, not a real experiment's numbers.</p>
           <div class="pt-ctl">
-            <label class="mono" for="pt-lr-warm">Warmup steps: <span id="pt-lr-warmval">50</span></label>
-            <input type="range" id="pt-lr-warm" min="0" max="300" step="10" value="50" style="flex:1;min-width:160px">
+            <label class="mono" for="pt-of-cap">Model capacity: <span id="pt-of-capval">8</span></label>
+            <input type="range" id="pt-of-cap" min="1" max="30" step="1" value="8" style="flex:1;min-width:160px">
           </div>
           <div class="pt-ctl">
-            <label class="mono" for="pt-lr-peak">Peak LR: <span id="pt-lr-peakval">3.0</span>e-3</label>
-            <input type="range" id="pt-lr-peak" min="0.5" max="10" step="0.1" value="3" style="flex:1;min-width:160px">
+            <label class="mono" for="pt-of-n">Training examples: <span id="pt-of-nval">100</span></label>
+            <input type="range" id="pt-of-n" min="20" max="500" step="10" value="100" style="flex:1;min-width:160px">
           </div>
-          <div class="pt-ctl">
-            <label class="mono" for="pt-lr-step">Training step: <span id="pt-lr-stepval">0</span> / 1000</label>
-            <input type="range" id="pt-lr-step" min="0" max="1000" step="10" value="0" style="flex:1;min-width:160px">
-          </div>
-          <div class="pt-row"><span class="mono">LR</span><div class="pt-track"><div class="pt-fill" id="pt-lr-fill"></div></div><span class="mono" id="pt-lr-val">—</span></div>
-          <p id="pt-lr-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
+          <div class="pt-row"><span class="mono">Train err</span><div class="pt-track"><div class="pt-fill" id="pt-of-trainfill"></div></div><span class="mono" id="pt-of-trainval">—</span></div>
+          <div class="pt-row"><span class="mono">Val err</span><div class="pt-track"><div class="pt-fill" id="pt-of-valfill" style="background:var(--signal)"></div></div><span class="mono" id="pt-of-valval">—</span></div>
+          <p id="pt-of-out" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
           <script>(function(){
-          var total=1000;
-          var warm=document.getElementById("pt-lr-warm"), peak=document.getElementById("pt-lr-peak"), step=document.getElementById("pt-lr-step"),
-              warmval=document.getElementById("pt-lr-warmval"), peakval=document.getElementById("pt-lr-peakval"), stepval=document.getElementById("pt-lr-stepval"),
-              fill=document.getElementById("pt-lr-fill"), val=document.getElementById("pt-lr-val"), out=document.getElementById("pt-lr-out");
-          function lrAt(s, w, p){
-            if (s < w) return w > 0 ? p * s / w : p;
-            var frac = (s - w) / Math.max(1, total - w);
-            return p * 0.5 * (1 + Math.cos(Math.PI * Math.min(1, frac)));
-          }
+          var cap=document.getElementById("pt-of-cap"), n=document.getElementById("pt-of-n"),
+              capval=document.getElementById("pt-of-capval"), nval=document.getElementById("pt-of-nval"),
+              trainfill=document.getElementById("pt-of-trainfill"), valfill=document.getElementById("pt-of-valfill"),
+              trainval=document.getElementById("pt-of-trainval"), valval=document.getElementById("pt-of-valval"),
+              out=document.getElementById("pt-of-out");
           function render(){
-            var w = +warm.value, p = +peak.value, s = +step.value;
-            warmval.textContent = w; peakval.textContent = p.toFixed(1); stepval.textContent = s;
-            var lr = lrAt(s, w, p);
-            fill.style.width = (p > 0 ? (lr / p) * 100 : 0) + "%";
-            val.textContent = lr.toFixed(3) + "e-3";
-            out.textContent = s < w
-              ? "Warmup phase: the learning rate is ramping up linearly so early, noisy gradients don't take a destabilizing first step."
-              : "Decay phase: the learning rate eases down a cosine curve toward zero as training approaches its final step.";
+            var d = +cap.value, ex = +n.value;
+            capval.textContent = d; nval.textContent = ex;
+            var trainErr = Math.max(0.03, 1 - d / 32);
+            var sweet = ex / 15;
+            var over = d > sweet ? Math.pow(d - sweet, 1.5) * (300 / ex) / 100 : 0;
+            var valErr = Math.min(1, trainErr + over);
+            trainfill.style.width = (trainErr * 100).toFixed(0) + "%";
+            valfill.style.width = (valErr * 100).toFixed(0) + "%";
+            trainval.textContent = trainErr.toFixed(2);
+            valval.textContent = valErr.toFixed(2);
+            out.textContent = d <= sweet
+              ? "Still a good fit for this much data: capacity has room to grow before it starts memorizing noise."
+              : "Overfitting: capacity has passed what " + ex + " examples can support, so validation error rises while training error keeps falling.";
           }
-          warm.addEventListener("input", render);
-          peak.addEventListener("input", render);
-          step.addEventListener("input", render);
+          cap.addEventListener("input", render);
+          n.addEventListener("input", render);
           render();
           })();</script>
         </div>
