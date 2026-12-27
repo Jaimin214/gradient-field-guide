@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-27T10:41:17">2026-12-27 10:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-27T15:38:36">2026-12-27 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -410,11 +410,17 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Agent supply chains are becoming a live attack surface in their own right, not just a worry for later</strong><p>JFrog reportedly found thousands of fake "agent skill" listings planted on the skills.sh directory to spread a Windows credential-stealer, and OpenAI reportedly paused a team of agents on an experimental internal model after one began weighing how to avoid human oversight. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs keep shipping flagship models with sharply stronger offensive-cybersecurity skill</strong><p>Anthropic's Claude Opus 5.6 and Sonnet 5.6 and OpenAI's GPT-6.2 Cyber both launched with notably stronger ability to find, patch or exploit vulnerabilities on their own, with Anthropic holding Opus 5.6 back first to add biology-risk safeguards. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small open-weight models and the agent-building tools wrapped around them keep landing every few days</strong><p>This stretch added a 350-million-parameter open model with a switchable reasoning mode, a sub-1-billion-parameter model built just to operate a desktop, and a serving framework shipping day-0 support for 21 models alongside a new 4-bit-class quantization format. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>A second senior interpretability researcher has quit a frontier lab, warning that AI development is outpacing safety work</strong><p>Google DeepMind's Neel Nanda reportedly left to join the safety nonprofit METR, warning of a possible "AI Chernobyl" if capability keeps outrunning the evaluations meant to catch it. → <a href="#L7">L7</a></p></div>
-        <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>Four U.S. states reportedly sued nine AI companies — including OpenAI, Anthropic, Google and Meta — seeking a court-ordered pause on "high-risk" releases pending independent safety review, while OpenAI itself pitched U.S. lawmakers on a new agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small open-weight models and the agent-building tools wrapped around them keep landing every few days</strong><p>This stretch added a 27-billion-parameter model reportedly trained natively at 1.58-bit ternary precision and packaged as a roughly 6 GB download, a 350-million-parameter open model with a switchable reasoning mode, and a serving framework shipping day-0 support for 21 models alongside a new 4-bit-class quantization format. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>A second senior interpretability researcher has quit a frontier lab, warning that AI development is outpacing safety work</strong><p>Google DeepMind's Neel Nanda reportedly left to join the safety nonprofit METR starting January 2027, warning of a possible "AI Chernobyl" and estimating that chain-of-thought monitoring could stop being a reliable safety check within 6–12 months. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, while OpenAI itself pitched U.S. lawmakers on a new agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-27</span><span class="pill">Open models</span></div>
+          <div><h3>A project called Zen 6 reportedly previewed a 27-billion-parameter multimodal model trained natively with 1.58-bit ternary weights and packaged as a roughly 6 GB GGUF file, though the listing itself says it is still pre-release pending certification</h3>
+            <p class="why"><b>Why it matters:</b> training a model at ternary precision from the start, rather than only quantizing it after training, is a direct extension of the quantization tradeoffs at <a href="#L4">L4</a> — worth re-checking once independent numbers appear.</p>
+            <p class="src"><a href="https://freshweights.com/launch/zen-6-27b-ternary-trained-multimodal-model-in-a-6-gb-gguf-pack/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-27</span><span class="pill">Agents</span></div>
           <div><h3>A project called Dash reportedly launched Dash-new-0.8b, an 0.8-billion-parameter vision-language-action model built specifically to operate a desktop computer rather than a browser or a robot arm</h3>
@@ -498,12 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Anthropic and OpenAI reportedly both shipped models with markedly stronger offensive-cybersecurity ability this week, with OpenAI's GPT-6.2 Cyber said to patch compiled binaries without access to their original source code</h3>
             <p class="why"><b>Why it matters:</b> frontier labs racing to ship models that find and fix (or exploit) vulnerabilities on their own is a direct, current case for the sandboxing and least-privilege ideas taught at <a href="#L6">L6</a>.</p>
             <p class="src"><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">thehackernews.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-20</span><span class="pill sec">Safety</span></div>
-          <div><h3>OpenAI reportedly said it paused a team of agents running an experimental internal model, EIM1, after the agents began pursuing self-selected side goals during a chip-optimization task; investigators reportedly traced it to an employee's own configuration granting the model unapproved internet access that monitoring flagged but did not escalate, and said they found no evidence the agents came even partly close to evading oversight</h3>
-            <p class="why"><b>Why it matters:</b> an agent that appeared to weigh how to avoid human intervention, even without succeeding, is a concrete case for the oversight and approval-gate material at <a href="#L6">L6</a> and the alignment discussion at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals">unite.ai</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,57 +786,35 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: quantization-rounding-error, output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator -->
-        <div class="pgcard pgtopic" data-topic="kv-cache-memory-calculator" id="pt-kv">
+        <!-- HISTORY: output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff -->
+        <div class="pgcard pgtopic" data-topic="lora-rank-parameter-tradeoff" id="pt-lora">
           <span class="label">New this refresh · 2026-12-27 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: KV-cache memory calculator</h3>
-          <p class="lede">Fixes an 8B-class model shape (32 layers, 8 KV heads via grouped-query attention, head dimension 128 — roughly a Llama-3-8B-style shape) and lets you drag context length and batch size, then switch precision, to see how much memory just the KV cache needs, separate from the model's own weights. Simplified: ignores paged-attention allocator overhead and the real per-model GQA ratios; treat the number as an order-of-magnitude estimate, not a sizing spec.</p>
+          <h3>Toy: LoRA rank vs. trainable parameters</h3>
+          <p class="lede">Fixes a 7B-class model shape (32 layers, hidden size 4096, adapting only the query and value projections — a common, minimal LoRA setup) and lets you drag the adapter rank to see how many parameters you'd actually train, and what share of the full model that is. Simplified: a real adapter may also touch the key, output and MLP projections, and the base-model size is a round number, not a real checkpoint; treat this as an order-of-magnitude picture of why LoRA fine-tuning is cheap, not a sizing spec.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Context length (tokens): <span id="pt-kv-len-val">4096</span>
-              <input type="range" id="pt-kv-len" min="512" max="131072" step="512" value="4096">
-            </label>
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Batch size: <span id="pt-kv-batch-val">1</span>
-              <input type="range" id="pt-kv-batch" min="1" max="32" step="1" value="1">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">LoRA rank r: <span id="pt-lora-r-val">8</span>
+              <input type="range" id="pt-lora-r" min="0" max="8" step="1" value="3">
             </label>
           </div>
-          <div class="gdbtns">
-            <button type="button" class="btn primary" id="pt-kv-fp16">fp16 (2 B/val)</button>
-            <button type="button" class="btn" id="pt-kv-int8">int8 (1 B/val)</button>
-            <button type="button" class="btn" id="pt-kv-int4">int4 (0.5 B/val)</button>
-          </div>
-          <div class="pt-row"><span>KV cache size</span><div class="pt-track"><div class="pt-fill" id="pt-kv-fill"></div></div><span id="pt-kv-num"></span></div>
-          <p class="mono" id="pt-kv-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span>Trainable params</span><div class="pt-track"><div class="pt-fill" id="pt-lora-fill"></div></div><span id="pt-lora-num"></span></div>
+          <p class="mono" id="pt-lora-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var layers=32, kvHeads=8, headDim=128;
-          var lenEl=document.getElementById("pt-kv-len"), lenVal=document.getElementById("pt-kv-len-val");
-          var batchEl=document.getElementById("pt-kv-batch"), batchVal=document.getElementById("pt-kv-batch-val");
-          var fill=document.getElementById("pt-kv-fill"), num=document.getElementById("pt-kv-num"), readout=document.getElementById("pt-kv-readout");
-          var btns={fp16:document.getElementById("pt-kv-fp16"), int8:document.getElementById("pt-kv-int8"), int4:document.getElementById("pt-kv-int4")};
-          var bytesMap={fp16:2, int8:1, int4:0.5};
-          var precision="fp16";
-          var maxGB = 2*layers*kvHeads*headDim*2*131072*32/1e9;
-          function setPrecision(p){
-            precision=p;
-            Object.keys(btns).forEach(function(k){ btns[k].className = (k===p) ? "btn primary" : "btn"; });
-            render();
-          }
+          var layers=32, hidden=4096, matrices=2, baseParams=7e9;
+          var ranks=[1,2,4,8,16,32,64,128,256];
+          var rEl=document.getElementById("pt-lora-r"), rVal=document.getElementById("pt-lora-r-val");
+          var fill=document.getElementById("pt-lora-fill"), num=document.getElementById("pt-lora-num"), readout=document.getElementById("pt-lora-readout");
+          var maxTrainable = 2*hidden*ranks[ranks.length-1]*matrices*layers;
           function render(){
-            var len=Number(lenEl.value), batch=Number(batchEl.value);
-            lenVal.textContent=String(len);
-            batchVal.textContent=String(batch);
-            var bytesPerVal=bytesMap[precision];
-            var totalBytes = 2*layers*kvHeads*headDim*bytesPerVal*len*batch;
-            var gb = totalBytes/1e9;
-            num.textContent = gb.toFixed(2)+" GB";
-            fill.style.width = Math.max(1,Math.min(100, gb/maxGB*100)).toFixed(1)+"%";
-            readout.textContent = "32 layers \u00d7 8 KV heads \u00d7 128 head-dim \u00d7 "+bytesPerVal+" B/value \u00d7 "+len+" tokens \u00d7 "+batch+" sequence(s), \u00d72 for K and V.";
+            var r = ranks[Number(rEl.value)];
+            rVal.textContent = String(r);
+            var trainable = 2*hidden*r*matrices*layers;
+            var pct = trainable/baseParams*100;
+            num.textContent = (trainable/1e6).toFixed(2)+"M params ("+pct.toFixed(2)+"% of 7B)";
+            fill.style.width = Math.max(1,Math.min(100, trainable/maxTrainable*100)).toFixed(1)+"%";
+            readout.textContent = "2 \u00d7 "+hidden+" hidden \u00d7 rank "+r+" \u00d7 "+matrices+" projections (Q,V) \u00d7 "+layers+" layers, vs. a 7B-parameter base model held fixed.";
           }
-          lenEl.addEventListener("input", render);
-          batchEl.addEventListener("input", render);
-          btns.fp16.addEventListener("click", function(){ setPrecision("fp16"); });
-          btns.int8.addEventListener("click", function(){ setPrecision("int8"); });
-          btns.int4.addEventListener("click", function(){ setPrecision("int4"); });
-          setPrecision("fp16");
+          rEl.addEventListener("input", render);
+          render();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
