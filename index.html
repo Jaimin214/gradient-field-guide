@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-27T15:38:36">2026-12-27 15:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-27T19:38:59">2026-12-27 19:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -786,34 +786,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: output-token-budget-tradeoff, top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff -->
-        <div class="pgcard pgtopic" data-topic="lora-rank-parameter-tradeoff" id="pt-lora">
+        <!-- HISTORY: top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding -->
+        <div class="pgcard pgtopic" data-topic="quantization-error-rounding" id="pt-quant">
           <span class="label">New this refresh · 2026-12-27 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: LoRA rank vs. trainable parameters</h3>
-          <p class="lede">Fixes a 7B-class model shape (32 layers, hidden size 4096, adapting only the query and value projections — a common, minimal LoRA setup) and lets you drag the adapter rank to see how many parameters you'd actually train, and what share of the full model that is. Simplified: a real adapter may also touch the key, output and MLP projections, and the base-model size is a round number, not a real checkpoint; treat this as an order-of-magnitude picture of why LoRA fine-tuning is cheap, not a sizing spec.</p>
+          <h3>Toy: quantization error from rounding weights</h3>
+          <p class="lede">Takes a dozen fixed, made-up weight values (not a real model) and rounds each one to the nearest of N evenly spaced levels, the way packing a model into 8-bit, 4-bit or lower does. Drag the bit depth down and watch the rounding error grow — a direct, simplified version of the ternary (1.58-bit) training in this week's feed. Simplified: a real quantizer picks a smarter range and scale per layer or channel; this toy uses one shared range and the same handful of numbers every time.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">LoRA rank r: <span id="pt-lora-r-val">8</span>
-              <input type="range" id="pt-lora-r" min="0" max="8" step="1" value="3">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Bits per weight: <span id="pt-quant-bits-val">4</span>
+              <input type="range" id="pt-quant-bits" min="1" max="8" step="1" value="4">
             </label>
           </div>
-          <div class="pt-row"><span>Trainable params</span><div class="pt-track"><div class="pt-fill" id="pt-lora-fill"></div></div><span id="pt-lora-num"></span></div>
-          <p class="mono" id="pt-lora-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span>Mean rounding error</span><div class="pt-track"><div class="pt-fill" id="pt-quant-fill"></div></div><span id="pt-quant-num"></span></div>
+          <p class="mono" id="pt-quant-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var layers=32, hidden=4096, matrices=2, baseParams=7e9;
-          var ranks=[1,2,4,8,16,32,64,128,256];
-          var rEl=document.getElementById("pt-lora-r"), rVal=document.getElementById("pt-lora-r-val");
-          var fill=document.getElementById("pt-lora-fill"), num=document.getElementById("pt-lora-num"), readout=document.getElementById("pt-lora-readout");
-          var maxTrainable = 2*hidden*ranks[ranks.length-1]*matrices*layers;
+          var weights=[0.73,-0.21,0.05,0.9,-0.88,0.34,-0.47,0.12,0.61,-0.05,0.29,-0.66];
+          var range=1;
+          var bitsEl=document.getElementById("pt-quant-bits"), bitsVal=document.getElementById("pt-quant-bits-val");
+          var fill=document.getElementById("pt-quant-fill"), num=document.getElementById("pt-quant-num"), readout=document.getElementById("pt-quant-readout");
           function render(){
-            var r = ranks[Number(rEl.value)];
-            rVal.textContent = String(r);
-            var trainable = 2*hidden*r*matrices*layers;
-            var pct = trainable/baseParams*100;
-            num.textContent = (trainable/1e6).toFixed(2)+"M params ("+pct.toFixed(2)+"% of 7B)";
-            fill.style.width = Math.max(1,Math.min(100, trainable/maxTrainable*100)).toFixed(1)+"%";
-            readout.textContent = "2 \u00d7 "+hidden+" hidden \u00d7 rank "+r+" \u00d7 "+matrices+" projections (Q,V) \u00d7 "+layers+" layers, vs. a 7B-parameter base model held fixed.";
+            var bits=Number(bitsEl.value);
+            bitsVal.textContent=String(bits);
+            var levels=Math.pow(2,bits);
+            var step=(2*range)/(levels-1);
+            var total=0;
+            weights.forEach(function(w){
+              var q=Math.round((w+range)/step)*step-range;
+              total+=Math.abs(w-q);
+            });
+            var meanErr=total/weights.length;
+            var barPct=Math.max(1,Math.min(100,(meanErr/range)*300));
+            num.textContent=meanErr.toFixed(4)+" avg |error| across "+weights.length+" weights ("+levels+" levels)";
+            fill.style.width=barPct.toFixed(1)+"%";
+            readout.textContent=bits+"-bit quantization splits [-1,1] into "+levels+" evenly spaced levels, step size "+step.toFixed(4)+" \u2014 fewer bits means a coarser grid and a bigger rounding error.";
           }
-          rEl.addEventListener("input", render);
+          bitsEl.addEventListener("input", render);
           render();
           })();</script>
         </div>
