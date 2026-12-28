@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-27T19:38:59">2026-12-27 19:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-28T00:43:07">2026-12-28 00:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -415,6 +415,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, while OpenAI itself pitched U.S. lawmakers on a new agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-28</span><span class="pill">Research</span></div>
+          <div><h3>A project called Accordion reportedly previewed a "looping" transformer that can run at any of five different compute budgets from one trained checkpoint, by repeating its layers a chosen number of times instead of always running a fixed depth</h3>
+            <p class="why"><b>Why it matters:</b> letting one model trade accuracy for speed on demand, instead of training a separate model per budget, is a direct, current example of the test-time-compute ideas at <a href="#L7">L7</a> — the playground below builds a simplified version of the same early-exit idea.</p>
+            <p class="src"><a href="https://freshweights.com/launch/accordion-elastic-depth-looping-transformer-with-five-compute-budgets/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-28</span><span class="pill">Research</span></div>
+          <div><h3>A project called NeuroCRISPR reportedly previewed a technique for editing specific weights inside an already-trained network directly, aiming to change narrow behaviors without a full retraining pass, though the method has not yet been independently verified</h3>
+            <p class="why"><b>Why it matters:</b> directly rewriting weights rather than fine-tuning on examples is a concrete, current case for the interpretability and model-editing questions at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/neurocrispr-weight-space-programming-edits-networks-without-retraining/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-27</span><span class="pill">Open models</span></div>
           <div><h3>A project called Zen 6 reportedly previewed a 27-billion-parameter multimodal model trained natively with 1.58-bit ternary weights and packaged as a roughly 6 GB GGUF file, though the listing itself says it is still pre-release pending certification</h3>
@@ -493,18 +505,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="why"><b>Why it matters:</b> a supply-chain attack hidden inside the tool-installation step itself, rather than inside a prompt, is a direct, current case for vetting third-party tools before an agent runs them, as covered at <a href="#L6">L6</a> and <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer">thenextweb.com</a></p></div>
         </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill sec">Safety</span></div>
-          <div><h3>Anthropic reportedly launched Claude Opus 5.6 and Sonnet 5.6 after delaying the release to add safeguards once Opus 5.6 crossed an internal biological-weapons risk threshold, and published a shorter, revised Constitution alongside the models' system card</h3>
-            <p class="why"><b>Why it matters:</b> a lab holding back its own flagship model until classifiers could block specific risky requests is a concrete, current example of the responsible-scaling tradeoffs discussed at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards">thenextweb.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill sec">Security</span></div>
-          <div><h3>Anthropic and OpenAI reportedly both shipped models with markedly stronger offensive-cybersecurity ability this week, with OpenAI's GPT-6.2 Cyber said to patch compiled binaries without access to their original source code</h3>
-            <p class="why"><b>Why it matters:</b> frontier labs racing to ship models that find and fix (or exploit) vulnerabilities on their own is a direct, current case for the sandboxing and least-privilege ideas taught at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">thehackernews.com</a></p></div>
-        </li>
       </ol>
 <!-- TRENDS:END -->
     </section>
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-27</span><a href="https://freshweights.com/launch/minimax-h3-looped-v2-1/">MiniMax-H3-Looped v2.1, a unified speed-optimized checkpoint</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-28</span><a href="https://freshweights.com/launch/accordion-elastic-depth-looping-transformer-with-five-compute-budgets/">Accordion: Depth becomes a per-request dial</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,40 +786,50 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: top-k-top-p-sampling, prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding -->
-        <div class="pgcard pgtopic" data-topic="quantization-error-rounding" id="pt-quant">
-          <span class="label">New this refresh · 2026-12-27 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: quantization error from rounding weights</h3>
-          <p class="lede">Takes a dozen fixed, made-up weight values (not a real model) and rounds each one to the nearest of N evenly spaced levels, the way packing a model into 8-bit, 4-bit or lower does. Drag the bit depth down and watch the rounding error grow — a direct, simplified version of the ternary (1.58-bit) training in this week's feed. Simplified: a real quantizer picks a smarter range and scale per layer or channel; this toy uses one shared range and the same handful of numbers every time.</p>
+        <!-- HISTORY: prompt-injection-filter-toy, gradient-staleness-delay, mixture-of-experts-routing, cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget -->
+        <div class="pgcard pgtopic" data-topic="early-exit-depth-budget" id="pt-exit">
+          <span class="label">New this refresh · 2026-12-28 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: early exit — how many layers does a token need?</h3>
+          <p class="lede">Six example words each get a fixed, made-up "difficulty" (not real activations), and a toy formula produces a confidence that climbs with depth — slower for harder words. Drag the exit threshold and watch each word stop once its confidence clears the bar, the idea behind this week's "elastic-depth" research that lets one trained network run at several compute budgets. Simplified: a real early-exit model learns a per-layer confidence classifier from data; this toy uses one fixed formula and the same six words every time.</p>
           <div class="pt-ctl">
-            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Bits per weight: <span id="pt-quant-bits-val">4</span>
-              <input type="range" id="pt-quant-bits" min="1" max="8" step="1" value="4">
+            <label class="mono" style="display:flex;flex-direction:column;gap:4px">Confidence threshold to exit early: <span id="pt-exit-th-val">0.80</span>
+              <input type="range" id="pt-exit-th" min="0.5" max="0.95" step="0.01" value="0.8">
             </label>
           </div>
-          <div class="pt-row"><span>Mean rounding error</span><div class="pt-track"><div class="pt-fill" id="pt-quant-fill"></div></div><span id="pt-quant-num"></span></div>
-          <p class="mono" id="pt-quant-readout" style="font-size:.85rem"></p>
+          <div id="pt-exit-rows"></div>
+          <p class="mono" id="pt-exit-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var weights=[0.73,-0.21,0.05,0.9,-0.88,0.34,-0.47,0.12,0.61,-0.05,0.29,-0.66];
-          var range=1;
-          var bitsEl=document.getElementById("pt-quant-bits"), bitsVal=document.getElementById("pt-quant-bits-val");
-          var fill=document.getElementById("pt-quant-fill"), num=document.getElementById("pt-quant-num"), readout=document.getElementById("pt-quant-readout");
-          function render(){
-            var bits=Number(bitsEl.value);
-            bitsVal.textContent=String(bits);
-            var levels=Math.pow(2,bits);
-            var step=(2*range)/(levels-1);
-            var total=0;
-            weights.forEach(function(w){
-              var q=Math.round((w+range)/step)*step-range;
-              total+=Math.abs(w-q);
-            });
-            var meanErr=total/weights.length;
-            var barPct=Math.max(1,Math.min(100,(meanErr/range)*300));
-            num.textContent=meanErr.toFixed(4)+" avg |error| across "+weights.length+" weights ("+levels+" levels)";
-            fill.style.width=barPct.toFixed(1)+"%";
-            readout.textContent=bits+"-bit quantization splits [-1,1] into "+levels+" evenly spaced levels, step size "+step.toFixed(4)+" \u2014 fewer bits means a coarser grid and a bigger rounding error.";
+          var TOKENS=[{n:"the",d:0.05},{n:"cat",d:0.15},{n:"sat",d:0.1},{n:"mat",d:0.1},{n:"photosynthesis",d:0.55},{n:"quantum",d:0.8}];
+          var LAYERS=12;
+          var thEl=document.getElementById("pt-exit-th"), thVal=document.getElementById("pt-exit-th-val");
+          var rowsEl=document.getElementById("pt-exit-rows"), readout=document.getElementById("pt-exit-readout");
+          function confidenceAt(depth,diff){ return 1-Math.exp(-depth/(1+diff*14)); }
+          function exitLayer(diff,th){
+            for (var L=1; L<=LAYERS; L++){ if (confidenceAt(L,diff)>=th) return L; }
+            return LAYERS;
           }
-          bitsEl.addEventListener("input", render);
+          function render(){
+            var th=Number(thEl.value);
+            thVal.textContent=th.toFixed(2);
+            rowsEl.textContent="";
+            var totalLayers=0;
+            TOKENS.forEach(function(t){
+              var L=exitLayer(t.d,th);
+              totalLayers+=L;
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.textContent=t.n;
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill"; fill.style.width=(L/LAYERS*100).toFixed(0)+"%";
+              track.appendChild(fill);
+              var num=document.createElement("span"); num.textContent="L"+L+"/"+LAYERS;
+              row.appendChild(label); row.appendChild(track); row.appendChild(num);
+              rowsEl.appendChild(row);
+            });
+            var avg=totalLayers/TOKENS.length;
+            var savedPct=(1-avg/LAYERS)*100;
+            readout.textContent="Average exit layer "+avg.toFixed(1)+" of "+LAYERS+" \u2014 about "+savedPct.toFixed(0)+"% of layers skipped on average at this threshold.";
+          }
+          thEl.addEventListener("input", render);
           render();
           })();</script>
         </div>
