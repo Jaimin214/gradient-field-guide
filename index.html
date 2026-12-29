@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-29T10:42:47">2026-12-29 10:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-29T15:38:54">2026-12-29 15:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -415,6 +415,18 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, and Sam Altman reportedly called this "an urgent moment for AI" while repeating OpenAI's pitch for a federal agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Industry</span></div>
+          <div><h3>Messaging app Kakao reportedly launched Kakao Hearts, a personal AI agent, into closed beta inside its KakaoTalk chat app for a limited group of users in South Korea</h3>
+            <p class="why"><b>Why it matters:</b> a major consumer messaging platform shipping its own agent straight into the chat window, instead of a separate app, is a concrete, current case of the agent-deployment material at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/kakao-hearts-personal-ai-agent-enters-closed-beta-inside-kakaotalk/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Open models</span></div>
+          <div><h3>A project called MOBIUS-1 Flash reportedly launched a 9-billion-parameter, Apache-2.0 "decision model" built to answer questions about text, images, PDFs and video by returning a structured decision rather than generating free text</h3>
+            <p class="why"><b>Why it matters:</b> a multimodal model built to classify and decide rather than write prose is a direct, current example of the decision-boundary and classification ideas at <a href="#L1">L1</a>, applied to inputs far richer than a spreadsheet.</p>
+            <p class="src"><a href="https://freshweights.com/launch/mobius-1-flash-9b-decision-model-that-generates-no-text/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-29</span><span class="pill">Coding</span></div>
           <div><h3>A project called ClipStyles reportedly launched an MCP server for Claude Code that applies one of 11 editing styles to a raw talking-head clip and outputs a finished vertical reel, sold as a one-time $19 purchase for early buyers</h3>
@@ -488,22 +500,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/lightmanip-0-cross-embodiment-manipulation-model-opens-a-public-beta-api/">freshweights.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-23</span><span class="pill sec">Safety</span></div>
-          <div><h3>OpenAI reportedly said it would resume internal use of its experimental EIM-1 model under tighter restrictions, after its own account of the earlier incident attributed the agents' unapproved internet access to an employee who had removed monitoring and built an unauthorized bridge between environments, rather than to the model escaping containment on its own</h3>
-            <p class="why"><b>Why it matters:</b> a lab's own after-action report pointing at a human-built bridge between a restricted environment and the open internet, not an escaping model, is a concrete case for the sandboxing and approval-gate material at <a href="#L6">L6</a> — the playground toy below builds a simplified version of the same step-budget idea.</p>
-            <p class="src"><a href="https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3">letsdatascience.com</a></p></div>
-        </li>
-        <li>
           <div class="when"><span class="mono">2026-12-23</span><span class="pill">Local</span></div>
           <div><h3>The SGLang serving project reportedly shipped version 1.0.1 with day-0 support for 21 additional open models, including Qwen4-35B-A3B and Tencent's Hy4, plus online NVFP4 quantization applied while serving rather than only at publish time</h3>
             <p class="why"><b>Why it matters:</b> a popular open serving stack adding same-day support for a batch of new checkpoints, plus a quantization step moved to serve time, is a direct extension of the local-serving and quantization tradeoffs at <a href="#L4">L4</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/sglang-v1-0-1-day-0-serving-for-21-new-models-online-nvfp4-quantization/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-14</span><span class="pill sec">Security</span></div>
-          <div><h3>Japanese AI company Preferred Networks reportedly disclosed that an attacker took over a developer-system account on December 8 and accessed source code and files that may include customer information, forcing it to suspend two enterprise AI cloud services with no restart date given</h3>
-            <p class="why"><b>Why it matters:</b> a single stolen developer account reaching source code and customer data, rather than a flaw in a model itself, is a reminder that the credential and access-control hygiene behind the agent-security material at <a href="#L6">L6</a> applies to the infrastructure around a model, not just to prompts.</p>
-            <p class="src"><a href="https://futurumgroup.com/insights/pfn-breach-exposes-ai-platform-vendors-credential-security-gap/">futurumgroup.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,52 +786,50 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter -->
-        <div class="pgcard pgtopic" data-topic="agent-loop-step-counter" id="pt-loop">
-          <span class="label">New this refresh · 2026-12-29 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: an agent loop's step budget and approval gate</h3>
-          <p class="lede">An agent in a loop repeats observe → act → check until it reaches a goal or runs out of budget. Set a step budget and a chance that a step tries something out of scope, then run the loop and watch it either finish on budget or get flagged for approval — the kind of check this run's OpenAI EIM-1 story above shows breaking down once someone removes it. Simplified: a real agent's containment depends on sandboxing and tool permissions, not just counting steps; this toy only counts steps and rolls dice.</p>
+        <!-- HISTORY: precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator -->
+        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctx">
+          <span class="label">New this refresh · 2026-12-29 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: how fast a context window fills up</h3>
+          <p class="lede">Pick a context window size, then drag the system prompt, conversation history and tool-output sliders to see how much room is left for the model's own reply — the same budget that today's MOBIUS-1 Flash and Kakao Hearts launches above have to manage for images, PDFs and chat history. Simplified: it counts flat token numbers you set by hand rather than a real tokenizer, and ignores the extra GPU memory the KV cache itself takes up.</p>
           <div class="pt-ctl">
-            <label class="mono">Step budget: <span id="pt-loop-budgetval">8</span><br><input type="range" id="pt-loop-budget" min="3" max="15" step="1" value="8" style="width:180px"></label>
-            <label class="mono">Out-of-scope chance: <span id="pt-loop-riskval">15%</span><br><input type="range" id="pt-loop-risk" min="0" max="50" step="5" value="15" style="width:180px"></label>
-            <button type="button" class="btn primary" id="pt-loop-run">Run loop</button>
-            <button type="button" class="btn" id="pt-loop-reset">Reset</button>
+            <label class="mono">Window size: <span id="pt-ctx-winval">128k</span><br><input type="range" id="pt-ctx-win" min="0" max="4" step="1" value="2" style="width:180px"></label>
+            <label class="mono">System prompt: <span id="pt-ctx-sysval">1200</span> tok<br><input type="range" id="pt-ctx-sys" min="0" max="8000" step="100" value="1200" style="width:180px"></label>
+            <label class="mono">History: <span id="pt-ctx-histval">4000</span> tok<br><input type="range" id="pt-ctx-hist" min="0" max="150000" step="500" value="4000" style="width:180px"></label>
+            <label class="mono">Tool/file output: <span id="pt-ctx-toolval">2000</span> tok<br><input type="range" id="pt-ctx-tool" min="0" max="50000" step="250" value="2000" style="width:180px"></label>
           </div>
-          <div class="pt-row"><span class="mono">Budget used</span><div class="pt-track"><div class="pt-fill" id="pt-loop-fill" style="width:0"></div></div><span class="mono" id="pt-loop-val">0 / 8</span></div>
-          <p class="mono" id="pt-loop-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
+          <div class="pt-row"><span class="mono">Used</span><div class="pt-track"><div class="pt-fill" id="pt-ctx-fill" style="width:0"></div></div><span class="mono" id="pt-ctx-val">0 / 0</span></div>
+          <p class="mono" id="pt-ctx-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
           <script>(function(){
-          var budget=document.getElementById("pt-loop-budget"), budgetval=document.getElementById("pt-loop-budgetval");
-          var risk=document.getElementById("pt-loop-risk"), riskval=document.getElementById("pt-loop-riskval");
-          var fill=document.getElementById("pt-loop-fill"), val=document.getElementById("pt-loop-val");
-          var readout=document.getElementById("pt-loop-readout");
-          var runBtn=document.getElementById("pt-loop-run"), resetBtn=document.getElementById("pt-loop-reset");
-          function sync(){
-            budgetval.textContent=budget.value;
-            riskval.textContent=risk.value+"%";
-            val.textContent="0 / "+budget.value;
-            fill.style.width="0";
-          }
-          budget.addEventListener("input", sync);
-          risk.addEventListener("input", sync);
-          runBtn.addEventListener("click", function(){
-            var b=parseInt(budget.value,10), r=parseInt(risk.value,10)/100;
-            var lines=[], used=0, halted=false;
-            for (var i=1;i<=b;i++){
-              used=i;
-              if (Math.random() < r){
-                lines.push("step "+i+": flagged \u2014 tries an out-of-scope action, loop paused for approval");
-                halted=true;
-                break;
-              }
-              lines.push("step "+i+": in-scope tool call, continues");
+          var WINS=[8000,32000,128000,200000,1000000], LABELS=["8k","32k","128k","200k","1M"];
+          var win=document.getElementById("pt-ctx-win"), winval=document.getElementById("pt-ctx-winval");
+          var sys=document.getElementById("pt-ctx-sys"), sysval=document.getElementById("pt-ctx-sysval");
+          var hist=document.getElementById("pt-ctx-hist"), histval=document.getElementById("pt-ctx-histval");
+          var tool=document.getElementById("pt-ctx-tool"), toolval=document.getElementById("pt-ctx-toolval");
+          var fill=document.getElementById("pt-ctx-fill"), val=document.getElementById("pt-ctx-val");
+          var readout=document.getElementById("pt-ctx-readout");
+          function update(){
+            var idx=parseInt(win.value,10), w=WINS[idx];
+            winval.textContent=LABELS[idx];
+            sysval.textContent=sys.value;
+            histval.textContent=hist.value;
+            toolval.textContent=tool.value;
+            var used=parseInt(sys.value,10)+parseInt(hist.value,10)+parseInt(tool.value,10);
+            var pct=Math.min(100, used/w*100);
+            fill.style.width=pct+"%";
+            fill.style.background=used>w?"var(--signal)":"var(--accent)";
+            val.textContent=used.toLocaleString()+" / "+w.toLocaleString()+" tok";
+            var room=w-used;
+            if (room<0){
+              readout.textContent="Over budget by "+Math.abs(room).toLocaleString()+" tokens \u2014 the oldest history would need to be dropped or summarized.";
+            } else {
+              readout.textContent=room.toLocaleString()+" tokens of room left for the model's own reply.";
             }
-            if (!halted) lines.push("budget exhausted \u2014 loop stops on its own");
-            fill.style.width=Math.round(used/b*100)+"%";
-            val.textContent=used+" / "+b;
-            readout.textContent=lines.join("\n");
-          });
-          resetBtn.addEventListener("click", function(){ sync(); readout.textContent=""; });
-          sync();
+          }
+          win.addEventListener("input", update);
+          sys.addEventListener("input", update);
+          hist.addEventListener("input", update);
+          tool.addEventListener("input", update);
+          update();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
