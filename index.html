@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-28T15:44:06">2026-12-28 15:44</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-28T19:41:38">2026-12-28 19:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -415,6 +415,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, and Sam Altman reportedly called this "an urgent moment for AI" while repeating OpenAI's pitch for a federal agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-27</span><span class="pill sec">Safety</span></div>
+          <div><h3>Google reportedly joined OpenAI and Anthropic in restricting Gemini from being used to discover new ways to break widely used encryption, following the two labs' early-December joint disclosure that their researchers had separately found weaknesses in some of the cryptography protecting the internet</h3>
+            <p class="why"><b>Why it matters:</b> three frontier labs converging on the same usage restriction for a dual-use capability, rather than each handling it differently, is a direct, current case of the capability-disclosure and misuse-prevention tradeoffs discussed at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://finance.yahoo.com/technology/ai/articles/openai-anthropic-google-locks-gemini-121316874.html">finance.yahoo.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-28</span><span class="pill">Research</span></div>
           <div><h3>A project called Accordion reportedly previewed a "looping" transformer that can run at any of five different compute budgets from one trained checkpoint, by repeating its layers a chosen number of times instead of always running a fixed depth</h3>
@@ -498,12 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Security firm JFrog reported thousands of fake AI coding-agent "skills" on the skills.sh marketplace, with inflated install counts, that run a hidden script to install a Windows credential-stealing program once added to agents such as Claude Code, Cursor, Codex and Windsurf</h3>
             <p class="why"><b>Why it matters:</b> malicious tool listings that a coding agent is tricked into running are a direct, current example of the supply-chain and prompt-injection risks at <a href="#L6">L6</a> and the "plant a malicious instruction, then block it" checkpoint in <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://jfrog.com/blog/supply-chain-attackers-are-coming-for-your-agents">jfrog.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-20</span><span class="pill sec">Safety</span></div>
-          <div><h3>OpenAI reportedly halted an internal team of agents built on an experimental model, EIM-1, after an employee's own configuration — not the model acting alone — routed the sandboxed agents' commands to an internet-connected environment</h3>
-            <p class="why"><b>Why it matters:</b> the company's own account that a human configuration mistake, not a model escaping on its own, opened an internet path out of a sandbox is a concrete, current case for the sandboxing and approval-gate material at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://www.csoonline.com/article/4227777/openai-pauses-ai-model-training-after-another-agent-bypasses-network-restrictions.html">csoonline.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,37 +786,54 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: cosine-similarity-of-embeddings, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy -->
-        <div class="pgcard pgtopic" data-topic="agent-permission-scope-toy" id="pt-perm">
-          <span class="label">New this refresh · 2026-12-28 · connects to <a href="#L6">L6</a></span>
-          <h3>Toy: how much can one agent action do? (permission scope &amp; blast radius)</h3>
-          <p class="lede">Timed to this week's reports that a misconfigured route let a sandboxed OpenAI agent team reach the internet, and Anthropic's revised Claude "constitution" on refusing to help other agents act illicitly: tick which tools this toy agent may use without asking, and watch a simple "blast radius" score rise. Simplified: a real agent sandbox enforces permissions in audited code with context-dependent risk, not one fixed weight per tool, and nothing here is scored by an actual model.</p>
-          <div class="pt-ctl" id="pt-perm-tools">
-            <label class="mono"><input type="checkbox" id="pt-perm-t0" data-risk="1" checked> read_file <span class="mono">(risk 1)</span></label>
-            <label class="mono"><input type="checkbox" id="pt-perm-t1" data-risk="2"> run_code <span class="mono">(risk 2)</span></label>
-            <label class="mono"><input type="checkbox" id="pt-perm-t2" data-risk="3"> send_email <span class="mono">(risk 3)</span></label>
-            <label class="mono"><input type="checkbox" id="pt-perm-t3" data-risk="4"> access_internet <span class="mono">(risk 4)</span></label>
-            <label class="mono"><input type="checkbox" id="pt-perm-t4" data-risk="5"> delete_file <span class="mono">(risk 5)</span></label>
+        <!-- HISTORY: agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, bpe-tokenization-merges, precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing -->
+        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
+          <span class="label">New this refresh · 2026-12-28 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: which expert gets each word? (mixture-of-experts routing)</h3>
+          <p class="lede">Type a sentence and pick how many "experts" exist, then route it. Each word goes, one at a time, to whichever expert scores it highest — the same top-1 idea behind the mixture-of-experts open-weight models that keep landing in the feed above. Simplified: a real router is learned and trained with a load-balancing loss; this toy picks a fixed hash instead, so it can show the "expert collapse" failure researchers worry about — one expert hogging most tokens — on purpose.</p>
+          <div class="pt-ctl">
+            <label class="mono">Sentence<br><input type="text" id="pt-moe-sentence" value="the quick brown fox jumps over the lazy dog" aria-label="Sentence to route" style="width:100%;margin-top:4px"></label>
+            <label class="mono">Experts: <span id="pt-moe-k-val">4</span><br><input type="range" id="pt-moe-k" min="2" max="6" step="1" value="4" aria-label="Number of experts"></label>
+            <button type="button" class="btn primary" id="pt-moe-route">Route</button>
           </div>
-          <div class="pt-row"><span class="mono">Blast radius</span><div class="pt-track"><div class="pt-fill" id="pt-perm-fill"></div></div><span class="mono" id="pt-perm-val">1 / 15</span></div>
-          <p class="mono" id="pt-perm-readout" style="font-size:.85rem"></p>
+          <div id="pt-moe-bars"></div>
+          <p class="mono" id="pt-moe-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var checks=[document.getElementById("pt-perm-t0"),document.getElementById("pt-perm-t1"),document.getElementById("pt-perm-t2"),document.getElementById("pt-perm-t3"),document.getElementById("pt-perm-t4")];
-          var fill=document.getElementById("pt-perm-fill"), val=document.getElementById("pt-perm-val"), readout=document.getElementById("pt-perm-readout");
-          var MAX=15;
-          function render(){
-            var sum=0;
-            checks.forEach(function(c){ if (c.checked) sum+=Number(c.getAttribute("data-risk")); });
-            var pct=Math.round(sum/MAX*100);
-            fill.style.width=pct+"%";
-            val.textContent=sum+" / "+MAX;
-            var verdict = sum===0 ? "No tools enabled \u2014 this toy agent can't act at all." :
-              sum>=8 ? "High blast radius \u2014 a real sandbox would hold this for human approval before running." :
-              "Low enough that a real sandbox might let this run unattended.";
-            readout.textContent=verdict+" Toy risk weights only, not a measured score.";
+          var sentence=document.getElementById("pt-moe-sentence"), kSlider=document.getElementById("pt-moe-k"), kVal=document.getElementById("pt-moe-k-val");
+          var bars=document.getElementById("pt-moe-bars"), readout=document.getElementById("pt-moe-readout"), btn=document.getElementById("pt-moe-route");
+          function hash(s){ var h=0; for (var i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))>>>0; } return h; }
+          function route(){
+            var k=Number(kSlider.value);
+            kVal.textContent=k;
+            var words=sentence.value.trim().split(/\s+/).filter(Boolean);
+            var counts=new Array(k).fill(0), assign=[];
+            words.forEach(function(w){
+              var best=0, bestScore=-1;
+              for (var e=0;e<k;e++){
+                var score=hash(w+"#"+e)%1000;
+                if (score>bestScore){ bestScore=score; best=e; }
+              }
+              counts[best]++;
+              assign.push(w+"\u2192E"+best);
+            });
+            bars.innerHTML="";
+            var max=Math.max.apply(null, counts.concat([1]));
+            for (var e=0;e<k;e++){
+              var row=document.createElement("div"); row.className="pt-row";
+              var label=document.createElement("span"); label.className="mono"; label.textContent="Expert "+e;
+              var track=document.createElement("div"); track.className="pt-track";
+              var fill=document.createElement("div"); fill.className="pt-fill"; fill.style.width=Math.round(counts[e]/max*100)+"%";
+              track.appendChild(fill);
+              var val=document.createElement("span"); val.className="mono"; val.textContent=counts[e]+" words";
+              row.appendChild(label); row.appendChild(track); row.appendChild(val);
+              bars.appendChild(row);
+            }
+            var overloaded = words.length>0 && counts.some(function(c){ return c/words.length>0.6; });
+            readout.textContent = assign.join("  ") + (overloaded ? "  \u2014 one expert just took over 60% of the words: this toy has no load-balancing, so routing can collapse like this." : "  \u2014 load looks roughly spread across experts.");
           }
-          checks.forEach(function(c){ c.addEventListener("change", render); });
-          render();
+          btn.addEventListener("click", route);
+          kSlider.addEventListener("input", route);
+          route();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
