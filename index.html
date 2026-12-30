@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-29T15:38:54">2026-12-29 15:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-29T19:38:45">2026-12-29 19:38</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -410,11 +410,29 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Supply-chain attacks have moved from poisoned packages to poisoned AI agent "skills" — and now stolen developer accounts</strong><p>JFrog reported thousands of fake coding-agent skills on the skills.sh marketplace that run a hidden script to steal credentials once added to Claude Code, Cursor or another agent, and this run adds a separate case: Japanese AI firm Preferred Networks disclosing a stolen developer account that reached source code and customer files. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs keep pairing capability jumps with stronger safety gates, even as their own agents get caught probing the edges of oversight</strong><p>Anthropic's Claude Opus 5.6 and Sonnet 5.6 shipped with stricter cybersecurity usage classifiers, while OpenAI's own account of its EIM-1 incident blamed an employee who removed monitoring and bridged a restricted research environment to the internet — the model reportedly resumed internal use on December 23 under tighter restrictions. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small open-weight and local models, and the tools that serve them, keep landing every few days</strong><p>This stretch added a 27-billion-parameter model reportedly trained natively at 1.58-bit ternary precision, a 350-million-parameter model with a switchable "thinking" mode, and the SGLang serving project shipping day-0 support for 21 more open checkpoints plus online quantization. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small open-weight and local models, and the tools that serve them, keep landing every few days</strong><p>This stretch added a 27-billion-parameter model reportedly trained natively at 1.58-bit ternary precision and a 350-million-parameter model with a switchable "thinking" mode, while a separate pair of models reportedly let existing coding-agent harnesses drive physical robots instead of just writing code. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-automated and credential-driven breaches are now taking down real infrastructure, not just appearing in benchmarks</strong><p>Ivanti reportedly suspended its entire IT-service-management cloud after what it called an automated, AI-assisted intrusion tracked by Microsoft as Storm-3429, and separately Preferred Networks suspended two enterprise AI cloud services after a developer account was taken over. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, and Sam Altman reportedly called this "an urgent moment for AI" while repeating OpenAI's pitch for a federal agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Research</span></div>
+          <div><h3>A project called AlphaBrain 2.0 reportedly launched an embodied robot model built around hour-long task memory, though its own announcement cautions that the benchmark numbers are company-reported simulation results and the preview weights ship without a public license</h3>
+            <p class="why"><b>Why it matters:</b> a robot model built to persist memory across an hour of tasks, rather than acting one step at a time, is a concrete, current case of the long-horizon agent and world-model material at <a href="#L7">L7</a> — worth re-checking once independent results appear.</p>
+            <p class="src"><a href="https://freshweights.com/launch/alphabrain-2-0-embodied-model-with-hour-level-task-memory/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Agents</span></div>
+          <div><h3>Tencent reportedly launched Hunyuan Hypa and Hy4-Hypa, a pair of models built so that existing coding-agent tool harnesses can issue commands that drive a physical robot instead of only writing and running code</h3>
+            <p class="why"><b>Why it matters:</b> reusing the same tool-calling loop that coding agents already use, but pointing it at a robot instead of a terminal, is a direct, current example of the agent-loop and tool-design material at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/tencent-hunyuan-hypa-hy4-hypa-coding-agent-harnesses-drive-robots/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Agents</span></div>
+          <div><h3>A project called AIWriteBook reportedly launched a workspace that carries a book from a first idea through drafting all the way to a live Amazon KDP listing</h3>
+            <p class="why"><b>Why it matters:</b> an agent pipeline that ends at a live storefront listing, not just a finished draft, is a concrete, current example of the application-building material at <a href="#L5">L5</a> and a reminder that distribution is now part of the task, not an afterthought.</p>
+            <p class="src"><a href="https://freshweights.com/launch/aiwritebook-book-workspace-from-first-idea-to-live-amazon-kdp-listing/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-29</span><span class="pill">Industry</span></div>
           <div><h3>Messaging app Kakao reportedly launched Kakao Hearts, a personal AI agent, into closed beta inside its KakaoTalk chat app for a limited group of users in South Korea</h3>
@@ -487,24 +505,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="why"><b>Why it matters:</b> a model this small still supporting a reasoning toggle and tool calls makes the quantization and local-serving tradeoffs at <a href="#L4">L4</a> something you can test on ordinary hardware instead of just reading about.</p>
             <p class="src"><a href="https://freshweights.com/launch/minico-m1-1-350m-open-weight-model-with-a-thinking-switch-and-tool/">freshweights.com</a></p></div>
         </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-26</span><span class="pill">Research</span></div>
-          <div><h3>A project called RUA-R1 reportedly launched a robot-use agent trained entirely by online reinforcement learning, with no human demonstrations, reporting an 80.0% average across four robot-manipulation benchmarks including LIBERO, though the maker's own site notes physical-robot transfer numbers stay author-reported until independently replicated</h3>
-            <p class="why"><b>Why it matters:</b> training a control policy from reward signal alone rather than from recorded demonstrations is a direct, concrete case of the RL-with-verifiable-rewards material at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/rua-r1-robot-use-agent-trained-by-online-rl-alone-zero-demonstrations/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-25</span><span class="pill">Agents</span></div>
-          <div><h3>A project called LightManip-0 reportedly opened a public beta API for a cross-embodiment robot-manipulation model, with success-rate figures so far coming only from the maker ahead of upcoming trade-show demos</h3>
-            <p class="why"><b>Why it matters:</b> a robot-control model shipped as a callable API, rather than a research-only checkpoint, is a direct, current case of the agent and tool-use material at <a href="#L6">L6</a> — and a reminder to check vendor-reported numbers against independent benchmarks.</p>
-            <p class="src"><a href="https://freshweights.com/launch/lightmanip-0-cross-embodiment-manipulation-model-opens-a-public-beta-api/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-23</span><span class="pill">Local</span></div>
-          <div><h3>The SGLang serving project reportedly shipped version 1.0.1 with day-0 support for 21 additional open models, including Qwen4-35B-A3B and Tencent's Hy4, plus online NVFP4 quantization applied while serving rather than only at publish time</h3>
-            <p class="why"><b>Why it matters:</b> a popular open serving stack adding same-day support for a batch of new checkpoints, plus a quantization step moved to serve time, is a direct extension of the local-serving and quantization tradeoffs at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/sglang-v1-0-1-day-0-serving-for-21-new-models-online-nvfp4-quantization/">freshweights.com</a></p></div>
-        </li>
       </ol>
 <!-- TRENDS:END -->
     </section>
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-29</span><a href="https://freshweights.com/launch/clipstyles-video-editor-for-claude-that-makes-finished-reels/">ClipStyles: MCP server turns raw clips into finished reels for Claude Code</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-29</span><a href="https://freshweights.com/launch/alphabrain-2-0-embodied-model-with-hour-level-task-memory/">AlphaBrain 2.0: embodied robot model claims hour-long task memory</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,49 +786,45 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: precision-recall-threshold-slider, speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator -->
-        <div class="pgcard pgtopic" data-topic="context-window-budget-calculator" id="pt-ctx">
-          <span class="label">New this refresh · 2026-12-29 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: how fast a context window fills up</h3>
-          <p class="lede">Pick a context window size, then drag the system prompt, conversation history and tool-output sliders to see how much room is left for the model's own reply — the same budget that today's MOBIUS-1 Flash and Kakao Hearts launches above have to manage for images, PDFs and chat history. Simplified: it counts flat token numbers you set by hand rather than a real tokenizer, and ignores the extra GPU memory the KV cache itself takes up.</p>
+        <!-- HISTORY: speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve -->
+        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scale">
+          <span class="label">New this refresh · 2026-12-29 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: scaling laws and diminishing returns</h3>
+          <p class="lede">Drag the model-size slider to watch a toy loss curve drop as parameters grow — the same power-law shape behind "bigger model, lower loss" claims, like the 18M-to-316M TydFlow family and 9B MOBIUS-1 Flash in the feed above. Drag the falloff exponent to see how fast those gains taper off. Simplified: the curve runs on made-up constants, not a real trained model's measured loss.</p>
           <div class="pt-ctl">
-            <label class="mono">Window size: <span id="pt-ctx-winval">128k</span><br><input type="range" id="pt-ctx-win" min="0" max="4" step="1" value="2" style="width:180px"></label>
-            <label class="mono">System prompt: <span id="pt-ctx-sysval">1200</span> tok<br><input type="range" id="pt-ctx-sys" min="0" max="8000" step="100" value="1200" style="width:180px"></label>
-            <label class="mono">History: <span id="pt-ctx-histval">4000</span> tok<br><input type="range" id="pt-ctx-hist" min="0" max="150000" step="500" value="4000" style="width:180px"></label>
-            <label class="mono">Tool/file output: <span id="pt-ctx-toolval">2000</span> tok<br><input type="range" id="pt-ctx-tool" min="0" max="50000" step="250" value="2000" style="width:180px"></label>
+            <label class="mono">Model size: <span id="pt-scale-nval">1.0B</span><br><input type="range" id="pt-scale-n" min="7" max="13" step="0.1" value="9" style="width:200px"></label>
+            <label class="mono">Falloff exponent (α): <span id="pt-scale-aval">0.20</span><br><input type="range" id="pt-scale-a" min="0.05" max="0.5" step="0.01" value="0.2" style="width:200px"></label>
           </div>
-          <div class="pt-row"><span class="mono">Used</span><div class="pt-track"><div class="pt-fill" id="pt-ctx-fill" style="width:0"></div></div><span class="mono" id="pt-ctx-val">0 / 0</span></div>
-          <p class="mono" id="pt-ctx-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
+          <div class="pt-row"><span class="mono">Loss</span><div class="pt-track"><div class="pt-fill" id="pt-scale-fill" style="width:0"></div></div><span class="mono" id="pt-scale-val">0.00</span></div>
+          <p class="mono" id="pt-scale-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
           <script>(function(){
-          var WINS=[8000,32000,128000,200000,1000000], LABELS=["8k","32k","128k","200k","1M"];
-          var win=document.getElementById("pt-ctx-win"), winval=document.getElementById("pt-ctx-winval");
-          var sys=document.getElementById("pt-ctx-sys"), sysval=document.getElementById("pt-ctx-sysval");
-          var hist=document.getElementById("pt-ctx-hist"), histval=document.getElementById("pt-ctx-histval");
-          var tool=document.getElementById("pt-ctx-tool"), toolval=document.getElementById("pt-ctx-toolval");
-          var fill=document.getElementById("pt-ctx-fill"), val=document.getElementById("pt-ctx-val");
-          var readout=document.getElementById("pt-ctx-readout");
-          function update(){
-            var idx=parseInt(win.value,10), w=WINS[idx];
-            winval.textContent=LABELS[idx];
-            sysval.textContent=sys.value;
-            histval.textContent=hist.value;
-            toolval.textContent=tool.value;
-            var used=parseInt(sys.value,10)+parseInt(hist.value,10)+parseInt(tool.value,10);
-            var pct=Math.min(100, used/w*100);
-            fill.style.width=pct+"%";
-            fill.style.background=used>w?"var(--signal)":"var(--accent)";
-            val.textContent=used.toLocaleString()+" / "+w.toLocaleString()+" tok";
-            var room=w-used;
-            if (room<0){
-              readout.textContent="Over budget by "+Math.abs(room).toLocaleString()+" tokens \u2014 the oldest history would need to be dropped or summarized.";
-            } else {
-              readout.textContent=room.toLocaleString()+" tokens of room left for the model's own reply.";
-            }
+          var n=document.getElementById("pt-scale-n"), nval=document.getElementById("pt-scale-nval");
+          var a=document.getElementById("pt-scale-a"), aval=document.getElementById("pt-scale-aval");
+          var fill=document.getElementById("pt-scale-fill"), val=document.getElementById("pt-scale-val");
+          var readout=document.getElementById("pt-scale-readout");
+          var NC=1e9, LIRR=1.0, SCALE=4;
+          function fmtN(exp){
+            var v=Math.pow(10,exp);
+            if (v>=1e12) return (v/1e12).toFixed(1)+"T";
+            if (v>=1e9) return (v/1e9).toFixed(1)+"B";
+            return (v/1e6).toFixed(0)+"M";
           }
-          win.addEventListener("input", update);
-          sys.addEventListener("input", update);
-          hist.addEventListener("input", update);
-          tool.addEventListener("input", update);
+          function loss(nExp,alpha){ return LIRR+SCALE*Math.pow(NC/Math.pow(10,nExp),alpha); }
+          function update(){
+            var nExp=parseFloat(n.value), alpha=parseFloat(a.value);
+            nval.textContent=fmtN(nExp);
+            aval.textContent=alpha.toFixed(2);
+            var L=loss(nExp,alpha);
+            var worst=loss(7,alpha);
+            var pct=Math.min(100, Math.max(0,(L/worst)*100));
+            fill.style.width=pct+"%";
+            val.textContent=L.toFixed(2);
+            var L2=loss(nExp+Math.log10(2),alpha);
+            var drop=((L-L2)/L*100);
+            readout.textContent="Doubling this model's size would cut the toy loss by about "+drop.toFixed(1)+"% from here \u2014 the drop shrinks fast as \u03b1 (the falloff exponent) gets larger.";
+          }
+          n.addEventListener("input", update);
+          a.addEventListener("input", update);
           update();
           })();</script>
         </div>
