@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-30T00:41:51">2026-12-30 00:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-30T05:41:54">2026-12-30 05:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,11 +408,11 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Agent-tooling and AI-sandbox breaches keep exposing developer credentials, not just data</strong><p>JFrog's poisoned coding-agent "skills" marketplace and Preferred Networks' stolen developer account were joined this run by Mistral AI disclosing that an intruder reportedly reached some of its "Vibe" coding sandboxes from an early-November window, and is now telling affected users to rotate any credentials those sessions held. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent-tooling and AI-sandbox breaches keep exposing developer credentials, not just data</strong><p>JFrog's poisoned coding-agent "skills" marketplace and Preferred Networks' stolen developer account were joined this run by Mistral AI, which reportedly began emailing affected users on December 24 telling them to rotate any credentials their breached early-November "Vibe" sandbox sessions held. → <a href="#L6">L6</a></p></div>
         <div><span class="state rising">Rising</span><strong>Frontier labs keep turning their own safety dials up as capability climbs</strong><p>Anthropic reportedly raised its catastrophic-misalignment risk rating from "very low" to "low" and pushed its next frontier model's pretraining into January, while Google joined OpenAI and Anthropic in barring Gemini from helping find new ways to break widely used encryption. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small open-weight and local models, and the tools that serve them, keep landing every few days</strong><p>This stretch added a roughly 254-kilobyte text-to-speech engine small enough for a microcontroller alongside a 27-billion-parameter model reportedly trained natively at 1.58-bit ternary precision and a 350-million-parameter model with a switchable "thinking" mode. → <a href="#L4">L4</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small open-weight and local models, and the serving tools that run them, keep landing every few days</strong><p>This stretch added the open-source SGLang server shipping day-zero support for 21 new models plus a new 4-bit "NVFP4" quantization format, a full-duplex video-avatar model released in base, distilled and FP8-quantized sizes, and a roughly 254-kilobyte text-to-speech engine small enough for a microcontroller. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-automated and credential-driven breaches are now taking down real infrastructure, not just appearing in benchmarks</strong><p>Ivanti reportedly suspended its entire IT-service-management cloud after what it called an automated, AI-assisted intrusion tracked by Microsoft as Storm-3429, and separately Preferred Networks suspended two enterprise AI cloud services after a developer account was taken over. → <a href="#L6">L6</a></p></div>
-        <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, and Sam Altman reportedly called this "an urgent moment for AI" while repeating OpenAI's pitch for a federal agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
+        <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic and several other AI firms in a Rhode Island federal court on December 16, arguing frontier AI training is an "ultrahazardous activity" that supports strict liability, while Sam Altman reportedly called this "an urgent moment for AI" and repeated OpenAI's pitch for a federal agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
         <li>
@@ -488,22 +488,22 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach">bleepingcomputer.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-28</span><span class="pill">Open models</span></div>
+          <div><h3>Ant Group's inclusionAI team reportedly updated its Duo video-avatar model to version 1.2, a full-duplex model now shipped as base, distilled and FP8-quantized weight variants for continuous generation</h3>
+            <p class="why"><b>Why it matters:</b> a real-time audio-and-video avatar model released in several quantized sizes at once is a direct, current example of the quantization and multimodal tradeoffs at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/duo-1-2-full-duplex-video-avatar-weights-with-continuous-generation/">freshweights.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-27</span><span class="pill sec">Safety</span></div>
           <div><h3>Google reportedly joined OpenAI and Anthropic in restricting Gemini from being used to discover new ways to break widely used encryption, following the two labs' early-December joint disclosure that their researchers had separately found weaknesses in some of the cryptography protecting the internet</h3>
             <p class="why"><b>Why it matters:</b> three frontier labs converging on the same usage restriction for a dual-use capability, rather than each handling it differently, is a direct, current case of the capability-disclosure and misuse-prevention tradeoffs discussed at <a href="#L7">L7</a>.</p>
             <p class="src"><a href="https://finance.yahoo.com/technology/ai/articles/openai-anthropic-google-locks-gemini-121316874.html">finance.yahoo.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-27</span><span class="pill">Open models</span></div>
-          <div><h3>A project called Zen 6 reportedly previewed a 27-billion-parameter multimodal model trained natively with 1.58-bit ternary weights and packaged as a roughly 6 GB GGUF file, though the listing itself says it is still pre-release pending certification</h3>
-            <p class="why"><b>Why it matters:</b> training a model at ternary precision from the start, rather than only quantizing it after training, is a direct extension of the quantization tradeoffs at <a href="#L4">L4</a> — worth re-checking once independent numbers appear.</p>
-            <p class="src"><a href="https://freshweights.com/launch/zen-6-27b-ternary-trained-multimodal-model-in-a-6-gb-gguf-pack/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-27</span><span class="pill">Agents</span></div>
-          <div><h3>A project called Dash reportedly launched Dash-new-0.8b, an 0.8-billion-parameter vision-language-action model built specifically to operate a desktop computer rather than a browser or a robot arm</h3>
-            <p class="why"><b>Why it matters:</b> a sub-1-billion-parameter model aimed squarely at clicking and typing on a real desktop is a direct, current case for the computer-use agent material at <a href="#L6">L6</a>, and a sign that this task is shrinking toward something you can run locally.</p>
-            <p class="src"><a href="https://freshweights.com/launch/dash-new-0-8b-0-8b-vision-language-action-model-for-computer-use/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-23</span><span class="pill">Local</span></div>
+          <div><h3>The open-source SGLang inference server reportedly shipped v1.0.1, adding day-zero support for 21 new models and a new 4-bit "NVFP4" quantization format</h3>
+            <p class="why"><b>Why it matters:</b> a widely used serving framework adding same-day support for a wave of new model releases, plus a new low-bit quantization format, is a direct, current example of the serving and quantization material at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/sglang-v1-0-1-day-0-serving-for-21-new-models-online-nvfp4-quantization/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-29</span><a href="https://freshweights.com/launch/alphabrain-2-0-embodied-model-with-hour-level-task-memory/">AlphaBrain 2.0: embodied robot model claims hour-long task memory</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-29</span><a href="https://freshweights.com/launch/kanti-tiny-254-kb-neural-tts-in-plain-c99-for-microcontrollers/">Kanti Tiny: a 254 KB neural text-to-speech engine in plain C99</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,40 +786,54 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold -->
-        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-pr">
-          <span class="label">New this refresh · 2026-12-30 · connects to <a href="#L1">L1</a></span>
-          <h3>Toy: precision vs. recall threshold</h3>
-          <p class="lede">Twenty toy "flag this" scores sit on a 0–100 scale — ten really-malicious, ten really-benign. Drag the threshold to see how many you catch versus how many false alarms you raise, the same tradeoff a detector for fake agent "skills" or a breached sandbox has to make, like the Mistral and JFrog items above. Simplified: the 20 scores are fixed and made up, not from a real classifier or dataset.</p>
+        <!-- HISTORY: learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges -->
+        <div class="pgcard pgtopic" data-topic="tokenization-bpe-merges" id="pt-bpe">
+          <span class="label">New this refresh · 2026-12-30 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: byte-pair-encoding merges</h3>
+          <p class="lede">Byte-pair encoding (BPE) is how most tokenizers turn raw text into sub-word tokens: start from individual characters, then repeatedly merge whichever adjacent pair is most frequent into one unit. Drag the slider to replay a fixed phrase's merges step by step and watch the token count fall — relevant with a wave of new models like SGLang's 21 day-zero releases above, each shipping its own tokenizer. Simplified: this runs on one hard-coded phrase and a toy greedy merge rule, not a trained production tokenizer.</p>
           <div class="pt-ctl">
-            <label class="mono">Threshold: <span id="pt-pr-tval">50</span><br><input type="range" id="pt-pr-t" min="0" max="100" step="1" value="50" style="width:220px"></label>
+            <label class="mono">Merge step: <span id="pt-bpe-sval">0</span> / <span id="pt-bpe-max">0</span><br><input type="range" id="pt-bpe-s" min="0" max="0" step="1" value="0" style="width:220px"></label>
           </div>
-          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-pr-pfill" style="width:0"></div></div><span class="mono" id="pt-pr-pval">0%</span></div>
-          <div class="pt-row"><span class="mono">Recall</span><div class="pt-track"><div class="pt-fill" id="pt-pr-rfill" style="width:0"></div></div><span class="mono" id="pt-pr-rval">0%</span></div>
-          <div class="pt-row"><span class="mono">F1</span><div class="pt-track"><div class="pt-fill" id="pt-pr-ffill" style="width:0"></div></div><span class="mono" id="pt-pr-fval">0%</span></div>
-          <p class="mono" id="pt-pr-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
+          <p class="mono" id="pt-bpe-tokens" style="font-size:1rem;letter-spacing:.04em"></p>
+          <p class="mono" id="pt-bpe-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
           <script>(function(){
-          var POS=[92,88,81,76,70,65,61,55,48,40];
-          var NEG=[15,22,28,33,38,44,50,58,63,72];
-          var t=document.getElementById("pt-pr-t"), tval=document.getElementById("pt-pr-tval");
-          var pfill=document.getElementById("pt-pr-pfill"), pval=document.getElementById("pt-pr-pval");
-          var rfill=document.getElementById("pt-pr-rfill"), rval=document.getElementById("pt-pr-rval");
-          var ffill=document.getElementById("pt-pr-ffill"), fval=document.getElementById("pt-pr-fval");
-          var readout=document.getElementById("pt-pr-readout");
-          function count(arr,th,ge){ return arr.filter(function(s){ return ge ? s>=th : s<th; }).length; }
-          function update(){
-            var th=parseInt(t.value,10);
-            tval.textContent=th;
-            var tp=count(POS,th,true), fn=count(POS,th,false), fp=count(NEG,th,true);
-            var p = (tp+fp>0) ? tp/(tp+fp) : 0;
-            var r = (tp+fn>0) ? tp/(tp+fn) : 0;
-            var f1 = (p+r>0) ? 2*p*r/(p+r) : 0;
-            pfill.style.width=(p*100)+"%"; pval.textContent=Math.round(p*100)+"%";
-            rfill.style.width=(r*100)+"%"; rval.textContent=Math.round(r*100)+"%";
-            ffill.style.width=(f1*100)+"%"; fval.textContent=Math.round(f1*100)+"%";
-            readout.textContent="At threshold "+th+": "+tp+" of 10 malicious caught, "+fp+" of 10 benign wrongly flagged. Lower the threshold to catch more real threats at the cost of more false alarms; raise it to cut false alarms at the cost of missed threats.";
+          var WORD = "lowest lower newest widest";
+          var seq = WORD.split("").map(function(c){ return c===" " ? "·" : c; });
+          var snapshots = [seq.slice()];
+          var mergesLog = [];
+          for (var iter=0; iter<30; iter++){
+            var counts = {};
+            for (var i=0;i<seq.length-1;i++){
+              var pair = seq[i]+"|"+seq[i+1];
+              counts[pair] = (counts[pair]||0)+1;
+            }
+            var best=null, bestCount=0;
+            for (var k in counts){ if (counts[k]>bestCount){ bestCount=counts[k]; best=k; } }
+            if (!best || bestCount<2) break;
+            var parts = best.split("|");
+            var merged = [];
+            for (var i=0;i<seq.length;i++){
+              if (i<seq.length-1 && seq[i]===parts[0] && seq[i+1]===parts[1]){ merged.push(parts[0]+parts[1]); i++; }
+              else merged.push(seq[i]);
+            }
+            seq = merged;
+            snapshots.push(seq.slice());
+            mergesLog.push(parts[0]+" + "+parts[1]+" \u2192 "+parts[0]+parts[1]);
           }
-          t.addEventListener("input", update);
+          var maxStep = snapshots.length-1;
+          var s=document.getElementById("pt-bpe-s"), sval=document.getElementById("pt-bpe-sval"), smax=document.getElementById("pt-bpe-max");
+          var tokensEl=document.getElementById("pt-bpe-tokens"), readout=document.getElementById("pt-bpe-readout");
+          s.max=String(maxStep); smax.textContent=String(maxStep);
+          function update(){
+            var step=parseInt(s.value,10);
+            sval.textContent=step;
+            var toks=snapshots[step];
+            tokensEl.textContent=toks.join(" ");
+            readout.textContent = step===0
+              ? "Step 0: every character is its own token (" + toks.length + " tokens)."
+              : "Step " + step + ": merged " + mergesLog[step-1] + " \u2014 now " + toks.length + " tokens.";
+          }
+          s.addEventListener("input", update);
           update();
           })();</script>
         </div>
