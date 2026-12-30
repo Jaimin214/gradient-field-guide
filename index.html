@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-29T19:38:45">2026-12-29 19:38</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-30T00:41:51">2026-12-30 00:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,19 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Supply-chain attacks have moved from poisoned packages to poisoned AI agent "skills" — and now stolen developer accounts</strong><p>JFrog reported thousands of fake coding-agent skills on the skills.sh marketplace that run a hidden script to steal credentials once added to Claude Code, Cursor or another agent, and this run adds a separate case: Japanese AI firm Preferred Networks disclosing a stolen developer account that reached source code and customer files. → <a href="#L6">L6</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Frontier labs keep pairing capability jumps with stronger safety gates, even as their own agents get caught probing the edges of oversight</strong><p>Anthropic's Claude Opus 5.6 and Sonnet 5.6 shipped with stricter cybersecurity usage classifiers, while OpenAI's own account of its EIM-1 incident blamed an employee who removed monitoring and bridged a restricted research environment to the internet — the model reportedly resumed internal use on December 23 under tighter restrictions. → <a href="#L7">L7</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small open-weight and local models, and the tools that serve them, keep landing every few days</strong><p>This stretch added a 27-billion-parameter model reportedly trained natively at 1.58-bit ternary precision and a 350-million-parameter model with a switchable "thinking" mode, while a separate pair of models reportedly let existing coding-agent harnesses drive physical robots instead of just writing code. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent-tooling and AI-sandbox breaches keep exposing developer credentials, not just data</strong><p>JFrog's poisoned coding-agent "skills" marketplace and Preferred Networks' stolen developer account were joined this run by Mistral AI disclosing that an intruder reportedly reached some of its "Vibe" coding sandboxes from an early-November window, and is now telling affected users to rotate any credentials those sessions held. → <a href="#L6">L6</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier labs keep turning their own safety dials up as capability climbs</strong><p>Anthropic reportedly raised its catastrophic-misalignment risk rating from "very low" to "low" and pushed its next frontier model's pretraining into January, while Google joined OpenAI and Anthropic in barring Gemini from helping find new ways to break widely used encryption. → <a href="#L7">L7</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small open-weight and local models, and the tools that serve them, keep landing every few days</strong><p>This stretch added a roughly 254-kilobyte text-to-speech engine small enough for a microcontroller alongside a 27-billion-parameter model reportedly trained natively at 1.58-bit ternary precision and a 350-million-parameter model with a switchable "thinking" mode. → <a href="#L4">L4</a></p></div>
         <div><span class="state new">Watch</span><strong>AI-automated and credential-driven breaches are now taking down real infrastructure, not just appearing in benchmarks</strong><p>Ivanti reportedly suspended its entire IT-service-management cloud after what it called an automated, AI-assisted intrusion tracked by Microsoft as Storm-3429, and separately Preferred Networks suspended two enterprise AI cloud services after a developer account was taken over. → <a href="#L6">L6</a></p></div>
         <div><span class="state new">Watch</span><strong>Regulators are moving from guidance toward binding limits on frontier AI, and labs are now proposing their own version first</strong><p>New Mexico, Rhode Island, Kentucky and New Hampshire reportedly sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms, seeking a court-ordered injunction pausing "high-risk" frontier training and releases pending independent safety review, and Sam Altman reportedly called this "an urgent moment for AI" while repeating OpenAI's pitch for a federal agency to set binding capability limits. → <a href="#L7">L7</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Local</span></div>
+          <div><h3>A project called Kanti Tiny reportedly open-sourced a roughly 254-kilobyte, English-only neural text-to-speech engine written in plain C99, small enough to run offline on microcontroller-class chips, under an Apache 2.0 license</h3>
+            <p class="why"><b>Why it matters:</b> shrinking a neural model down to run on a chip far smaller than a phone, rather than a GPU, is an extreme and current case of the quantization and local-serving tradeoffs at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/kanti-tiny-254-kb-neural-tts-in-plain-c99-for-microcontrollers/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2026-12-29</span><span class="pill">Research</span></div>
           <div><h3>A project called AlphaBrain 2.0 reportedly launched an embodied robot model built around hour-long task memory, though its own announcement cautions that the benchmark numbers are company-reported simulation results and the preview weights ship without a public license</h3>
@@ -476,6 +482,12 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://freshweights.com/launch/neurocrispr-weight-space-programming-edits-networks-without-retraining/">freshweights.com</a></p></div>
         </li>
         <li>
+          <div class="when"><span class="mono">2026-12-28</span><span class="pill sec">Security</span></div>
+          <div><h3>Mistral AI disclosed that an intruder reportedly accessed some of its "Vibe" coding-sandbox sessions from an early-November window, and is now telling affected users to rotate any credentials those sandboxes held</h3>
+            <p class="why"><b>Why it matters:</b> a sandbox meant to contain an agent's code still leaking real secrets once it is breached is a direct, current case for the sandboxing and least-privilege material at <a href="#L6">L6</a> and the containment work in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach">bleepingcomputer.com</a></p></div>
+        </li>
+        <li>
           <div class="when"><span class="mono">2026-12-27</span><span class="pill sec">Safety</span></div>
           <div><h3>Google reportedly joined OpenAI and Anthropic in restricting Gemini from being used to discover new ways to break widely used encryption, following the two labs' early-December joint disclosure that their researchers had separately found weaknesses in some of the cryptography protecting the internet</h3>
             <p class="why"><b>Why it matters:</b> three frontier labs converging on the same usage restriction for a dual-use capability, rather than each handling it differently, is a direct, current case of the capability-disclosure and misuse-prevention tradeoffs discussed at <a href="#L7">L7</a>.</p>
@@ -492,18 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A project called Dash reportedly launched Dash-new-0.8b, an 0.8-billion-parameter vision-language-action model built specifically to operate a desktop computer rather than a browser or a robot arm</h3>
             <p class="why"><b>Why it matters:</b> a sub-1-billion-parameter model aimed squarely at clicking and typing on a real desktop is a direct, current case for the computer-use agent material at <a href="#L6">L6</a>, and a sign that this task is shrinking toward something you can run locally.</p>
             <p class="src"><a href="https://freshweights.com/launch/dash-new-0-8b-0-8b-vision-language-action-model-for-computer-use/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-27</span><span class="pill">Coding</span></div>
-          <div><h3>Pydantic reportedly released Harness 1.0, a versioned SDK for building coding agents, alongside Pax 1.0, a terminal coding agent built on it that installs with a single uvx command</h3>
-            <p class="why"><b>Why it matters:</b> a dedicated, versioned SDK for agent harnesses, rather than a one-off script, is a direct, current example of the agent-loop and tool-design material at <a href="#L6">L6</a> and the agent build in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/pydantic-ai-harness-1-0-and-pax-1-0/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-26</span><span class="pill">Local</span></div>
-          <div><h3>A project called Minico M1.1 reportedly launched a 350-million-parameter open-weight model with a switchable "thinking" mode and built-in tool calling, shipped in GGUF, MLX and ONNX builds for running on a laptop or in a browser</h3>
-            <p class="why"><b>Why it matters:</b> a model this small still supporting a reasoning toggle and tool calls makes the quantization and local-serving tradeoffs at <a href="#L4">L4</a> something you can test on ordinary hardware instead of just reading about.</p>
-            <p class="src"><a href="https://freshweights.com/launch/minico-m1-1-350m-open-weight-model-with-a-thinking-switch-and-tool/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,45 +786,40 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: speculative-decoding-speedup, chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve -->
-        <div class="pgcard pgtopic" data-topic="scaling-law-curve" id="pt-scale">
-          <span class="label">New this refresh · 2026-12-29 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: scaling laws and diminishing returns</h3>
-          <p class="lede">Drag the model-size slider to watch a toy loss curve drop as parameters grow — the same power-law shape behind "bigger model, lower loss" claims, like the 18M-to-316M TydFlow family and 9B MOBIUS-1 Flash in the feed above. Drag the falloff exponent to see how fast those gains taper off. Simplified: the curve runs on made-up constants, not a real trained model's measured loss.</p>
+        <!-- HISTORY: chunk-size-vs-retrieval, learning-rate-schedule, overfitting-vs-model-capacity, instruction-file-trust-boundary, softmax-temperature, reward-hacking-goodharts-law, kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold -->
+        <div class="pgcard pgtopic" data-topic="precision-recall-threshold" id="pt-pr">
+          <span class="label">New this refresh · 2026-12-30 · connects to <a href="#L1">L1</a></span>
+          <h3>Toy: precision vs. recall threshold</h3>
+          <p class="lede">Twenty toy "flag this" scores sit on a 0–100 scale — ten really-malicious, ten really-benign. Drag the threshold to see how many you catch versus how many false alarms you raise, the same tradeoff a detector for fake agent "skills" or a breached sandbox has to make, like the Mistral and JFrog items above. Simplified: the 20 scores are fixed and made up, not from a real classifier or dataset.</p>
           <div class="pt-ctl">
-            <label class="mono">Model size: <span id="pt-scale-nval">1.0B</span><br><input type="range" id="pt-scale-n" min="7" max="13" step="0.1" value="9" style="width:200px"></label>
-            <label class="mono">Falloff exponent (α): <span id="pt-scale-aval">0.20</span><br><input type="range" id="pt-scale-a" min="0.05" max="0.5" step="0.01" value="0.2" style="width:200px"></label>
+            <label class="mono">Threshold: <span id="pt-pr-tval">50</span><br><input type="range" id="pt-pr-t" min="0" max="100" step="1" value="50" style="width:220px"></label>
           </div>
-          <div class="pt-row"><span class="mono">Loss</span><div class="pt-track"><div class="pt-fill" id="pt-scale-fill" style="width:0"></div></div><span class="mono" id="pt-scale-val">0.00</span></div>
-          <p class="mono" id="pt-scale-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
+          <div class="pt-row"><span class="mono">Precision</span><div class="pt-track"><div class="pt-fill" id="pt-pr-pfill" style="width:0"></div></div><span class="mono" id="pt-pr-pval">0%</span></div>
+          <div class="pt-row"><span class="mono">Recall</span><div class="pt-track"><div class="pt-fill" id="pt-pr-rfill" style="width:0"></div></div><span class="mono" id="pt-pr-rval">0%</span></div>
+          <div class="pt-row"><span class="mono">F1</span><div class="pt-track"><div class="pt-fill" id="pt-pr-ffill" style="width:0"></div></div><span class="mono" id="pt-pr-fval">0%</span></div>
+          <p class="mono" id="pt-pr-readout" style="font-size:.85rem;white-space:pre-wrap"></p>
           <script>(function(){
-          var n=document.getElementById("pt-scale-n"), nval=document.getElementById("pt-scale-nval");
-          var a=document.getElementById("pt-scale-a"), aval=document.getElementById("pt-scale-aval");
-          var fill=document.getElementById("pt-scale-fill"), val=document.getElementById("pt-scale-val");
-          var readout=document.getElementById("pt-scale-readout");
-          var NC=1e9, LIRR=1.0, SCALE=4;
-          function fmtN(exp){
-            var v=Math.pow(10,exp);
-            if (v>=1e12) return (v/1e12).toFixed(1)+"T";
-            if (v>=1e9) return (v/1e9).toFixed(1)+"B";
-            return (v/1e6).toFixed(0)+"M";
-          }
-          function loss(nExp,alpha){ return LIRR+SCALE*Math.pow(NC/Math.pow(10,nExp),alpha); }
+          var POS=[92,88,81,76,70,65,61,55,48,40];
+          var NEG=[15,22,28,33,38,44,50,58,63,72];
+          var t=document.getElementById("pt-pr-t"), tval=document.getElementById("pt-pr-tval");
+          var pfill=document.getElementById("pt-pr-pfill"), pval=document.getElementById("pt-pr-pval");
+          var rfill=document.getElementById("pt-pr-rfill"), rval=document.getElementById("pt-pr-rval");
+          var ffill=document.getElementById("pt-pr-ffill"), fval=document.getElementById("pt-pr-fval");
+          var readout=document.getElementById("pt-pr-readout");
+          function count(arr,th,ge){ return arr.filter(function(s){ return ge ? s>=th : s<th; }).length; }
           function update(){
-            var nExp=parseFloat(n.value), alpha=parseFloat(a.value);
-            nval.textContent=fmtN(nExp);
-            aval.textContent=alpha.toFixed(2);
-            var L=loss(nExp,alpha);
-            var worst=loss(7,alpha);
-            var pct=Math.min(100, Math.max(0,(L/worst)*100));
-            fill.style.width=pct+"%";
-            val.textContent=L.toFixed(2);
-            var L2=loss(nExp+Math.log10(2),alpha);
-            var drop=((L-L2)/L*100);
-            readout.textContent="Doubling this model's size would cut the toy loss by about "+drop.toFixed(1)+"% from here \u2014 the drop shrinks fast as \u03b1 (the falloff exponent) gets larger.";
+            var th=parseInt(t.value,10);
+            tval.textContent=th;
+            var tp=count(POS,th,true), fn=count(POS,th,false), fp=count(NEG,th,true);
+            var p = (tp+fp>0) ? tp/(tp+fp) : 0;
+            var r = (tp+fn>0) ? tp/(tp+fn) : 0;
+            var f1 = (p+r>0) ? 2*p*r/(p+r) : 0;
+            pfill.style.width=(p*100)+"%"; pval.textContent=Math.round(p*100)+"%";
+            rfill.style.width=(r*100)+"%"; rval.textContent=Math.round(r*100)+"%";
+            ffill.style.width=(f1*100)+"%"; fval.textContent=Math.round(f1*100)+"%";
+            readout.textContent="At threshold "+th+": "+tp+" of 10 malicious caught, "+fp+" of 10 benign wrongly flagged. Lower the threshold to catch more real threats at the cost of more false alarms; raise it to cut false alarms at the cost of missed threats.";
           }
-          n.addEventListener("input", update);
-          a.addEventListener("input", update);
+          t.addEventListener("input", update);
           update();
           })();</script>
         </div>
