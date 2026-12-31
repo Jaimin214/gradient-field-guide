@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2026-12-31T05:41:45">2026-12-31 05:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2026-12-31T10:43:28">2026-12-31 10:43</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -786,59 +786,62 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: kv-cache-memory-calculator, lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature -->
-        <div class="pgcard pgtopic" data-topic="softmax-temperature" id="pt-temp">
+        <!-- HISTORY: lora-rank-parameter-tradeoff, quantization-error-rounding, early-exit-depth-budget, top-k-top-p-sampling, prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance -->
+        <div class="pgcard pgtopic" data-topic="speculative-decoding-acceptance" id="pt-sd">
           <span class="label">New this refresh · 2026-12-31 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: softmax temperature</h3>
-          <p class="lede">Four fixed, made-up scores stand in for a model's raw next-token logits. Drag temperature to watch softmax reshape them into a probability distribution — low temperature sharpens toward the top score, high temperature flattens toward an even split. Click sample to draw one outcome. Simplified: a real model scores tens of thousands of tokens from learned weights; this toy fixes just four scores by hand so the softmax/temperature math is easy to see.</p>
+          <h3>Toy: speculative decoding</h3>
+          <p class="lede">A small, fast "draft" model guesses the next 5 tokens at once; the big "target" model checks them all in a single pass and keeps every guess up to the first one it disagrees with. Set how often the draft tends to guess right, then run a round to see how many of its 5 guesses survive and the resulting tokens-per-round speedup versus generating one at a time. Simplified: real acceptance depends on two actual models agreeing token by token, not one fixed probability applied uniformly.</p>
           <div class="pt-ctl">
-            <label class="mono">Temperature: <span id="pt-temp-val">1.00</span>
-              <input type="range" id="pt-temp-slider" min="0.1" max="2" step="0.05" value="1">
+            <label class="mono">Draft acceptance rate: <span id="pt-sd-val">70%</span>
+              <input type="range" id="pt-sd-slider" min="0.1" max="0.95" step="0.05" value="0.7">
             </label>
-            <button type="button" class="btn primary" id="pt-temp-sample">Sample one token</button>
+            <button type="button" class="btn primary" id="pt-sd-run">Run one round</button>
           </div>
-          <div class="pt-row"><span class="mono">cat</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill-0"></div></div><span class="mono" id="pt-temp-pct-0">0%</span></div>
-          <div class="pt-row"><span class="mono">dog</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill-1"></div></div><span class="mono" id="pt-temp-pct-1">0%</span></div>
-          <div class="pt-row"><span class="mono">fish</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill-2"></div></div><span class="mono" id="pt-temp-pct-2">0%</span></div>
-          <div class="pt-row"><span class="mono">car</span><div class="pt-track"><div class="pt-fill" id="pt-temp-fill-3"></div></div><span class="mono" id="pt-temp-pct-3">0%</span></div>
-          <p class="mono" id="pt-temp-readout" style="font-size:.85rem"></p>
+          <div class="pt-row"><span class="mono">tokens/round</span><div class="pt-track"><div class="pt-fill" id="pt-sd-fill"></div></div><span class="mono" id="pt-sd-accepted">0/5</span></div>
+          <div class="pt-ctl" id="pt-sd-tokens" style="gap:8px">
+            <span class="mono" id="pt-sd-tok-0" style="padding:4px 8px;border:1px solid var(--line);border-radius:4px">1</span>
+            <span class="mono" id="pt-sd-tok-1" style="padding:4px 8px;border:1px solid var(--line);border-radius:4px">2</span>
+            <span class="mono" id="pt-sd-tok-2" style="padding:4px 8px;border:1px solid var(--line);border-radius:4px">3</span>
+            <span class="mono" id="pt-sd-tok-3" style="padding:4px 8px;border:1px solid var(--line);border-radius:4px">4</span>
+            <span class="mono" id="pt-sd-tok-4" style="padding:4px 8px;border:1px solid var(--line);border-radius:4px">5</span>
+          </div>
+          <p class="mono" id="pt-sd-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var logits = [2.0, 1.0, 0.1, -1.0];
-          var labels = ["cat", "dog", "fish", "car"];
-          var slider = document.getElementById("pt-temp-slider");
-          var val = document.getElementById("pt-temp-val");
-          var readout = document.getElementById("pt-temp-readout");
-          var fills = [0,1,2,3].map(function(i){ return document.getElementById("pt-temp-fill-" + i); });
-          var pcts = [0,1,2,3].map(function(i){ return document.getElementById("pt-temp-pct-" + i); });
-          function softmax(t){
-            var scaled = logits.map(function(l){ return l / t; });
-            var max = Math.max.apply(null, scaled);
-            var exps = scaled.map(function(s){ return Math.exp(s - max); });
-            var sum = exps.reduce(function(a,b){ return a + b; }, 0);
-            return exps.map(function(e){ return e / sum; });
+          var slider = document.getElementById("pt-sd-slider");
+          var val = document.getElementById("pt-sd-val");
+          var runBtn = document.getElementById("pt-sd-run");
+          var fill = document.getElementById("pt-sd-fill");
+          var acceptedEl = document.getElementById("pt-sd-accepted");
+          var readout = document.getElementById("pt-sd-readout");
+          var toks = [0,1,2,3,4].map(function(i){ return document.getElementById("pt-sd-tok-" + i); });
+          var K = 5;
+          function expectedTokens(p){
+            var sum = 0;
+            for (var i = 0; i <= K; i++){ sum += Math.pow(p, i); }
+            return sum;
           }
-          function render(){
-            var t = parseFloat(slider.value);
-            val.textContent = t.toFixed(2);
-            var probs = softmax(t);
-            probs.forEach(function(p, i){
-              var pct = Math.round(p * 100);
-              fills[i].style.width = pct + "%";
-              pcts[i].textContent = pct + "%";
-            });
-            readout.textContent = "lower temperature sharpens toward the top score; higher temperature flattens toward an even split across all four";
+          function updateLabel(){
+            var p = parseFloat(slider.value);
+            val.textContent = Math.round(p * 100) + "%";
+            fill.style.width = Math.min(100, (expectedTokens(p) / (K + 1)) * 100) + "%";
+            readout.textContent = "expected tokens produced per round at this rate: " + expectedTokens(p).toFixed(2) + " (vs. 1 without speculation)";
           }
-          document.getElementById("pt-temp-sample").addEventListener("click", function(){
-            var probs = softmax(parseFloat(slider.value));
-            var r = Math.random(), acc = 0, chosen = labels[labels.length - 1];
-            for (var i = 0; i < probs.length; i++){
-              acc += probs[i];
-              if (r <= acc){ chosen = labels[i]; break; }
+          runBtn.addEventListener("click", function(){
+            var p = parseFloat(slider.value);
+            var accepted = 0, rejected = false;
+            for (var i = 0; i < K; i++){
+              var ok = !rejected && Math.random() < p;
+              toks[i].style.background = ok ? "var(--accent-soft)" : "var(--bg)";
+              toks[i].style.color = ok ? "var(--accent)" : "var(--muted)";
+              toks[i].style.opacity = rejected ? "0.4" : "1";
+              if (ok){ accepted++; } else { rejected = true; }
             }
-            readout.textContent = "sampled: " + chosen;
+            acceptedEl.textContent = accepted + "/" + K;
+            fill.style.width = Math.min(100, ((accepted + 1) / (K + 1)) * 100) + "%";
+            readout.textContent = "this round: " + accepted + " of " + K + " draft tokens accepted before the first miss, so " + (accepted + 1) + " token" + (accepted === 0 ? "" : "s") + " produced in one pass";
           });
-          slider.addEventListener("input", render);
-          render();
+          slider.addEventListener("input", updateLabel);
+          updateLabel();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
