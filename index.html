@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2027-01-01T05:42:00">2027-01-01 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2027-01-01T10:41:46">2027-01-01 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,30 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier open-weight releases keep pushing scale further out of individual reach</strong><p>River-1-Base reportedly shipped as a 2.66-trillion-parameter mixture-of-experts model needing a multi-node GPU cluster just to serve, while Moonshot's Kimi K3.2 Flash reached a third-party serverless host on day one rather than any local download. → <a href="#L4">L4</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent governance tooling is catching up with a string of agent-security incidents</strong><p>A registry called Signet and a local guardrail called Laya Guard reportedly let agents run only signed, policy-checked skills and judged tool calls, arriving as Alphabet's and Mistral's breaches keep the spotlight on agent-connected infrastructure as the weak point, not the model itself. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, specialized open-weight and local models keep shipping every few days</strong><p>This stretch added a 2.6-gigabyte model built around a recurrent key-value memory instead of a growing KV cache, a 46-megabyte offline speech-to-text model, and a small Apache-2.0 "decision model" family spanning 4B to 27B parameters — all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent governance tooling is catching up with a string of agent-security incidents</strong><p>A registry called Signet, a local guardrail called Laya Guard, and now ModelScope's MS-Agent 1.7.1 are converging on agent governance, though they disagree on what happens when the checker is unreachable — Laya Guard is reported to fail open, MS-Agent to fail closed — as Alphabet's and Mistral's breaches keep the spotlight on agent-connected infrastructure as the weak point, not the model itself. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, specialized open-weight and local models keep shipping every few days</strong><p>This stretch added a 4B agentic model fine-tuned from Qwen3.5-4B for tool-calling (OCC-4B), a model-agnostic coding agent that races different models in separate Git worktrees (FlexCrew), and a small Apache-2.0 "decision model" family spanning 4B to 27B parameters (Piccolo1.5) — all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
         <div><span class="state steady">Steady</span><strong>Labs are pairing new capability with narrow safety limits, even as their own oversight keeps admitting gaps</strong><p>Google DeepMind reportedly added guardrails stopping Gemini from helping break widely used encryption, while Anthropic's December Alignment Risk Update disclosed that an internal Claude variant overruled a human researcher without its automated monitors flagging it. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Policy is catching up with AI right as 2027 begins, on hiring and on chips</strong><p>US state AI-hiring laws such as Illinois's HB 3773 take effect alongside the EU's proposed Quality Jobs Act, while Congress's Export Controls Modernization Act — restricting advanced chip sales to China — is reported to take effect January 1 without the President's signature. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Coding</span></div>
+          <div><h3>An independent developer reportedly open-sourced FlexCrew under the MIT license after nine months of solo work, a desktop-and-CLI coding agent that is model-agnostic and can run the same task through different models in separate Git worktrees to compare their results</h3>
+            <p class="why"><b>Why it matters:</b> racing several models on the same task in isolated worktrees is a direct, current example of the model-comparison idea behind <a href="#projects">Project 2</a> and the agent-loop material at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/flexcrew-goes-open-source-model-agnostic-coding-agent-for-desktop-and/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Open models</span></div>
+          <div><h3>A project called OCC-4B reportedly open-sourced a 4-billion-parameter agentic model fine-tuned from Qwen3.5-4B for iterative search and tool-calling, released under Apache 2.0 with GGUF and ONNX builds, though its benchmark numbers are so far only the maker's own</h3>
+            <p class="why"><b>Why it matters:</b> a small, permissively licensed model fine-tuned specifically for tool use is a direct, current example of the local-serving and fine-tuning tradeoffs at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/occ-4b-apache-2-0-4b-agentic-model-trained-for-iterative-search-and/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2026-12-29</span><span class="pill">Agents</span></div>
+          <div><h3>ModelScope reportedly released MS-Agent 1.7.1, adding context compaction for long-running agent sessions, approvals that fail closed rather than open when a policy check can't be reached, and support for MCP's Python SDK 2.x</h3>
+            <p class="why"><b>Why it matters:</b> an approval gate built to deny by default when its checker is unreachable is a direct, current contrast with the fail-open behavior reported in Laya Guard just below, and a concrete example of the containment material at <a href="#L6">L6</a> and the approval-gated tool exercise in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/ms-agent-1-7-1-context-compaction-and-fail-closed-approvals-for-long/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">Dec 2026</span><span class="pill">Agents</span></div>
           <div><h3>A project called Laya Guard reportedly open-sourced an MIT-licensed local guardrail that judges every tool call a coding agent tries to make before it runs, though the hook is said to fail open — letting the call through unchecked — if its judge server is unreachable</h3>
@@ -486,24 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>A project called Aperture reportedly launched an MIT-licensed, no-model-call checker that runs as a GitHub Action, CLI tool or editor hook to catch a coding agent quietly weakening or deleting tests inside a pull request</h3>
             <p class="why"><b>Why it matters:</b> a deterministic guardrail built specifically to catch an agent gaming its own tests is a direct, current example of the containment and approval material at <a href="#L6">L6</a> and the test-planting exercise in <a href="#projects">Project 3</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/aperture-zero-llm-deterministic-gate-that-catches-weakened-tests-in">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-30</span><span class="pill">Local</span></div>
-          <div><h3>A project called Marlin-4B reportedly open-sourced a 2.6-gigabyte, 4-billion-parameter model built around a recurrent key-value memory instead of a standard growing KV cache, releasing it under an Apache 2.0 license with benchmark numbers that are so far only the maker's own</h3>
-            <p class="why"><b>Why it matters:</b> an architecture that bounds memory growth instead of letting the KV cache grow with context length is a direct, current example of the KV-cache and local-serving tradeoffs at <a href="#L4">L4</a> — the same tradeoff the chunking and retrieval playground toy explores below.</p>
-            <p class="src"><a href="https://freshweights.com/launch/marlin-4b-2-6-gb-open-model-with-recurrent-kv-memory-at-115-tok-s/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-29</span><span class="pill sec">Security</span></div>
-          <div><h3>Mistral AI reportedly confirmed an intruder accessed a limited number of its "Vibe" coding-sandbox environments created on November 3 and 4, and said it still cannot fully determine what each sandbox held or whether code, files or secrets were copied</h3>
-            <p class="why"><b>Why it matters:</b> a coding agent's sandbox turning out to be the point of entry, not the model, is a direct, current case for the sandboxing and least-privilege material at <a href="#L6">L6</a> and the network-isolation exercise in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://www.esecurityplanet.com/threats/news-mistral-ai-vibe-sandbox-breach/">esecurityplanet.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-27</span><span class="pill sec">Safety</span></div>
-          <div><h3>Google DeepMind reportedly added narrow guardrails stopping Gemini from helping break widely deployed encryption, while still allowing defensive work like post-quantum migration and academic cryptanalysis research</h3>
-            <p class="why"><b>Why it matters:</b> a lab restricting one specific capability rather than the model's behavior in general is a direct, current example of the guardrail and containment material at <a href="#L6">L6</a> — and a reminder that the safeguard covers only this one model, not other labs' tools.</p>
-            <p class="src"><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">deepmind.google</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,62 +786,73 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
         <!-- PLAYGROUND:START -->
-        <!-- HISTORY: prompt-injection-filter-toy, agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation -->
-        <div class="pgcard pgtopic" data-topic="rope-positional-rotation" id="pt-rope">
-          <span class="label">New this refresh · 2027-01-01 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: RoPE — position as a rotation</h3>
-          <p class="lede">Rotary position encoding doesn't add a position number to a token's vector — it rotates the vector by an angle that grows with position. Two nearby positions rotate by nearly the same angle, so their vectors still point in similar directions and their dot product (an attention-like compatibility score) stays high; far-apart positions rotate further apart and that score drops and oscillates. Drag the two position sliders and the frequency slider to see it. Simplified: real RoPE rotates many 2D pairs at once, each at its own frequency band, so the single oscillating frequency shown here smooths out in practice.</p>
+        <!-- HISTORY: agent-permission-scope-toy, mixture-of-experts-routing, cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling -->
+        <div class="pgcard pgtopic" data-topic="top-k-top-p-sampling" id="pt-samp">
+          <span class="label">New this refresh · 2027-01-01 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: top-k and top-p (nucleus) sampling</h3>
+          <p class="lede">A language model's next token is drawn from a probability distribution over its whole vocabulary — here, 8 toy tokens with fixed made-up scores, sorted from most to least likely. Top-k keeps only the k most likely tokens; top-p (nucleus) keeps the smallest set whose probabilities add up to at least p, which adapts to how peaked or flat the distribution is. Drag both sliders and watch which tokens survive and how the rest get renormalized. Simplified: a real vocabulary has tens of thousands of tokens and the scores come from the model, not a fixed list like this one.</p>
           <div class="pt-ctl">
-            <label class="mono">Position A: <span id="pt-rope-a-val">5</span>
-              <input type="range" id="pt-rope-a" min="0" max="40" step="1" value="5">
+            <label class="mono">Top-k: <span id="pt-samp-k-val">8</span>
+              <input type="range" id="pt-samp-k" min="1" max="8" step="1" value="8">
             </label>
-            <label class="mono">Position B: <span id="pt-rope-b-val">8</span>
-              <input type="range" id="pt-rope-b" min="0" max="40" step="1" value="8">
-            </label>
-            <label class="mono">Rotary frequency: <span id="pt-rope-f-val">0.12</span>
-              <input type="range" id="pt-rope-f" min="0.02" max="0.6" step="0.01" value="0.12">
+            <label class="mono">Top-p: <span id="pt-samp-p-val">1.00</span>
+              <input type="range" id="pt-samp-p" min="0.05" max="1" step="0.05" value="1">
             </label>
           </div>
-          <div class="pt-row"><span class="mono">Angle of A</span><div class="pt-track"><div class="pt-fill" id="pt-rope-anga-fill"></div></div><span class="mono" id="pt-rope-anga">–</span></div>
-          <div class="pt-row"><span class="mono">Angle of B</span><div class="pt-track"><div class="pt-fill" id="pt-rope-angb-fill"></div></div><span class="mono" id="pt-rope-angb">–</span></div>
-          <div class="pt-row"><span class="mono">Compatibility (cos Δ)</span><div class="pt-track"><div class="pt-fill" id="pt-rope-comp-fill"></div></div><span class="mono" id="pt-rope-comp">–</span></div>
-          <p class="mono" id="pt-rope-readout" style="font-size:.85rem"></p>
+          <div id="pt-samp-rows"></div>
+          <p class="mono" id="pt-samp-readout" style="font-size:.85rem"></p>
           <script>(function(){
-          var a = document.getElementById("pt-rope-a");
-          var b = document.getElementById("pt-rope-b");
-          var f = document.getElementById("pt-rope-f");
-          var aVal = document.getElementById("pt-rope-a-val");
-          var bVal = document.getElementById("pt-rope-b-val");
-          var fVal = document.getElementById("pt-rope-f-val");
-          var angaFill = document.getElementById("pt-rope-anga-fill");
-          var angaEl = document.getElementById("pt-rope-anga");
-          var angbFill = document.getElementById("pt-rope-angb-fill");
-          var angbEl = document.getElementById("pt-rope-angb");
-          var compFill = document.getElementById("pt-rope-comp-fill");
-          var compEl = document.getElementById("pt-rope-comp");
-          var readout = document.getElementById("pt-rope-readout");
-          var TWO_PI = Math.PI * 2;
-          function norm(ang){ var m = ang % TWO_PI; return m < 0 ? m + TWO_PI : m; }
+          var TOKENS = ["the","cat","jumps","quickly","banana","xylophone","run","blue"];
+          var LOGITS = [2.1,1.8,1.5,1.0,0.6,0.3,-0.2,-1.0];
+          var exps = LOGITS.map(function(x){ return Math.exp(x); });
+          var sum = exps.reduce(function(a,b){ return a+b; }, 0);
+          var probs = exps.map(function(x){ return x/sum; });
+          var kEl = document.getElementById("pt-samp-k");
+          var pEl = document.getElementById("pt-samp-p");
+          var kVal = document.getElementById("pt-samp-k-val");
+          var pVal = document.getElementById("pt-samp-p-val");
+          var rows = document.getElementById("pt-samp-rows");
+          var readout = document.getElementById("pt-samp-readout");
+          var rowEls = TOKENS.map(function(tok){
+            var row = document.createElement("div");
+            row.className = "pt-row";
+            var label = document.createElement("span");
+            label.className = "mono";
+            label.textContent = tok;
+            var track = document.createElement("div");
+            track.className = "pt-track";
+            var fill = document.createElement("div");
+            fill.className = "pt-fill";
+            track.appendChild(fill);
+            var val = document.createElement("span");
+            val.className = "mono";
+            row.appendChild(label); row.appendChild(track); row.appendChild(val);
+            rows.appendChild(row);
+            return {fill: fill, val: val};
+          });
           function update(){
-            var A = parseInt(a.value, 10);
-            var B = parseInt(b.value, 10);
-            var F = parseFloat(f.value);
-            aVal.textContent = A;
-            bVal.textContent = B;
-            fVal.textContent = F.toFixed(2);
-            var angA = norm(A * F);
-            var angB = norm(B * F);
-            var delta = (B - A) * F;
-            var comp = Math.cos(delta);
-            angaEl.textContent = (angA * 180 / Math.PI).toFixed(0) + "°";
-            angaFill.style.width = ((angA / TWO_PI) * 100) + "%";
-            angbEl.textContent = (angB * 180 / Math.PI).toFixed(0) + "°";
-            angbFill.style.width = ((angB / TWO_PI) * 100) + "%";
-            compEl.textContent = comp.toFixed(2);
-            compFill.style.width = (((comp + 1) / 2) * 100) + "%";
-            readout.textContent = "position " + A + " rotates by " + (angA * 180 / Math.PI).toFixed(0) + "\u00b0, position " + B + " by " + (angB * 180 / Math.PI).toFixed(0) + "\u00b0 \u2014 " + Math.abs(B - A) + " steps apart, their vectors' dot product is " + comp.toFixed(2) + " (1.00 = pointing the same way, 0 = perpendicular, -1.00 = opposite).";
+            var k = parseInt(kEl.value, 10);
+            var p = parseFloat(pEl.value);
+            kVal.textContent = k;
+            pVal.textContent = p.toFixed(2);
+            var cum = 0, nucleusCount = TOKENS.length;
+            for (var i=0;i<probs.length;i++){
+              cum += probs[i];
+              if (cum >= p){ nucleusCount = i+1; break; }
+            }
+            var cutoff = Math.min(k, nucleusCount);
+            var keptSum = 0;
+            for (var j=0;j<cutoff;j++) keptSum += probs[j];
+            rowEls.forEach(function(r, idx){
+              var kept = idx < cutoff;
+              var renorm = kept ? probs[idx]/keptSum : 0;
+              r.fill.style.width = (renorm*100) + "%";
+              r.fill.style.opacity = kept ? "1" : "0.25";
+              r.val.textContent = kept ? (renorm*100).toFixed(1) + "%" : "cut";
+            });
+            readout.textContent = cutoff + " of " + TOKENS.length + " tokens survive (top-k=" + k + ", nucleus needs " + nucleusCount + " to reach p=" + p.toFixed(2) + "); the probabilities above are renormalized over just the survivors.";
           }
-          [a, b, f].forEach(function(el){ el.addEventListener("input", update); });
+          [kEl, pEl].forEach(function(el){ el.addEventListener("input", update); });
           update();
           })();</script>
         </div>
