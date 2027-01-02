@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2027-01-02T00:41:13">2027-01-02 00:41</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2027-01-02T05:42:36">2027-01-02 05:42</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,42 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier scale keeps climbing on both sides of the open/closed divide</strong><p>River-1-Base's reported 2.66-trillion-parameter mixture-of-experts release and Anthropic's Claude Opus 5.6 sit at opposite ends of open vs. proprietary, and both need infrastructure far beyond a single machine. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Coding and chat-embedded agents keep multiplying</strong><p>ena puts Claude Code and Codex behind a single Slack mention, FlexCrew races several models in separate Git worktrees, and Signet's signed skill registry tries to keep such agents contained — all reported within the same week. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, specialized and faster-to-serve open models keep shipping every few days</strong><p>This stretch added Alibaba's 4B/9B/27B Piccolo1.5 decision models, DLeap's speculative-decoding speedups, Tencent's single-GPU streaming avatar Joi C1-Avatar Turbo, and the 4B tool-calling model OCC-4B, all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Embodied AI keeps pushing past text</strong><p>OpenLAM's latent-action foundation models, the Shanghai Innovation Institute's editable-video world model GWM-Elysium-v1, and 1X's first home humanoid deliveries are reminders that the frontier isn't only language models anymore. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent tooling keeps multiplying, with transparency and containment as the new pitch</strong><p>ena puts Claude Code and Codex behind a single Slack mention, Signet signs and revokes agent skills centrally, StarVessel shows exactly what went into each coding-agent request, and SuperMem adds a shared hypergraph memory for agents — all reported within days of each other. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, specialized open models keep shipping every few days</strong><p>This stretch added the open multimodal mixture-of-experts pair Agnes 3.1 Flash and Pro, DLeap's speculative-decoding speedups, Tencent's single-GPU streaming avatar Joi C1-Avatar Turbo, and Ling 3.3 Flash Cyber's gated security-focused post-train, all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Embodied and 3D-generation models keep pushing past text</strong><p>OpenLAM's latent-action foundation models, 1X's first home humanoid deliveries, and Microsoft's TRELLIS.3 unified 3D-generation model built for agent workflows are reminders that the frontier isn't only language models anymore. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Policy is catching up with AI as 2027 begins</strong><p>The US Export Controls Modernization Act restricting advanced chip sales to China took effect January 1 alongside new state rules, including Colorado's regulations for high-risk AI systems, both reported to bind companies starting this week. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Research</span></div>
+          <div><h3>Microsoft reportedly released TRELLIS.3, a unified 3D-generation model built for agent workflows, with MIT-licensed inference code though its pretrained weights were not yet available</h3>
+            <p class="why"><b>Why it matters:</b> a major lab building 3D generation specifically so agents can consume it is a concrete, current example of how the frontier research at <a href="#L7">L7</a> now reaches beyond text and images.</p>
+            <p class="src"><a href="https://freshweights.com/launch/trellis-3-unified-3d-generation-model-built-for-agent-workflows/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Agents</span></div>
+          <div><h3>A project called SuperMem reportedly launched an "omni-native" hypergraph memory system for LLM agents, aiming to let agents share and traverse memory as a graph rather than a flat vector store</h3>
+            <p class="why"><b>Why it matters:</b> a shared, structured memory layer for agents is a direct, current example of the orchestration material at <a href="#L6">L6</a>, though the project's own page says it is still too early to judge beyond its own benchmarks.</p>
+            <p class="src"><a href="https://freshweights.com/launch/supermem-omni-native-super-hypergraph-memory-for-llm-agents/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Open models</span></div>
+          <div><h3>A team reportedly open-sourced Agnes 3.1 Flash and Pro, a pair of multimodal mixture-of-experts models with a 1-million-token context window, with the smaller Flash variant released under Apache 2.0</h3>
+            <p class="why"><b>Why it matters:</b> another permissively licensed long-context MoE pair is a direct, current example of the mixture-of-experts and context-window material at <a href="#L4">L4</a> and <a href="#L7">L7</a>, though its benchmark numbers are so far only the maker's own.</p>
+            <p class="src"><a href="https://freshweights.com/launch/agnes-3-1-flash-and-pro-1m-context-multimodal-moes-flash-apache-2-0-at/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Coding</span></div>
+          <div><h3>An independent developer reportedly open-sourced StarVessel, a coding agent for macOS and Windows that shows exactly what went into each request sent to the underlying model, though its newest version reportedly runs without an OS-level sandbox</h3>
+            <p class="why"><b>Why it matters:</b> surfacing the full context sent to a model on every call is a direct, current example of the transparency and tool-use material at <a href="#L6">L6</a>, and the missing sandbox is a reminder of why the containment exercise in <a href="#projects">Project 3</a> matters.</p>
+            <p class="src"><a href="https://freshweights.com/launch/starvessel-open-source-coding-agent-that-shows-what-went-into-each/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill sec">Security</span></div>
+          <div><h3>A team reportedly released Ling 3.3 Flash Cyber, a security-focused post-train of an existing open model aimed at software-engineering, terminal and security tasks, gated behind a licence that requires written permission for third-party hosting</h3>
+            <p class="why"><b>Why it matters:</b> a model purpose-built for security work, released with access controls rather than openly, is a direct, current example of the containment and dual-use tradeoffs in the security material at <a href="#L6">L6</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/ling-3-3-flash-cyber-agentic-security-post-train-of-ling-3-3-flash/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2027-01-01</span><span class="pill">Agents</span></div>
           <div><h3>Tokyo company STELLA reportedly launched ena, a Slack-native personal agent that puts Claude Code and Codex behind a single @-mention, free to use through February 28, 2027 though limited to Japan for now</h3>
@@ -474,36 +504,6 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <div><h3>Tencent reportedly open-sourced Joi C1-Avatar Turbo, a real-time streaming avatar model said to run on a single consumer GPU, released under the MiniMax H3 Community License</h3>
             <p class="why"><b>Why it matters:</b> a real-time generative model sized for one consumer GPU rather than a data-center cluster is a direct, current example of the local-serving tradeoffs at <a href="#L4">L4</a>.</p>
             <p class="src"><a href="https://freshweights.com/launch/joi-c1-avatar-turbo-tencent-real-time-streaming-avatar-on-one-consumer/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Open models</span></div>
-          <div><h3>A project called OCC-4B reportedly open-sourced a 4-billion-parameter agentic model fine-tuned from Qwen3.5-4B for iterative search and tool-calling, released under Apache 2.0 with GGUF and ONNX builds, though its benchmark numbers are so far only the maker's own</h3>
-            <p class="why"><b>Why it matters:</b> a small, permissively licensed model fine-tuned specifically for tool use is a direct, current example of the local-serving and fine-tuning tradeoffs at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/occ-4b-apache-2-0-4b-agentic-model-trained-for-iterative-search-and/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Coding</span></div>
-          <div><h3>An independent developer reportedly open-sourced FlexCrew under the MIT license after nine months of solo work, a desktop-and-CLI coding agent that is model-agnostic and can run the same task through different models in separate Git worktrees to compare their results</h3>
-            <p class="why"><b>Why it matters:</b> racing several models on the same task in isolated worktrees is a direct, current example of the model-comparison idea behind <a href="#projects">Project 2</a> and the agent-loop material at <a href="#L6">L6</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/flexcrew-goes-open-source-model-agnostic-coding-agent-for-desktop-and/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-31</span><span class="pill">Research</span></div>
-          <div><h3>The Shanghai Innovation Institute reportedly released GWM-Elysium-v1, an open real-time world model that streams video with synchronized audio and lets a user edit a scene mid-generation while already-rendered frames stay fixed, though local use reportedly needs well over 100 gigabytes of GPU memory</h3>
-            <p class="why"><b>Why it matters:</b> mid-stream scene editing without full regeneration is a direct, current example of the generative world-model research at <a href="#L7">L7</a>, and the memory footprint is a reminder of how far such systems still are from running locally.</p>
-            <p class="src"><a href="https://freshweights.com/launch/gwm-elysium-v1-agent-driven-world-model-streams-editable-video-with/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-30</span><span class="pill sec">Security</span></div>
-          <div><h3>Alphabet reportedly disclosed in an SEC filing that attackers stole source code for its unreleased Gemini 4 model during a breach on December 24 and 25</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab losing pre-release model source code to an intruder is a direct, current case for the security and containment material at <a href="#L6">L6</a> and the sandboxing exercise in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach">bleepingcomputer.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-30</span><span class="pill">Open models</span></div>
-          <div><h3>Alibaba's AgentScope team reportedly open-sourced Piccolo1.5, a family of three Apache 2.0-licensed "decision models" at 4B, 9B and 27B parameters, built for agentic decision-making tasks rather than general chat</h3>
-            <p class="why"><b>Why it matters:</b> small, permissively licensed models purpose-built for decisions rather than conversation is a direct, current example of the local-serving and fine-tuning tradeoffs at <a href="#L4">L4</a>, and a candidate base model for the distillation project in <a href="#projects">Project 4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/piccolo1-5-alibaba-agentscope-open-decision-models-in-4b-9b-and-27b/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -786,68 +786,47 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling, prompt-injection-filter-toy, beam-search-vs-greedy, mixture-of-experts-routing -->
-        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
-          <span class="label">New this refresh · 2027-01-02 · connects to <a href="#L7">L7</a></span>
-          <h3>Toy: mixture-of-experts routing</h3>
-          <p class="lede">Type any token and click Route to see a toy router send it to a few of 8 "experts," then watch each expert's cumulative load grow as you route more tokens. Simplified: scores here come from hashing the text, not a learned gate, and real MoE models such as this week's reported 2.66-trillion-parameter River-1-Base route among thousands of experts and use a load-balancing loss during training — not shown here — to keep experts from sitting idle or getting overloaded.</p>
+        <!-- HISTORY: agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling, prompt-injection-filter-toy, beam-search-vs-greedy, mixture-of-experts-routing, cosine-similarity-embeddings -->
+        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cos">
+          <span class="label">New this refresh · 2027-01-02 · connects to <a href="#L3">L3</a></span>
+          <h3>Toy: cosine similarity of embeddings</h3>
+          <p class="lede">Type two words or short phrases and compare their vectors with cosine similarity — the same metric behind vector search in RAG. Simplified: each vector here comes from hashing the text's characters, not from a trained embedding model, so closeness reflects spelling, not meaning; a real embedding model, like the ones behind the vector search at <a href="#L5">L5</a>, learns vectors so that meaning clusters together instead.</p>
           <div class="pt-ctl">
-            <label for="pt-moe-input">Token: <input type="text" id="pt-moe-input" value="gpu" style="width:100px;font:400 .85rem var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <label for="pt-moe-topk">Top-k experts: <span id="pt-moe-topk-val">2</span></label>
-            <input type="range" id="pt-moe-topk" min="1" max="4" step="1" value="2">
-            <button type="button" class="btn primary" id="pt-moe-route">Route token</button>
-            <button type="button" class="btn" id="pt-moe-reset">Reset loads</button>
+            <label for="pt-cos-a">Text A: <input type="text" id="pt-cos-a" value="king" style="width:120px;font:400 .85rem var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
+            <label for="pt-cos-b">Text B: <input type="text" id="pt-cos-b" value="queen" style="width:120px;font:400 .85rem var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
+            <button type="button" class="btn primary" id="pt-cos-compute">Compute similarity</button>
           </div>
-          <div id="pt-moe-bars"></div>
-          <p class="mono" id="pt-moe-readout" style="font-size:.85rem;white-space:pre-line"></p>
+          <div class="pt-row"><span>cos &theta;</span><div class="pt-track"><div class="pt-fill" id="pt-cos-fill"></div></div><span id="pt-cos-val">—</span></div>
+          <p class="mono" id="pt-cos-readout" style="font-size:.85rem;white-space:pre-line"></p>
           <script>(function(){
           var N = 8;
-          var loads = new Array(N).fill(0);
-          var input = document.getElementById("pt-moe-input");
-          var topk = document.getElementById("pt-moe-topk");
-          var topkVal = document.getElementById("pt-moe-topk-val");
-          var bars = document.getElementById("pt-moe-bars");
-          var readout = document.getElementById("pt-moe-readout");
           function hash(s){ var h = 0; for (var i=0;i<s.length;i++){ h = (h*31 + s.charCodeAt(i)) | 0; } return h; }
-          function scoresFor(tok){
-            var h = hash(tok || ""); var arr = [];
-            for (var i=0;i<N;i++){ var x = Math.sin(h + i*97.13) * 10000; arr.push(Math.abs(x - Math.floor(x))); }
-            return arr;
+          function vecFor(s){
+            var h = hash(s || ""); var v = [];
+            for (var i=0;i<N;i++){ var x = Math.sin(h + i*97.13) * 10000; v.push(Math.abs(x - Math.floor(x)) * 2 - 1); }
+            return v;
           }
-          function topIndices(arr, k){
-            var idx = arr.map(function(v,i){ return i; });
-            idx.sort(function(a,b){ return arr[b] - arr[a]; });
-            return idx.slice(0, k);
+          function dot(a,b){ var s = 0; for (var i=0;i<a.length;i++) s += a[i]*b[i]; return s; }
+          function norm(a){ return Math.sqrt(dot(a,a)); }
+          function cosine(a,b){ var n = norm(a)*norm(b); return n === 0 ? 0 : dot(a,b)/n; }
+          var aInput = document.getElementById("pt-cos-a");
+          var bInput = document.getElementById("pt-cos-b");
+          var fill = document.getElementById("pt-cos-fill");
+          var val = document.getElementById("pt-cos-val");
+          var readout = document.getElementById("pt-cos-readout");
+          function compute(){
+            var ta = (aInput.value || "").trim() || "a";
+            var tb = (bInput.value || "").trim() || "b";
+            var c = cosine(vecFor(ta), vecFor(tb));
+            var pct = Math.round(((c + 1) / 2) * 100);
+            fill.style.width = pct + "%";
+            val.textContent = c.toFixed(3);
+            readout.textContent = "\"" + ta + "\" \u00b7 \"" + tb + "\"  cos \u03b8 = " + c.toFixed(3) + "  (1.0 = identical direction, 0 = unrelated, -1 = opposite)";
           }
-          function renderBars(scores, chosen){
-            bars.innerHTML = "";
-            for (var i=0;i<N;i++){
-              var row = document.createElement("div"); row.className = "pt-row";
-              var label = document.createElement("span"); label.textContent = "E" + i;
-              var track = document.createElement("div"); track.className = "pt-track";
-              var fill = document.createElement("div"); fill.className = "pt-fill";
-              fill.style.width = Math.round(scores[i]*100) + "%";
-              fill.style.opacity = chosen.indexOf(i) > -1 ? "1" : ".35";
-              track.appendChild(fill);
-              var count = document.createElement("span"); count.textContent = "load " + loads[i];
-              row.appendChild(label); row.appendChild(track); row.appendChild(count);
-              bars.appendChild(row);
-            }
-          }
-          function route(){
-            var tok = (input.value || "").trim() || "token";
-            var k = parseInt(topk.value, 10);
-            var s = scoresFor(tok);
-            var chosen = topIndices(s, k);
-            chosen.forEach(function(i){ loads[i]++; });
-            renderBars(s, chosen);
-            readout.textContent = "\"" + tok + "\" routed to: " + chosen.map(function(i){ return "E" + i; }).join(", ");
-          }
-          function reset(){ loads = new Array(N).fill(0); route(); }
-          topk.addEventListener("input", function(){ topkVal.textContent = topk.value; });
-          document.getElementById("pt-moe-route").addEventListener("click", route);
-          document.getElementById("pt-moe-reset").addEventListener("click", reset);
-          route();
+          document.getElementById("pt-cos-compute").addEventListener("click", compute);
+          aInput.addEventListener("input", compute);
+          bInput.addEventListener("input", compute);
+          compute();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
