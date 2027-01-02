@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2027-01-02T05:42:36">2027-01-02 05:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2027-01-02T10:41:50">2027-01-02 10:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -409,12 +409,30 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
         <div><span class="state rising">Rising</span><strong>Frontier scale keeps climbing on both sides of the open/closed divide</strong><p>River-1-Base's reported 2.66-trillion-parameter mixture-of-experts release and Anthropic's Claude Opus 5.6 sit at opposite ends of open vs. proprietary, and both need infrastructure far beyond a single machine. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent tooling keeps multiplying, with transparency and containment as the new pitch</strong><p>ena puts Claude Code and Codex behind a single Slack mention, Signet signs and revokes agent skills centrally, StarVessel shows exactly what went into each coding-agent request, and SuperMem adds a shared hypergraph memory for agents — all reported within days of each other. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, specialized open models keep shipping every few days</strong><p>This stretch added the open multimodal mixture-of-experts pair Agnes 3.1 Flash and Pro, DLeap's speculative-decoding speedups, Tencent's single-GPU streaming avatar Joi C1-Avatar Turbo, and Ling 3.3 Flash Cyber's gated security-focused post-train, all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>Embodied and 3D-generation models keep pushing past text</strong><p>OpenLAM's latent-action foundation models, 1X's first home humanoid deliveries, and Microsoft's TRELLIS.3 unified 3D-generation model built for agent workflows are reminders that the frontier isn't only language models anymore. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Agent tooling and memory keep multiplying, with transparency and containment as the new pitch</strong><p>ena puts Claude Code and Codex behind a single Slack mention, Signet signs and revokes agent skills centrally, StarVessel shows exactly what went into each coding-agent request, and EasyMem and SuperMem each add a different kind of long-term memory for agents — all reported within days of each other. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, specialized open models keep shipping every few days</strong><p>This stretch added the open multimodal mixture-of-experts pair Agnes 3.1 Flash and Pro, Kvark-Sparkle's swarm-trained 35B coding model, Moonshot's MoonEP-PPU expert-parallelism library, and Ling 3.3 Flash Cyber's gated security-focused post-train, all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Embodied and 3D-generation models keep pushing past text</strong><p>WALL-B driving a partner quadruped live, 1X's first home humanoid deliveries, and Microsoft's TRELLIS.3 unified 3D-generation model built for agent workflows are reminders that the frontier isn't only language models anymore. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Policy is catching up with AI as 2027 begins</strong><p>The US Export Controls Modernization Act restricting advanced chip sales to China took effect January 1 alongside new state rules, including Colorado's regulations for high-risk AI systems, both reported to bind companies starting this week. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Agents</span></div>
+          <div><h3>A project called EasyMem reportedly open-sourced a long-term conversational memory system built to work with small local language models rather than only large cloud ones</h3>
+            <p class="why"><b>Why it matters:</b> giving small local models persistent memory is a direct, current example of the local-serving and agent-memory material at <a href="#L4">L4</a> and <a href="#L6">L6</a>, complementing SuperMem's hypergraph approach below.</p>
+            <p class="src"><a href="https://freshweights.com/launch/easymem-long-term-conversational-memory-that-works-with-small-local/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Coding</span></div>
+          <div><h3>A team reportedly open-sourced Kvark-Sparkle-2.2-35B-A3B, a 35-billion-parameter open coding model post-trained inside a ten-agent swarm setup and released under Apache 2.0</h3>
+            <p class="why"><b>Why it matters:</b> post-training a coding model by running it through a multi-agent swarm is a direct, current example of the agent-orchestration material at <a href="#L6">L6</a>, though its benchmark numbers are so far only the maker's own.</p>
+            <p class="src"><a href="https://freshweights.com/launch/kvark-sparkle-2-2-35b-a3b-open-coding-model-trained-inside-10-agent/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-02</span><span class="pill">Research</span></div>
+          <div><h3>Robotics researchers reportedly demonstrated WALL-B, an embodied foundation model, driving a partner quadruped robot live on the Quanxta Q1 platform</h3>
+            <p class="why"><b>Why it matters:</b> an embodied model steering a physical quadruped in a live demo is a concrete, current example of how the frontier research at <a href="#L7">L7</a> keeps extending past language into robotics.</p>
+            <p class="src"><a href="https://freshweights.com/launch/wall-b-on-quanxta-q1-embodied-model-drives-a-partner-quadruped-in-live/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2027-01-02</span><span class="pill">Research</span></div>
           <div><h3>Microsoft reportedly released TRELLIS.3, a unified 3D-generation model built for agent workflows, with MIT-licensed inference code though its pretrained weights were not yet available</h3>
@@ -482,28 +500,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://www.pymnts.com/?p=3450066">pymnts.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Research</span></div>
-          <div><h3>An independent developer reportedly released NeuroLens v0.2, an early-stage mechanistic-interpretability tool that captures a model's computation graph directly instead of relying on PyTorch hooks, which the author says silently stop working once a model is compiled</h3>
-            <p class="why"><b>Why it matters:</b> a tool built to survive model compilation, rather than break silently at it, is a concrete, current example of the interpretability research at <a href="#L7">L7</a> — though the author calls it still in its early stages.</p>
-            <p class="src"><a href="https://freshweights.com/launch/neurolens-v0-2-hook-free-mechanistic-interpretability-that-survives/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Research</span></div>
-          <div><h3>A project called DLeap reportedly open-sourced a speculative-decoding method claiming up to a 5.04x inference speedup on Qwen3-8B, publishing its code and checkpoints, though the number is the project's own benchmark rather than an independently verified one</h3>
-            <p class="why"><b>Why it matters:</b> a concrete, claimed speedup for guessing several tokens ahead before checking them is a direct, current example of the decoding and serving-efficiency material at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/dleap-parallel-speculative-decoding-with-conditional-context-retrieval">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Research</span></div>
-          <div><h3>A team reportedly open-sourced OpenLAM, a family of latent-action foundation models from 1 billion to 14 billion parameters for robot learning, releasing code and policies tested on physical robots rather than text or image benchmarks</h3>
-            <p class="why"><b>Why it matters:</b> foundation models trained on robot motion instead of language is a direct, current example of how the frontier research at <a href="#L7">L7</a> now reaches beyond text.</p>
-            <p class="src"><a href="https://freshweights.com/launch/openlam-latent-action-foundation-models-learning-robot-motion-from-21/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Open models</span></div>
-          <div><h3>Tencent reportedly open-sourced Joi C1-Avatar Turbo, a real-time streaming avatar model said to run on a single consumer GPU, released under the MiniMax H3 Community License</h3>
-            <p class="why"><b>Why it matters:</b> a real-time generative model sized for one consumer GPU rather than a data-center cluster is a direct, current example of the local-serving tradeoffs at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/joi-c1-avatar-turbo-tencent-real-time-streaming-avatar-on-one-consumer/">freshweights.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-30</span><span class="pill">Local</span></div>
+          <div><h3>Moonshot AI reportedly open-sourced MoonEP-PPU, an MIT-licensed expert-parallelism library that spreads mixture-of-experts routing evenly across T-Head PPU chips</h3>
+            <p class="why"><b>Why it matters:</b> an open library for balancing mixture-of-experts computation across a specific chip family is a direct, current example of the serving-efficiency and hardware tradeoffs at <a href="#L4">L4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/moonep-ppu-moonshot-open-sources-perfectly-balanced-moe-expert/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -533,7 +533,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           <span class="for">To find what's new in AI</span>
           <h3><a href="https://freshweights.com/">Fresh Weights</a></h3>
           <p>A radar of new AI models, agents, dev tools and open-source projects, ranked by how much traction each one is getting rather than by hype. Pairs with the feed above and <a href="#L7">L7</a>.</p>
-          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2026-12-30</span><a href="https://freshweights.com/launch/mundus-dev-open-weight-3d-world-model-on-a-single-consumer-gpu">Mundus Dev: open-weight 3D world model for a single consumer GPU</a></p>
+          <p class="latest" data-source="fresh-weights"><span class="label">Latest launch · 2027-01-02</span><a href="https://freshweights.com/launch/easymem-long-term-conversational-memory-that-works-with-small-local/">EasyMem: long-term conversational memory built for small local models</a></p>
         </article>
         <article class="srccard">
           <svg class="doodle" viewBox="0 0 160 100" role="img" aria-label="Doodle of three steps with check marks, a flag on top and a cursor arrow">
@@ -786,46 +786,51 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
           </div>
         </div>
 <!-- PLAYGROUND:START -->
-        <!-- HISTORY: agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling, prompt-injection-filter-toy, beam-search-vs-greedy, mixture-of-experts-routing, cosine-similarity-embeddings -->
-        <div class="pgcard pgtopic" data-topic="cosine-similarity-embeddings" id="pt-cos">
-          <span class="label">New this refresh · 2027-01-02 · connects to <a href="#L3">L3</a></span>
-          <h3>Toy: cosine similarity of embeddings</h3>
-          <p class="lede">Type two words or short phrases and compare their vectors with cosine similarity — the same metric behind vector search in RAG. Simplified: each vector here comes from hashing the text's characters, not from a trained embedding model, so closeness reflects spelling, not meaning; a real embedding model, like the ones behind the vector search at <a href="#L5">L5</a>, learns vectors so that meaning clusters together instead.</p>
+        <!-- HISTORY: context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling, prompt-injection-filter-toy, beam-search-vs-greedy, mixture-of-experts-routing, cosine-similarity-embeddings, needle-in-haystack-retrieval -->
+        <div class="pgcard pgtopic" data-topic="needle-in-haystack-retrieval" id="pt-needle">
+          <span class="label">New this refresh · 2027-01-02 · connects to <a href="#L4">L4</a></span>
+          <h3>Toy: needle-in-a-haystack retrieval</h3>
+          <p class="lede">Drag the context-length slider and pick where a single fact ("the needle") sits in a long prompt, then see a toy estimate of whether a model would still surface it. Simplified: the curve below is an illustrative formula, not a measurement from any real model — it exists to show why even the 1M-token models in the feed above can still miss a fact buried deep in a huge prompt, a pattern researchers call "lost in the middle".</p>
           <div class="pt-ctl">
-            <label for="pt-cos-a">Text A: <input type="text" id="pt-cos-a" value="king" style="width:120px;font:400 .85rem var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <label for="pt-cos-b">Text B: <input type="text" id="pt-cos-b" value="queen" style="width:120px;font:400 .85rem var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
-            <button type="button" class="btn primary" id="pt-cos-compute">Compute similarity</button>
+            <label for="pt-needle-len">Context length: <span id="pt-needle-len-val">64K</span> tokens
+              <input type="range" id="pt-needle-len" min="0" max="5" step="1" value="2">
+            </label>
+            <label for="pt-needle-pos">Needle position:
+              <select id="pt-needle-pos" class="btn" style="font:600 .82rem var(--mono)">
+                <option value="start">Start</option>
+                <option value="middle" selected>Middle</option>
+                <option value="end">End</option>
+              </select>
+            </label>
           </div>
-          <div class="pt-row"><span>cos &theta;</span><div class="pt-track"><div class="pt-fill" id="pt-cos-fill"></div></div><span id="pt-cos-val">—</span></div>
-          <p class="mono" id="pt-cos-readout" style="font-size:.85rem;white-space:pre-line"></p>
+          <div class="pt-row"><span>found?</span><div class="pt-track"><div class="pt-fill" id="pt-needle-fill"></div></div><span id="pt-needle-val">—</span></div>
+          <p class="mono" id="pt-needle-readout" style="font-size:.85rem;white-space:pre-line"></p>
           <script>(function(){
-          var N = 8;
-          function hash(s){ var h = 0; for (var i=0;i<s.length;i++){ h = (h*31 + s.charCodeAt(i)) | 0; } return h; }
-          function vecFor(s){
-            var h = hash(s || ""); var v = [];
-            for (var i=0;i<N;i++){ var x = Math.sin(h + i*97.13) * 10000; v.push(Math.abs(x - Math.floor(x)) * 2 - 1); }
-            return v;
+          var lens = [4,16,64,256,768,1000];
+          var lenEl = document.getElementById("pt-needle-len");
+          var lenVal = document.getElementById("pt-needle-len-val");
+          var posEl = document.getElementById("pt-needle-pos");
+          var fill = document.getElementById("pt-needle-fill");
+          var val = document.getElementById("pt-needle-val");
+          var readout = document.getElementById("pt-needle-readout");
+          function score(lenK, pos){
+            var base = 1 - Math.min(lenK / 1200, 0.85);
+            var penalty = pos === "middle" ? 0.35 : (pos === "end" ? 0.08 : 0.04);
+            var p = base * (1 - penalty);
+            return Math.max(0.03, Math.min(0.98, p));
           }
-          function dot(a,b){ var s = 0; for (var i=0;i<a.length;i++) s += a[i]*b[i]; return s; }
-          function norm(a){ return Math.sqrt(dot(a,a)); }
-          function cosine(a,b){ var n = norm(a)*norm(b); return n === 0 ? 0 : dot(a,b)/n; }
-          var aInput = document.getElementById("pt-cos-a");
-          var bInput = document.getElementById("pt-cos-b");
-          var fill = document.getElementById("pt-cos-fill");
-          var val = document.getElementById("pt-cos-val");
-          var readout = document.getElementById("pt-cos-readout");
           function compute(){
-            var ta = (aInput.value || "").trim() || "a";
-            var tb = (bInput.value || "").trim() || "b";
-            var c = cosine(vecFor(ta), vecFor(tb));
-            var pct = Math.round(((c + 1) / 2) * 100);
+            var lenK = lens[Number(lenEl.value)];
+            lenVal.textContent = lenK + "K";
+            var pos = posEl.value;
+            var p = score(lenK, pos);
+            var pct = Math.round(p * 100);
             fill.style.width = pct + "%";
-            val.textContent = c.toFixed(3);
-            readout.textContent = "\"" + ta + "\" \u00b7 \"" + tb + "\"  cos \u03b8 = " + c.toFixed(3) + "  (1.0 = identical direction, 0 = unrelated, -1 = opposite)";
+            val.textContent = pct + "%";
+            readout.textContent = "toy estimate: " + pct + "% chance a model reports the fact correctly, needle at the " + pos + " of a " + lenK + "K-token prompt (illustrative only, not a real benchmark)";
           }
-          document.getElementById("pt-cos-compute").addEventListener("click", compute);
-          aInput.addEventListener("input", compute);
-          bInput.addEventListener("input", compute);
+          lenEl.addEventListener("input", compute);
+          posEl.addEventListener("change", compute);
           compute();
           })();</script>
         </div>
