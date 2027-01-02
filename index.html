@@ -364,7 +364,7 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       <h1>Gradient Field Guide</h1>
       <p class="thesis">Learning AI looks like a loss curve: confusion drops fast in the foundations, then flattens into the long tail where the frontier moves every week. Work down the curve, build the five projects, and read the feed.</p>
       <div class="meta">
-        <span>Trends updated <b><time id="last-updated" datetime="2027-01-01T19:42:39">2027-01-01 19:42</time></b> <span id="age"></span></span>
+        <span>Trends updated <b><time id="last-updated" datetime="2027-01-02T00:41:13">2027-01-02 00:41</time></b> <span id="age"></span></span>
         <span>Refresh cadence <b>every 5 h</b></span>
         <span id="progress-head">Your progress <b>0 / 8</b></span>
       </div>
@@ -408,13 +408,25 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
       </div>
 <!-- TRENDS:START -->
       <div class="radar" aria-label="Trend radar">
-        <div><span class="state rising">Rising</span><strong>Frontier scale keeps climbing on both sides of the open/closed divide</strong><p>Anthropic's Claude Opus 5.6 and Sonnet 5.6 remain the proprietary high end, while River-1-Base reportedly open-sourced a 2.66-trillion-parameter mixture-of-experts model — scale that is increasingly out of reach for anyone without a multi-node GPU cluster. → <a href="#L7">L7</a></p></div>
-        <div><span class="state rising">Rising</span><strong>Agent governance registries are spreading in the wake of the Alphabet breach</strong><p>Signet's signed, transparency-logged registry for agent skills is the latest entrant after Alphabet disclosed that attackers stole pre-release Gemini 4 source code, keeping the spotlight on agent-connected infrastructure as the weak point, not the model itself. → <a href="#L6">L6</a></p></div>
-        <div><span class="state steady">Steady</span><strong>Small, specialized and faster-to-serve open models keep shipping every few days</strong><p>This stretch added DLeap's speculative-decoding speedups, Tencent's single-GPU streaming avatar Joi C1-Avatar Turbo, a 260-kilobyte browser speech model called warp-tts, and the 4B tool-calling model OCC-4B, all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
-        <div><span class="state new">Watch</span><strong>World models and embodied AI keep pushing past text</strong><p>OpenLAM reportedly open-sourced latent-action foundation models for robot learning, and the Shanghai Innovation Institute's GWM-Elysium-v1 streams editable video — both reminders that the frontier isn't only language models anymore. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Frontier scale keeps climbing on both sides of the open/closed divide</strong><p>River-1-Base's reported 2.66-trillion-parameter mixture-of-experts release and Anthropic's Claude Opus 5.6 sit at opposite ends of open vs. proprietary, and both need infrastructure far beyond a single machine. → <a href="#L7">L7</a></p></div>
+        <div><span class="state rising">Rising</span><strong>Coding and chat-embedded agents keep multiplying</strong><p>ena puts Claude Code and Codex behind a single Slack mention, FlexCrew races several models in separate Git worktrees, and Signet's signed skill registry tries to keep such agents contained — all reported within the same week. → <a href="#L6">L6</a></p></div>
+        <div><span class="state steady">Steady</span><strong>Small, specialized and faster-to-serve open models keep shipping every few days</strong><p>This stretch added Alibaba's 4B/9B/27B Piccolo1.5 decision models, DLeap's speculative-decoding speedups, Tencent's single-GPU streaming avatar Joi C1-Avatar Turbo, and the 4B tool-calling model OCC-4B, all far smaller than the frontier releases above. → <a href="#L4">L4</a></p></div>
+        <div><span class="state new">Watch</span><strong>Embodied AI keeps pushing past text</strong><p>OpenLAM's latent-action foundation models, the Shanghai Innovation Institute's editable-video world model GWM-Elysium-v1, and 1X's first home humanoid deliveries are reminders that the frontier isn't only language models anymore. → <a href="#L7">L7</a></p></div>
         <div><span class="state new">Watch</span><strong>Policy is catching up with AI as 2027 begins</strong><p>The US Export Controls Modernization Act restricting advanced chip sales to China took effect January 1 alongside new state rules, including Colorado's regulations for high-risk AI systems, both reported to bind companies starting this week. → <a href="#L5">L5</a></p></div>
       </div>
       <ol class="feed">
+        <li>
+          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Agents</span></div>
+          <div><h3>Tokyo company STELLA reportedly launched ena, a Slack-native personal agent that puts Claude Code and Codex behind a single @-mention, free to use through February 28, 2027 though limited to Japan for now</h3>
+            <p class="why"><b>Why it matters:</b> routing two different coding agents behind one chat mention is a direct, current example of the tool-use and orchestration material at <a href="#L6">L6</a>, and a pattern worth borrowing for the MCP server in <a href="#projects">Project 3</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/ena-slack-native-personal-agent-putting-claude-code-and-codex-behind-an/">freshweights.com</a></p></div>
+        </li>
+        <li>
+          <div class="when"><span class="mono">2027-01-01</span><span class="pill">Research</span></div>
+          <div><h3>1X Technologies reportedly began shipping its NEO home humanoid robot to a limited group of early reservation holders in the San Francisco Bay Area, dropping the remote teleoperation support earlier units relied on</h3>
+            <p class="why"><b>Why it matters:</b> a humanoid robot reaching real homes with its teleoperation safety net removed is a concrete, current case for the embodied-AI and world-model research at <a href="#L7">L7</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/1x-neo-first-home-humanoid-deliveries-begin-teleoperation-dropped/">freshweights.com</a></p></div>
+        </li>
         <li>
           <div class="when"><span class="mono">2027-01-01</span><span class="pill">Open models</span></div>
           <div><h3>A team calling itself River AI reportedly open-sourced River-1-Base, a 2.66-trillion-parameter mixture-of-experts model with only about 52.8 billion parameters active per token and a native 1-million-token context window, though it says serving it still needs a multi-node cluster of GPUs rather than a single machine</h3>
@@ -488,22 +500,10 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <p class="src"><a href="https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach">bleepingcomputer.com</a></p></div>
         </li>
         <li>
-          <div class="when"><span class="mono">2026-12-30</span><span class="pill">Coding</span></div>
-          <div><h3>A project called Aperture reportedly launched an MIT-licensed, no-model-call checker that runs as a GitHub Action, CLI tool or editor hook to catch a coding agent quietly weakening or deleting tests inside a pull request</h3>
-            <p class="why"><b>Why it matters:</b> a deterministic guardrail built specifically to catch an agent gaming its own tests is a direct, current example of the containment and approval material at <a href="#L6">L6</a> and the test-planting exercise in <a href="#projects">Project 3</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/aperture-zero-llm-deterministic-gate-that-catches-weakened-tests-in">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-30</span><span class="pill">Local</span></div>
-          <div><h3>An independent developer reportedly released warp-tts, a neural speech-synthesis model that runs entirely inside the browser via WebAssembly in about 260 kilobytes, with a follow-up speech-to-text model named warp-stt</h3>
-            <p class="why"><b>Why it matters:</b> a voice model small enough to run client-side with no server call at all is a direct, current example of the local-inference tradeoffs at <a href="#L4">L4</a>.</p>
-            <p class="src"><a href="https://freshweights.com/launch/warp-tts-260kb-neural-speech-synthesis-in-webassembly/">freshweights.com</a></p></div>
-        </li>
-        <li>
-          <div class="when"><span class="mono">2026-12-21</span><span class="pill">Models</span></div>
-          <div><h3>Anthropic reportedly released Claude Opus 5.6 and Claude Sonnet 5.6 at unchanged API pricing, delaying Opus 5.6's general rollout to add safeguards after it was judged to cross a biology-risk threshold, and made Sonnet 5.6 the default model on Claude's free plan</h3>
-            <p class="why"><b>Why it matters:</b> a frontier lab holding back a model specifically to add safety filters, rather than to improve it, is a direct, current example of the alignment and risk-evaluation material at <a href="#L7">L7</a>.</p>
-            <p class="src"><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">claude.com</a></p></div>
+          <div class="when"><span class="mono">2026-12-30</span><span class="pill">Open models</span></div>
+          <div><h3>Alibaba's AgentScope team reportedly open-sourced Piccolo1.5, a family of three Apache 2.0-licensed "decision models" at 4B, 9B and 27B parameters, built for agentic decision-making tasks rather than general chat</h3>
+            <p class="why"><b>Why it matters:</b> small, permissively licensed models purpose-built for decisions rather than conversation is a direct, current example of the local-serving and fine-tuning tradeoffs at <a href="#L4">L4</a>, and a candidate base model for the distillation project in <a href="#projects">Project 4</a>.</p>
+            <p class="src"><a href="https://freshweights.com/launch/piccolo1-5-alibaba-agentscope-open-decision-models-in-4b-9b-and-27b/">freshweights.com</a></p></div>
         </li>
       </ol>
 <!-- TRENDS:END -->
@@ -785,71 +785,69 @@ footer{font:400 .8rem/1.6 var(--mono);color:var(--muted);border-top:1px solid va
             <div id="attn-out"></div>
           </div>
         </div>
-        <!-- PLAYGROUND:START -->
-        <!-- HISTORY: cosine-similarity-embeddings, weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling, prompt-injection-filter-toy, beam-search-vs-greedy -->
-        <div class="pgcard pgtopic" data-topic="beam-search-vs-greedy" id="pt-bs">
-          <span class="label">New this refresh · 2027-01-01 · connects to <a href="#L4">L4</a></span>
-          <h3>Toy: beam search vs. greedy decoding</h3>
-          <p class="lede">A toy 3-step word tree with fixed, made-up probabilities — not a real model. Greedy decoding always takes the single best next word; beam search keeps several candidate sequences alive at once. Drag the beam width and watch beam search sometimes find a higher-probability full sentence that greedy misses by committing too early. Simplified: a real vocabulary has thousands of options per step, not three, and the probabilities come from a trained model, not a fixed table — this week's DLeap speculative-decoding launch is one example of labs speeding up exactly this kind of next-word search.</p>
+<!-- PLAYGROUND:START -->
+        <!-- HISTORY: weight-editing-vs-finetuning, agent-loop-step-counter, context-window-budget-calculator, scaling-law-curve, precision-recall-threshold, tokenization-bpe-merges, sandbox-network-allowlist, learning-rate-schedule, chunk-size-vs-retrieval, overfitting-vs-model-size, softmax-temperature, speculative-decoding-acceptance, kv-cache-memory-calculator, batch-size-throughput-latency, quantization-error-rounding, rope-positional-rotation, top-k-top-p-sampling, prompt-injection-filter-toy, beam-search-vs-greedy, mixture-of-experts-routing -->
+        <div class="pgcard pgtopic" data-topic="mixture-of-experts-routing" id="pt-moe">
+          <span class="label">New this refresh · 2027-01-02 · connects to <a href="#L7">L7</a></span>
+          <h3>Toy: mixture-of-experts routing</h3>
+          <p class="lede">Type any token and click Route to see a toy router send it to a few of 8 "experts," then watch each expert's cumulative load grow as you route more tokens. Simplified: scores here come from hashing the text, not a learned gate, and real MoE models such as this week's reported 2.66-trillion-parameter River-1-Base route among thousands of experts and use a load-balancing loss during training — not shown here — to keep experts from sitting idle or getting overloaded.</p>
           <div class="pt-ctl">
-            <label for="pt-bs-width">Beam width: <span id="pt-bs-width-val">1</span></label>
-            <input type="range" id="pt-bs-width" min="1" max="3" step="1" value="1">
+            <label for="pt-moe-input">Token: <input type="text" id="pt-moe-input" value="gpu" style="width:100px;font:400 .85rem var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)"></label>
+            <label for="pt-moe-topk">Top-k experts: <span id="pt-moe-topk-val">2</span></label>
+            <input type="range" id="pt-moe-topk" min="1" max="4" step="1" value="2">
+            <button type="button" class="btn primary" id="pt-moe-route">Route token</button>
+            <button type="button" class="btn" id="pt-moe-reset">Reset loads</button>
           </div>
-          <p class="mono" id="pt-bs-readout" style="font-size:.85rem;white-space:pre-line"></p>
+          <div id="pt-moe-bars"></div>
+          <p class="mono" id="pt-moe-readout" style="font-size:.85rem;white-space:pre-line"></p>
           <script>(function(){
-          var TREE = {
-            step1: {the:0.5, a:0.3, an:0.2},
-            step2: {
-              the:{cat:0.4, dog:0.3, bird:0.3},
-              a:{dog:0.9, cat:0.05, bird:0.05},
-              an:{owl:0.6, ant:0.3, eel:0.1}
-            },
-            step3: {
-              cat:{sat:0.5, ran:0.3, slept:0.2}, dog:{ran:0.9, sat:0.05, slept:0.05},
-              bird:{flew:0.6, sat:0.3, ran:0.1}, owl:{flew:0.7, sat:0.2, hooted:0.1},
-              ant:{crawled:0.8, sat:0.1, ran:0.1}, eel:{swam:0.9, sat:0.05, ran:0.05}
+          var N = 8;
+          var loads = new Array(N).fill(0);
+          var input = document.getElementById("pt-moe-input");
+          var topk = document.getElementById("pt-moe-topk");
+          var topkVal = document.getElementById("pt-moe-topk-val");
+          var bars = document.getElementById("pt-moe-bars");
+          var readout = document.getElementById("pt-moe-readout");
+          function hash(s){ var h = 0; for (var i=0;i<s.length;i++){ h = (h*31 + s.charCodeAt(i)) | 0; } return h; }
+          function scoresFor(tok){
+            var h = hash(tok || ""); var arr = [];
+            for (var i=0;i<N;i++){ var x = Math.sin(h + i*97.13) * 10000; arr.push(Math.abs(x - Math.floor(x))); }
+            return arr;
+          }
+          function topIndices(arr, k){
+            var idx = arr.map(function(v,i){ return i; });
+            idx.sort(function(a,b){ return arr[b] - arr[a]; });
+            return idx.slice(0, k);
+          }
+          function renderBars(scores, chosen){
+            bars.innerHTML = "";
+            for (var i=0;i<N;i++){
+              var row = document.createElement("div"); row.className = "pt-row";
+              var label = document.createElement("span"); label.textContent = "E" + i;
+              var track = document.createElement("div"); track.className = "pt-track";
+              var fill = document.createElement("div"); fill.className = "pt-fill";
+              fill.style.width = Math.round(scores[i]*100) + "%";
+              fill.style.opacity = chosen.indexOf(i) > -1 ? "1" : ".35";
+              track.appendChild(fill);
+              var count = document.createElement("span"); count.textContent = "load " + loads[i];
+              row.appendChild(label); row.appendChild(track); row.appendChild(count);
+              bars.appendChild(row);
             }
-          };
-          function best(obj){ return Object.keys(obj).sort(function(a,b){ return obj[b]-obj[a]; })[0]; }
-          function greedy(){
-            var w1 = best(TREE.step1), w2 = best(TREE.step2[w1]), w3 = best(TREE.step3[w2]);
-            return {seq:[w1,w2,w3], p: TREE.step1[w1]*TREE.step2[w1][w2]*TREE.step3[w2][w3]};
           }
-          function expand(beams, table, wordOf){
-            var next = [];
-            beams.forEach(function(b){
-              var key = wordOf(b.seq);
-              Object.keys(table[key]).forEach(function(w){
-                next.push({seq: b.seq.concat(w), p: b.p * table[key][w]});
-              });
-            });
-            next.sort(function(a,b){ return b.p - a.p; });
-            return next;
+          function route(){
+            var tok = (input.value || "").trim() || "token";
+            var k = parseInt(topk.value, 10);
+            var s = scoresFor(tok);
+            var chosen = topIndices(s, k);
+            chosen.forEach(function(i){ loads[i]++; });
+            renderBars(s, chosen);
+            readout.textContent = "\"" + tok + "\" routed to: " + chosen.map(function(i){ return "E" + i; }).join(", ");
           }
-          function beamSearch(k){
-            var beams = Object.keys(TREE.step1).map(function(w){ return {seq:[w], p:TREE.step1[w]}; });
-            beams.sort(function(a,b){ return b.p - a.p; }); beams = beams.slice(0,k);
-            beams = expand(beams, TREE.step2, function(s){ return s[0]; }).slice(0,k);
-            beams = expand(beams, TREE.step3, function(s){ return s[1]; });
-            return beams[0];
-          }
-          var slider = document.getElementById("pt-bs-width");
-          var val = document.getElementById("pt-bs-width-val");
-          var out = document.getElementById("pt-bs-readout");
-          function render(){
-            var k = parseInt(slider.value, 10);
-            val.textContent = k;
-            var g = greedy(), b = beamSearch(k);
-            var lines = [];
-            lines.push("Greedy: \"" + g.seq.join(" ") + "\" (probability " + g.p.toFixed(4) + ")");
-            lines.push("Beam width " + k + ": \"" + b.seq.join(" ") + "\" (probability " + b.p.toFixed(4) + ")");
-            lines.push(b.p > g.p + 1e-9
-              ? "Beam search found a higher-probability sentence by keeping a less-likely first word alive."
-              : "At this width, beam search lands on the same sentence as greedy.");
-            out.textContent = lines.join("\n");
-          }
-          slider.addEventListener("input", render);
-          render();
+          function reset(){ loads = new Array(N).fill(0); route(); }
+          topk.addEventListener("input", function(){ topkVal.textContent = topk.value; });
+          document.getElementById("pt-moe-route").addEventListener("click", route);
+          document.getElementById("pt-moe-reset").addEventListener("click", reset);
+          route();
           })();</script>
         </div>
 <!-- PLAYGROUND:END -->
